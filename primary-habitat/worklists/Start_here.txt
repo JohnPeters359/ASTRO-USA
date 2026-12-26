@@ -1,0 +1,9 @@
+ASTRO-USA primary habitat planning files
+
+Start with the work plan and assign T01 through T10 for the first 90 days. Each row in 01_Team_Actions.csv corresponds to one checkbox in the Word document. The lead roles are suggestions. The main schedule includes related design work, so do not add all task durations together.
+
+02_Interface_Register.csv preserves the 136 directions on the 125 drawn paths in the v1.10 redraw. Filter by sending or receiving work package and fill in the named owner. A control path drawn with two arrowheads has two records. Treat the arrows as proposed interfaces pending verification, particularly path V5.
+
+03_Cost_Requests.csv is a quote log. The study is common to both choices. Compare the indoor and freestanding estimates separately. Only enter documented scope and pricing. Unpriced items are unknown. Do not add historical comparison figures to itemized costs.
+
+All three CSV files contain data and blank working fields. Import them as UTF-8. They have no automatic formulas. Compute gross line cost as quantity times unit cost plus other cost. Subtract only donations already included in that gross price to find cash required. Count a cost once if two quotes overlap. Keep annual operating costs separate. For a variable mission cost use either crew-days or active days as appropriate and count idle utility costs separately.

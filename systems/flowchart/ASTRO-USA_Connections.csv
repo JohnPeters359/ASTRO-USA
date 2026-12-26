@@ -1,0 +1,137 @@
+﻿Flow,From block,Source,To block,Destination,Path,Direction on sheet
+Water,01 Power generation,Biogas generator,05 HVAC systems,H₂O vapor,649,Single-headed
+Water,05 HVAC systems,Humidity control,10 Water management,Wastewater tank,438,Single-headed
+Water,05 HVAC systems,H₂O vapor,05 HVAC systems,Humidity control,652,Single-headed
+Water,09 Crew facilities,Kitchen,10 Water management,Wastewater tank,334,Single-headed
+Water,09 Crew facilities,Laundry room,10 Water management,Wastewater tank,330,Single-headed
+Water,09 Crew facilities,Medbay,10 Water management,Wastewater tank,329,Single-headed
+Water,10 Water management,Potable water tank,20 Mycoponic systems,Mycoponic systems,564,Single-headed
+Water,10 Water management,Potable water tank,11 Lab & work area,Lab and work area,671,Single-headed
+Water,10 Water management,Potable water tank,19 FMBR production,FMBR,R115,Single-headed
+Water,10 Water management,Potable water tank,05 HVAC systems,Humidity control,439,Single-headed
+Water,10 Water management,Potable water tank,13 Bathroom,Bathroom,451,Single-headed
+Water,10 Water management,Potable water tank,16 Autonomous hydroponics,Autonomous hydroponic systems,339,Single-headed
+Water,10 Water management,Potable water tank,06 Fire control,Fire control systems,498,Single-headed
+Water,10 Water management,Potable water tank,09 Crew facilities,Kitchen,344,Single-headed
+Water,10 Water management,Potable water tank,14 Crew,Crew,355,Single-headed
+Water,10 Water management,Potable water tank,09 Crew facilities,Laundry room,340,Single-headed
+Water,10 Water management,Potable water tank,09 Crew facilities,Medbay,341,Single-headed
+Water,10 Water management,Wastewater tank,18 Waste management bioreactors,MABR,570,Single-headed
+Water,11 Lab & work area,Algae,10 Water management,Wastewater tank,V1,Single-headed
+Water,11 Lab & work area,Bacteria,10 Water management,Wastewater tank,673,Single-headed
+Water,11 Lab & work area,Fungi,10 Water management,Wastewater tank,V2,Single-headed
+Water,13 Bathroom,Bathroom,10 Water management,Wastewater tank,453,Single-headed
+Water,16 Autonomous hydroponics,Autonomous hydroponic systems,10 Water management,Wastewater tank,357,Single-headed
+Water,18 Waste management bioreactors,MABR,18 Waste management bioreactors,RO system,631,Single-headed
+Water,18 Waste management bioreactors,RO system,10 Water management,Potable water tank,633,Single-headed
+Water,18 Waste management bioreactors,SAMBR,18 Waste management bioreactors,RO system,632,Single-headed
+Water,19 FMBR production,Alcohol sanitizers,10 Water management,Wastewater tank,R111,Single-headed
+Water,19 FMBR production,FMBR,10 Water management,Wastewater tank,R113,Single-headed
+Water,20 Mycoponic systems,Mycoponic systems,10 Water management,Wastewater tank,R128,Single-headed
+Biomedical,19 FMBR production,"Biomedicals, pharmaceuticals and vitamins",14 Crew,Crew,560,Single-headed
+Biomedical,19 FMBR production,"Biomedicals, pharmaceuticals and vitamins",09 Crew facilities,Medbay,619,Single-headed
+Biomedical,19 FMBR production,FMBR,19 FMBR production,"Biomedicals, pharmaceuticals and vitamins",600,Single-headed
+Biomedical,20 Mycoponic systems,Mycoponic systems,19 FMBR production,"Biomedicals, pharmaceuticals and vitamins",690,Single-headed
+Power,01 Power generation,Biogas generator,02 Supply & storage,Electricity,A10,Single-headed
+Power,01 Power generation,Solar panels,02 Supply & storage,Electricity,A12,Single-headed
+Power,01 Power generation,Sun,01 Power generation,Solar panels,A4,Single-headed
+Power,02 Supply & storage,Batteries,03 Energy balance,ASTRO-USA habitat,388,Single-headed
+Power,02 Supply & storage,Electricity,02 Supply & storage,Batteries,108,Single-headed
+Power,02 Supply & storage,Electricity,03 Energy balance,ASTRO-USA habitat,387,Single-headed
+Control,02 Supply & storage,Batteries,02 Supply & storage,Electrical sensors and control,390,Double-headed
+Control,02 Supply & storage,Electrical sensors and control,02 Supply & storage,Batteries,390,Double-headed
+Control,02 Supply & storage,Electrical sensors and control,01 Power generation,Biogas generator,A5,Double-headed
+Control,01 Power generation,Biogas generator,02 Supply & storage,Electrical sensors and control,A5,Double-headed
+Control,02 Supply & storage,Electrical sensors and control,01 Power generation,Solar panels,A9,Double-headed
+Control,01 Power generation,Solar panels,02 Supply & storage,Electrical sensors and control,A9,Double-headed
+Control,02 Supply & storage,Electrical sensors and control,07 Control systems,SIMOC Live,472,Double-headed
+Control,07 Control systems,SIMOC Live,02 Supply & storage,Electrical sensors and control,472,Double-headed
+Control,02 Supply & storage,Electricity,02 Supply & storage,Electrical sensors and control,389,Single-headed
+Control,06 Fire control,Fire control systems,07 Control systems,SIMOC Live,497,Double-headed
+Control,07 Control systems,SIMOC Live,06 Fire control,Fire control systems,497,Double-headed
+Control,07 Control systems,OPTO 22,07 Control systems,Alarms,435,Single-headed
+Control,07 Control systems,SIMOC Live,07 Control systems,OPTO 22,403,Double-headed
+Control,07 Control systems,OPTO 22,07 Control systems,SIMOC Live,403,Double-headed
+Control,07 Control systems,SIMOC Live,07 Control systems,Alarms,431,Single-headed
+Control,07 Control systems,SIMOC Live,05 HVAC systems,HVAC systems,365,Single-headed
+Control,07 Control systems,SIMOC Live,04 Airlock,Airlock,432,Double-headed
+Control,04 Airlock,Airlock,07 Control systems,SIMOC Live,432,Double-headed
+Control,07 Control systems,SIMOC Live,20 Mycoponic systems,Mycoponic systems,p4,Double-headed
+Control,20 Mycoponic systems,Mycoponic systems,07 Control systems,SIMOC Live,p4,Double-headed
+Control,08 HVAC sensors & detectors,HVAC sensors and detectors,07 Control systems,SIMOC Live,366,Single-headed
+Control,10 Water management,Potable water tank,10 Water management,Water sensors,514,Single-headed
+Control,10 Water management,Wastewater tank,10 Water management,Water sensors,515,Single-headed
+Control,10 Water management,Water sensors,07 Control systems,SIMOC Live,505,Single-headed
+Control,16 Autonomous hydroponics,Autonomous hydroponic systems,07 Control systems,SIMOC Live,405,Double-headed
+Control,07 Control systems,SIMOC Live,16 Autonomous hydroponics,Autonomous hydroponic systems,405,Double-headed
+Control,18 Waste management bioreactors,Waste management bioreactor systems,07 Control systems,OPTO 22,501,Double-headed
+Control,07 Control systems,OPTO 22,18 Waste management bioreactors,Waste management bioreactor systems,501,Double-headed
+Control,19 FMBR production,FMBR production system,07 Control systems,OPTO 22,p3,Double-headed
+Control,07 Control systems,OPTO 22,19 FMBR production,FMBR production system,p3,Double-headed
+CO₂,01 Power generation,Biogas generator,12 Respiratory gases,CO₂,651,Single-headed
+CO₂,11 Lab & work area,Bacteria,12 Respiratory gases,CO₂,R130,Single-headed
+CO₂,12 Respiratory gases,CO₂,16 Autonomous hydroponics,Autonomous hydroponic systems,393,Single-headed
+CO₂,12 Respiratory gases,CO₂,08 HVAC sensors & detectors,Atmospheric sensors,440,Single-headed
+CO₂,12 Respiratory gases,CO₂,11 Lab & work area,Algae,663,Single-headed
+CO₂,12 Respiratory gases,CO₂,11 Lab & work area,Fungi,V5,Single-headed
+CO₂,14 Crew,Crew,12 Respiratory gases,CO₂,354,Single-headed
+CO₂,20 Mycoponic systems,Mycoponic systems,12 Respiratory gases,CO₂,R124,Single-headed
+O₂,11 Lab & work area,Algae,12 Respiratory gases,O₂,664,Single-headed
+O₂,12 Respiratory gases,O₂,14 Crew,Crew,353,Single-headed
+O₂,12 Respiratory gases,O₂,08 HVAC sensors & detectors,Atmospheric sensors,407,Single-headed
+O₂,12 Respiratory gases,O₂,09 Crew facilities,Medical O₂,658,Single-headed
+O₂,12 Respiratory gases,O₂,20 Mycoponic systems,Mycoponic systems,R127,Single-headed
+O₂,12 Respiratory gases,O₂,11 Lab & work area,Bacteria,R131,Single-headed
+O₂,12 Respiratory gases,O₂,11 Lab & work area,Fungi,V4,Single-headed
+O₂,16 Autonomous hydroponics,Autonomous hydroponic systems,12 Respiratory gases,O₂,512,Single-headed
+Food,14 Crew,Food,09 Crew facilities,Kitchen,689,Single-headed
+Food,14 Crew,Food,17 Waste streams,Food waste,513,Single-headed
+Food,14 Crew,Food,14 Crew,Crew,687,Single-headed
+Food,16 Autonomous hydroponics,Autonomous hydroponic systems,14 Crew,Food,R4,Single-headed
+Food,17 Waste streams,Food waste,19 FMBR production,Biowaste,637,Single-headed
+Food,17 Waste streams,Food waste,20 Mycoponic systems,Mycoponic systems,638,Single-headed
+Food,17 Waste streams,Food waste,18 Waste management bioreactors,APMBR,510,Single-headed
+Food,17 Waste streams,Food waste,15 Permeate & fertilizers,Permeate and fertilizers,568,Single-headed
+Food,20 Mycoponic systems,Mycoponic systems,14 Crew,Food,563,Single-headed
+Energy Loss,03 Energy balance,ASTRO-USA habitat,03 Energy balance,Energy loss,O4,Single-headed
+Energy Loss,03 Energy balance,"Power generation, supply and storage system",03 Energy balance,Energy loss,O2,Single-headed
+Organisms,11 Lab & work area,Algae,18 Waste management bioreactors,Waste management bioreactor systems,676,Single-headed
+Organisms,11 Lab & work area,Bacteria,19 FMBR production,FMBR,R122,Single-headed
+Organisms,11 Lab & work area,Fungi,20 Mycoponic systems,Mycoponic systems,V6,Single-headed
+Biowaste,01 Power generation,Biofuel,01 Power generation,Biogas generator,601,Single-headed
+Biowaste,14 Crew,Crew,01 Power generation,Biofuel,R123,Single-headed
+Biowaste,18 Waste management bioreactors,APMBR,18 Waste management bioreactors,Bioreactor waste,345,Single-headed
+Biowaste,18 Waste management bioreactors,Bioreactor waste,19 FMBR production,Biowaste,586,Single-headed
+Biowaste,18 Waste management bioreactors,Bioreactor waste,01 Power generation,Biofuel,602,Single-headed
+Biowaste,18 Waste management bioreactors,MABR,18 Waste management bioreactors,Bioreactor waste,630,Single-headed
+Biowaste,18 Waste management bioreactors,SAMBR,18 Waste management bioreactors,Bioreactor waste,538,Single-headed
+Biowaste,19 FMBR production,Biowaste,15 Permeate & fertilizers,Permeate and fertilizers,607,Single-headed
+Biowaste,19 FMBR production,FMBR,18 Waste management bioreactors,Bioreactor waste,R116,Single-headed
+Permeate,15 Permeate & fertilizers,Permeate and fertilizers,16 Autonomous hydroponics,Autonomous hydroponic systems,666,Single-headed
+Permeate,15 Permeate & fertilizers,Permeate and fertilizers,20 Mycoponic systems,Mycoponic systems,665,Single-headed
+Permeate,15 Permeate & fertilizers,Permeate and fertilizers,11 Lab & work area,Algae,675,Single-headed
+Permeate,15 Permeate & fertilizers,Permeate and fertilizers,19 FMBR production,FMBR,R114,Single-headed
+Permeate,15 Permeate & fertilizers,Permeate and fertilizers,11 Lab & work area,Bacteria,R142,Single-headed
+Permeate,15 Permeate & fertilizers,Permeate and fertilizers,11 Lab & work area,Fungi,V3,Single-headed
+Permeate,18 Waste management bioreactors,APMBR,15 Permeate & fertilizers,Permeate and fertilizers,540,Single-headed
+Permeate,18 Waste management bioreactors,SAMBR,15 Permeate & fertilizers,Permeate and fertilizers,571,Single-headed
+Urine,13 Bathroom,Toilet with bidet,17 Waste streams,Urine,449,Single-headed
+Urine,17 Waste streams,Urine,18 Waste management bioreactors,SAMBR,286,Single-headed
+Feces,13 Bathroom,Toilet with bidet,17 Waste streams,Fecal matter,450,Single-headed
+Feces,17 Waste streams,Fecal matter,18 Waste management bioreactors,APMBR,290,Single-headed
+Human Waste,14 Crew,Crew,17 Waste streams,Human waste,686,Single-headed
+Human Waste,17 Waste streams,Human waste,13 Bathroom,Toilet with bidet,447,Single-headed
+Bio-products,19 FMBR production,Additional products,20 Mycoponic systems,Mycoponic systems,p7,Single-headed
+Bio-products,19 FMBR production,"Biomedicals, pharmaceuticals and vitamins",20 Mycoponic systems,Mycoponic systems,608,Single-headed
+Bio-products,19 FMBR production,Biowaste,19 FMBR production,Additional products,R145,Single-headed
+Bio-products,19 FMBR production,Biowaste,20 Mycoponic systems,Mycoponic systems,609,Single-headed
+Bio-products,19 FMBR production,Biowaste,19 FMBR production,FMBR,R104,Single-headed
+Bio-products,19 FMBR production,FMBR,19 FMBR production,PLA 3D printing filament,599,Single-headed
+Bio-products,19 FMBR production,FMBR,19 FMBR production,Additional products,605,Single-headed
+Bio-products,19 FMBR production,FMBR,19 FMBR production,Alcohol sanitizers,R109,Single-headed
+Bio-products,19 FMBR production,PLA 3D printing filament,20 Mycoponic systems,Mycoponic systems,R147,Single-headed
+Air Exchange,04 Airlock,Pressure sensors,04 Airlock,Vacuum pump,426,Single-headed
+Air Exchange,04 Airlock,Pressure sensors,04 Airlock,Air pump,428,Single-headed
+Hydroponic loop,16 Autonomous hydroponics,Hydroponic towers,16 Autonomous hydroponics,Sensors,461,Single-headed
+Hydroponic loop,16 Autonomous hydroponics,Nutrient and chemical balancing system,16 Autonomous hydroponics,Hydroponic towers,397,Single-headed
+Hydroponic loop,16 Autonomous hydroponics,Sensors,16 Autonomous hydroponics,Nutrient and chemical balancing system,396,Single-headed
