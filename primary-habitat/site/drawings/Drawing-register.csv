@@ -1,0 +1,27 @@
+﻿Sheet,Scope,Stage references,Deliverable,Verify first,Status,Release authority
+G-001,Site feasibility and drawing index,03,PDF,Open checks per G-601,P01 feasibility only,None
+C-101,Existing context and study limits,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
+C-102,Pilot habitat and service access,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
+C-103,Expanded habitat and service access,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
+A-101,Cylinder bays and circulation,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
+A-102,Shell clearance and stacking,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
+C-104,Separate solar field allowance,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
+C-105,Larger site alternative,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
+C-106,Discovery Park  /  full 23.46-acre tract,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
+C-107,Discovery Park  /  historical core of DP-01,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
+C-108,Zucrow area  /  candidate ZC-01,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
+C-109,Rover course and terrain yard,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
+A-103,Mission Control building,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
+G-601,Verification and drawing release,03,PDF,Open checks per G-601,P01 feasibility only,None
+C-2xx,Civil and survey,"03, 17, 27","Survey base, demolition, grading, erosion controls, utility profiles, drainage, site access and restoration.",01–05,PLANNED,Pending applicable reviews
+L-1xx,Handling and deployment,"04, 06","Packed and deployed views, mass and center of gravity, lifting envelope and handling interfaces.","05, 07",PLANNED,Pending applicable reviews
+A-2xx,Architectural plans,"05, 06, 22","Dimensioned levels, roof, elevations, longitudinal and transverse sections, room finishes, door and hatch schedules, accessibility and egress.","01, 06",PLANNED,Pending applicable reviews
+A-5xx,Details and assemblies,"06, 07","Joint sections, seals, fastening, thermal breaks, liners, TV recesses, access panels, tolerances, removable interfaces and mock-up inspections.",06–08,PLANNED,Pending applicable reviews
+S-1xx,Structure and supports,"06, 20","Foundation, frame, shell, supports, anchors, connections, reactions, material grades, joint schedules, deferred items and inspections.","02, 03, 07",PLANNED,Pending applicable reviews
+I-1xx,Controls and low voltage,"08, 09","Device plans, equipment schedules, data pathways, camera coverage, alarm matrix, points and loop diagrams.","04, 08",PLANNED,Pending applicable reviews
+Q-1xx,Research equipment,"07, 10, 11, 20","Tower assemblies, isolated services, containment, airlock, rover and yard interface drawings. Require specialist release for rigging or occupant support.",06–08,PLANNED,Pending applicable reviews
+P-1xx,Water and waste,"12, 13","Plan, risers, drainage, fixtures, clean separation, shutoffs, containment and test schedules.","03, 04, 08",PLANNED,Pending applicable reviews
+M-1xx,Mechanical,"14, 15, 19","Plans, sections, duct and pipe routings, condensation control, equipment schedules, air balance and commissioning.","04, 06, 08",PLANNED,Pending applicable reviews
+E-1xx,Electrical and energy,16–18,"Single-line, load and panel schedules, feeders, branch layout, grounding, solar, batteries, isolation, emergency supplies.","04, 06, 08",PLANNED,Pending applicable reviews
+FP-1xx,Life safety,"05, 18, 22","Fire strategy, separation, detection, alarms, suppression, emergency access and lighting.","05, 06, 08",PLANNED,Pending applicable reviews
+G-7xx,Specifications and turnover,23–27,"Keyed takeoffs, specifications, alternates, revision history, inspections, record updates, approvals, commissioning and maintenance handover.",01–10,PLANNED,Pending applicable reviews

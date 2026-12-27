@@ -1,0 +1,5 @@
+﻿Case,Land basis m2,Main reservation m2,Optional second PV m2,Additional test areas m2,All included m2,Unassigned m2,Mission Control,Scope
+pilot,4046.86,1678.83,0,0,1678.83,2368.03,"Inside ADM, room TBD",Separate PV land excluded. See C-104.
+expanded,4046.86,2676.31,0,0,2676.31,1370.55,"Inside ADM, room TBD",Separate PV land excluded. See C-104.
+DP-01,94939.25,33750,17956,0,51706.0,43233.25,"8 x 6 m inside pad, location TBD","PV2 held for expansion only. Check access, services, solar, airport and campus constraints."
+ZC-01,114404.63,33750,17956,13080.0,64786.0,49618.63,"8 x 6 m inside pad, location TBD","PV2 held for expansion only. Check access, services, solar, airport and campus constraints."

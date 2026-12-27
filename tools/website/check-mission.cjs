@@ -50,5 +50,5 @@ for(const tier of [1,2,3,4])for(const decks of [1,2])for(const site of [1977.64,
  assert(r.short>=0&&r.covered<=100);near(r.need*r.s.gcr+r.roofArea,r.gen/.19);
  if(!wet)assert(r.ground>=r.farm+5);cases++;
 }
-assert.equal(reviewed,2);assert.equal(queue.length,27);
+assert.equal(reviewed,3);assert.equal(queue.length,27);
 console.log(cases+' land cases, '+files.length+' interior views, 12 channels, asset, cost, timing and traceability checks passed.');

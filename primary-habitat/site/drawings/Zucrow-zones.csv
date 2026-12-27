@@ -1,0 +1,10 @@
+﻿ID,Zone,X m,Y m,Width m,Height m,Area m2,Land accounting,Trace distance m,Comment
+D,Combined search block,16,18,150,225,33750.0,Top level,13.34,"C-105 translated to the broader end of the trace. No grant of land, security status or utility connection is assumed."
+PV1,Primary solar field,24,24,134,134,17956.0,Inside D,20.57,"Lamp-only land allowance. Check glare, airport compatibility and maintenance access. No power from nearby arrays assumed."
+T,Transfer corridor,24,158,134,8,1072.0,Inside D,22.15,Service and transfer reserve. Emergency and delivery routes need campus and responder review.
+H,Habitat pad,46,166,90,70,6300.0,Inside D,44.2,"Evaluate controlled visitor entry, crew quiet hours, emergency access and separation from research operations."
+PV2,Expansion reserve,174,18,134,134,17956.0,Top level,12.41,Second field space only. No capacity credit. An 8 m gap from D does not establish safe separation.
+MC,Mission Control · location TBD,111,217,8,6,48.0,Inside H within D,109.5,Illustrative two-operator building inside H with break room and restroom. Verify separation from noise and moving vehicles.
+RV,Rover driving area,18,263,80,120,9600.0,Top level,16.77,"Independent test area. No driving under the offload rig. Establish turning, stopping, containment and emergency procedures separately."
+Y,Moon / Mars yard,116,263,50,60,3000.0,Top level,10.18,"Separate 3,000 m² terrain reserve. An independent rig study area fits inside. Human suspension demands specialist design and approval."
+L,Response link,104,243,6,80,480.0,Top level,56.81,"Reserve space between the two test areas for separated access. Check vehicle recovery, emergency access and gates."

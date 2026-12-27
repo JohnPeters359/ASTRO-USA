@@ -13,9 +13,28 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The hosted site is owner-only. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
+## Stage 03 · Site and builder review
+
+[Compare site plans](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site) · [14-sheet PDF](primary-habitat/site/drawings/ASTRO-USA_Site_Review.pdf) · [CAD and schedule ZIP](primary-habitat/site/drawings/ASTRO-USA_Site_Review.zip) · [All drawings](primary-habitat/site/drawings/) · [24 reviews remaining](REVIEW_QUEUE.md)
+
+P01 is for feasibility and preliminary builder estimates. Print on 36 × 24 in ARCH D at actual size. Check the four-inch ruler. The 12 DXF models use international feet. [Reproduction notes](tools/site/README.md) describe units, local origins and checks. No survey, fabrication, construction, driving, suspension or occupancy release is included.
+
+| Option | Study area | Reserved | What to inspect |
+| --- | ---: | ---: | --- |
+| [ADM pilot](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/pilot) | 1 acre assumed | 1,679 m² | Six hydroponic bays and an indoor Mission Control room in ADM, subject to assignment. |
+| [ADM expanded](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/expanded) | Same acre | 2,676 m² | 26 hydroponic bays and six upper dry bays. External solar land remains separate. |
+| [Discovery Park](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/discovery) | 23.46 acres | 12.78 acres | C-106 uses the full trace including the former road reported by the team. The earlier 9.82-acre measurement overlaps it. |
+| [Zucrow area](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/zucrow) | 28.27 acres | 16.01 acres | C-108 and C-109 include an 80 × 120 m driving area, 50 × 60 m terrain yard and separate response reserve. Check visitor control, active research, airport requirements and emergency access. |
+
+Each larger site includes an unassigned 8 × 6 m Mission Control building, restroom and break room inside its pad. The larger-site totals reserve an optional second 134 × 134 m solar field without claiming any energy from it. The first field tests crop lighting only. Stage 27 will compare Purdue sites on Google Earth using coordinated habitat, access, winter power and storage requirements. Land availability and self-sufficiency remain open.
+
+[Drawing register](primary-habitat/site/drawings/Drawing-register.csv) · [Field checks](primary-habitat/site/drawings/Field-verification.csv) · [Estimate form](primary-habitat/site/drawings/Estimate-return.csv) · [Source list](primary-habitat/site/drawings/References.csv)
+
+Resolve the A-102 clearance conflict before locking the shell. A 12 × 8 ft clear rectangle needs at least 4.396 m inside diameter, exceeding the nominal 4.30 m outside diameter. Later builder reviews include plans, elevations, sections, details, service drawings, specifications, calculations and approval status. Keep each release separate from construction authorization.
+
 ## Stage 02 · Mission basis and operations
 
-[Mission brief PDF](primary-habitat/mission/ASTRO-USA_Mission_Basis.pdf) · [Data and equipment CSVs](primary-habitat/mission/) · [Remaining 25 reviews](REVIEW_QUEUE.md)
+[Mission brief PDF](primary-habitat/mission/ASTRO-USA_Mission_Basis.pdf) · [Data and equipment CSVs](primary-habitat/mission/) · [Review sequence](REVIEW_QUEUE.md)
 
 | Explore | What to try |
 | --- | --- |

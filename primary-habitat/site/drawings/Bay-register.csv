@@ -1,0 +1,57 @@
+﻿Option,Tag,Use,Level,Bay,Local SW X m,Local SW Y m,East-west m,North-south m,Plan m2,Plan ft2,Scope
+pilot,C-A3,Service / core,1,A3,29.85,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+pilot,U-A3,Dry core,2,A3,29.85,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+pilot,C-A4,Service / core,1,A4,34.65,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+pilot,U-A4,Dry core,2,A4,34.65,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+pilot,C-A5,Service / core,1,A5,43.45,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+pilot,U-A5,Dry core,2,A5,43.45,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+pilot,C-A6,Service / core,1,A6,48.25,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+pilot,U-A6,Dry core,2,A6,48.25,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+pilot,F-A7,Hydroponics,1,A7,53.05,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+pilot,F-A8,Hydroponics,1,A8,57.85,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+pilot,V-B3,Access study void,1,B3,29.85,36.6,4.3,8.5,36.55,393.42,Allow space only
+pilot,F-B4,Hydroponics,1,B4,34.65,36.6,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+pilot,U-B4,Dry core,2,B4,34.65,36.6,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+pilot,F-B5,Hydroponics,1,B5,43.45,36.6,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+pilot,U-B5,Dry core,2,B5,43.45,36.6,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+pilot,F-B6,Hydroponics,1,B6,48.25,36.6,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+pilot,F-B7,Hydroponics,1,B7,53.05,36.6,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+pilot,M-B8,Isolated mycoponics,1,B8,57.85,36.6,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-A1,Hydroponics,1,A1,20.25,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-A2,Hydroponics,1,A2,25.05,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,C-A3,Service / core,1,A3,29.85,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,U-A3,Dry core,2,A3,29.85,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,C-A4,Service / core,1,A4,34.65,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,U-A4,Dry core,2,A4,34.65,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,C-A5,Service / core,1,A5,43.45,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,U-A5,Dry core,2,A5,43.45,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,C-A6,Service / core,1,A6,48.25,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,U-A6,Dry core,2,A6,48.25,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-A7,Hydroponics,1,A7,53.05,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-A8,Hydroponics,1,A8,57.85,25.5,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-B1,Hydroponics,1,B1,20.25,36.6,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-B2,Hydroponics,1,B2,25.05,36.6,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,V-B3,Access study void,1,B3,29.85,36.6,4.3,8.5,36.55,393.42,Allow space only
+expanded,F-B4,Hydroponics,1,B4,34.65,36.6,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,U-B4,Dry core,2,B4,34.65,36.6,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-B5,Hydroponics,1,B5,43.45,36.6,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,U-B5,Dry core,2,B5,43.45,36.6,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-B6,Hydroponics,1,B6,48.25,36.6,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-B7,Hydroponics,1,B7,53.05,36.6,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,M-B8,Isolated mycoponics,1,B8,57.85,36.6,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-C1,Hydroponics,1,C1,20.25,47.9,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-C2,Hydroponics,1,C2,25.05,47.9,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-C3,Hydroponics,1,C3,29.85,47.9,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-C4,Hydroponics,1,C4,34.65,47.9,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-C5,Hydroponics,1,C5,43.45,47.9,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-C6,Hydroponics,1,C6,48.25,47.9,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-C7,Hydroponics,1,C7,53.05,47.9,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-C8,Hydroponics,1,C8,57.85,47.9,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-D1,Hydroponics,1,D1,20.25,59,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-D2,Hydroponics,1,D2,25.05,59,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-D3,Hydroponics,1,D3,29.85,59,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-D4,Hydroponics,1,D4,34.65,59,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-D5,Hydroponics,1,D5,43.45,59,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-D6,Hydroponics,1,D6,48.25,59,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-D7,Hydroponics,1,D7,53.05,59,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.
+expanded,F-D8,Hydroponics,1,D8,57.85,59,4.3,8.5,36.55,393.42,Reference cylinder projection. No foundation or manufacturing authority.

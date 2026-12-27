@@ -1,0 +1,17 @@
+﻿Title,Source or path
+Purdue University  /  IV.B.4  •  Facilities authorization,https://www.purdue.edu/vpec/policies/facilities-safety/ivb4/
+Purdue Operations  /  Project and study requests,https://www.purdue.edu/operations/operations-maintenance/home/requesting-work-orders-and-projects/
+Indiana DHS  /  Building plan review and modular programs,https://www.in.gov/dhs/building-plan-review/
+Indiana DHS  /  Structural submittal checklist,https://secure.in.gov/dhs/files/structural-submittal-checklist.pdf
+Purdue EHS  /  Excavation safety and utility locates,https://www.purdue.edu/operations/ehs/safety/compliance-programs/excavation/
+"ASTRO-USA work plan, pp. 2–3",primary-habitat/ASTRO-USA_Primary_Habitat_Work_Plan.pdf
+"Mission study, pp. 3–6 and land assumptions",primary-habitat/mission/ASTRO-USA_Mission_Basis.pdf
+"Mission study, area and lamps",primary-habitat/mission/Site_scenarios.csv
+ADM vertices,primary-habitat/mission/Boundary_points.csv
+Team ADM map images,"primary-habitat/site/adm-site-outline.webp, adm-site-profile.webp, adm-site-overview.webp"
+"Purdue Engineering, Zucrow Labs research and airport context",https://engineering.purdue.edu/ME/Research/Labs/People/HVAC
+"FAA, solar projects on airports. Confirm applicability and property with airport staff.",https://www.faa.gov/newsroom/faa-issues-policy-solar-projects-airports
+ZC-01 area supplied by team,"Google Earth image dated 2023-07-14, 28.27 ac measured by team. See Zucrow-tract.csv and C-108."
+DP-01 full tract supplied by team,"Google Earth image dated 2023-07-14, 23.46 ac measured by team. See Discovery-tract.csv and C-106."
+DP-01 historical core supplied by team,"Google Earth image dated 2023-07-14, 9.82 ac polygon. Team reports subsequent removal of the inner road. Stage 27 to check land use. See Discovery-check.csv."
+Study assumptions,"All spatial reservations, grid, transfers, margins and search dimensions are ASTRO-USA P01 proposals, subject to field verification."
