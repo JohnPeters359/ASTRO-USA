@@ -13,15 +13,30 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The hosted site is owner-only. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
+## Stage 05 · Connected habitat layouts
+
+[Explore layouts and doors](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#mission/layout) · [19-sheet drawing set](primary-habitat/layout/ASTRO-USA_Layout_Review.pdf) · [PDF, DXF and CSV package](primary-habitat/layout/ASTRO-USA_Layout_Review.zip) · [Door register](primary-habitat/layout/End-doors.csv) · [Reproduce the study](tools/layout/README.md)
+
+Start the 3D study with the **linear 4.30 m cylinder option**. Each horizontal cylinder has a two-way door and a connection allowance on both ends. The pilot has 36 horizontal end doors including the airlock. Expansion brings that to 76. The vertical hub adds a secured top and bottom door pair and side portals. Connecting another module changes the exit plan. Preserve a usable replacement before converting any exit.
+
+| Expanded R case | Base envelope | Smallest gap on 90 × 70 m pad | Gap with both proposed end landings | Longest lower detour, one link lost |
+| --- | --- | ---: | ---: | ---: |
+| Linear | 66.09 × 52.90 m | 8.55 m | 5.55 m | 77.20 m |
+| Radial | 84.69 × 69.20 m | 0.40 m | 2.60 m overrun | 71.50 m |
+
+The linear case reaches 48.50 m in the single-link test if both proposed end exits are available. Paths end at the exterior face or stair entry. The lower reference floor is 1.531 m above local grade. The study excludes travel to a safe discharge, smoke and assisted movement. Verify those routes, including stair separation and landing access, with Purdue and the design professionals. This is a team review issue, with no approval for construction or occupancy.
+
+The connected plans replace the early block assumptions for habitat fit. Neither fits the current ADM reservation. The larger Discovery and Zucrow pads remain candidates. The orbit and original walkthrough still show the earlier concept. See [all eight cases](primary-habitat/layout/Layout-comparison.csv) and [exit changes during expansion](primary-habitat/layout/Exit-transitions.csv).
+
+**[Review sequence](REVIEW_QUEUE.md) · 5 of 28 released.** Stage 06 brings the linear layout into 3D CAD and updates the walkthrough. Stage 27 retains the final Purdue site search. Stage 28 adds a dedicated Training tab with multiple-choice practice, scenario checks, feedback and retries for crew, Mission Control and SEARCH students. The training is planned. Hands-on work still requires the applicable practical sign-offs.
+
 ## Stage 04 · Launch packaging and deployment
 
 [Interactive launch comparison](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#mission/launch) · [Six sheets and step-by-step calculations](primary-habitat/launch/ASTRO-USA_Launch_Review.pdf) · [PDF, DXF and CSV package](primary-habitat/launch/ASTRO-USA_Launch_Review.zip) · [All 58 position checks](primary-habitat/launch/Transport-register.csv) · [Model, limits and tests](tools/launch/README.md)
 
 **Carry two windowless cylinders into the layout comparison.** A 4.30 m shell with a 3.20 m clear deck leaves 18.4 mm at the ideal corners after a 120 mm radial allowance. A 4.70 m shell with a 12 × 8 ft clear section leaves 32.1 mm. At the original pitch, the larger shell leaves just 100 mm between bays. Check the service path, wall farms, escape route and hub bypass before selecting it.
 
-The 4.50 × 8.80 m reference package is inside two historical profile studies. A 0.40 m base gives a 9.20 m top height. A Destiny mass proxy plus a 10% kit produces 15,966.5 kg, exceeding a 15 t lunar cargo concept by 966.5 kg. No actual ASTRO-USA flight mass, landing service or approval is established. [Review the eight options](primary-habitat/launch/Package-options.csv), [evidence checklist](primary-habitat/launch/Handover-checks.csv) and [source register](primary-habitat/launch/Launch-sources.csv). T-series CAD uses metres. Campus CAD uses international feet.
-
-**[Review sequence](REVIEW_QUEUE.md) · 4 of 28 released.** Stage 05 compares radial and linear layouts. Stage 27 retains the final Purdue site search. Stage 28 adds a dedicated Training tab with multiple-choice practice, scenario checks, feedback and retries for crew, Mission Control and SEARCH students. The training is planned. Hands-on work still requires the applicable practical sign-offs.
+The 4.50 × 8.80 m reference package is inside two historical profile studies. A 0.40 m base gives a 9.20 m top height. A Destiny mass proxy plus a 10% kit produces 15,966.5 kg, exceeding a 15 t lunar cargo concept by 966.5 kg. No actual ASTRO-USA flight mass, landing service or approval is established. [Review the eight options](primary-habitat/launch/Package-options.csv), [evidence checklist](primary-habitat/launch/Handover-checks.csv) and [source register](primary-habitat/launch/Launch-sources.csv). T-series CAD uses metres. The Stage 03 site CAD uses international feet. Stage 05 CAD uses metres.
 
 ## Stage 03 · Site and builder review
 

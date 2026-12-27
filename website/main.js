@@ -81,10 +81,10 @@ function habitat(){
     selected=k;
     if(!k){
     panel.innerHTML='<div class="intro"><h2>Habitat overview</h2><p>Purdue’s proposed windowless analog uses TV views of the Moon and Mars for human factors research.</p></div>'+
-      '<div class="metrics"><div>'+ico("UsersRound",21)+'<strong>6</strong><span>Crew members</span></div><div>'+ico("Ruler",21)+'<strong>3,000 <em>ft²</em></strong><span>Base layout target</span></div></div>'+
+      '<div class="metrics"><div>'+ico("UsersRound",21)+'<strong>6</strong><span>Crew members</span></div><div>'+ico("Ruler",21)+'<strong>3,000 <em>ft²</em></strong><span>Original gross target</span></div></div>'+
       '<div class="zonehead"><h3>Habitat zones</h3><span>Net area</span></div><div class="zonelist">'+zoneKeys.map(id=>'<button class="zrow" data-zone="'+id+'"><i>'+ico(zones[id].icon,19)+'</i><span>'+zones[id].title+'</span><small>'+zones[id].area+' ft²</small>'+ico('ChevronRight',16)+'</button>').join('')+
       '</div><div class="subtotal"><span>Assigned area</span><b>'+num(areaTotal)+' ft²</b></div>'+
-      '<div class="panelbottom"><a class="primary wide" href="#systems">'+ico('Network',19)+'Explore systems</a><a class="tourLink" href="#control/walk/H">Walk inside the habitat →</a></div>';
+      '<div class="panelbottom"><a class="primary wide" href="#systems">'+ico('Network',19)+'Explore systems</a><a class="tourLink" href="#mission/layout">Explore layouts and doors →</a><a class="tourLink" href="#control/walk/H">Walk inside the concept →</a></div>';
     }else{
      const z=zones[k];
      panel.innerHTML='<button id="allzones" class="textlink">'+ico('LayoutGrid',16)+'All zones</button><div class="ztitle"><i>'+ico(z.icon,25)+'</i><div>'+tag('Zone '+k)+'<h2>'+z.title+'</h2></div></div><p>'+z.copy+'</p>'+
@@ -261,9 +261,9 @@ const queue=[
  ["Mission basis and missing systems","Set windowless, cylindrical design requirements for Earth, the Moon and Mars. Reconcile the paper, Mini-Hab assets and six-person scenarios. Review ground and crew consoles, the reference module, farm footprint, analog EVA equipment and missing evidence.",[1,2,4,10]],
  ["Site constraints and base drawing","Scale the full ADM field, original outline and one-acre case. Compare a high bay and larger sites. Include stacked farms, rescue and rail clearances, the ground room, rover apron, gravity yard and a serviceable solar parcel. Compare the 23.46-acre Discovery Park and 28.27-acre Zucrow-area tracts and issue scaled study drawings.",[3,11]],
  ["Launch packaging and deployment","Check each module against current documented payload envelopes, mass limits, handling and transfer constraints for Starship and alternatives. Separate launch capability from landing capability. Compare rigid, folding, expandable and site-assembled options. Draw the transport envelopes and check the 12 × 8 ft clear-section conflict on A-102.",[5,12,13,20]],
- ["Habitat layout comparison","Compare a cylindrical hub with radial cylinders against a linear arrangement of cylinders. Compare stacked levels and end farms. Reserve wall bays, equipment access, alternate egress and expansion clearances at the same scale. Produce dimensioned plans, roof views, elevations and sections for comparison.",[5,20]],
- ["Primary habitat CAD assembly","Model the windowless cylindrical modules and opaque hatches in their stowed, deployed and assembled states. Include launch restraints, usable floor, service clearances, expansion sequence and access for inspection. Update the walkthrough from CAD. Include interfaces to the airlock, parked rover, yard and end farms. Prepare coordinated PDF and editable CAD sheets for builder review. Key sections, assembly details, material schedules and dimensions to revision IDs.",[5,12]],
- ["Crew bay and connector mock-up","Prepare interface drawings, fit checks, a mock-up parts list and the physical trial plan. Develop separate geometry for an ambient two-bay lock, a retractable parked rover tunnel, analog garment and static two-seat rover cabin. Add exploded details, seals, access, fasteners, tolerances and inspection sheets.",[7,8,13,15]],
+ ["Habitat layout comparison","Compare a cylindrical hub with radial cylinders against a linear arrangement of cylinders. Compare stacked levels and end farms. Reserve wall bays, equipment access, alternate egress and expansion clearances at the same scale. Show connectable two-way doors at both ends and compare routes with one link unavailable. Produce dimensioned plans, roof views, elevations and sections.",[5,20]],
+ ["Primary habitat CAD assembly","Start with the linear R study. Model the windowless cylinders with connectable two-way doors at both ends, including the secured hub axial pair, in their stowed, deployed and assembled states. Include launch restraints, usable floor, service clearances, expansion sequence and access for inspection. Update the walkthrough from CAD. Include interfaces to the airlock, parked rover, yard and end farms. Prepare coordinated PDF and editable CAD sheets for builder review. Key sections, assembly details, material schedules and dimensions to revision IDs.",[5,12]],
+ ["Crew bay and connector mock-up","Test ingress, egress and docking at both ends, including latches, thresholds, swing clearance, seals, accessible turns and assisted rescue. Prepare interface drawings, fit checks, a mock-up parts list and the physical trial plan. Develop separate geometry for an ambient two-bay lock, a retractable parked rover tunnel, analog garment and static two-seat rover cabin. Add exploded details, seals, access, fasteners, tolerances and inspection sheets.",[7,8,13,15]],
  ["Sensor and instrumentation bill of materials","Map sensors, cameras and lighting controls to systems. Include the Mission Control inside ADM or in the separate building with a restroom and break room, crew terminal and field links. Record locations, specifications, counts, calibration items, spares and price sources. Issue device location plans and tag schedules.",[6,21,23,24,26,28]],
  ["Controls and operator interface","Map readings, external cameras, artificial lighting, commands, alarms and manual overrides. Test the local crew view during ground, camera and sensor failures. Separate research TVs from safety signals.",[6,24]],
  ["Autonomous hydroponic towers","Design isolated wall and end farms, the tower, water distribution, sensing, controls, failure response, maintenance access and parts. Check packaging and gravity assumptions for each site. Detail tower assemblies, wall clearances and mounting interfaces.",[28]],
@@ -278,7 +278,7 @@ const queue=[
  ["Airflow study (CFD)","Run documented airflow cases, compare meshes and expose velocity fields, assumptions and limitations.",[23]],
  ["Structural study (FEA)","Compare materials, supports, stacked farms, joints, load assumptions, mesh sensitivity and model limits. Review the independent XY yard and vertical offload study separately with qualified specialists. Keep the Zucrow rover test area and the enlarged terrain yard separate. Coordinate design loads, foundation concepts, framing and connection details for engineering review.",[13,14,16,17,18,19]],
  ["Integrated mission simulator","Connect power, air, food, water, waste and inventories across 14, 30 and 90 days.",[2,21,23,26,28]],
- ["Crew operations and safety","Check windowless crew routines, circadian lighting, external cameras, loss of video, recessed TV research controls, privacy, emergency lighting, suit mobility, rover transfer, ground staffing, access, egress, communications and the gravity-yard rescue plan.",[8,15,22,25,34]],
+ ["Crew operations and safety","Check windowless crew routines, circadian lighting, external cameras, loss of video, recessed TV research controls, privacy, emergency lighting, suit mobility, rover transfer, ground staffing, access, egress, communications and the gravity-yard rescue plan. Check door operation, exit separation, smoke protection, accessible discharge to grade and replacement routes before connecting another bay.",[8,15,22,25,34]],
  ["Master materials and supplies bill","Combine shell, fittings, utilities, control hardware, consumables, tools, spares, farms, control room, airlock, suits, rover, yard, driving area, ground building, restroom, break amenities and specialist allowances. Cross-reference every takeoff to a drawing revision and specification.",[4,16,17,18,19,29]],
  ["Capital budget and labor comparison","Compare a paid build with donated student labor, including remaining professional work, in-kind offsets and risk.",[9,29]],
  ["Operating budget","Estimate annual and mission expenses, replacement cycles and staffing in both labor cases.",[30]],
@@ -286,13 +286,13 @@ const queue=[
  ["Builder handover and final campus site search","Compile tests, open questions, approvals, physical trials and operating evidence still needed before occupancy. Reconcile the builder drawing set and outstanding professional reviews. As the last site design task, scout Purdue in Google Earth for the complete habitat and solar farm using the final footprint, winter energy needs and storage. Start with the entire 23.46-acre Discovery Park tract, including the former road. Check the 28.27-acre Zucrow-area alternative for an expanded rover course, the enlarged yard above PV2, a detached Mission Control beside the yard, access control, pedestrian traffic, airport and research compatibility. Keep Mission Control in its own building within the plot and outside the habitat at Discovery Park, Zucrow and other new sites. Keep the indoor ADM option in the existing ADM building. Compare other candidate sites, check current campus plans and rank access, services, grade, easements and availability. List evidence still needed for self-sufficient operation.",[10,14,33,34,35]],
  ["Interactive training and mastery checks","Add a Training tab with separate tracks for habitat crew, Mission Control operators and SEARCH students building and maintaining the analog. Teach the goals of ASTRO-USA, how its systems interact and what success looks like. Use only multiple-choice questions, including realistic shift scenarios. Cover daily living, resource use and reporting for crew, telemetry, communications and handovers on the ground, and drawings, safe work boundaries, testing and maintenance for students. Explain each answer, link it to the current reviewed material, track progress by topic and allow retries of missed concepts through mastery. Use a final multiple-choice mission scenario for each role. Practical sign-offs remain separate.",[1,24,33,34]]
 ];
-const reviewed=4;
+const reviewed=5;
 const tid=n=>'T'+String(n).padStart(2,'0');
 const taskTags=arr=>arr.map(n=>'<a class="code" href="#plan/'+tid(n)+'">'+tid(n)+'</a>').join(' ');
 function plan(){
  const sub=location.hash.split('/')[1], roadmap=sub==='queue';
  main.innerHTML='<div class="sheet">'+toolbar("Work plan",roadmap?'Each “next” releases one stage. The 35 team actions run alongside these design reviews. Check the Earth, Moon and Mars cases independently.':'The original 35 team actions, with suggested leads and review evidence.','<div class="seg"><a href="#plan" '+(!roadmap?'aria-current="page"':'')+'>Team actions</a><a href="#plan/queue" '+(roadmap?'aria-current="page"':'')+'>Review queue</a></div>','Project planning')+
- (roadmap?'<div class="note"><div class="bigcount">'+(queue.length-reviewed)+' / '+queue.length+'</div><p>Stages remaining. Each stage covers one reviewable piece of the design. Check stowed and deployed size, mass and power at every module review. Purdue approvals, site measurements and physical trials need separate evidence.</p></div><div class="records">'+queue.map(([name,detail,t],i)=>'<article class="qrow"><span class="mono">'+String(i+1).padStart(2,'0')+'</span><div><h3>'+name+'</h3><p>'+(i>=reviewed?'<b>Next '+(i-reviewed+1)+' of '+(queue.length-reviewed)+' · </b>':'')+detail+'</p><div>'+taskTags(t)+(i===1?' <a href="#mission" class="textlink">Review stage 02</a>':i===2?' <a href="#site" class="textlink">Review stage 03</a>':i===3?' <a href="#mission/launch" class="textlink">Review stage 04</a>':'')+'</div></div><span class="badge '+(i===reviewed?'gold':'')+'">'+(i<reviewed?'Released':i===reviewed?'Up next':'Planned')+'</span></article>').join('')+'</div>':
+ (roadmap?'<div class="note"><div class="bigcount">'+(queue.length-reviewed)+' / '+queue.length+'</div><p>Stages remaining. Each stage covers one reviewable piece of the design. Check stowed and deployed size, mass and power at every module review. Purdue approvals, site measurements and physical trials need separate evidence.</p></div><div class="records">'+queue.map(([name,detail,t],i)=>'<article class="qrow"><span class="mono">'+String(i+1).padStart(2,'0')+'</span><div><h3>'+name+'</h3><p>'+(i>=reviewed?'<b>Next '+(i-reviewed+1)+' of '+(queue.length-reviewed)+' · </b>':'')+detail+'</p><div>'+taskTags(t)+(i===1?' <a href="#mission" class="textlink">Review stage 02</a>':i===2?' <a href="#site" class="textlink">Review stage 03</a>':i===3?' <a href="#mission/launch" class="textlink">Review stage 04</a>':i===4?' <a href="#mission/layout" class="textlink">Review stage 05</a>':'')+'</div></div><span class="badge '+(i===reviewed?'gold':'')+'">'+(i<reviewed?'Released':i===reviewed?'Up next':'Planned')+'</span></article>').join('')+'</div>':
  '<div class="filters">'+search("Find a task or lead")+select("phase",unique(ASTRO.tasks.map(r=>r[2])),"All phases")+outside(workPDF,ico('BookOpen',17)+'Work plan','outline')+download(actionCSV,'CSV')+'<span id="count"></span></div><div id="hits"></div>')+'</div>';
  if(roadmap)return;
  filters(()=>{
@@ -306,6 +306,25 @@ function plan(){
  }
 }
 const docnames={
+ 'ASTRO-USA_Layout_Review':'P01 · Connected habitat floor plans and sections','Layout-comparison':'Eight layouts and access results','Layout-sources':'Layout references',
+ 'End-doors':'Two-way door and connection register','Exit-transitions':'Exit changes during expansion','Room-program':'Room allocation and spare area',
+ 'Service-runs':'Gallery centrelines and service reservations','Support-locations':'Layout support reservations','Wall-farms':'Wall farm and access pockets',
+ 'Route-trials':'Route tests by door and module','Module-positions':'Habitat bay positions and footprints',
+ 'A-201':'A-201 · Linear lower plan',
+ 'A-202':'A-202 · Radial lower plan',
+ 'A-203':'A-203 · Linear pilot',
+ 'A-204':'A-204 · Radial pilot',
+ 'A-205':'A-205 · Linear upper plan',
+ 'A-206':'A-206 · Radial upper plan',
+ 'A-207':'A-207 · Linear roof',
+ 'A-208':'A-208 · Radial roof',
+ 'A-209':'A-209 · Linear elevations',
+ 'A-210':'A-210 · Radial elevations',
+ 'A-211':'A-211 · Stacked sections',
+ 'A-212':'A-212 · Two-way end doors',
+ 'A-213':'A-213 · Alternate routes',
+ 'A-214':'A-214 · Linear wide alternative',
+ 'A-215':'A-215 · Radial wide alternative',
  'ASTRO-USA_Launch_Review':'Launch, transport and deployment study','T-101':'T-101 · Rocket envelope profiles','T-102':'T-102 · Clear sections and road transport','T-103':'T-103 · Stowed and deployed configurations',
  'Transport-register':'Transport by module and site option','Package-options':'Packed configurations and mass differences','Handover-checks':'Transport and handover checks','Launch-sources':'Launch and handling references','Clearance-study':'Section clearance calculations','Envelope-stations':'Axial profile inputs',
  'ASTRO-USA_Site_Review':'P02 · Site drawings and builder review set','A-101':'A-101 · Cylinder bays and circulation','A-102':'A-102 · Clear section and stacking','C-101':'C-101 · ADM base','C-102':'C-102 · Pilot','C-103':'C-103 · Expanded','C-104':'C-104 · Solar field','C-105':'C-105 · Larger site alternative','C-106':'C-106 · Discovery Park full tract','C-107':'C-107 · Historical inner area',
@@ -327,7 +346,7 @@ function library(){
  const groups={'publications':'ICES 2026','primary-habitat':'Primary habitat','systems':'Systems','moon-base-challenge':'Moon Base Challenge','downloads':'Team bundles'};
  const extensions={pdf:"FileText",docx:"FileText",xlsx:"FileSpreadsheet",csv:"Table2",pptx:"Presentation",zip:"Archive",html:"Network",png:"Scan",svg:"Scan",webp:"Scan",drawio:"Network",txt:"FileText"};
  let sorted={};
- const libFiles=ASTRO.files.concat(MISSION.files,SITE_FILES,LAUNCH_FILES);
+ const libFiles=ASTRO.files.concat(MISSION.files,SITE_FILES,LAUNCH_FILES,LAYOUT_FILES);
  libFiles.forEach(([path,size])=>{
   const group=groups[path.split('/')[0]],name=path.split('/').pop(),base=name.slice(0,name.lastIndexOf(".")),ext=name.split(".").pop();
   if(!sorted[base])sorted[base]={group,title:docnames[base]||base,items:[],ext};
