@@ -1,7 +1,7 @@
 const SITE_FILES = [
  [
   "primary-habitat/site/drawings/ASTRO-USA_Site_Review.zip",
-  671072
+  672103
  ],
  [
   "primary-habitat/site/drawings/A-101.dxf",
@@ -17,7 +17,7 @@ const SITE_FILES = [
  ],
  [
   "primary-habitat/site/drawings/ASTRO-USA_Site_Review.pdf",
-  670799
+  671328
  ],
  [
   "primary-habitat/site/drawings/Bay-register.csv",
@@ -41,11 +41,11 @@ const SITE_FILES = [
  ],
  [
   "primary-habitat/site/drawings/C-105.dxf",
-  73699
+  73480
  ],
  [
   "primary-habitat/site/drawings/C-106.dxf",
-  53075
+  53079
  ],
  [
   "primary-habitat/site/drawings/C-107.dxf",
@@ -53,15 +53,15 @@ const SITE_FILES = [
  ],
  [
   "primary-habitat/site/drawings/C-108.dxf",
-  53083
+  53028
  ],
  [
   "primary-habitat/site/drawings/C-109.dxf",
-  37288
+  40874
  ],
  [
   "primary-habitat/site/drawings/Campus-comparison.csv",
-  712
+  770
  ],
  [
   "primary-habitat/site/drawings/Discovery-check.csv",
@@ -73,7 +73,7 @@ const SITE_FILES = [
  ],
  [
   "primary-habitat/site/drawings/Discovery-zones.csv",
-  1133
+  1157
  ],
  [
   "primary-habitat/site/drawings/Drawing-register.csv",
@@ -81,7 +81,7 @@ const SITE_FILES = [
  ],
  [
   "primary-habitat/site/drawings/Estimate-return.csv",
-  6594
+  6595
  ],
  [
   "primary-habitat/site/drawings/Field-verification.csv",
@@ -89,7 +89,7 @@ const SITE_FILES = [
  ],
  [
   "primary-habitat/site/drawings/Mission-Control.csv",
-  810
+  830
  ],
  [
   "primary-habitat/site/drawings/Option-totals.csv",
@@ -109,10 +109,10 @@ const SITE_FILES = [
  ],
  [
   "primary-habitat/site/drawings/Zucrow-tract.csv",
-  4550
+  4554
  ],
  [
   "primary-habitat/site/drawings/Zucrow-zones.csv",
-  1690
+  1697
  ]
 ];

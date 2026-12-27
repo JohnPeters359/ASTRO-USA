@@ -14,8 +14,8 @@ function siteStudy(route){
        const n=p.split('/').pop().split('.')[0];return `<a class="sdoc" href="${p}" download><span>${docnames[n]||n}</span><small>${extension.toUpperCase()} ${ico('Download',16)}</small></a>`;
     }).join('')}</div>`;
     main.innerHTML=head+warn+`<div class="sdocs">${panel('Editable CAD · 12 drawings','dxf')}${panel('Takeoffs and review forms','csv')}</div>
-    <div class="paper"><h2>Review issue P01 · 14 sheets</h2><p>Use the PDF at 100% on 36 × 24 in ARCH D paper. The check bar should measure four inches. DXF model space uses one international foot per unit. C-101 through C-103 and A-101 share a local origin. C-108 and C-109 share the Zucrow frame. Other files use independent coordinates.</p>
-    <h3>Before setting dimensions</h3><p>A-102 shows why a 12 × 8 ft clear rectangle cannot fit the 4.30 m reference shell. Use the drawing register to track later sections, connections, specifications and service drawings. Submit estimate assumptions separately for professional and student-assisted work. The team must obtain applicable engineering and campus releases.</p><div class="actions">${outside(pdf+'#page=6','Open section A-102','outline')}${outside(pdf+'#page=12','Rover and yard','outline')}${outside(pdf+'#page=13','Mission Control','outline')}${outside(pdf+'#page=14','Verification checklist','outline')}<a href="#plan/queue" class="outline">Next reviews</a></div></div></div>`;
+    <div class="paper"><h2>Review issue P02 · 14 sheets</h2><p>Use the PDF at 100% on 36 × 24 in ARCH D paper. The check bar should measure four inches. DXF model space uses one international foot per unit. C-101 through C-103 and A-101 share a local origin. C-108 and C-109 share the Zucrow frame. Other files use independent coordinates.</p>
+    <h3>Before setting dimensions</h3><a class="textlink" href="#mission/launch">Try the updated cross sections and packaging</a><p>A-102 shows why a 12 × 8 ft clear rectangle cannot fit the 4.30 m reference shell. Use the drawing register to track later sections, connections, specifications and service drawings. Submit estimate assumptions separately for professional and student-assisted work. The team must obtain applicable engineering and campus releases.</p><div class="actions">${outside(pdf+'#page=6','Open section A-102','outline')}${outside(pdf+'#page=12','Rover and yard','outline')}${outside(pdf+'#page=13','Mission Control','outline')}${outside(pdf+'#page=14','Verification checklist','outline')}<a href="#plan/queue" class="outline">Next reviews</a></div></div></div>`;
     return;
  }
  const G=SITE_GEOMETRY,dp=key==='discovery',zc=key==='zucrow',outer=dp||zc;
@@ -24,8 +24,8 @@ function siteStudy(route){
  const acreage=v=>(v/G.acre).toFixed(2)+' ac';
  const area=v=>outer?acreage(v):Math.round(v).toLocaleString('en-US')+' m²';
  const rows=items=>`<dl class="readings">${items.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
- const cpy=dp?'The full outline replaces the earlier 9.82-acre measurement. The team reports the internal road was removed. Its old alignment crosses the solar field. Verify buried services and rights.':zc?'A dedicated 80 × 120 m rover area, 50 × 60 m terrain yard and response corridor add 3.23 acres. Verify access control. Confirm current land use, testing restrictions, airport compatibility, noise and emergency access. Security status is unverified.':'The one-acre shape is a uniform inset from the traced grass, with no surveyed setbacks. The numbered approach strips stop short of verified road connections.';
- const tally=outer?[['Full outline',area(d.area)],['Habitat and primary field',area(33750)],['Optional field',area(17956)],['Unallocated',area(d.left)]]:[['Habitat with lock',area(d.core)],['Other reservations',area(d.occupied-d.core)],['Unassigned',area(d.left)],['Separate solar land',acreage(d.fieldArea)]];
+ const cpy=dp?'The full outline replaces the earlier 9.82-acre measurement. The team reports the internal road was removed. Its old alignment crosses the solar field. Verify buried services and rights.':zc?'A dedicated 110 × 120 m rover area, 50 × 60 m terrain yard and response corridor add 4.12 acres. Verify access control. Confirm current land use, testing restrictions, airport compatibility, noise and emergency access. Security status is unverified.':'The one-acre shape is a uniform inset from the traced grass, with no surveyed setbacks. The numbered approach strips stop short of verified road connections.';
+ const tally=outer?[['Full outline',area(d.area)],['Habitat and primary field',area(33750)],['Optional field',area(17956)],['Detached Mission Control','48 m²'],['Unallocated',area(d.left)]]:[['Habitat with lock',area(d.core)],['Other reservations',area(d.occupied-d.core)],['Unassigned',area(d.left)],['Separate solar land',acreage(d.fieldArea)]];
  const peak=outer?G.cases.expanded:d;
  if(zc)tally.splice(3,0,['Rover, yard and response',area(d.extra)]);
  const keys=d.blocks.map(b=>`<option value="${b.id}">${b.id} · ${esc(b.name)}</option>`).join('');
@@ -62,7 +62,7 @@ function siteStudy(route){
     const pick=el('sChoice').value;
     const test=Number(el('sRange').value);
     const blocks=d.blocks.filter(g=>g.id!=='PV2'||pv2);
-    const bad=blocks.filter(g=>g.distance<test&&(!outer||['D','PV2','RV','Y','L'].includes(g.id))).map(g=>g.id);
+    const bad=blocks.filter(g=>g.distance<test&&(!outer||['D','PV2','RV','Y','L','MC'].includes(g.id))).map(g=>g.id);
     const s=dp?1.86:zc?1.15:5.84,ox=dp?60:zc?285:234,oy=dp?580:zc?620:575;
     const x=n=>ox+n*s,y=n=>oy-n*s;
     const pts=p=>p.map(([u,v])=>x(u)+','+y(v)).join(' ');
@@ -95,8 +95,8 @@ function siteStudy(route){
           let n=outer?(b.id==='H'?'Habitat':b.id==='PV1'?'PV 1':b.id==='PV2'?'PV 2':b.id):b.id;
           if(!outer&&n==='P')n='PV test';
           if(outer&&n==='MC'){
-            const end=zc?212:15;
-            m+='<path d="M'+x(u+w/2)+' '+y(v+h/2)+' H'+x(end)+'" stroke="#623582" fill="none" stroke-width="2"/>'+label(end,v+h/2+10,'MC · TBD','#623582',16);
+            const end=zc?315:58;
+            m+='<path d="M'+x(u+w/2)+' '+y(v+h/2)+' H'+x(end)+'" stroke="#623582" fill="none" stroke-width="2"/>'+label(end,v+h/2+10,'MC · 48 m²','#623582',16);
             n='';
           }
           if(zc&&n==='RV')n='Rover';
@@ -111,7 +111,7 @@ function siteStudy(route){
     for(const b of blocks)if(b.id===pick||bad.includes(b.id))m+=rect(b.box,'none',bad.includes(b.id)?'#be3728':'#db8c04','stroke-width="5" pointer-events="none"');
     const bar=outer?100:20;
     m+=`<path d="M44 603v8h${bar*s}v-8" stroke="#25485f" stroke-width="3" fill="none"/><text x="44" y="591" fill="#25485f" font-size="17">${bar} m</text>
-       <text x="958" y="643" text-anchor="end" font-size="14" fill="#465e71">${outer?'IMAGE AXES':'APPROX. NORTH ↑'}   ·   P01   /   STUDY ONLY</text></svg>`;
+       <text x="958" y="643" text-anchor="end" font-size="14" fill="#465e71">${outer?'IMAGE AXES':'APPROX. NORTH ↑'}   ·   P02   /   STUDY ONLY</text></svg>`;
     el('sScene').innerHTML=m;
     const used=outer?d.occupied-(pv2?0:17956):d.occupied,avail=outer?d.area:G.acre;
     el('smetrics').innerHTML=`<div><small>${outer?'Full trace':'Assumed land'}</small><b>${outer?area(avail):'1 acre'}</b></div><div><small>Reserved</small><b>${area(used)}</b></div>`;
@@ -146,12 +146,12 @@ function siteStudy(route){
 }
 
 function siteSupport(outer,zc,pdf,files) {
- const ops=outer?'Reserve one 8 × 6 m support building inside the habitat pad. Its position is provisional. The 48 m² is already in the land total.':'Place the two operators inside ADM. Confirm a room, staff access, shared restroom and break facilities with the building manager. No outdoor building is counted.';
+ const ops=outer?'Mission Control occupies a freestanding 8 × 6 m building outside the habitat pad, within the plot. Its 48 m² counts separately. Confirm its location and independent access with Purdue.':'Place the two operators inside ADM. Confirm a room, staff access, shared restroom and break facilities with the building manager. No outdoor building is counted.';
  return `<div class="paper sSupport">
  <div><span class="overline">A-103 · Ground operations</span><h2>${outer?'Mission Control building':'Mission Control inside ADM'}</h2>
  <p>${ops} The two workstations share four desk monitors and a six-camera display. The crew terminal remains independent during a link outage.</p>
  <div class="actions"><a class="outline" href="#control">Mission Control</a>${outside(pdf+'#page=13','Room plan','outline')}${download(files+'Mission-Control.csv','Schedule')}</div>
- ${zc?`<h3>Separate the rover and gravity rig</h3><p>The rover and Moon/Mars yard have separate reservations. Maintain a response route and keep moving vehicles out of the offload area. Operating limits still require review.</p><div class="actions">${outside(pdf+'#page=12','Rover and terrain plan','outline')}${download(files+'C-109.dxf','C-109')}</div>`:''}</div>
+ ${zc?`<h3>Separate the rover and gravity rig</h3><p>Moving the yard increased the rover reserve from 9,600 to 13,200 m² (+37.5%). The yard sits 12 m above PV2 on the plan. Mission Control is 14 m to the right of the yard. These are geometric gaps only. Maintain a response route and keep moving vehicles out of the offload area. Operating limits still require review.</p><div class="actions">${outside(pdf+'#page=12','Rover and terrain plan','outline')}${download(files+'C-109.dxf','C-109')}</div>`:''}</div>
  <figure><svg viewBox="-16 -26 432 350" class="mcPlan" role="img" aria-label="Standalone building concept, 8 by 6 m. Operations and entry left. Break room and single restroom on the right.">
  <path d="M0 0h245v300H0Z" fill="#e4f0f8"/><path d="M245 0h155v167.5H245Z" fill="#def1e8"/><path d="M245 167.5h155V300H245Z" fill="#ece6f6"/>
  <g fill="none" stroke="#1e4058" stroke-width="3"><path d="M92.5 300H0V0H400V300H152.5M245 0v89m0 55v66m0 55v35M245 167.5H400"/></g>

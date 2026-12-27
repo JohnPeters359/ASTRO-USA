@@ -1,4 +1,4 @@
-"""Plot the P01 study set. Use metres internally and international feet in DXF.
+"""Plot the P02 study set. Use metres internally and international feet in DXF.
 Run at repository root after geometry.py. Drawing issue is restricted to study use.
 """
 import csv,json,math,zipfile,hashlib,textwrap
@@ -26,7 +26,7 @@ fonts=Path('/usr/share/fonts/truetype/artifacts')
 for nm,path in [('r','inter/Inter_400Regular.ttf'),('b','inter/Inter_700Bold.ttf'),('h','space-grotesk/SpaceGrotesk_700Bold.ttf'),('m','dm-mono/DMMono_400Regular.ttf')]:fm.registerFont(TTFont(nm,str(fonts/path)))
 logos=[ImageReader(Image.open('website/'+n+'.webp').convert('RGBA'))for n in ('astro-usa','search')]
 doc=Canvas(str(D/'ASTRO-USA_Site_Review.pdf'),pagesize=(W,H),invariant=1,pageCompression=1)
-doc.setTitle('ASTRO-USA  /  ADM site and module study   P01   •   Budget review only')
+doc.setTitle('ASTRO-USA  /  ADM site and module study   P02   •   Budget review only')
 doc.setAuthor('ASTRO-USA  /  SEARCH   •   Project study')
 def box(x,y,w,h,c=None,s=None,lw=1):
     if c:doc.setFillColor(HexColor(c))
@@ -80,7 +80,7 @@ pages=[
  ('C-106','Discovery Park  /  full 23.46-acre tract',80,'CIVIL  /  WHOLE TRACT'),
  ('C-107','Discovery Park  /  historical core of DP-01',60,'CIVIL  /  IMAGE TEST'),
  ('C-108','Zucrow area  /  candidate ZC-01',120,'CIVIL  /  WHOLE TRACT'),
- ('C-109','Rover course and terrain yard',30,'CIVIL  /  ZUCROW AREA'),
+ ('C-109','Rover course and terrain yard',50,'CIVIL  /  ZUCROW AREA'),
  ('A-103','Mission Control building',2,'ARCHITECTURE  /  SUPPORT'),
  ('G-601','Verification and drawing release',0,'COORDINATION  /  HOLDS')]
 def scale(k):return '1" = '+str(k)+"'-0\"  /  1:"+str(12*k) if k else 'NTS   /   SCHEDULES'
@@ -92,14 +92,14 @@ def page(n):
     tx(297,1655,'ASTRO-USA     /     PURDUE SEARCH     /     WEST LAFAYETTE, IN',19,teal,'m')
     tx(295,1591,title,51,ink,'h')
     tx(2524,1651,kind,20,muted,'m','r')
-    tx(2524,1599,'P01   /   FEASIBILITY + BUDGET REVIEW',29,blue,'h','r')
+    tx(2524,1599,'P02   /   FEASIBILITY + BUDGET REVIEW',29,blue,'h','r')
     path([(33,1558),(2559,1558)],ink,2)
     path([(33,147),(2559,147)],ink,2)
     for x in [1160,1710,2095,2300]:path([(x,32),(x,147)],ink,1.5)
     tx(60,105,'PRELIMINARY    /    NOT FOR CONSTRUCTION',28,red,'b')
     tx(60,62,'No staking, procurement, fabrication, occupied use or permit release. All survey and design checks open.',18,ink,'r',w=1070)
     tx(1185,108,'ADM AREA   /   EARTH ANALOG',19,muted,'m')
-    tx(1185,61,'AU–03     •     27 DEC 2026     •     P01',23,ink,'b')
+    tx(1185,61,'AU–03     •     27 DEC 2026     •     P02',23,ink,'b')
     tx(1730,108,'ARCH D    /    36 × 24 IN',18,muted,'m')
     tx(1730,61,scale(k),23,ink,'b')
     tx(2197,107,'SHEET',17,muted,'m','c')
@@ -175,7 +175,7 @@ class Map:
             path([(1594,1386),(1579,1343),(1594,1352),(1609,1343)],ink,2,ink,True)
             tx(1594,1316,'APPROX.',14,ink,'m','c')
         # Defer restoring clipping until the CAD title has been added.
-        self.word(self.cx,self.cy+689/self.s,'ASTRO-USA  /  '+self.tag+'   P01     STUDY ONLY - NOT FOR CONSTRUCTION OR STAKING     1 UNIT = 1 INTERNATIONAL FOOT',19,red,1480/self.s,layer='G-HOLD')
+        self.word(self.cx,self.cy+689/self.s,'ASTRO-USA  /  '+self.tag+'   P02     STUDY ONLY - NOT FOR CONSTRUCTION OR STAKING     1 UNIT = 1 INTERNATIONAL FOOT',19,red,1480/self.s,layer='G-HOLD')
         doc.restoreState()
         self.d.set_modelspace_vport(height=1570/self.s/F,center=self.raw(self.cx,self.cy))
         audit=self.d.audit();assert not audit.errors and not audit.fixes,(audit.errors,audit.fixes)
@@ -184,8 +184,8 @@ class Map:
 page(0)
 box(57,1085,2459,440,'#edf4f7')
 tx(92,1464,'03    /    PRIMARY HABITAT      •      WEST OF THE ADM AGRICULTURAL INNOVATION CENTER',22,teal,'m')
-tx(90,1368,'Test the smaller layout first.',75,ink,'h')
-para(93,1304,'Carry the pilot into a survey and a Purdue feasibility review. Keep its eastern interfaces fixed for expansion. Both options fit an assumed acre on paper, but neither fits the original outline as drawn. The full solar field needs a separate land decision.',1540,27)
+tx(90,1368,'Keep Mission Control separate.',75,ink,'h')
+para(93,1304,'Carry the pilot into a survey and a Purdue feasibility review. P02 moves ground operations outside both larger habitat pads and expands rover testing at Zucrow. Both options fit an assumed acre on paper, but neither fits the original outline as drawn. The full solar field needs a separate land decision.',1540,27)
 for i,(label,value) in enumerate([('PILOT RESERVATIONS','1,679 m²'),('EXPANDED RESERVATIONS','2,676 m²'),('EXPANDED PV FIELD','4.44 ac')]):
     x=94+i*520;tx(x,1148,value,42,blue,'h');tx(x,1112,label,18,muted,'m')
 # Two footprints drawn on the same schematic scale.
@@ -381,7 +381,7 @@ a.rect([0,0,150,225],'PLAN-LIMIT',ink,'#f0f7f4',3)
 a.rect([30,148,90,70],'C-PAD',teal,white)
 a.rect([8,140,134,8],'C-ACCESS',gold,'#fff1ce')
 pv(a,X,8,6,True);plan(a,X,30,140,True)
-a.rect([95,199,8,6],'C-PAD',teal,white);a.word(99,202,'MC',12,teal)
+a.word(75,-22,'MC reserved separately on C-106 and C-108',16,teal,130)
 a.word(75,144,'8 m   /   TRANSFER AND UTILITY STUDY',16,gold)
 a.word(75,212.5,'EXPANDED HABITAT   /   90 × 70 m RESERVE',15,ink,87)
 a.dim(0,150,225,238);a.dim(0,225,0,-13,True)
@@ -411,8 +411,8 @@ for x,y,t,sub in [(180,177,'PV1  /  CENTRAL','134 × 134 m'),(70,176,'H  /  PAD'
     a.word(x,y+4,t,18,ink,66 if x==70 else 118)
     a.word(x,y-7,sub,16,muted,f='m')
 a.rect(full['blocks'][5]['box'],'C-PAD',teal,white,2)
-a.poly([(48,197),(39,197),(39,265)],'G-TEXT',teal)
-a.word(40,273,'MC  /  TBD',15,teal)
+a.poly([(100,86),(100,51),(59,51)],'G-TEXT',teal)
+a.word(58,43,'MC  /  A-103',15,teal)
 a.word(140,256,'D   /   ROTATED C-105',19,ink)
 a.word(135,318,'PURDUE VILLAGE PRESCHOOL   /   IMAGE CONTEXT',17,muted)
 a.word(393,236,'ROAD AND ADMINISTRATION',16,muted)
@@ -421,10 +421,10 @@ a.dim(28,253,248,295);a.dim(98,248,28,-22,True)
 a.dim(288,422,32,-14);a.dim(32,166,422,490,True)
 a.word(223,-40,'DASHED RED   /   OLD INTERNAL ROAD AS SEEN IN 2023     •     REMOVAL REPORTED BY TEAM',18,red)
 a.word(223,-52,'LOCAL IMAGE AXES     /     NO SURVEY CONTROL OR ESTABLISHED RIGHT TO BUILD',16,muted,f='m')
-notes([('Full DP-01 search area',([['2023 image','Area (m²)','Acres'],['Whole outline','94,939','23.46'],['D   Combined','33,750','8.34'],['PV2   Optional','17,956','4.44'],['D + PV2','51,706','12.78'],['Unallocated','43,233','10.68']],[395,228,185],18,44)),
+notes([('Full DP-01 search area',([['2023 image','Area (m²)','Acres'],['Whole outline','94,939','23.46'],['D   Combined','33,750','8.34'],['PV2   Optional','17,956','4.44'],['MC   Freestanding','48','0.01'],['D + PV2 + MC','51,754','12.79'],['Unallocated','43,185','10.67']],[395,228,185],18,44)),
  ('Controlling image','The second team outline replaces the smaller one on C-107. The 14 July 2023 view reports 1,364.77 m perimeter and 186.14 / 187.35 / 189.24 m minimum, median and maximum elevation. The team reports road removal. Check former utilities, rights and subgrade.'),
  ('Reproduce the trace','Use 13 main vertices from Discovery-tract.csv. Match 23.46 × 4,046.8564 m² using 0.62509 m/px. Map (u,v) to (u − 566, 669 − v) times that scale. Perimeter checks at 1,363.81 m. Different image axes apply on C-107.'),
- ('Check two reservations','Rotate C-105 by +90°. Set (x′,y′) = (253 − y, 98 + x) m. D and PV2 start at (28,98) and (288,32) m. Minimum trace distances are 20.46 and 19.67 m respectively. These are geometric margins only. PV1, H and T sit inside D. H avoids the old road, PV1 crosses it. MC is a movable allowance in H. See A-103.'),
+ ('Check two reservations','Rotate C-105 by +90°. Set (x′,y′) = (253 − y, 98 + x) m. D and PV2 start at (28,98) and (288,32) m. Minimum trace distances are 20.46 and 19.67 m respectively. These are geometric margins only. PV1, H and T sit inside D. H avoids the old road, PV1 crosses it. MC stands outside D at (96,86) m. See A-103.'),
  ('Candidate for the final comparison','The shaded field tests lamp demand only. Keep PV2 uncredited until winter, heat, backup and storage are modeled. Check solar orientation, trees, access and nearby uses. Screen this entire tract first at Stage 27 and compare other Purdue options.')])
 a.done(False)
 a=Map(9,156,90);dp=data['discovery']
@@ -486,7 +486,7 @@ planned=[
 def register(name,rows):
     with (D/(name+'.csv')).open('w',encoding='utf-8-sig',newline='')as f:csv.writer(f).writerows(rows)
 register('Field-verification',[['ID','Hold','Suggested lead','Evidence required','Status','Assigned to','Evidence link','Reviewer and date']]+[[*row,'OPEN','','','']for row in holds])
-register('Drawing-register',[['Sheet','Scope','Stage references','Deliverable','Verify first','Status','Release authority']]+[[t,title,'03','PDF + model-space DXF'if k else'PDF','Open checks per G-601','P01 feasibility only','None']for t,title,k,_ in pages]+[[*r,'PLANNED','Pending applicable reviews']for r in planned])
+register('Drawing-register',[['Sheet','Scope','Stage references','Deliverable','Verify first','Status','Release authority']]+[[t,title,'03','PDF + model-space DXF'if k else'PDF','Open checks per G-601','P02 feasibility only','None']for t,title,k,_ in pages]+[[*r,'PLANNED','Pending applicable reviews']for r in planned])
 register('References',[['Title','Source or path']]+sources+[
  ('ASTRO-USA work plan, pp. 2–3','primary-habitat/ASTRO-USA_Primary_Habitat_Work_Plan.pdf'),
  ('Mission study, pp. 3–6 and land assumptions','primary-habitat/mission/ASTRO-USA_Mission_Basis.pdf'),
@@ -498,7 +498,7 @@ register('References',[['Title','Source or path']]+sources+[
  ('ZC-01 area supplied by team','Google Earth image dated 2023-07-14, 28.27 ac measured by team. See Zucrow-tract.csv and C-108.'),
  ('DP-01 full tract supplied by team','Google Earth image dated 2023-07-14, 23.46 ac measured by team. See Discovery-tract.csv and C-106.'),
  ('DP-01 historical core supplied by team','Google Earth image dated 2023-07-14, 9.82 ac polygon. Team reports subsequent removal of the inner road. Stage 27 to check land use. See Discovery-check.csv.'),
- ('Study assumptions','All spatial reservations, grid, transfers, margins and search dimensions are ASTRO-USA P01 proposals, subject to field verification.')])
+ ('Study assumptions','All spatial reservations, grid, transfers, margins and search dimensions are ASTRO-USA P02 proposals, subject to field verification.')])
 rows=[['Option (separate alternatives)','Ref','Scope','Qty','Unit','Basis or exclusions','Supplier and date','Materials USD','Equipment USD','Required professional and licensed work USD','Other paid labor USD','Approved donated hours','Avoidable paid labor USD','Other costs USD','All-paid total USD','Student-assisted cash USD','Excluded scope / validity']]
 for key,s in [('Pilot',P),('Expanded',X)]:
     for m in s['blocks']:
@@ -509,19 +509,19 @@ for key,s in [('Pilot',P),('Expanded',X)]:
 for k,label,qty,unit,detail in [
     ('ADM','Mission Control',1,'existing room review','Use inside ADM. Confirm existing restroom and break facilities. No separate building.'),
     ('DP-01 or ZC-01','Mission Control',48,'gross m2','One building per selected site. See A-103. Equipment in MC11–MC25 is separate.'),
-    ('ZC-01','RV',9600,'reserved m2','No grading or paving quantities.'),
+    ('ZC-01','RV',13200,'reserved m2','No grading or paving quantities.'),
     ('ZC-01','Y',3000,'reserved m2','Includes offload study. Independent specialist design.'),
     ('ZC-01','L',480,'reserved m2','Response planning. No road connection assumed.')]:
     rows.append([k,label,'Option-specific allowance',qty,unit,detail]+['']*11)
 register('Estimate-return',rows)
 register('Mission-Control',[['Site','Item','Quantity','Unit','Basis','To confirm']]+[
  ['ADM','Ground operations',1,'existing room','Inside ADM building','Assignment, shared restroom, break access and services'],
- ['DP-01 or ZC-01','Support building',48,'gross m2','A-103. One per selected site','Location TBD. Budget only once inside H.'],
+ ['DP-01 or ZC-01','Support building',48,'gross m2','A-103. One per selected site','Freestanding outside D and H. Confirm site and service runs.'],
  ['DP-01 or ZC-01','Operations and entry',29.4,'gross m2','4.90 x 6.00 m','Two desks, four monitors, shared six-tile wall, cabinet, UPS and voice'],
  ['DP-01 or ZC-01','Break room',10.385,'gross m2','3.10 x 3.35 m','Sink, counter, cold storage, table and two seats'],
  ['DP-01 or ZC-01','Restroom',8.215,'gross m2','3.10 x 2.65 m','WC, basin, drainage, exhaust, privacy and access review'],
  ['All','Services and lifecycle',1,'allowance','Control_equipment.csv MC11 through MC25','Coordinate cabinet, power, network, cooling, maintenance, consumables, utilities and staffing']])
-register('Campus-comparison',[['Case','Land basis m2','Main reservation m2','Optional second PV m2','Additional test areas m2','All included m2','Unassigned m2','Mission Control','Scope']]+[[k,round(data['acre'],2),round(d['occupied'],2),0,0,round(d['occupied'],2),round(d['left'],2),'Inside ADM, room TBD','Separate PV land excluded. See C-104.']for k,d in data['cases'].items()]+[[k,round(v['area'],2),33750,17956,v.get('extra',0),v['occupied'],round(v['left'],2),'8 x 6 m inside pad, location TBD','PV2 held for expansion only. Check access, services, solar, airport and campus constraints.']for k,v in [('DP-01',data['tract']),('ZC-01',data['zucrow'])]])
+register('Campus-comparison',[['Case','Land basis m2','Main reservation m2','Optional second PV m2','MC footprint m2','Additional test areas m2','All included m2','Unassigned m2','Mission Control','Scope']]+[[k,round(data['acre'],2),round(d['occupied'],2),0,0,0,round(d['occupied'],2),round(d['left'],2),'Inside ADM, room TBD','Separate PV land excluded. See C-104.']for k,d in data['cases'].items()]+[[k,round(v['area'],2),33750,17956,48,v.get('extra',0),v['occupied'],round(v['left'],2),'8 x 6 m detached outside D, location provisional','PV2 held for expansion only. Check access, services, solar, airport and campus constraints.']for k,v in [('DP-01',data['tract']),('ZC-01',data['zucrow'])]])
 
 a=Map(10,148,255);zc=data['zucrow']
 a.poly(zc['trace'],'REF-GRASS',teal,3.5,'#edf6ed',True)
@@ -536,54 +536,60 @@ for g in zc['blocks'][:5]:
 for x,y,t,sub in [(91,91,'PV1  /  LAMPS','134 × 134 m'),(91,201,'H  /  PAD','90 × 70 m'),(241,85,'PV2  /  RESERVE','134 × 134 m')]:
     a.word(x,y+6,t,19,ink,90);a.word(x,y-6,sub,16,muted,f='m')
 a.rect(zc['blocks'][5]['box'],'C-PAD',teal,white,2)
-a.poly([(119,220),(198,220)],'G-TEXT',teal)
-a.word(235,220,'MC  /  TBD',16,teal)
+a.poly([(246,188),(290,188)],'G-TEXT',teal)
+a.word(328,188,'MC  /  A-103',16,teal)
 for g in zc['blocks'][6:]:
     x,y,w,h=g['box']
     a.rect(g['box'],'C-ACCESS' if g['id']=='L'else'C-PAD',gold,'#fff1d1',2)
-    a.word(x+w/2,y+h/2,g['id'],17 if w>8 else 10,gold)
+    a.word(x+w/2,y+h/2,g['id'],15 if h>8 else 9,gold)
 a.word(54,414,'RV + Y   /   SEE C-109',17,ink)
 a.word(254,403,'ZC-01   /   28.27 ac',24,teal)
 a.word(254,387,'IMAGE AXES ONLY',17,muted,f='m')
-a.dim(16,166,243,259);a.dim(18,243,16,-20,True)
+a.dim(16,166,243,253);a.dim(18,243,16,-20,True)
 a.dim(174,308,18,-14);a.dim(18,152,308,352,True)
 a.word(153,-44,'EXISTING OPERATIONS AND ADJACENT LAND USE REQUIRE CAMPUS REVIEW',18,muted)
-notes([('Zucrow-area candidate',([['2023 image','Area (m²)','Acres'],['Whole outline','114,405','28.27'],['D   Combined','33,750','8.34'],['PV2   Optional','17,956','4.44'],['Subtotal','51,706','12.78'],['RV + Y + L','13,080','3.23'],['Unallocated','49,619','12.26']],[395,228,185],18,44)),
+notes([('Zucrow-area candidate',([['2023 image','Area (m²)','Acres'],['Whole outline','114,405','28.27'],['D   Combined','33,750','8.34'],['PV2   Optional','17,956','4.44'],['MC   Freestanding','48','0.01'],['RV + Y + L','16,680','4.12'],['Total held','68,434','16.91'],['Unallocated','45,971','11.36']],[395,228,185],18,44)),
  ('Geometry and fit','Use the seven large markers in the supplied 14 July 2023 image. Scale to 28.27 acres at 0.91550 m/px with origin (783,747). Reported perimeter is 1,480.57 m versus 1,477.66 m traced. Image elevations span 182.52–185.43 m with a 184.53 m median. Verify all levels.'),
- ('Compare the same land budget','Add (16,18) m to C-105. Place PV2 at (174,18) m. Margins are 13.34 m for D and 12.41 m for PV2. Add 13,080 m² for field trials per C-109. The 48 m² Mission Control building is inside H. Position TBD per A-103.'),
+ ('Compare the same land budget','Add (16,18) m to C-105. Place PV2 at (174,18) m. Margins are 13.34 m for D and 12.41 m for PV2. C-109 reserves 16,680 m² for trials. The 48 m² Mission Control building stands outside D, beside the yard. See A-103.'),
  ('Isolation and access','Controlled entry is a research goal. Verify actual pedestrian use, access authority, responder routes, emergency exits, visitor check-in, accessible drop-off and delivery timing. Compare noise, vibration and operational restrictions before selecting a location.'),
  ('Coordination required','Purdue describes Zucrow propulsion research near its airport. Confirm site identity, ownership, permitted uses and testing compatibility. Consult airport staff on glare, height and any aviation reviews. Do not assume on-airport rules apply. See References.csv. No power from nearby arrays is credited.')])
 a.done(False)
 
 # Zucrow mobility study. Only exclusive reservations enter the land schedule.
-a=Map(11,93,317)
+a=Map(11,139,268)
 a.poly(zc['trace'],'REF-GRASS',teal,3,'#eaf5ed',True)
 a.rect([16,18,150,225],'C-PAD',blue,'#dbe6f1')
-a.word(59,239,'D   /   HABITAT AND SOLAR',17,blue)
+a.word(82,192,'D   /   HABITAT AND SOLAR',17,blue)
+a.rect([174,18,134,134],'E-PV',blue,'#dfedf2',2,[10,6])
+a.word(236,144,'PV2   /   OPTIONAL FIELD',16,blue)
+a.rect([238,185,8,6],'C-PAD',teal,white,2)
+a.poly([(246,188),(278,188)],'G-TEXT',teal)
+a.word(282,195,'MC   /   A-103',15,teal)
 for tag,code in [('RV','building'),('Y','yard'),('L','access')]:
     b=next(g['box']for g in zc['blocks']if g['id']==tag)
     a.rect(b,'C-ACCESS'if tag=='L'else'C-PAD',*pal[code],2)
-a.rect([26,271,64,104],'C-PAD',blue,white,2,[12,6])
-a.word(58,379,'RV   /   ROVER TEST RESERVE',17,blue)
-a.word(58,328,'64 × 104 m',27,blue)
-a.word(58,322,'INTERIOR STUDY BOX',18,blue)
-a.word(58,316,'ROUTE TBD',17,muted)
-a.word(58,267,'8 m REVIEW BAND',15,blue)
-a.word(107,283,'RESPONSE RESERVE',14,gold,37,'m',90)
-a.rect([123,295,30,20],'A-BAY',gold,white,2,[10,5])
-a.word(138,307,'OFFLOAD',16,gold)
-a.word(138,303,'STUDY',16,gold)
-a.word(141,284,'Y    /    TERRAIN',18,ink)
-a.word(141,278,'NO ROVER TRAFFIC',14,red)
-a.dim(18,98,383,392);a.dim(263,383,18,10,True)
-a.dim(116,166,263,253);a.dim(263,323,166,174,True)
-a.dim(123,153,315,320);a.dim(295,315,153,159,True)
-a.word(57,253,'NO DIRECT DRIVE FROM ROVER APRON',15,red)
-notes([('Separate research areas',([['ID   /   Use','Size (m)','Land (m²)'],['RV   Rover driving','80 × 120','9,600'],['Y   Moon / Mars yard','50 × 60','3,000'],['L   Response corridor','6 × 80','480'],['Extra footprint','3.23 acres','13,080'],['With D and PV2','16.01 acres','64,786']],[412,190,206],18,47)),
+a.rect([24,271,94,104],'C-PAD',blue,white,2,[12,6])
+a.word(71,379,'RV   /   ROVER TEST RESERVE',17,blue)
+a.word(71,328,'94 × 104 m',27,blue)
+a.word(71,320,'INTERIOR STUDY BOX',18,blue)
+a.word(71,312,'ROUTE TBD',17,muted)
+a.word(71,267,'8 m REVIEW BAND',15,blue)
+a.word(206,235,'L   /   RESPONSE',14,gold,58)
+a.rect([181,192,30,20],'A-BAY',gold,white,2,[10,5])
+a.word(196,204,'OFFLOAD',16,gold)
+a.word(196,200,'STUDY',16,gold)
+a.word(199,179,'Y   /   TERRAIN',18,ink)
+a.word(199,173,'NO ROVER TRAFFIC',14,red)
+a.dim(16,126,383,394);a.dim(263,383,16,6,True)
+a.dim(174,224,164,158);a.dim(164,224,174,169,True)
+a.dim(181,211,212,219);a.dim(192,212,211,218,True)
+a.dim(224,238,185,182)
+a.word(74,254,'NO DIRECT DRIVE FROM ROVER APRON',15,red)
+notes([('Separate research areas',([['ID   /   Use','Size (m)','Land (m²)'],['RV   Rover driving','110 × 120','13,200'],['Y   Moon / Mars yard','50 × 60','3,000'],['L   Response corridor','6 × 80','480'],['Extra footprint','4.12 acres','16,680'],['With D, PV2 and MC','16.91 acres','68,434']],[412,190,206],18,47)),
  ('Rover program','Reserve a separate area for braking, visibility, handling, docking approach and remote recovery trials. The 8 m interior band is a space allowance, not a safe stopping distance. Select a vehicle and establish speeds, turning envelopes, containment, protection and clear zones with qualified reviewers.'),
  ('Terrain and offload','The yard is twenty times the 10 × 15 m ADM reserve. The smaller area inside D may serve as staging at ZC-01. The 30 × 20 m study box within Y is a placeholder for an independently supported XY system. No suspension design or human-use approval is included.'),
- ('Keep operations separate','Reserve L for response planning. Establish separate controlled entries, extraction, vehicle transport and pedestrian routes before connecting to a road. The stationary apron stays inside the habitat area. No travel under a rig or through crew areas is assumed.'),
- ('Hold points','Verify soil bearing, drainage, dust containment, noise, sightlines, facility conflicts and accessible rescue. The narrowest outer margin is 10.18 m at Y. Move or reduce the yard if the field review requires more separation. No approved route or driving authorization exists.')])
+ ('Keep operations separate','Keep L clear for response. The yard is 12 m above PV2 on the map. Mission Control is 14 m to its right. Neither distance is a safety standard. Establish separate controlled entries, extraction, vehicle transport and pedestrian routes before connecting to a road. The stationary apron stays inside the habitat area. No travel under a rig or through crew areas is assumed.'),
+ ('Hold points','Verify soil bearing, drainage, dust containment, noise, sightlines, facility conflicts and accessible rescue. The narrowest outer margin is 11.23 m at L. Verify routes before fixing the plan. No approved route or driving authorization exists.')])
 a.done(False)
 # A separate ground operations building. All wall lines and openings are space planning references.
 a=Map(12,4,3)
@@ -622,7 +628,7 @@ a.dim(1.85,3.05,0,-.69)
 a.word(4,7.85,'MC   /   MISSION CONTROL     •     STANDALONE OPTION     •     NO ASSIGNED LOCATION',20,blue,12.2)
 a.word(4,-1.46,'OPENINGS ARE STUDY GAPS     /     DOOR SWINGS AND ACCESSIBILITY REVIEW PENDING',17,red,12)
 notes([('Two-operator building',([['Zone','Gross m²','Program'],['01   Operations','29.40','Two stations and IT'],['02   Break','10.39','Counter and table'],['03   Restroom','8.22','WC and basin'],['Total before partitions','48.00','Approx. 517 ft²']],[338,143,327],18,49)),
- ('Placement','ADM uses indoor space within the existing center, with existing or shared facilities subject to assignment. At DP-01 and ZC-01, include one 8 × 6 m building within H, separate from the habitat. The MC symbols are movable allowances. Resolve the actual site with Purdue.'),
+ ('Placement','ADM uses indoor space within the existing center, with existing or shared facilities subject to assignment. At DP-01 and ZC-01, allow a separate 8 × 6 m building on each plot outside the habitat and the combined block D. Show independent services and access. Resolve the actual site with Purdue.'),
  ('Workstations','Use two computers, four desk monitors, two chairs, headsets and one shared display for six views. Keep the cabinet locked and provide protected power and cooling. Check thermal loads, sightlines, speech privacy, glare and shift handoffs.'),
  ('Utility interfaces','Reserve potable water, sanitary drainage, handwashing, power, accessible approach, lighting and ventilation. Keep the break area separate from consoles. Review restroom exhaust, plumbing, privacy, accessible clearances, fixtures and emergency escape with the design team.'),
  ('Data and continuity','Send approved telemetry and video from the local gateway to the ground room. Keep crew displays and alarms available during link loss. Confirm independent voice backup. See MC11–MC25 in Control_equipment.csv. Utilities and room assignments remain unconfirmed. Individual room areas are rounded.')])
@@ -634,7 +640,7 @@ for num,title,lead,detail in holds:
     tx(1536,y,lead,19,muted,'r','r')
     y=para(118,y-32,detail,1390,19)-28
 if y<135:print('check holds',y)
-y=head(1595,1488,'02','How to use P01',928)
+y=head(1595,1488,'02','How to use P02',928)
 for title,detail in [('Request a study','Route a preliminary estimate through the Purdue department initiator and facility manager. Campus Administrative Operations coordinates the work. Purdue IV.B.4 requires written consent from the CFO or designee for construction or installation.'),
  ('Compare budgets','Use each option separately. Price reserved areas as study allowances only. List quantities and rates behind each estimate. Add materials, equipment, professional work, other labor and other costs. Deduct only explicitly replaceable paid labor for the student-assisted case. Keep supervision and approvals.'),
  ('Coordinate the builder set','Drawing-register.csv schedules architectural, civil, structural and service plans, sections, elevations, details and specifications. Resolve field conflicts and obtain the responsible professionals’ reviews and applicable signatures, seals and permits. Confirm state and local review paths, including modular classification.'),

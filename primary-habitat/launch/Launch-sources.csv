@@ -1,0 +1,20 @@
+﻿ID,Source,Scope,URL or relative path
+01,NASA • Destiny laboratory,"14 × 28 ft and 32,000 lb. Use the project’s 4.30 × 8.50 m envelope.",https://www.nasa.gov/international-space-station/destiny-laboratory-module/
+02,NASA • Unity module,"14 × 18 ft and 26,225 lb. Hub length proxy only.",https://www.nasa.gov/international-space-station/unity-module/
+03,NASA • Quest airlock,"13.1 × 18 ft and 21,877 lb. Use A-101 rounded envelope.",https://www.nasa.gov/international-space-station/quest-airlock/
+04,"NASA • BEAM expansion, 2016",Expandable precedent. Do not scale capacity or structural properties.,https://www.nasa.gov/blogs/spacestation/2016/05/28/beam-fully-expanded-and-pressurized/
+05,"SpaceX • Starship guide 1.0, 2020","Fig. 4, pp. 3–5. Historical dynamic payload profile.",https://www.spacex.com/media/starship_users_guide_v1.pdf
+05a,"SpaceX • Fig. 4, archived copy",Plot radius versus height in metres. No extended bay.,https://newspaceeconomy.ca/wp-content/uploads/2022/10/starship_users_guide_v1.pdf#page=3
+06,"Blue Origin • New Glenn Rev C, 2018","Archived guide, §§3.1 & 5.2.1.3, Fig. 5-4. High capacity only.",https://yellowdragonblog.com/wp-content/uploads/2019/01/new_glenn_payload_users_guide_rev_c.pdf#page=61
+07,Blue Origin • New Glenn,7 m fairing exterior. Orbit performance is a separate limit.,https://www.blueorigin.com/new-glenn
+08,Blue Origin • GS3 announcement,"7×2 with GS3, up to 10 t to trans-lunar injection. Distinct configuration.",https://www.blueorigin.com/news/new-glenn-expands-reach-with-gs3
+09,"SpaceX • Falcon guide, 2025","§4.1, Table 4-1. Obtain exact keep-in model and §4.2.1 CG envelope.",https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf#page=20
+10,SpaceX • Falcon Heavy,Performance by destination. No quoted surface capability.,https://www.spacex.com/vehicles/falcon-heavy/
+11,NASA • SLS Block 1 performance,More than 27 t lunar trajectory class. Includes mission payload.,https://www.nasa.gov/humans-in-space/space-launch-system/the-great-escape-sls-provides-power-for-missions-to-the-moon-duzxi/
+12,"GAO • NASA major projects, 2026","GAO-26-108556, SLS Block 1B project cancellation in May 2026.",https://files.gao.gov/assets/gao-26-108556.pdf#page=66
+13,"NASA • Artemis cargo concepts, 2024",12–15 t concept class for cargo landing. Sensitivity only.,https://www.nasa.gov/news-release/nasa-plans-to-assign-missions-for-two-future-artemis-cargo-landers/
+14,NASA • Human Mars entry and landing,Technology gap above 20 t. No contracted habitat payload.,https://www.nasa.gov/wp-content/uploads/2025/02/iparch12-wp-mars-edl.pdf#page=4
+15,NASA • Lunar cargo offloading,NTRS 20210023486. Surface delivery and offload are distinct tasks.,https://ntrs.nasa.gov/citations/20210023486
+16,Indiana • Enforcement deskbook,"IC 9-20-3-2, 8 ft 6 in road comparison. Verify current route and exceptions.",https://www.in.gov/dA/4c4367e7bd/pubs-cdl-manual.pdf#page=8
+17,Indiana • Oversize permits,"Confirm carrier, permit and route requirements with DOR.",https://www.in.gov/dor/resources/online-services/oversizeoverweight-permitting
+18,ASTRO-USA • Site P02,"A-101, A-102 and C-108/109. Project inputs, not measured site data.",../site/drawings/ASTRO-USA_Site_Review.pdf#page=5

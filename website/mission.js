@@ -4,10 +4,11 @@ const missionTable=(headers,rows)=>`<div class="tabular"><table><thead><tr>${hea
 const measurePlot='https://earth.google.com/web/search/ADM+Agricultural+Innovation+Center,+West+Lafayette,+IN/@40.4162812,-86.9197058,183.76911734a,622.50604959d,35y,0h,0t,0r/';
 const lifeReport='moon-base-challenge/life-support/ASTRO-USA_Life_Support.pdf';
 function mission(){
- const tabs={'':'Crew brief',land:'Farms & solar',field:'Surface systems',bill:'Field equipment',gaps:'Requirements',assets:'Asset audit'};
+ const tabs={'':'Crew brief',land:'Farms & solar',launch:'Launch & deployment',field:'Surface systems',bill:'Field equipment',gaps:'Requirements',assets:'Asset audit'};
  let part=location.hash.split('/')[1]||'';if(!Object.hasOwn(tabs,part))part='';
- main.innerHTML=`<div class="sheet mission">${toolbar("Mission design","",outside(briefing,ico('BookOpen',17)+'Review PDF','outline')+'<a class="primary" href="#control">'+ico('Radio',18)+'Mission Control</a>','Stage 02  /  Design review')}${navTabs('mission',tabs,part)}<div id="mbody"></div></div>`;
+ main.innerHTML=`<div class="sheet mission">${toolbar("Mission design","",outside(part==="launch"?"primary-habitat/launch/ASTRO-USA_Launch_Review.pdf":briefing,ico('BookOpen',17)+'Review PDF','outline')+'<a class="primary" href="#control">'+ico('Radio',18)+'Mission Control</a>',part==='launch'?'Stage 04  /  Transport review':'Stage 02  /  Design review')}${navTabs('mission',tabs,part)}<div id="mbody"></div></div>`;
  const host=el('mbody');
+ if(part==='launch')return launchStudy(host);
  if(part==='bill')return quoteDesk(host,'Field_equipment');
  if(part==='field')return fieldStudy(host);
  if(part==='land')return landStudy(host);

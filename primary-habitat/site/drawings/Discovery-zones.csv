@@ -4,4 +4,4 @@ PV1,Central solar field,113,106,134,134,17956.0,Inside D,28.74,Land for 34 solar
 T,Transfer corridor,105,106,8,134,1072.0,Inside D,32.24,"Reserve for connections. Check turning, fire separation, grades, rights and utility routes."
 H,Habitat pad,35,128,70,90,6300.0,Inside D,33.58,90 × 70 m planning block turned counterclockwise. Resolve responder access and any remaining underground services.
 PV2,Eastern expansion reserve,288,32,134,134,17956.0,Top level,19.67,Space study for a second field only. No generation credited. Check demand and ownership first.
-MC,Mission Control · location TBD,48,193,6,8,48.0,Inside H within D,47.18,"Illustrative two-operator building inside H. Includes its own restroom, break room and entry. Actual site and utility routes remain open."
+MC,Mission Control · location TBD,96,86,8,6,48.0,Freestanding outside D,11.83,"Freestanding two-operator building on the plot, outside D and H. Includes its own restroom, break room and entry. Actual site and utility routes remain open."

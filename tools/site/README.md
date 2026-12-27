@@ -1,6 +1,6 @@
-# Reproducing the P01 site study
+# Reproducing the P02 site study
 
-Use the repository root. Open the [issued sheets](../../primary-habitat/site/drawings/ASTRO-USA_Site_Review.pdf) and [drawing register](../../primary-habitat/site/drawings/Drawing-register.csv) for scope and release status. P01 is for feasibility and budget review only. Do not lay out work from the image coordinates. Plot the PDF on ARCH D at actual size. All ten-foot, twenty-foot and other scales refer to the four-inch bar on the specific sheet.
+Use the repository root. Open the [issued sheets](../../primary-habitat/site/drawings/ASTRO-USA_Site_Review.pdf) and [drawing register](../../primary-habitat/site/drawings/Drawing-register.csv) for scope and release status. P02 is for feasibility and budget review only. Do not lay out work from the image coordinates. Plot the PDF on ARCH D at actual size. All ten-foot, twenty-foot and other scales refer to the four-inch bar on the specific sheet.
 
 ## Source and units
 
@@ -18,6 +18,6 @@ The primary data use metres. Multiplying a model-space DXF distance by 0.3048 re
 
 ## Budget assumptions
 
-A light estimate for the farm drives the initial field size. It omits all non-light loads. Test the complete system in the power and storage stages before assigning any additional land to generation. Count PV1, Mission Control and the habitat only within the combined block. Count PV2 once as optional space. At ZC-01 count RV, Y and L separately. The generic 150 m² yard in the combined block becomes staging when the larger yard is used. The two locations have different access and permitting issues.
+A light estimate for the farm drives the initial field size. It omits all non-light loads. Test the complete system in the power and storage stages before assigning any additional land to generation. Count PV1 and the habitat within the combined block. Add the separate 48 m² Mission Control building on DP-01 and ZC-01 once. Count PV2 once as optional space. At ZC-01 count RV, Y and L separately. The generic 150 m² yard in the combined block becomes staging when the larger yard is used. The two locations have different access and permitting issues.
 
 Use Estimate-return.csv for scope discussions. Record material, equipment, required professional work, other paid labor and other costs in USD. Add these five amounts for the all-paid total. Subtract only the avoidable portion of other paid labor that approved student work can replace. Do not sum both site options, price the outer envelope again on top of its components, or use land area as a billable slab quantity. Get drawings, quantities, specifications, safety and code reviews and applicable approvals before any construction release.

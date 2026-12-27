@@ -1,0 +1,63 @@
+.lx{--aqua:#00685c;--ember:#a13d26;--navy:#10263a}
+.lxMain,.lxLeg,.lxSection,.lxChecks{display:grid;gap:20px;grid-template-columns:minmax(0,1.55fr) minmax(330px,1fr)}
+.lxDraft{display:flex;flex-direction:column;background:var(--navy);border-radius:var(--round);color:#f4f9ff;overflow:hidden}
+.lxTop,.lxSplit,.lxHeading,.lxLegend{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.lxTop{padding:23px 25px 14px}
+.lxTop span{font:13px var(--mono);color:#c2d5ec}
+#lxDrawing{display:flex;align-items:center;flex:1}
+.lx svg{display:block;width:100%}
+#lxDrawing svg{max-height:510px}
+.lxLegend{justify-content:center;gap:9px 18px;padding:7px 12px 18px;color:#d0ddeb;font-size:.81rem}
+.lxLegend span:before{content:"";margin-right:7px;display:inline-block;width:13px;height:10px;border-radius:2px;background:#90c4f3}
+.lxLegend span:nth-child(2):before{background:#70e5cb}
+.lxLegend span:nth-child(3):before{background:var(--gold)}
+.lxStats{display:grid;grid-template-columns:repeat(3,1fr);background:#0a1b2b;padding:19px 0}
+.lxStats div{padding:0 10px;text-align:center;border-left:1px solid #405165}
+.lxStats div:first-child{border:0}
+.lxStats span,.lxStats b{display:block}
+.lxStats span{font:.82rem var(--mono);margin-bottom:6px;color:#bcd0e0}
+.lxStats b{font:700 clamp(1rem,1.8vw,1.6rem) Space,Inter,sans-serif}
+.lx p{line-height:1.56;font-size:.94rem;color:#495966;max-width:95ch;margin:7px 0 0}
+.lxControls,.lxLeg,.lxChecks,.lxSection,.lxDocs{padding:clamp(17px,2vw,29px)}
+.lx label{display:block;font-weight:700;font-size:.89rem;margin:18px 0 7px}
+.lx label.lxSplit{display:flex}
+.lx output{font:15px var(--mono);color:var(--aqua)}
+.lx select,.lx input[type=number]{width:100%;min-width:0;border-radius:8px;border:1px solid #bfccd5;padding:10px;background:#fff;font:inherit;color:inherit}
+.lx input[type=range]{width:100%;margin:2px 0;accent-color:var(--aqua);min-height:18px;padding:0;cursor:pointer}
+#lxBasis,#lxExplain,#lxOutcome p,.lx p.lxFine,.lxBar p{font-size:.84rem}
+#lxOutcome{background:#f0f5f8;padding:15px 17px;border-radius:10px;margin-top:16px}
+#lxOutcome b{color:var(--navy)}
+.lxHeading{margin:39px 0 15px}
+.lxHeading h2{margin-top:8px}
+.lxHeading label{margin-top:0;font-size:.8rem}
+.lxHeading select{min-width:170px}
+.lxLeg,.lxSection,.lxChecks{grid-template-columns:1fr 1fr;align-items:center;gap:4%}
+.lxLeg{margin-bottom:14px}
+.lxLeg h3,.lxChecks h3{font-size:1.28rem;margin:6px 0 12px}
+.lxBar{margin-bottom:10px}
+.lxBar .lxSplit{font-size:.87rem;gap:3px}
+.lxTrack{background:#e4e9ed;border-radius:4px;height:10px;position:relative;margin:7px 0 2px}
+.lxTrack div{height:100%;border-radius:4px}
+.lxTrack i{position:absolute;width:2px;top:-4px;bottom:-4px;background:var(--navy)}
+.lxBar p{font-weight:bold;text-align:right}
+.lx .lxOk{color:var(--aqua)}
+.lx .lxOver{color:var(--ember)}
+.lx .lxFine{max-width:none;margin:12px 0}
+.lx #lxMatrix td,.lx #lxMatrix th{font-size:.86rem;white-space:normal;text-align:left;min-width:128px;vertical-align:top}
+.lx #lxMatrix td:nth-child(n+3){min-width:224px}
+#lxRoom svg{max-height:330px}
+.lxSection .lxControls{padding:0}
+.lxSection label:first-child{margin-top:0}
+#lxCorners{padding:16px 0 6px}
+#lxCorners strong{font-size:1.26rem}
+.lxButtons{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.lxButtons button{border-radius:8px;background:#edf3f7;font-size:.86rem;cursor:pointer;padding:13px 5px;color:var(--navy);font-weight:700}
+.lxButtons button[aria-pressed=true]{background:var(--navy);color:white}
+.lxButtons button:hover{box-shadow:inset 0 0 0 2px var(--gold)}
+.lxDocs .subnav{gap:16px;margin-top:20px}
+.lxDocs summary{cursor:pointer;font-weight:700}
+.lxDocs details{border-top:1px solid var(--rule);margin-top:25px;padding:18px 0 5px}
+.lxDocs details p{margin-top:13px}
+@media(max-width:850px){.lxMain,.lxLeg,.lxSection,.lxChecks{grid-template-columns:1fr;gap:16px}.lxMain,.lxSection,.lxChecks,.lxLeg{min-width:0;grid-template-columns:minmax(0,1fr)}.lxTop{padding:18px}.lx h2{font-size:1.28rem}.lxStats div{padding:0 3px}.lxStats span{font-size:.74rem}.lxLegend{font-size:.72rem;gap:7px 10px}.lxButtons{grid-template-columns:repeat(3,minmax(0,1fr))}.lxButtons button{font-size:.78rem;padding:10px 2px}.lxControls .lxSplit{gap:6px}}
+@media(max-width:425px){.lxButtons{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lx select{appearance:auto;-webkit-appearance:menulist;padding-right:12px}

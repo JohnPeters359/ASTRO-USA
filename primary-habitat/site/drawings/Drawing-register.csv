@@ -1,18 +1,18 @@
 ﻿Sheet,Scope,Stage references,Deliverable,Verify first,Status,Release authority
-G-001,Site feasibility and drawing index,03,PDF,Open checks per G-601,P01 feasibility only,None
-C-101,Existing context and study limits,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
-C-102,Pilot habitat and service access,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
-C-103,Expanded habitat and service access,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
-A-101,Cylinder bays and circulation,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
-A-102,Shell clearance and stacking,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
-C-104,Separate solar field allowance,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
-C-105,Larger site alternative,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
-C-106,Discovery Park  /  full 23.46-acre tract,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
-C-107,Discovery Park  /  historical core of DP-01,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
-C-108,Zucrow area  /  candidate ZC-01,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
-C-109,Rover course and terrain yard,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
-A-103,Mission Control building,03,PDF + model-space DXF,Open checks per G-601,P01 feasibility only,None
-G-601,Verification and drawing release,03,PDF,Open checks per G-601,P01 feasibility only,None
+G-001,Site feasibility and drawing index,03,PDF,Open checks per G-601,P02 feasibility only,None
+C-101,Existing context and study limits,03,PDF + model-space DXF,Open checks per G-601,P02 feasibility only,None
+C-102,Pilot habitat and service access,03,PDF + model-space DXF,Open checks per G-601,P02 feasibility only,None
+C-103,Expanded habitat and service access,03,PDF + model-space DXF,Open checks per G-601,P02 feasibility only,None
+A-101,Cylinder bays and circulation,03,PDF + model-space DXF,Open checks per G-601,P02 feasibility only,None
+A-102,Shell clearance and stacking,03,PDF + model-space DXF,Open checks per G-601,P02 feasibility only,None
+C-104,Separate solar field allowance,03,PDF + model-space DXF,Open checks per G-601,P02 feasibility only,None
+C-105,Larger site alternative,03,PDF + model-space DXF,Open checks per G-601,P02 feasibility only,None
+C-106,Discovery Park  /  full 23.46-acre tract,03,PDF + model-space DXF,Open checks per G-601,P02 feasibility only,None
+C-107,Discovery Park  /  historical core of DP-01,03,PDF + model-space DXF,Open checks per G-601,P02 feasibility only,None
+C-108,Zucrow area  /  candidate ZC-01,03,PDF + model-space DXF,Open checks per G-601,P02 feasibility only,None
+C-109,Rover course and terrain yard,03,PDF + model-space DXF,Open checks per G-601,P02 feasibility only,None
+A-103,Mission Control building,03,PDF + model-space DXF,Open checks per G-601,P02 feasibility only,None
+G-601,Verification and drawing release,03,PDF,Open checks per G-601,P02 feasibility only,None
 C-2xx,Civil and survey,"03, 17, 27","Survey base, demolition, grading, erosion controls, utility profiles, drainage, site access and restoration.",01–05,PLANNED,Pending applicable reviews
 L-1xx,Handling and deployment,"04, 06","Packed and deployed views, mass and center of gravity, lifting envelope and handling interfaces.","05, 07",PLANNED,Pending applicable reviews
 A-2xx,Architectural plans,"05, 06, 22","Dimensioned levels, roof, elevations, longitudinal and transverse sections, room finishes, door and hatch schedules, accessibility and egress.","01, 06",PLANNED,Pending applicable reviews

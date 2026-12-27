@@ -18,7 +18,7 @@ dims=0
 for page,row in zip(pdf,sheets):
     tag=row['Sheet']
     t=page.get_text()
-    assert tag in t and 'NOT FOR CONSTRUCTION' in t and 'P01' in t
+    assert tag in t and 'NOT FOR CONSTRUCTION' in t and 'P02' in t
     assert all(page.rect.contains(fitz.Rect(w[:4]))for w in page.get_text('words'))
     assert page.rect.width==2592 and page.rect.height==1728
     if tag.startswith('G-'):continue
@@ -51,14 +51,25 @@ for k,tag,used in [('pilot','C-102',1678.83),('expanded','C-103',2676.31)]:
     for b in case['blocks']+case['modules']:inside(b['box'],tag)
     assert case['pads']==math.ceil((case['lights']*.52-9.576)/30.4)
     assert sum(q['upper']for q in case['modules'])==6
-for k,tag,ac,used in [('tract','C-106',23.46,51706),('zucrow','C-108',28.27,64786)]:
+for k,tag,ac,used in [('tract','C-106',23.46,51754),('zucrow','C-108',28.27,68434)]:
     site=d[k];near(site['area'],ac*d['acre'])
     near(site['occupied'],used);near(site['left'],site['area']-used)
-    near(sum(g['box'][2]*g['box'][3] for g in site['blocks'] if g['id'] not in ['MC','PV1','H','T']),used)
+    near(sum(g['box'][2]*g['box'][3] for g in site['blocks'] if g['id'] not in ['PV1','H','T']),used)
     for g in site['blocks']:
         inside(g['box'],tag)
         if g['id']in ['RV','Y','L']:inside(g['box'],'C-109')
         if g['id']=='MC':assert g['box'][2]*g['box'][3]==48
+    blocks={g['id']:g['box']for g in site['blocks']}
+    main,mc=blocks['D'],blocks['MC']
+    assert mc[2:]==[8,6]
+    assert mc[0]+8<main[0] or mc[0]>main[0]+main[2] or mc[1]+6<main[1] or mc[1]>main[1]+main[3]
+    if k=='zucrow':
+        yard,solar,rv=blocks['Y'],blocks['PV2'],blocks['RV']
+        inside(mc,'C-109')
+        assert yard[2:]==[50,60] and yard[0]==solar[0] and yard[1]-sum(solar[1::2])==12
+        assert mc[0]-sum(yard[::2])==14
+        assert yard[1]<=mc[1]<mc[1]+mc[3]<=yard[1]+yard[3]
+        near(rv[2]*rv[3]/9600-1,.375)
 near(sum(float(r['Quantity']) for r in csvread('Mission-Control')[2:5]),48)
 assert all(v['Status']=='OPEN' for v in csvread('Field-verification'))
 assert len(geometry)==12

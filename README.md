@@ -13,24 +13,34 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The hosted site is owner-only. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
+## Stage 04 · Launch packaging and deployment
+
+[Interactive launch comparison](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#mission/launch) · [Six sheets and step-by-step calculations](primary-habitat/launch/ASTRO-USA_Launch_Review.pdf) · [PDF, DXF and CSV package](primary-habitat/launch/ASTRO-USA_Launch_Review.zip) · [All 58 position checks](primary-habitat/launch/Transport-register.csv) · [Model, limits and tests](tools/launch/README.md)
+
+**Carry two windowless cylinders into the layout comparison.** A 4.30 m shell with a 3.20 m clear deck leaves 18.4 mm at the ideal corners after a 120 mm radial allowance. A 4.70 m shell with a 12 × 8 ft clear section leaves 32.1 mm. At the original pitch, the larger shell leaves just 100 mm between bays. Check the service path, wall farms, escape route and hub bypass before selecting it.
+
+The 4.50 × 8.80 m reference package is inside two historical profile studies. A 0.40 m base gives a 9.20 m top height. A Destiny mass proxy plus a 10% kit produces 15,966.5 kg, exceeding a 15 t lunar cargo concept by 966.5 kg. No actual ASTRO-USA flight mass, landing service or approval is established. [Review the eight options](primary-habitat/launch/Package-options.csv), [evidence checklist](primary-habitat/launch/Handover-checks.csv) and [source register](primary-habitat/launch/Launch-sources.csv). T-series CAD uses metres. Campus CAD uses international feet.
+
+**[Review sequence](REVIEW_QUEUE.md) · 4 of 28 released.** Stage 05 compares radial and linear layouts. Stage 27 retains the final Purdue site search. Stage 28 adds a dedicated Training tab with multiple-choice practice, scenario checks, feedback and retries for crew, Mission Control and SEARCH students. The training is planned. Hands-on work still requires the applicable practical sign-offs.
+
 ## Stage 03 · Site and builder review
 
 [Compare site plans](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site) · [14-sheet PDF](primary-habitat/site/drawings/ASTRO-USA_Site_Review.pdf) · [CAD and schedule ZIP](primary-habitat/site/drawings/ASTRO-USA_Site_Review.zip) · [All drawings](primary-habitat/site/drawings/) · [24 reviews remaining](REVIEW_QUEUE.md)
 
-P01 is for feasibility and preliminary builder estimates. Print on 36 × 24 in ARCH D at actual size. Check the four-inch ruler. The 12 DXF models use international feet. [Reproduction notes](tools/site/README.md) describe units, local origins and checks. No survey, fabrication, construction, driving, suspension or occupancy release is included.
+P02 is for feasibility and preliminary builder estimates. Print on 36 × 24 in ARCH D at actual size. Check the four-inch ruler. The 12 DXF models use international feet. [Reproduction notes](tools/site/README.md) describe units, local origins and checks. No survey, fabrication, construction, driving, suspension or occupancy release is included.
 
 | Option | Study area | Reserved | What to inspect |
 | --- | ---: | ---: | --- |
 | [ADM pilot](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/pilot) | 1 acre assumed | 1,679 m² | Six hydroponic bays and an indoor Mission Control room in ADM, subject to assignment. |
 | [ADM expanded](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/expanded) | Same acre | 2,676 m² | 26 hydroponic bays and six upper dry bays. External solar land remains separate. |
-| [Discovery Park](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/discovery) | 23.46 acres | 12.78 acres | C-106 uses the full trace including the former road reported by the team. The earlier 9.82-acre measurement overlaps it. |
-| [Zucrow area](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/zucrow) | 28.27 acres | 16.01 acres | C-108 and C-109 include an 80 × 120 m driving area, 50 × 60 m terrain yard and separate response reserve. Check visitor control, active research, airport requirements and emergency access. |
+| [Discovery Park](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/discovery) | 23.46 acres | 12.79 acres | C-106 uses the full trace including the former road reported by the team. The earlier 9.82-acre measurement overlaps it. |
+| [Zucrow area](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/zucrow) | 28.27 acres | 16.91 acres | C-108 and C-109 include a 110 × 120 m driving area, 50 × 60 m terrain yard and separate response reserve. Check visitor control, active research, airport requirements and emergency access. |
 
-Each larger site includes an unassigned 8 × 6 m Mission Control building, restroom and break room inside its pad. The larger-site totals reserve an optional second 134 × 134 m solar field without claiming any energy from it. The first field tests crop lighting only. Stage 27 will compare Purdue sites on Google Earth using coordinated habitat, access, winter power and storage requirements. Land availability and self-sufficiency remain open.
+Each larger site includes a freestanding 8 × 6 m Mission Control building with a restroom and break room outside the habitat pad. P02 places the Zucrow yard 12 m above PV2 in the study view and the building 14 m to its right. The rover reserve grows from 9,600 to 13,200 m² (+37.5%). These are layout choices, subject to field verification. The larger-site totals reserve an optional second 134 × 134 m solar field without claiming any energy from it. The first field tests crop lighting only. Stage 27 will compare Purdue sites on Google Earth using coordinated habitat, access, winter power and storage requirements. Land availability and self-sufficiency remain open.
 
 [Drawing register](primary-habitat/site/drawings/Drawing-register.csv) · [Field checks](primary-habitat/site/drawings/Field-verification.csv) · [Estimate form](primary-habitat/site/drawings/Estimate-return.csv) · [Source list](primary-habitat/site/drawings/References.csv)
 
-Resolve the A-102 clearance conflict before locking the shell. A 12 × 8 ft clear rectangle needs at least 4.396 m inside diameter, exceeding the nominal 4.30 m outside diameter. Later builder reviews include plans, elevations, sections, details, service drawings, specifications, calculations and approval status. Keep each release separate from construction authorization.
+Use the T-102 alternatives to resolve the A-102 clearance conflict before locking the shell. A 12 × 8 ft clear rectangle needs at least 4.396 m inside diameter, exceeding the nominal 4.30 m outside diameter. Later builder reviews include plans, elevations, sections, details, service drawings, specifications, calculations and approval status. Keep each release separate from construction authorization.
 
 ## Stage 02 · Mission basis and operations
 
@@ -47,7 +57,7 @@ Resolve the A-102 clearance conflict before locking the shell. A 12 × 8 ft clea
 
 The 3,000 ft² baseline is the original space program. The expanded crop case adds whole segments and uses one acre as an unverified usable-land assumption. The rough Google Earth grass trace is about 1.31 acres gross. Neither establishes property rights or buildable area. All displays and telemetry are illustrative. No working hardware, CAD release, occupied test or flight certification is implied.
 
-The current illustration uses a vertical cylindrical hub, five windowless cylindrical wings and an opaque entry hatch. The room targets come from the existing work plan. Hardware proportions, launch fit and environmental performance remain unverified. The 27-stage review queue separates planned design deliverables from the 35 team actions.
+The current illustration uses a vertical cylindrical hub, five windowless cylindrical wings and an opaque entry hatch. The room targets come from the existing work plan. Hardware proportions, launch fit and environmental performance remain unverified. The 28-stage review queue separates planned design deliverables from the 35 team actions.
 
 | If you want to… | Start here |
 | --- | --- |
@@ -84,7 +94,7 @@ The proposed site is the open plot beside the ADM Agricultural Innovation Center
 | [Interface register](primary-habitat/worklists/02_Interface_Register.csv) | Identify who owns each connection on the systems drawing. |
 | [Cost requests](primary-habitat/worklists/03_Cost_Requests.csv) · [Instructions](primary-habitat/worklists/Start_here.txt) | Record comparable quotes. Blank prices mean unknown. |
 
-The planned cost comparison will show paid labor alongside a student-built case with donated student hours separated from cash costs. Required professional services stay visible in both cases. The site survey, dimensioned CAD, airflow and structural analyses are future work. The plan covers stowed and deployed module envelopes, winter heat demand, a solar farm and battery sizing separately for each environment. The planning documents do not establish construction or occupancy readiness.
+The planned cost comparison will show paid labor alongside a student-built case with donated student hours separated from cash costs. Required professional services stay visible in both cases. The site survey, coordinated assembly CAD, airflow and structural analyses remain open. The plan covers stowed and deployed module envelopes, winter heat demand, a solar farm and battery sizing separately for each environment. The planning documents do not establish construction or occupancy readiness.
 
 ## ICES 2026
 

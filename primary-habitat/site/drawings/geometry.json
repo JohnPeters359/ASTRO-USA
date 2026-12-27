@@ -1981,17 +1981,17 @@
     "id": "MC",
     "name": "Mission Control \u00b7 location TBD",
     "box": [
-     48,
-     193,
-     6,
-     8
+     96,
+     86,
+     8,
+     6
     ],
-    "distance": 47.183721639667226,
-    "note": "Illustrative two-operator building inside H. Includes its own restroom, break room and entry. Actual site and utility routes remain open."
+    "distance": 11.828040167574624,
+    "note": "Freestanding two-operator building on the plot, outside D and H. Includes its own restroom, break room and entry. Actual site and utility routes remain open."
    }
   ],
-  "occupied": 51706.0,
-  "left": 43233.25166950401,
+  "occupied": 51754.0,
+  "left": 43185.25166950401,
   "reported": 23.46,
   "oldArea": 39740.130067968006
  },
@@ -2095,54 +2095,54 @@
     "id": "MC",
     "name": "Mission Control \u00b7 location TBD",
     "box": [
-     111,
-     217,
+     238,
+     185,
      8,
      6
     ],
-    "distance": 109.49680656623684,
-    "note": "Illustrative two-operator building inside H with break room and restroom. Verify separation from noise and moving vehicles."
+    "distance": 43.75017898683296,
+    "note": "Separate two-operator building beside the yard. Includes break room and restroom. Verify separation from noise and moving vehicles."
    },
    {
     "id": "RV",
     "name": "Rover driving area",
     "box": [
-     18,
+     16,
      263,
-     80,
+     110,
      120
     ],
-    "distance": 16.76686849437963,
+    "distance": 11.940689828404569,
     "note": "Independent test area. No driving under the offload rig. Establish turning, stopping, containment and emergency procedures separately."
    },
    {
     "id": "Y",
     "name": "Moon / Mars yard",
     "box": [
-     116,
-     263,
+     174,
+     164,
      50,
      60
     ],
-    "distance": 10.177727448965731,
+    "distance": 36.80104251259699,
     "note": "Separate 3,000 m\u00b2 terrain reserve. An independent rig study area fits inside. Human suspension demands specialist design and approval."
    },
    {
     "id": "L",
     "name": "Response link",
     "box": [
-     104,
-     243,
-     6,
-     80
+     166,
+     232,
+     80,
+     6
     ],
-    "distance": 56.81341232419178,
-    "note": "Reserve space between the two test areas for separated access. Check vehicle recovery, emergency access and gates."
+    "distance": 11.230626914759057,
+    "note": "Reserve the strip along the yard for response planning. Check vehicle recovery, emergency access and gates."
    }
   ],
-  "occupied": 64786.0,
-  "left": 49618.631061248,
-  "extra": 13080.0,
+  "occupied": 68434.0,
+  "left": 45970.631061248,
+  "extra": 16680.0,
   "reported": 28.27
  }
 }

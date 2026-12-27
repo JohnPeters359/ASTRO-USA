@@ -172,15 +172,16 @@ zones=[reserve('D','Combined search block',main,'Rotated C-105. Contains the cen
 for pts in alignments:
     old=ogr.CreateGeometryFromWkt('LINESTRING ('+','.join(f'{x} {y}' for x,y in pts)+')')
     assert not old.Intersects(shape(zones[3]['box']))
-zones.append(reserve('MC','Mission Control · location TBD',rotate90([95,199,8,6]),'Illustrative two-operator building inside H. Includes its own restroom, break room and entry. Actual site and utility routes remain open.'))
-assert shape(zones[3]['box']).Contains(shape(zones[-1]['box']))
+zones.append(reserve('MC','Mission Control · location TBD',[96,86,8,6],'Freestanding two-operator building on the plot, outside D and H. Includes its own restroom, break room and entry. Actual site and utility routes remain open.'))
+assert all(shape(zones[-1]['box']).Distance(shape(g['box']))>0 for g in zones[:-1])
+for pts in alignments:assert not ogr.CreateGeometryFromWkt('LINESTRING ('+','.join(f'{x} {y}' for x,y in pts)+')').Intersects(shape(zones[-1]['box']))
 for g in zones[1:4]:assert shape(main).Contains(shape(g['box']))
 for g,h in itertools.combinations(zones[1:5],2): assert not shape(g['box']).Intersects(shape(h['box'])) or shape(g['box']).Touches(shape(h['box']))
 assert shape(main).Distance(shape(additional))>0
-taken=shape(main).Area()+shape(additional).Area()
+taken=shape(main).Area()+shape(additional).Area()+shape(zones[5]['box']).Area()
 record['tract']=dict(trace=outer,road=alignments,area=whole.Area(),perim=whole.Boundary().Length(),scale=unit,blocks=zones,occupied=taken,left=whole.Area()-taken,reported=23.46,oldArea=dp_area)
 csvfile('Discovery-tract',[['Line','Vertex','Pixel X','Pixel Y','Local X m','Local Y m','X ft','Y ft','Basis']]+[[tag,i+1,round(566+x/unit,2),round(669-y/unit,2),round(x,4),round(y,4),round(x/FT,3),round(y/FT,3),'Image study only. No geodetic control.']for tag,pts in [('DP-01',outer),('Old road',alignments[0]),('Old branch',alignments[1])]+[(g['id'],corners(g['box']))for g in zones] for i,(x,y) in enumerate(pts)])
-csvfile('Discovery-zones',[['ID','Zone','X m','Y m','Width m','Height m','Area m2','Land accounting','Trace distance m','Comment']]+[[b['id'],b['name'],*b['box'],shape(b['box']).Area(),'Inside H within D' if b['id']=='MC' else 'Inside D'if b['id']not in ('D','PV2','RV','L','Y')else 'Top level',round(b['distance'],2),b['note']]for b in zones])
+csvfile('Discovery-zones',[['ID','Zone','X m','Y m','Width m','Height m','Area m2','Land accounting','Trace distance m','Comment']]+[[b['id'],b['name'],*b['box'],shape(b['box']).Area(),'Freestanding outside D' if b['id']=='MC' else 'Inside D'if b['id']not in ('D','PV2','RV','L','Y')else 'Top level',round(b['distance'],2),b['note']]for b in zones])
 print('Full tract',whole.Area(),unit,whole.Boundary().Length(),taken,whole.Area()-taken)
 # ZC-01. Match the separate team's 28.27-acre measurement, never borrowing the DP frame.
 zc_px=[(783,229),(852,189),(874,227),(969,383),(1130,551),(1150,747),(786,743)]
@@ -199,19 +200,21 @@ zb=[zreserve('D','Combined search block',[16,18,150,225],'C-105 translated to th
 for g in zb[1:4]:assert shape(zb[0]['box']).Contains(shape(g['box']))
 for g,h in itertools.combinations(zb[1:],2):assert shape(g['box']).Intersection(shape(h['box'])).Area()<1e-6
 assert shape(zb[0]['box']).Distance(shape(zb[4]['box']))==8
-zb.append(zreserve('MC','Mission Control · location TBD',[111,217,8,6],'Illustrative two-operator building inside H with break room and restroom. Verify separation from noise and moving vehicles.'))
-assert shape(zb[3]['box']).Contains(shape(zb[-1]['box']))
+zb.append(zreserve('MC','Mission Control · location TBD',[238,185,8,6],'Separate two-operator building beside the yard. Includes break room and restroom. Verify separation from noise and moving vehicles.'))
+assert all(shape(zb[-1]['box']).Distance(shape(g['box']))>0 for g in zb[:-1])
 extra=[
- zreserve('RV','Rover driving area',[18,263,80,120],'Independent test area. No driving under the offload rig. Establish turning, stopping, containment and emergency procedures separately.'),
- zreserve('Y','Moon / Mars yard',[116,263,50,60],'Separate 3,000 m² terrain reserve. An independent rig study area fits inside. Human suspension demands specialist design and approval.'),
- zreserve('L','Response link',[104,243,6,80],'Reserve space between the two test areas for separated access. Check vehicle recovery, emergency access and gates.')]
-for a,b in itertools.combinations([zb[0],zb[4]]+extra,2): assert shape(a['box']).Intersection(shape(b['box'])).Area()<1e-7
+ zreserve('RV','Rover driving area',[16,263,110,120],'Independent test area. No driving under the offload rig. Establish turning, stopping, containment and emergency procedures separately.'),
+ zreserve('Y','Moon / Mars yard',[174,164,50,60],'Separate 3,000 m² terrain reserve. An independent rig study area fits inside. Human suspension demands specialist design and approval.'),
+ zreserve('L','Response link',[166,232,80,6],'Reserve the strip along the yard for response planning. Check vehicle recovery, emergency access and gates.')]
+for a,b in itertools.combinations([zb[0],zb[4],zb[5]]+extra,2): assert shape(a['box']).Intersection(shape(b['box'])).Area()<1e-7
 extra_area=sum(shape(q['box']).Area()for q in extra)
-assert extra_area==13080
+assert extra_area==16680
 zb.extend(extra)
+assert zb[7]['box'][1] > zb[4]['box'][1]+zb[4]['box'][3]
+assert shape(zb[7]['box']).Distance(shape(zb[5]['box']))==14
 record['zucrow']=dict(trace=zo,road=[],area=zg.Area(),perim=zg.Boundary().Length(),scale=zu,blocks=zb,occupied=taken+extra_area,left=zg.Area()-taken-extra_area,extra=extra_area,reported=28.27)
 csvfile('Zucrow-tract',[['Line','Vertex','Pixel X','Pixel Y','Local X m','Local Y m','X ft','Y ft','Basis']]+[[tag,i+1,round(783+x/zu,2),round(747-y/zu,2),round(x,4),round(y,4),round(x/FT,3),round(y/FT,3),'Study only. Verify ownership and operational compatibility.']for tag,pts in [('ZC-01',zo)]+[(g['id'],corners(g['box']))for g in zb] for i,(x,y) in enumerate(pts)])
-csvfile('Zucrow-zones',[['ID','Zone','X m','Y m','Width m','Height m','Area m2','Land accounting','Trace distance m','Comment']]+[[b['id'],b['name'],*b['box'],shape(b['box']).Area(),'Inside H within D' if b['id']=='MC' else 'Inside D'if b['id']not in ('D','PV2','RV','L','Y')else 'Top level',round(b['distance'],2),b['note']]for b in zb])
+csvfile('Zucrow-zones',[['ID','Zone','X m','Y m','Width m','Height m','Area m2','Land accounting','Trace distance m','Comment']]+[[b['id'],b['name'],*b['box'],shape(b['box']).Area(),'Freestanding outside D' if b['id']=='MC' else 'Inside D'if b['id']not in ('D','PV2','RV','L','Y')else 'Top level',round(b['distance'],2),b['note']]for b in zb])
 (OUT/'geometry.json').write_text(json.dumps(record,indent=1)+'\n')
 Path('website/site-geometry.js').write_text('const SITE_GEOMETRY = '+json.dumps(record,separators=(',',':'))+';\n')
 for name,s in scenarios.items():
