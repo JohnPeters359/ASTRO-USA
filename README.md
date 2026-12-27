@@ -5,6 +5,14 @@ Purdue University · Space & Earth Analogs Research Chapter (SEARCH) · West Laf
 
 ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars missions. This repository brings together the habitat work plan, system drawings, conference materials and SEARCH’s Moon Base Challenge studies.
 
+## [Open the interactive habitat explorer](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/)
+
+[Systems and interfaces](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#systems) · [Earth, Moon and Mars](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site) · [Planning costs](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs) · [Review queue](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#plan/queue) · [Library](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#library)
+
+The hosted site is owner-only. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
+
+The current illustration uses a vertical cylindrical hub, five windowless cylindrical wings and an opaque entry hatch. The room targets come from the existing work plan. Hardware proportions, launch fit and environmental performance remain unverified. The 27-stage review queue separates planned design deliverables from the 35 team actions.
+
 | If you want to… | Start here |
 | --- | --- |
 | Plan the primary habitat | [Work plan](primary-habitat/ASTRO-USA_Primary_Habitat_Work_Plan.pdf) · [Team kit](downloads/ASTRO-USA_Primary_Habitat_Team_Kit.zip) |
@@ -14,7 +22,7 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 ## Habitat systems
 
-**To use the interactive flowchart**, open the [HTML file](systems/flowchart/ASTRO-USA_Interactive.html) on GitHub, choose **Download raw file** and open the saved file in a browser. It works offline. Choose **Flows** or **Blocks**, select a path to see both endpoints and switch layouts to keep tracing it. Press **Esc** to clear the selection.
+Use the [interactive flowchart](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#systems) on the site. For an offline copy, open the [HTML file](systems/flowchart/ASTRO-USA_Interactive.html) on GitHub, choose **Download raw file** and open the saved file in a browser. It works offline. Choose **Flows** or **Blocks**, select a path to see both endpoints and switch layouts to keep tracing it. Press **Esc** to clear the selection.
 
 [![Landscape view of the ASTRO-USA habitat systems and flow key](systems/flowchart/ASTRO-USA_Landscape.png)](systems/flowchart/ASTRO-USA_Landscape.pdf)
 
@@ -40,7 +48,7 @@ The proposed site is the open plot beside the ADM Agricultural Innovation Center
 | [Interface register](primary-habitat/worklists/02_Interface_Register.csv) | Identify who owns each connection on the systems drawing. |
 | [Cost requests](primary-habitat/worklists/03_Cost_Requests.csv) · [Instructions](primary-habitat/worklists/Start_here.txt) | Record comparable quotes. Blank prices mean unknown. |
 
-The planned cost comparison will show paid labor alongside a student-built case with donated student hours separated from cash costs. Required professional services stay visible in both cases. The site concept, CAD, airflow and structural analyses are future work. The planning documents do not establish construction or occupancy readiness.
+The planned cost comparison will show paid labor alongside a student-built case with donated student hours separated from cash costs. Required professional services stay visible in both cases. The site survey, dimensioned CAD, airflow and structural analyses are future work. The plan covers stowed and deployed module envelopes, winter heat demand, a solar farm and battery sizing separately for each environment. The planning documents do not establish construction or occupancy readiness.
 
 ## ICES 2026
 
