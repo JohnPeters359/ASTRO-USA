@@ -1,0 +1,13 @@
+﻿Tag,Measurement,Unit,Node,Location,Model basis
+H-P01,Pressure,kPa,H,Hub air return,Assumed Earth ambient near 99.2 kPa
+H-O02,Oxygen,% dry,H,Hub return manifold,Dry air dilution model with crew oxygen demand
+B-C01,CO₂,ppm,B,Commons breathing zone,Mixed-air crew production and ventilation proxy
+B-R02,Humidity,% RH,B,Commons wall,Occupied-room periodic signal
+A-T01,Temperature,°C,A,Crew corridor,Quiet wing schedule with small sensor variation
+C-T01,Temperature,°C,C,Lab bench aisle,Workspace schedule
+G-T01,Temperature,°C,G,Crop rack return,Lamp cycle with lag
+G-R02,Humidity,% RH,G,Crop rack aisle,Higher humidity with lamp-cycle response
+D-T01,Temperature,°C,D,Utility cabinet intake,Electrical load response
+D-L02,Tank level,%,D,Service water tank,Illustrative sawtooth fill cycle
+D-P03,Power,kW,D,Mini-Hab food branch proxy,350 W mean and 450 W maximum reference
+E-T01,Temperature,°C,E,Return vestibule,Transient during simulated door event

@@ -1,0 +1,13 @@
+﻿ID,Asset or connection,Evidence,Disposition,Verification before reuse,Reference
+A01,Shipping container and trailers at ADM,Reported,Inspect,"Confirm count, serials, owner permission, present location, utility condition and dated photographs. No assumed donated value.","SEARCH electrical funding correspondence, fall 2026"
+A02,Food Production Module shell,Design,Measure,"Recheck the proposed 464 × 92 in interior and available height after insulation, racks, drainage and service paths.",ICES-2026-251 pp. 8–9
+A03,Plant production hardware,Design,Inspect,"Reconcile NFT rows and levels, propagation shelving, Dutch buckets, deep water systems and proposed mycoponics against a physical count and service log.",ICES pp. 8–9
+A04,Attic HVAC and insulated enclosure,Design,Retest,"Identify capacity, supply and condensate path. Request winter and summer logs under measured internal loads.",ICES pp. 9–11
+A05,"Food module PV, inverter and batteries",Design,Retest,"Validate nameplates, electrical review, installed protection and measured AC profiles before carrying any output to the primary habitat.",ICES pp. 9–11
+A06,Food module loads and outlets,Design,Retest,"Check four circuits, eight outlets, proposed 350 W mean, 450 W steady maximum and 2.6 kW surge against a signed test record.",ICES pp. 9–11
+A07,Local computing and controls,Design,Retest,"Check low-voltage equipment inventory and demonstrate time stamps, calibration traceability, restart and safe local operation with the uplink down.",ICES pp. 10–13
+A08,Lab and BioWaTERR equipment,Dependent,Hold,"Confirm receipt, ownership, utilities, authorized use and release records. Keep all output outside the crew supply boundary.",ICES pp. 12–13
+A09,Crew living module,Later phase,Hold,"Obtain as-built dimensions and verify privacy, independent facilities, egress and occupancy approval.",ICES pp. 12–13
+A10,"Ground room, network and observation stations",New scope,Obtain quotes,"Confirm a separate room and an approved connection to local crew equipment. Check access, privacy, staffing, loads and ongoing funding.",Team direction and Q19 / Q37
+A11,Campus power service,Unverified,Hold,"Request service point, capacity, approved installation and test date. A funding request does not establish an energized connection.","SEARCH electrical funding correspondence, fall 2026"
+A12,Internal TV windows,New scope,Prototype,"Confirm blackout, independent emergency cues, visual comfort and the crew override before any research session.","Team direction and ICES pp. 7, 13"

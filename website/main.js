@@ -80,11 +80,11 @@ function habitat(){
  function renderPanel(k,scroll=false){
     selected=k;
     if(!k){
-    panel.innerHTML='<div class="intro"><h2>Habitat overview</h2><p>Purdue’s proposed windowless habitat for testing how crews live and work on Moon and Mars missions.</p></div>'+
-      '<div class="metrics"><div>'+ico("UsersRound",21)+'<strong>6</strong><span>Crew members</span></div><div>'+ico("Ruler",21)+'<strong>3,000 <em>ft²</em></strong><span>Gross area target</span></div></div>'+
+    panel.innerHTML='<div class="intro"><h2>Habitat overview</h2><p>Purdue’s proposed windowless analog uses TV views of the Moon and Mars for human factors research.</p></div>'+
+      '<div class="metrics"><div>'+ico("UsersRound",21)+'<strong>6</strong><span>Crew members</span></div><div>'+ico("Ruler",21)+'<strong>3,000 <em>ft²</em></strong><span>Base layout target</span></div></div>'+
       '<div class="zonehead"><h3>Habitat zones</h3><span>Net area</span></div><div class="zonelist">'+zoneKeys.map(id=>'<button class="zrow" data-zone="'+id+'"><i>'+ico(zones[id].icon,19)+'</i><span>'+zones[id].title+'</span><small>'+zones[id].area+' ft²</small>'+ico('ChevronRight',16)+'</button>').join('')+
       '</div><div class="subtotal"><span>Assigned area</span><b>'+num(areaTotal)+' ft²</b></div>'+
-      '<div class="panelbottom"><a class="primary wide" href="#systems">'+ico('Network',19)+'Explore systems</a></div>';
+      '<div class="panelbottom"><a class="primary wide" href="#systems">'+ico('Network',19)+'Explore systems</a><a class="tourLink" href="#control/walk/H">Walk inside the habitat →</a></div>';
     }else{
      const z=zones[k];
      panel.innerHTML='<button id="allzones" class="textlink">'+ico('LayoutGrid',16)+'All zones</button><div class="ztitle"><i>'+ico(z.icon,25)+'</i><div>'+tag('Zone '+k)+'<h2>'+z.title+'</h2></div></div><p>'+z.copy+'</p>'+
@@ -153,7 +153,7 @@ function habitat(){
  el("labels").onclick=()=>{labels=!labels;c.classList.toggle('nolabels',!labels);el('labels').setAttribute('aria-pressed',labels)};
  el("auto").onclick=()=>{if(auto)return stop();el('auto').setAttribute('aria-pressed','true');el('auto').innerHTML=ico('Pause',20);auto=setInterval(()=>{if(desired===current&&!document.hidden)show(current+1)},220)};
  el("expand").onclick=expand;
- el("about").onclick=()=>pop('About the illustration','<p>ASTRO-USA stands for Analog Simulation Training and Research Outpost Utilizing Self-sustaining Architecture. Purdue SEARCH proposes a terrestrial facility for long-duration mission research.</p><p>This 36-view illustration shows a cylindrical hub and five cylindrical wings. The windowless concept uses an opaque entry hatch. Its hub replaces the sphere considered in the original work plan. The ICES paper describes the windowless research objective on pages 7 and 13. The shell proportions and exterior equipment shown here are illustrative. The team has yet to verify floor clearances, stowed dimensions, launch fit and deployment. The Purdue analog, Moon and Mars each have their own design case under Sites.</p><p>The room targets total 2,100 ft². At 70% usable area, the site study allows 3,000 gross ft². '+citePlan()+'</p><p>Drag to orbit. At higher zoom, hold Shift while dragging to pan. On a touch screen, drag to pan when zoomed in. Reset the zoom to rotate again. The Home key resets the view.</p>');
+ el("about").onclick=()=>pop('About the illustration','<p>ASTRO-USA stands for Analog Simulation Training and Research Outpost Utilizing Self-sustaining Architecture. Purdue SEARCH proposes a terrestrial facility for long-duration mission research.</p><p>This 36-view illustration shows a cylindrical hub and five cylindrical wings. The windowless concept uses an opaque entry hatch. Pairs of interior displays behind recessed trim simulate lunar or Martian views for human factors studies. See Mission Control for a walkthrough. Its hub replaces the sphere considered in the original work plan. The ICES paper describes the windowless research objective on pages 7 and 13. The shell proportions and exterior equipment shown here are illustrative. The team has yet to verify floor clearances, stowed dimensions, launch fit and deployment. The Purdue analog, Moon and Mars each have their own design case under Sites.</p><p>The room targets total 2,100 ft². At 70% usable area, the site study allows 3,000 gross ft². '+citePlan()+'</p><p>Drag to orbit. At higher zoom, hold Shift while dragging to pan. On a touch screen, drag to pan when zoomed in. Reset the zoom to rotate again. The Home key resets the view.</p>');
  a.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();stop();show(desired+(e.key==='ArrowRight'?1:-1))}if(e.key==='+'||e.key==='=')mag(.2);if(e.key==='-')mag(-.2);if(e.key==='Home'){e.preventDefault();reset()}};
  a.onpointerdown=e=>{
    if(e.target.closest('button')||e.button!==0||drag)return;
@@ -229,7 +229,7 @@ function site(){
    '<div class="pair"><div class="picture"><div class="seg">'+images.map(([k,label])=>'<a href="#site/'+k+'" '+(k===key?'aria-current="page"':'')+'>'+label+'</a>').join('')+'</div>'+
    '<button id="sitepic" aria-label="Enlarge '+name+'"><img src="'+src+'" alt="'+esc(caption)+'"><span>'+ico('Expand',19)+'</span></button><p>'+caption+'</p></div>'+
    '<aside class="paper"><h2>Plot measurements</h2><p>From the supplied Google Earth outline</p><dl class="readings">'+[['Outlined area','1,977.64 m²'],['Perimeter','178.06 m'],['Minimum elevation','176.03 m'],['Median elevation','176.52 m'],['Maximum elevation','179.30 m']].map(([x,y])=>'<div><dt>'+x+'</dt><dd>'+y+'</dd></div>').join('')+'</dl><div class="note">'+ico('Info')+'<p>Purdue review and a survey are needed to confirm usable land, drainage, utilities and access.</p></div>'+
-   '<a href="#plan/T03" class="outline wide">'+ico('ClipboardList',17)+'Site study task</a></aside></div><div class="note solar">'+ico('Sun',21)+'<p><b>Winter power study.</b> Compare hourly heating and electrical demand with seasonal generation and usable battery capacity. Reserve room for array spacing, service access and shading before counting land as available for solar panels. '+outside(workPDF+'#page=3','Site checklist')+'</p></div></div>';
+   '<a href="#plan/T03" class="outline wide">'+ico('ClipboardList',17)+'Site study task</a><a class="tourLink" href="#mission/land">Compare the full plot and vertical farms →</a></aside></div><div class="note solar">'+ico('Sun',21)+'<p><b>Winter power study.</b> Compare hourly heating and electrical demand with seasonal generation and usable battery capacity. Reserve room for array spacing, service access and shading before counting land as available for solar panels. '+outside(workPDF+'#page=3','Site checklist')+'</p></div></div>';
  el("sitepic").onclick=()=>pop(name,'<div class="zoomimage"><img src="'+src+'" alt="'+esc(caption)+'"></div>'+outside(src,'Open full resolution'));
 }
 function costs(){
@@ -239,7 +239,7 @@ function costs(){
  '<div class="pair"><div class="paper"><h2>Historical Purdue projects</h2><p>Adjust the gross area to see the arithmetic at each published rate.</p><div class="rangehead"><label for="size">Gross area</label><output id="sq" for="size"></output></div><input type="range" min="2800" max="3500" value="3000" id="size" step="25">'+
  '<div class="scale"><span>2,800 ft²</span><button id="base" class="textlink">Reset to 3,000 ft²</button><span>3,500 ft²</span></div><div id="bars"></div></div>'+
  '<aside class="paper"><h2>What the figures mean</h2><p>Each total multiplies the selected square footage by a historical project rate. The scopes and years differ. The figures have no inflation adjustment.</p><div class="note">'+ico('Info')+'<p>These examples cannot establish a bid or funding target for ASTRO-USA. '+citePlan(5)+'</p></div>'+
- '<h3>Labor comparison</h3><p>The quote register has 57 unpriced items. Paid labor and donated student hours will be compared separately after the scope and hours are defined. Essential professional services remain in both cases.</p><a class="primary wide" href="#costs/requests">'+ico('ClipboardList',18)+'Review quote requests</a></aside></div>')+'</div>';
+ '<h3>Labor comparison</h3><p>The quote register has 57 unpriced items. Paid labor and donated student hours will be compared separately after the scope and hours are defined. Essential professional services remain in both cases. See the <a class="textlink" href="#control/kit">control room</a> and <a class="textlink" href="#mission/bill">field equipment</a> lists for additional detail.</p><a class="primary wide" href="#costs/requests">'+ico('ClipboardList',18)+'Review quote requests</a></aside></div>')+'</div>';
  if(list){
   filters(()=>{
    let rows=ASTRO.quotes.filter(r=>matches(r,el('filter').value)&&(!el('period').value||r[2]===el('period').value)&&(!el('option').value||r[1]===el('option').value));
@@ -257,40 +257,40 @@ function costs(){
 // independent of the real-world ownership, test and approval records in the CSV.
 const queue=[
  ["Interactive project website","Habitat explorer, flowchart, site references, cost comparisons, work plan and library.",[]],
- ["Mission basis and missing systems","Set windowless, cylindrical design requirements for Earth, the Moon and Mars. Reconcile the paper, Mini-Hab assets and six-person scenarios. Identify missing systems and evidence.",[1,2,4,10]],
- ["Site constraints and base drawing","Scale the supplied site references, flag survey unknowns and compare the outdoor plot with an indoor study.",[3,11]],
+ ["Mission basis and missing systems","Set windowless, cylindrical design requirements for Earth, the Moon and Mars. Reconcile the paper, Mini-Hab assets and six-person scenarios. Review ground and crew consoles, the reference module, farm footprint, analog EVA equipment and missing evidence.",[1,2,4,10]],
+ ["Site constraints and base drawing","Scale the full ADM field, original outline and one-acre case. Compare a high bay and larger sites. Include stacked farms, rescue and rail clearances, the ground room, rover apron, gravity yard and a serviceable solar parcel.",[3,11]],
  ["Launch packaging and deployment","Check each module against current documented payload envelopes, mass limits, handling and transfer constraints for Starship and alternatives. Separate launch capability from landing capability. Compare rigid, folding, expandable and site-assembled options.",[5,12,13,20]],
- ["Habitat layout comparison","Compare a cylindrical hub with radial cylinders against a linear arrangement of cylinders. Keep the same scale and show access and expansion space.",[5,20]],
- ["Primary habitat CAD assembly","Model the windowless cylindrical modules and opaque hatches in their stowed, deployed and assembled states. Include launch restraints, usable floor, service clearances, expansion sequence and access for inspection.",[5,12]],
- ["Crew bay and connector mock-up","Prepare interface drawings, fit checks, a mock-up parts list and the physical trial plan.",[7,8,13,15]],
- ["Sensor and instrumentation bill of materials","Map sensors, cameras and lighting controls to systems. Record locations, specifications, counts, calibration items, spares and price sources.",[6,21,23,24,26,28]],
- ["Controls and operator interface","Map readings, external cameras, artificial lighting, commands, alarms and manual overrides. Demonstrate failure modes.",[6,24]],
- ["Autonomous hydroponic towers","Design the tower, water distribution, sensing, controls, failure response, maintenance access and parts. Check packaging and gravity assumptions for each site.",[28]],
+ ["Habitat layout comparison","Compare a cylindrical hub with radial cylinders against a linear arrangement of cylinders. Compare stacked levels and end farms. Reserve wall bays, equipment access, alternate egress and expansion clearances at the same scale.",[5,20]],
+ ["Primary habitat CAD assembly","Model the windowless cylindrical modules and opaque hatches in their stowed, deployed and assembled states. Include launch restraints, usable floor, service clearances, expansion sequence and access for inspection. Update the walkthrough from CAD. Include interfaces to the airlock, parked rover, yard and end farms.",[5,12]],
+ ["Crew bay and connector mock-up","Prepare interface drawings, fit checks, a mock-up parts list and the physical trial plan. Develop separate geometry for an ambient two-bay lock, a retractable parked rover tunnel, analog garment and static two-seat rover cabin.",[7,8,13,15]],
+ ["Sensor and instrumentation bill of materials","Map sensors, cameras and lighting controls to systems. Include the separate Mission Control room, crew terminal and field links. Record locations, specifications, counts, calibration items, spares and price sources.",[6,21,23,24,26,28]],
+ ["Controls and operator interface","Map readings, external cameras, artificial lighting, commands, alarms and manual overrides. Test the local crew view during ground, camera and sensor failures. Separate research TVs from safety signals.",[6,24]],
+ ["Autonomous hydroponic towers","Design isolated wall and end farms, the tower, water distribution, sensing, controls, failure response, maintenance access and parts. Check packaging and gravity assumptions for each site.",[28]],
  ["Food and research module","Integrate food production, mycoponics, laboratory services and clean separation from crew supplies.",[27,28]],
  ["Water services","Define storage, treatment boundaries, isolation, recovery accounting and measurement points.",[26]],
  ["Waste and resource recovery","Map segregated streams, utility needs, containment, disposal and nutrient accounting.",[26,27]],
  ["Ventilation and air management","Model zones, atmosphere accounting, leakage, fresh air and independent backup services.",[23]],
  ["Heating and thermal model","Model the windowless envelope, Purdue winter heating, lunar shadow loads, Martian seasons, artificial lighting, equipment heat and cooling.",[18,21,23]],
  ["Electrical loads and distribution","Build separate hourly load schedules for full, peak and critical operation. Include heating, pumps, lighting, thermal control and conversion losses.",[21,23]],
- ["Solar farm design","Size generation for all three environments. Show array area and spacing on the Purdue site. Check winter yield, lunar darkness, Mars dust and any generation shortfall.",[3,11,21]],
+ ["Solar farm design","Size generation for all three environments. Compare adjacent ground, canopy and roof layouts with realistic servicing, cleaning, winter losses and EVA access. Check winter yield, lunar darkness, Mars dust and any generation shortfall.",[3,11,21]],
  ["Battery sizing and backup","Evaluate usable and installed kWh, peak kW, recharge time, temperature, aging and shortfalls. Compare full operation with survival loads and alternate supply.",[21,23]],
  ["Airflow study (CFD)","Run documented airflow cases, compare meshes and expose velocity fields, assumptions and limitations.",[23]],
- ["Structural study (FEA)","Compare materials, supports, joints, load assumptions, mesh sensitivity and model limits.",[13,14,16,17,18,19]],
+ ["Structural study (FEA)","Compare materials, supports, stacked farms, joints, load assumptions, mesh sensitivity and model limits. Review the independent XY yard and vertical offload study separately with qualified specialists.",[13,14,16,17,18,19]],
  ["Integrated mission simulator","Connect power, air, food, water, waste and inventories across 14, 30 and 90 days.",[2,21,23,26,28]],
- ["Crew operations and safety","Check windowless crew routines, circadian lighting, external cameras, loss of video, privacy, emergency lighting, access, egress and communications.",[8,15,22,25,34]],
- ["Master materials and supplies bill","Combine shell, fittings, utilities, control hardware, consumables, tools, spares and traceable allowances.",[4,16,17,18,19,29]],
+ ["Crew operations and safety","Check windowless crew routines, circadian lighting, external cameras, loss of video, recessed TV research controls, privacy, emergency lighting, suit mobility, rover transfer, ground staffing, access, egress, communications and the gravity-yard rescue plan.",[8,15,22,25,34]],
+ ["Master materials and supplies bill","Combine shell, fittings, utilities, control hardware, consumables, tools, spares, farms, control room, airlock, suits, rover, yard and specialist allowances.",[4,16,17,18,19,29]],
  ["Capital budget and labor comparison","Compare a paid build with donated student labor, including remaining professional work, in-kind offsets and risk.",[9,29]],
  ["Operating budget","Estimate annual and mission expenses, replacement cycles and staffing in both labor cases.",[30]],
  ["Funding and delivery schedule","Sequence work packages, quote gaps, sponsor needs, cash requirements and decision points.",[1,10,31,32]],
  ["Verification and handover package","Compile tests, open questions, approvals, physical trials and operating evidence still needed before occupancy.",[10,14,33,34,35]]
 ];
-const reviewed=1;
+const reviewed=2;
 const tid=n=>'T'+String(n).padStart(2,'0');
 const taskTags=arr=>arr.map(n=>'<a class="code" href="#plan/'+tid(n)+'">'+tid(n)+'</a>').join(' ');
 function plan(){
  const sub=location.hash.split('/')[1], roadmap=sub==='queue';
- main.innerHTML='<div class="sheet">'+toolbar("Work plan",roadmap?'Each stage produces one GitHub deliverable. Check the Earth, Moon and Mars cases independently.':'The original 35 team actions, with suggested leads and review evidence.','<div class="seg"><a href="#plan" '+(!roadmap?'aria-current="page"':'')+'>Team actions</a><a href="#plan/queue" '+(roadmap?'aria-current="page"':'')+'>Review queue</a></div>','Project planning')+
- (roadmap?'<div class="note"><div class="bigcount">'+(queue.length-reviewed)+' / '+queue.length+'</div><p>Stages remaining. Each stage covers one reviewable piece of the design. Check stowed and deployed size, mass and power at every module review. Purdue approvals, site measurements and physical trials need separate evidence.</p></div><div class="records">'+queue.map(([name,detail,t],i)=>'<article class="qrow"><span class="mono">'+String(i+1).padStart(2,'0')+'</span><div><h3>'+name+'</h3><p>'+detail+'</p><div>'+taskTags(t)+'</div></div><span class="badge '+(i===reviewed?'gold':'')+'">'+(i<reviewed?'Released':i===reviewed?'Up next':'Planned')+'</span></article>').join('')+'</div>':
+ main.innerHTML='<div class="sheet">'+toolbar("Work plan",roadmap?'Each “next” releases one stage. The 35 team actions run alongside these design reviews. Check the Earth, Moon and Mars cases independently.':'The original 35 team actions, with suggested leads and review evidence.','<div class="seg"><a href="#plan" '+(!roadmap?'aria-current="page"':'')+'>Team actions</a><a href="#plan/queue" '+(roadmap?'aria-current="page"':'')+'>Review queue</a></div>','Project planning')+
+ (roadmap?'<div class="note"><div class="bigcount">'+(queue.length-reviewed)+' / '+queue.length+'</div><p>Stages remaining. Each stage covers one reviewable piece of the design. Check stowed and deployed size, mass and power at every module review. Purdue approvals, site measurements and physical trials need separate evidence.</p></div><div class="records">'+queue.map(([name,detail,t],i)=>'<article class="qrow"><span class="mono">'+String(i+1).padStart(2,'0')+'</span><div><h3>'+name+'</h3><p>'+(i>=reviewed?'<b>Next '+(i-reviewed+1)+' of '+(queue.length-reviewed)+' · </b>':'')+detail+'</p><div>'+taskTags(t)+(i===1?' <a href="#mission" class="textlink">Review stage 02</a>':'')+'</div></div><span class="badge '+(i===reviewed?'gold':'')+'">'+(i<reviewed?'Released':i===reviewed?'Up next':'Planned')+'</span></article>').join('')+'</div>':
  '<div class="filters">'+search("Find a task or lead")+select("phase",unique(ASTRO.tasks.map(r=>r[2])),"All phases")+outside(workPDF,ico('BookOpen',17)+'Work plan','outline')+download(actionCSV,'CSV')+'<span id="count"></span></div><div id="hits"></div>')+'</div>';
  if(roadmap)return;
  filters(()=>{
@@ -304,6 +304,7 @@ function plan(){
  }
 }
 const docnames={
+ 'ASTRO-USA_Mission_Basis':'Mission basis and site comparison','Asset_audit':'Mini-Hab asset checks','Control_equipment':'Mission Control equipment and maintenance','Field_equipment':'Surface equipment and farm prototypes','Crew_day':'Six-person daily schedule','Mission_requirements':'Mission requirements and missing evidence','Telemetry':'Simulated instrument locations','Site_scenarios':'Area and solar calculations','Boundary_points':'Google Earth grass trace','Crew_totals':'Six-person mission totals',
  'ASTRO-USA_Paper':'ICES 2026 · ASTRO-USA paper','ASTRO-USA_Presentation':'ICES 2026 · Conference slides',
  'ASTRO-USA_Primary_Habitat_Work_Plan':'Primary habitat work plan','ASTRO-USA_Primary_Habitat_Team_Kit':'Primary habitat team kit',
  'ASTRO-USA_Flowcharts':'Complete drawing set','ASTRO-USA_Flowchart':'Editable systems diagram',
@@ -320,7 +321,8 @@ function library(){
  const groups={'publications':'ICES 2026','primary-habitat':'Primary habitat','systems':'Systems','moon-base-challenge':'Moon Base Challenge','downloads':'Team bundles'};
  const extensions={pdf:"FileText",docx:"FileText",xlsx:"FileSpreadsheet",csv:"Table2",pptx:"Presentation",zip:"Archive",html:"Network",png:"Scan",svg:"Scan",webp:"Scan",drawio:"Network",txt:"FileText"};
  let sorted={};
- ASTRO.files.forEach(([path,size])=>{
+ const libFiles=ASTRO.files.concat(MISSION.files);
+ libFiles.forEach(([path,size])=>{
   const group=groups[path.split('/')[0]],name=path.split('/').pop(),base=name.slice(0,name.lastIndexOf(".")),ext=name.split(".").pop();
   if(!sorted[base])sorted[base]={group,title:docnames[base]||base,items:[],ext};
   sorted[base].items.push({path,size,name,ext});
@@ -345,11 +347,11 @@ function library(){
    });
    if(doclist)content+='<h2 class="groupname">'+group+'</h2><div class="records">'+doclist+'</div>';
   });
-  el('hits').innerHTML=content||empty();el('count').textContent=n+' of '+ASTRO.files.length+' files';
+  el('hits').innerHTML=content||empty();el('count').textContent=n+' of '+libFiles.length+' files';
  });
 }
-const routes={habitat,systems,site,costs,plan,library};
-const titles={habitat:"Habitat explorer",systems:"Habitat systems",site:"Operating environments",costs:"Cost planning",plan:"Work plan",library:"Project library"};
+const routes={habitat,mission,control,systems,site,costs,plan,library};
+const titles={mission:"Mission design",control:"Mission Control",habitat:"Habitat explorer",systems:"Habitat systems",site:"Operating environments",costs:"Cost planning",plan:"Work plan",library:"Project library"};
 function mobile(open){el('mast').classList.toggle('show',open);el('toggle').setAttribute('aria-expanded',String(open));el('toggle').innerHTML=ico(open?'X':'Menu',22)}
 el('toggle').onclick=()=>mobile(!el('mast').classList.contains('show'));
 function render(){

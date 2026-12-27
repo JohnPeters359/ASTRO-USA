@@ -1,3 +1,5 @@
+<p align="center"><img src="website/astro-usa.webp" height="94" alt="ASTRO-USA"> &nbsp; <img src="website/search.webp" height="94" alt="SEARCH at Purdue University"></p>
+
 # ASTRO-USA
 
 **Analog Simulation Training and Research Outpost Utilizing Self-sustaining Architecture**  
@@ -10,6 +12,21 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 [Systems and interfaces](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#systems) · [Earth, Moon and Mars](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site) · [Planning costs](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs) · [Review queue](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#plan/queue) · [Library](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#library)
 
 The hosted site is owner-only. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
+
+## Stage 02 · Mission basis and operations
+
+[Mission brief PDF](primary-habitat/mission/ASTRO-USA_Mission_Basis.pdf) · [Data and equipment CSVs](primary-habitat/mission/) · [Remaining 25 reviews](REVIEW_QUEUE.md)
+
+| Explore | What to try |
+| --- | --- |
+| [Mission Control](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control) | Open one of six simulated cameras. Test an outage, then inspect the local crew terminal while the ground values stay frozen. |
+| [Interior tour](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/walk/H) | Move between eight illustrated viewpoints. Drag or use arrow keys to look around. The camera wall uses separate fixed renders. |
+| [Virtual windows](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/windows) | Compare two recessed displays showing a continuous lunar scene, Mars or a blank screen. The exterior remains opaque. |
+| [Farms and solar](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#mission/land) | Vary tier count, wall bays, building levels, area, roof credit and additional loads. The December result is a screening estimate. |
+| [Surface studies](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#mission/field) | Inspect the module, airlock, parked rover transfer, analog suit and gravity study. Use the equipment registers to enter and export unit quotes. |
+| [Requirements](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#mission/gaps) | Filter 35 review requirements by environment and inspect the unresolved interface arrows. |
+
+The 3,000 ft² baseline is the original space program. The expanded crop case adds whole segments and uses one acre as an unverified usable-land assumption. The rough Google Earth grass trace is about 1.31 acres gross. Neither establishes property rights or buildable area. All displays and telemetry are illustrative. No working hardware, CAD release, occupied test or flight certification is implied.
 
 The current illustration uses a vertical cylindrical hub, five windowless cylindrical wings and an opaque entry hatch. The room targets come from the existing work plan. Hardware proportions, launch fit and environmental performance remain unverified. The 27-stage review queue separates planned design deliverables from the 35 team actions.
 

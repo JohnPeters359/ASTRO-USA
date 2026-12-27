@@ -1,6 +1,6 @@
 # Maintaining the ASTRO-USA explorer
 
-The site runs from the repository root. It uses plain HTML, CSS and JavaScript, with local fonts and assets. There is no compilation step. The six navigation tabs use URL fragments, so they also work when the project sits below a path prefix.
+The site runs from the repository root. It uses plain HTML, CSS and JavaScript, with local fonts and assets. There is no compilation step. The navigation tabs use URL fragments, so they also work when the project sits below a path prefix.
 
 ## Preview
 
@@ -45,3 +45,31 @@ node tools/website/check.cjs
 3. Check all three site cases. Confirm that the measured land area appears only in the Purdue case.
 4. Exercise the cost slider and reset it. Check quote filters, a work-plan deep link, the review queue, a PDF and an editable download.
 5. Publish the matching files to owner-only hosting. Include `index.html`, `website/`, `views/`, the five original project directories and `SHA256SUMS`. Keep developer tools and Git metadata out of the web root. Check audience settings before any change. A GitHub push alone does not update this separate private deployment.
+
+## Mission study
+
+Use the repository root for all commands below. Python 3 with ReportLab, Pillow and the Inter, Space Grotesk and DM Mono TTF families is needed for the report. Set TYPE_ROOT to the directory containing the three font folders shown in basis.py. The built files are checked in.
+
+```sh
+node tools/website/export-cases.cjs
+python3 tools/website/basis.py
+python3 tools/website/mission.py
+node tools/website/queue.cjs
+node tools/website/check.cjs
+node tools/website/check-mission.cjs
+```
+
+The site and crew scenario exports come from simulation.js. The other registers in primary-habitat/mission are inputs. Regenerate the offline data after changing a CSV or the PDF. The older project checksum list stays unchanged. The patch and helmet in website are unchanged user-provided WebP assets.
+
+The indoor camera and panorama studies share the Blender geometry in interior.py. To reproduce the whole render set, keep a backup or work in a fresh checkout. Set ASTRO_FONT to the Inter bold TTF file if necessary. The extra screen conditions share the same geometry. For the 12-sample commons renders use 2048 px. Other rooms use 10 samples and 2048 px.
+
+```sh
+for room in H A B B-mars B-off C D E G M
+do
+    blender -b -t 8 --python-exit-code 1 -P tools/website/interior.py -- "$room" 2048 12
+done
+```
+
+For the published WebP encoding, run FFmpeg on each rendered source in a separate working directory. Use the video filter `format=yuv420p,median=radius=1:radiusV=1,hqdn3d=15:12:0:0` with WebP quality 84. Recheck all room routes and the three camera and close-up conditions. The images use original procedural terrain. They do not document the Purdue site or the final CAD geometry.
+
+The demo runs in one browser tab. Navigation within the app retains the exercise clock, privacy controls, TV scene and entered unit prices. Reloading clears them. The two views share synthetic local values and no actual network or hardware. Check failure, ground recovery, crew access, inventory counts, lab interface filters, TV blackout, field choices and the land calculator before publication.
