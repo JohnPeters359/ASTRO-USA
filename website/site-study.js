@@ -24,7 +24,7 @@ function siteStudy(route){
  const acreage=v=>(v/G.acre).toFixed(2)+' ac';
  const area=v=>outer?acreage(v):Math.round(v).toLocaleString('en-US')+' m²';
  const rows=items=>`<dl class="readings">${items.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
- const cpy=dp?'The full outline replaces the earlier 9.82-acre measurement. The team reports the internal road was removed. Its old alignment crosses the solar field. Verify buried services and rights.':zc?'A dedicated 110 × 120 m rover area, 50 × 60 m terrain yard and response corridor add 4.12 acres. Verify access control. Confirm current land use, testing restrictions, airport compatibility, noise and emergency access. Security status is unverified.':'The one-acre shape is a uniform inset from the traced grass, with no surveyed setbacks. The numbered approach strips stop short of verified road connections.';
+ const cpy=dp?'The full outline replaces the earlier 9.82-acre measurement. The team reports the internal road was removed. Its old alignment crosses the solar field. Verify buried services and rights.':zc?'A dedicated 110 × 120 m rover Moon/Mars yard, 50 × 60 m crew yard and response corridor add 4.12 acres. Verify access control. Confirm current land use, testing restrictions, airport compatibility, noise and emergency access. Security status is unverified.':'The one-acre shape is a uniform inset from the traced grass, with no surveyed setbacks. The numbered approach strips stop short of verified road connections.';
  const tally=outer?[['Full outline',area(d.area)],['Habitat and primary field',area(33750)],['Optional field',area(17956)],['Detached Mission Control','48 m²'],['Unallocated',area(d.left)]]:[['Habitat with lock',area(d.core)],['Other reservations',area(d.occupied-d.core)],['Unassigned',area(d.left)],['Separate solar land',acreage(d.fieldArea)]];
  const peak=outer?G.cases.expanded:d;
  if(zc)tally.splice(3,0,['Rover, yard and response',area(d.extra)]);
@@ -49,7 +49,7 @@ function siteStudy(route){
  <p id="sTest" aria-live="polite"></p><small>Distance from the image trace. No legal setback is assumed.</small></div>
  </aside></div>
  <div class="scols"><div class="paper"><h2>Land allocation</h2><div id="sTable">${rows(tally)}</div><p>${cpy}</p>
- <div class="actions">${zc?'<a class="primary" href="#habitat/assembly/zucrow">View the 3D site and 90 × 76 m pad</a>':''}${download(files+(outer?dp?'Discovery-zones':'Zucrow-zones':'Site-allowances')+'.csv','Area schedule')}${download(files+sheet+'.dxf','CAD drawing')}</div></div>
+ <div class="actions">${zc?'<a class="primary" href="#habitat/assembly/zucrow">View one-story Zucrow and 90 × 76 m pad</a>':''}${download(files+(outer?dp?'Discovery-zones':'Zucrow-zones':'Site-allowances')+'.csv','Area schedule')}${download(files+sheet+'.dxf','CAD drawing')}</div></div>
  <div class="paper"><h2>${outer?'Primary solar field':'Crop lighting and solar'}</h2>
  ${rows([['Daily lamp load',num(peak.lights)+' kWh'],['December power estimate',num(peak.target)+' kWp'],['Ground test strip','9.58 kWp'],['20 × 20 m field blocks',peak.pads]])}
  <p>The ${peak.field.join(' × ')} m field covers a crop-lighting estimate only. Heating, pumps, batteries and winter reliability still need analysis. No rooftop or optional field output is counted.</p>
@@ -99,8 +99,8 @@ function siteStudy(route){
             m+='<path d="M'+x(u+w/2)+' '+y(v+h/2)+' H'+x(end)+'" stroke="#623582" fill="none" stroke-width="2"/>'+label(end,v+h/2+10,'MC · 48 m²','#623582',16);
             n='';
           }
-          if(zc&&n==='RV')n='Rover';
-          if(zc&&n==='Y')n='Yard';
+          if(zc&&n==='RV')n='Rover yard';
+          if(zc&&n==='Y')n='Crew';
           m+=label(u+w/2,v+h/2,n,c,outer&&!['T','L'].includes(n)?19:Math.min(16,w*s/n.length*1.16));
        }
        m+='</g>';
@@ -151,7 +151,7 @@ function siteSupport(outer,zc,pdf,files) {
  <div><span class="overline">A-103 · Ground operations</span><h2>${outer?'Mission Control building':'Mission Control inside ADM'}</h2>
  <p>${ops} The two workstations share four desk monitors and a six-camera display. The crew terminal remains independent during a link outage.</p>
  <div class="actions"><a class="outline" href="#control">Mission Control</a>${outside(pdf+'#page=13','Room plan','outline')}${download(files+'Mission-Control.csv','Schedule')}</div>
- ${zc?`<h3>Separate the rover and gravity rig</h3><p>Moving the yard increased the rover reserve from 9,600 to 13,200 m² (+37.5%). The yard sits 12 m above PV2 on the plan. Mission Control is 14 m to the right of the yard. These are geometric gaps only. Maintain a response route and keep moving vehicles out of the offload area. Operating limits still require review.</p><div class="actions">${outside(pdf+'#page=12','Rover and terrain plan','outline')}${download(files+'C-109.dxf','C-109')}</div>`:''}</div>
+ ${zc?`<h3>Two Moon and Mars yards</h3><p>The vehicle-only yard has its own rough terrain loop. The one-story ZR1 plan enlarges H by 6 m within D. The map above is the earlier land reservation. The yard sits 12 m above PV2 on the plan. Mission Control is 14 m to the right of the yard. These are geometric gaps only. Maintain a response route and keep moving vehicles out of the offload area. Operating limits still require review.</p><div class="actions">${'<a class="primary" href="#habitat/assembly/rover">Rover terrain</a>'+outside(pdf+'#page=12','Original land plan','outline')}${download(files+'C-109.dxf','C-109')}</div>`:''}</div>
  <figure><svg viewBox="-16 -26 432 350" class="mcPlan" role="img" aria-label="Standalone building concept, 8 by 6 m. Operations and entry left. Break room and single restroom on the right.">
  <path d="M0 0h245v300H0Z" fill="#e4f0f8"/><path d="M245 0h155v167.5H245Z" fill="#def1e8"/><path d="M245 167.5h155V300H245Z" fill="#ece6f6"/>
  <g fill="none" stroke="#1e4058" stroke-width="3"><path d="M92.5 300H0V0H400V300H152.5M245 0v89m0 55v66m0 55v35M245 167.5H400"/></g>

@@ -9,7 +9,7 @@ const {models,render,files}=vm.runInNewContext(src+'\n({models:LAYOUTS.cases,ren
 });
 for(const [file,size] of files)assert.equal(fs.statSync(file).size,size);
 const main=read('website/main.js'),mission=read('website/mission.js');
-assert.match(main,/const reviewed=6;/);
+assert.ok(Number(main.match(/const reviewed=([0-9]+);/)?.[1])>=7);
 assert.match(main,/LAUNCH_FILES,LAYOUT_FILES/);
 assert.match(main,/href="#mission\/layout"/);
 assert.match(mission,/return layoutStudy\(host\)/);

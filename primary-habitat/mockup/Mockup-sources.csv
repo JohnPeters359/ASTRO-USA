@@ -1,0 +1,15 @@
+﻿ID,Source,Basis,Link
+01,NASA,"NASA-STD-3001 Vol. 2 Rev F, §§8.3–8.4. Crew movement and hatches.",https://standards.nasa.gov/node/237
+02,DOJ,"2010 ADA Standards §§304, 404. US screening dimensions.",https://www.ada.gov/law-and-regs/design-standards/2010-stds/
+03,OSHA,29 CFR 1910.36(d)–(e). Exit operation and side-hinged doors.,https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.36
+04,NASA,Quest equipment and crew compartments. Architectural reference only.,https://www.nasa.gov/international-space-station/quest-airlock/
+05,UND,"Human Spaceflight Laboratory, pp. 10–11. ILMAH and rover link.",https://aero.und.edu/space/_files/docs/human-spaceflight-laboratory-brochure.pdf#page=11
+06,UND,NDX-2 lunar suit integration and suitport precedent.,https://aero.und.edu/space/human-spaceflight-lab/projects/ndx-2.html
+07,Ferno,"Model 71, item 0107972. External basket 86 × 24 × 8 inches.",https://www.ferno.com/us/product/model-71-basket-stretcher?hl=en-us
+08,Pantero,"BXP-2875 corrugated 48 × 96 in, bundles of five. USD 4.37 per sheet.",https://www.pantero.com/productdetail/bxp-2875/48-x-96-single-wall-corrugated-sheet-32-ect
+09,Home Depot,"3M 2090-48CP tape, 60 yards per roll. USD 7.88 reference.",https://www.homedepot.com/p/100550611
+10,BLS,"Lafayette–West Lafayette May 2023 OEWS, mean wages 47-2031 and 17-2141.",https://www.bls.gov/oes/2023/may/oes_29200.htm
+11,Zhang et al.,"Mars atmosphere and regolith depth. JGR Planets, 2022.",https://doi.org/10.1029/2021JE007157
+12,Nature Astronomy,"Guidelines for radiation-safe human activities on the Moon, 2024.",https://doi.org/10.1038/s41550-024-02287-8
+13,NASA,"Natural environments specification, lunar neutron environment §3.4.7.3.",https://ntrs.nasa.gov/citations/20205007447
+14,NASA,"Destiny external dimensions, precedent for R shell.",https://www.nasa.gov/international-space-station/destiny-laboratory-module/

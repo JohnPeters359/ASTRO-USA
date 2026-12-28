@@ -1,0 +1,51 @@
+﻿ID,Package,Register,Item,Qty,Unit,Scope and limits,Unit USD,Source or status
+P01,Flat trial,Q03,Corrugated gauge sheets,10,sheet,"Two bundles. Flat 1219 × 2438 mm blanks, nonstructural.",4.37,08
+P02,Flat trial,Q03,Removable tape,3,roll,60 yd per roll. Get floor owner approval. Mark inner edges.,7.88,09
+P03,Flat trial,Q03,Survey and marking set,1,kit,"Check calibrated tape, square, markers, captive cutter and tape residue.",,Quote required
+P04,Flat trial,Q03,Reference gauges,1,kit,"Straightedge, shims, gap gauges, timer and inspection record.",,Quote required
+P05,Flat trial,Q03,Shop and floor access,1,lot,"Clear space, barriers, handling equipment and supervised setup.",,Quote required
+P06,Flat trial,Q03,Required professional review,1,scope,"Quote facilities, accessibility, fire, medical and shop review. Do not add proxy hours again.",,Quote required
+P07,Bay,Q03,Bay outline,1,set,8500 × 3200 mm. Open floor mock-up with removable profile templates.,,Quote required
+P08,Bay,Q03,Bunk volume,3,dummy,2080 × 750 base limit. No load-bearing or sleeping use.,,Quote required
+P09,Bay,Q03,Linen volume,1,dummy,2080 × 660 × 730 body with 22 mm fronts.,,Quote required
+P10,Bay,Q03,Recessed display gauge,1,set,"One 1500 × 850 screen blank, frame and removable cover.",,Quote required
+P11,Bay,Q03,Display surround,4,piece,"Two 106 × 1060 jambs and two 1488 × 106 rails, 120 deep.",,Quote required
+P12,Bay,Q03,Rail and curtain footprint,3,set,"One rail, one track and one curtain stack per bay berth.",,Quote required
+P13,Bay,Q03,Dummy drawer fronts,6,piece,Flush handles on three pairs. Tape the service zone.,,Quote required
+P14,Bay,Q03,Replacement rack template,1,pair,Two 1175 × 400 × 1900 blocks. Check full and half configurations.,,Quote required
+P15,Portals,Q03 / F02,End leaf gauge,4,unit,Two on BAY and two on LOCK. 1130 × 2050 × 36 mm target.,,Quote required
+P16,Portals,Q03 / F02,Jamb and head markers,4,set,Two 20 mm jambs and one 30 mm head within each opening.,,Quote required
+P17,Portals,Q03 / F02,Pivot markers,12,piece,Three per leaf. No hardware strength assigned.,,Quote required
+P18,Portals,Q03 / F02,Two-face grip envelopes,8,piece,Two per leaf. Projection 42 mm each beyond panel.,,Quote required
+P19,Portals,Q03 / F02,Nonlocking catch witness,4,piece,Indicate position only. No operative lock.,,Quote required
+P20,Portals,Q03 / F02,Jamb witness strips,8,strip,2080 mm each. Inspection marks only.,,Quote required
+P21,Portals,Q03 / F02,Approved mock door fixture,1,lot,"Obtain restraint, controlled stop and pinch review before moving any article.",,Quote required
+P22,Lock,F01–04,Lock zone outline,1,set,5490 × 2800 mm. Mark clean and return sides.,,Quote required
+P23,Lock,F01–04,MID soft split return,2,piece,"Central 1200 lane always open, overhead guide marker only.",,Quote required
+P24,Lock,F01–04,Changing station,2,dummy,860 × 300 mm seat footprint plus locker and bag marker. No sitting.,,Quote required
+P25,Lock,F01–04,Status and call station,2,dummy,One per zone. Stage 08 covers electrical parts.,,Quote required
+P26,Lock,F01–04,Litter template,1,unit,2184.4 × 609.6 × 203.2 mm unloaded envelope. No patient transport.,,Quote required
+P27,Ring,Q03 / F06,Female gauge cheeks,2,piece,"OD 2700, ID 2500, depth 65 mm. Check loose coupon first.",,Quote required
+P28,Ring,Q03 / F06,Witness annuli,2,piece,"OD 2550, ID 2520, thickness 6. Face separation 15 mm.",,Quote required
+P29,Ring,Q03 / F06,Pull gauge set,8,piece,"20 mm dummy shank, 155 long. Loose fit, no structural function.",,Quote required
+P30,Ring,Q03 / F06,Face position fixture,1,lot,Measure eccentricity and stand-off without applying a clamping load.,,Quote required
+P31,Tunnel,F05–06,Outer band template,1,unit,"1400 long, ID 2880, OD 3020.",,Quote required
+P32,Tunnel,F05–06,Middle band template,1,unit,"1400 long, ID 2700, OD 2840.",,Quote required
+P33,Tunnel,F05–06,Inner band template,1,unit,"1400 long, ID 2520, OD 2660.",,Quote required
+P34,Tunnel,F05–06,Witness markers,2,ring,22 axial × 5 radial. No leak-rate or restraint credit.,,Quote required
+P35,Tunnel,F05–06,Travel index marks,4,piece,Two per sliding joint. Check overlap on both sides.,,Quote required
+P36,Tunnel,F05–06,Bridge panel gauges,3,piece,1200 × 1200 × 40. Remove before slide. No load rating.,,Quote required
+P37,Tunnel,F05–06,Independent bridge and sleeve supports,1,lot,"Professional design, travel stops, guarding, immobilisation and edge protection pending.",,Quote required
+P38,Garment,F07–10,Open coverall size sample,2,set,Soft removable shells with knee and elbow indicators. One shown in STEP.,,Quote required
+P39,Garment,F07–10,Open hood and collar,2,set,Unsealed head clearance mock-ups. No protective function.,,Quote required
+P40,Garment,F07–10,Detachable glove samples,2,pair,Glove fit and grip checks.,,Quote required
+P41,Garment,F07–10,Overboot samples,2,pair,"Check stepping, snagging and visibility.",,Quote required
+P42,Garment,F07–10,Inert pack,2,unit,180 × 445 × 530 mm envelope. Attachment loads unresolved.,,Quote required
+P43,Garment,F07–10,Comms and status markers,2,set,"One set per wearer, no batteries in this trial.",,Quote required
+P44,Garment,F07–10,Liners and cleaning supplies,1,lot,Reconcile sizing and disposal with rosters.,,Quote required
+P45,Cabin,F12–13,Stationary cabin boundary,1,set,4200 × 3200 body with aft and side cutouts. No drive system.,,Quote required
+P46,Cabin,F12–13,Seat and seatback gauge,2,set,"560 × 620 mm seat area, 470 mm top. Clear leg reference in front.",,Quote required
+P47,Cabin,F12–13,Display and controls,2,set,One station each. Reach and visibility unresolved.,,Quote required
+P48,Cabin,F12–13,Wheel envelope,4,dummy,"1140 mm diameter. No tire, steering or load claim.",,Quote required
+P49,Cabin,F12–13,Independent side landing,1,lot,Reserve access to grade. Geometry and rescue approval required.,,Quote required
+P50,Cabin,F12–13,Stand and separation restraint,1,lot,"Professional fixture, immobilisation, exclusion area and lockout review.",,Quote required

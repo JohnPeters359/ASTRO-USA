@@ -202,6 +202,8 @@ def cassette(side,mode,w):
     return name
 def gallery(s,lv):
     lines=s['lines'][lv-1]
+    wide=s.get('key')=='ZR1'
+    tip=30.90 if wide else 25.40
     rows=sorted(a[1]for a,b in lines if a[1]==b[1])
     ties=[(a[0],min(a[1],b[1]),max(a[1],b[1]))for a,b in lines if a[0]==b[0]]
     z=F+(lv-1)*GAP;k=s['key']
@@ -245,12 +247,13 @@ def gallery(s,lv):
                 if a[1]==y:ports.append((a[0],-1 if y>0 else 1))
             cuts=[-25.4,-20.85,-15.15,-6.65,-4.35,-1.375,1.375,4.35,6.65,15.15,20.85,25.4]
         else:cuts=[-25.4,-20.85]+[q(j*5.5+v)for j in range(-3,4)for v in (-1.15,1.15)]+[20.85,25.4]
+        if wide:cuts=[-tip,-26.35,*cuts[1:-1],26.35,tip]
         for n,(a,b)in enumerate(zip(cuts,cuts[1:])):
             x=(a+b)/2
             ps=[(q(u-x),d)for u,d in ports if a<u<b]
             assert all(min(u-a,b-u)>=1.34999 for u,d in ports if a<u<b)
-            def cap(sign):return 'exit'if lv==1 and any(abs(v-sign*25.4)<.01 and abs(w-y)<.01 for _,(v,w)in s['goals'][0])else 'closed'
-            station(f'G{lv}-{i+1}-{n+1:02}',x,y,0,q(b-a),ps,cap(-1)if n==0 else None,cap(1)if b==25.4 else None,q(b-a)==2.30,n==0 or b==25.4)
+            def cap(sign):return 'exit'if lv==1 and any(abs(v-sign*tip)<.01 and abs(w-y)<.01 for _,(v,w)in s['goals'][0])else 'closed'
+            station(f'G{lv}-{i+1}-{n+1:02}',x,y,0,q(b-a),ps,cap(-1)if n==0 else None,cap(1)if b==tip else None,q(b-a)==2.30,n==0 or b==25.4)
     for i,(x,low,high)in enumerate(ties):
         n=0
         for a,b in zip(rows,rows[1:]):

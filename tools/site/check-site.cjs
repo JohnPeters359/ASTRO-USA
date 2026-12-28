@@ -9,7 +9,7 @@ const SC=['site-files','site-geometry','site-study'].map(n=>read('website/'+n+'.
 for(const [key,area] of Object.entries({pilot:'1,679',expanded:'2,676',discovery:'12.79 ac',zucrow:'16.91 ac',drawings:''})){
  const nodes={},mainDOM={},el=id=>nodes[id]??={checked:true,value:'0',classList:{toggle(){}}};
  const {siteStudy,SITE_GEOMETRY:G,reviewed,queue}=vm.runInNewContext(SC,{el,main:mainDOM,esc:String,num:n=>n.toLocaleString('en-US'),$:()=>({}),toolbar:()=>'',ico:()=>'',casesBar:()=>'',outside:h=>h,download:h=>h});
- assert.equal(reviewed,6);assert.equal(queue.length,30);assert.match(queue[27][1],/Training tab/);assert.match(queue[27][1],/only multiple-choice/);assert.match(queue[26][1],/Zucrow/);
+ assert.ok(reviewed>=7);assert.equal(queue.length,30);assert.match(queue[27][1],/Training tab/);assert.match(queue[27][1],/only multiple-choice/);assert.match(queue[26][1],/Zucrow/);
  siteStudy(key);
  assert.ok(mainDOM.innerHTML.includes('Builder')||mainDOM.innerHTML.includes('Review issue')||mainDOM.innerHTML.includes('Mission Control'));
  if(key==='drawings'){

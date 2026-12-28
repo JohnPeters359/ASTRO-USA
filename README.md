@@ -13,9 +13,23 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The hosted site is owner-only. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
+## Stage 07 · Single-story Zucrow and crew fit trials
+
+[Compare exposed, 12 in and 3 ft of cover](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/cover) · [Crew fit lab](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/mockup) · [Rover terrain](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/rover) · [Exit paths](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/mockup/route) · [First layout costs](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/mockup/budget)
+
+Use [ZR1](primary-habitat/mockup/ASTRO-USA_ZR1_P01.zip) and [ZC01 P02](primary-habitat/mockup/ASTRO-USA_ZC01_P02.zip) together at the same origin. These supersede LR2 and ZC01 P01 for the Zucrow site. All 39 positions share a deck with four proposed side landings and a rover interface. The 80.29 × 62.50 m reservation fits the 90 × 76 m pad. The detached Mission Control building sits east of the crew yard. The rover has a separate 110 × 120 m lunar and Martian terrain field. Site use remains subject to Purdue review.
+
+The soil and regolith display leaves four side approaches, the airlock, rover connection and top hatch open. Use **Access labels** to locate them. The layer is illustrative. Compare thermal, structural and radiation performance in the [planned cases](primary-habitat/mockup/Cover-cases.csv) before choosing a depth or assuming shielding.
+
+**Design decisions still open** include safe discharge to grade, emergency transport, hatch visibility and replacement space for the 135 upper lockers. The 176 proposed passage racks offer 322.68 m² of shelves before reallocating storage. Do not count the total as productive area. The fit study identified 19 geometry and 48 transit exceptions. All 12 physical trials are pending.
+
+[16-sheet review set](primary-habitat/mockup/ASTRO-USA_Mockup_Review.pdf) · [9 DXFs and schedules](primary-habitat/mockup/Stage07-Review.zip) · [Six STEP details](primary-habitat/mockup/Stage07-Models.zip) · [Trial log](primary-habitat/mockup/Trial-log.csv) · [Materials and quote list](primary-habitat/mockup/Mockup-BOM.csv) · [Rebuild and checks](tools/mockup/README.md)
+
+**[Review sequence](REVIEW_QUEUE.md) · 7 of 30 released.** Next is the Stage 08 instrumentation bill, tag schedule and location plans.
+
 ## Stage 06 · Cylindrical habitat and Zucrow site
 
-[Explore the assembly](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly) · [Walk inside](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/walk) · [Visit the proposed Zucrow layout](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/zucrow) · [13-sheet drawing set](primary-habitat/assembly/ASTRO-USA_Assembly_Review.pdf) · [DXFs and schedules](primary-habitat/assembly/Assembly-drawings.zip) · [CAD files](primary-habitat/assembly/) · [Model and checks](tools/assembly/README.md)
+[Explore the stacked assembly](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/stacked) · [Walk inside ZR1](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/walk) · [Visit current Zucrow P02](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/zucrow) · [13-sheet drawing set](primary-habitat/assembly/ASTRO-USA_Assembly_Review.pdf) · [DXFs and schedules](primary-habitat/assembly/Assembly-drawings.zip) · [CAD files](primary-habitat/assembly/) · [Model and checks](tools/assembly/README.md)
 
 Use the same windowless, cylindrical geometry for Purdue and the Moon and Mars studies. Each round passage has a flat internal deck. Select a sliding section and adjust the length to see how the sleeves nest. Remove the racks before retraction. The open route stays clear of grow trays, lockers and the spaces reserved for doors and joints.
 
@@ -26,11 +40,11 @@ Use the same windowless, cylindrical geometry for Purdue and the Moon and Mars s
 
 Adding 20 growing bays displaces some link cassettes to clear the new doors. The expanded case allows 561.60 m² in dedicated bays and 213.24 m² along the links, or **774.84 m² of nominal shelf space**. The earlier wall-pocket options are separate estimates. The upper level keeps 135 dry storage units. Confirm actual usable growing area, structural capacity, lighting, cooling, water, food yield and crew access before crediting production.
 
-**Zucrow** uses a proposed 90 × 76 m habitat pad within the existing study block, taking 540 m² of its reserve. This leaves 3.75 m to the nearest pad edge with both extra end landings. Load the [ZC01 site](primary-habitat/assembly/ASTRO-USA_ZC01_P01.zip) and LR2 at the same origin. Mission Control is a separate 8 × 6 m building beside the terrain yard above PV2. The 110 × 120 m rover range is separate from the yard. Land availability, servicing, power, airport and propulsion compatibility require review.
+**Archived Zucrow P01** used a proposed 90 × 76 m habitat pad within the existing study block, taking 540 m² of its reserve. This leaves 3.75 m to the nearest pad edge with both extra end landings. Load the [ZC01 site](primary-habitat/assembly/ASTRO-USA_ZC01_P01.zip) and LR2 at the same origin. Mission Control is a separate 8 × 6 m building beside the terrain yard above PV2. The 110 × 120 m rover range is separate from the yard. Land availability, servicing, power, airport and propulsion compatibility require review.
 
 The static interference screen found no intersection above 0.1 mm³ across 1,570 distinct tested placements. Adjacent stack posts have a 395 mm gap and their bases have a 160 mm gap in the checked pair. Verify access, assembly sequence, seals, loads and tolerances on the mock-up. These are preliminary coordination models with no construction, flight, pressure or occupancy approval.
 
-**[Review sequence](REVIEW_QUEUE.md) · 6 of 30 released.** Stage 07 covers the crew bay, airlock, connector and parked rover mock-ups. Stage 27 retains the campus search. Stage 28 covers multiple-choice training. Stage 29 adds the walking game and drivable rover for Purdue, Moon and Mars. Stage 30 guides visitors through the whole site, including designs, shipping and costs.
+**Later reviews.** Stage 27 retains the campus search. Stage 28 covers multiple-choice training. Stage 29 adds the walking game and drivable rover for Purdue, Moon and Mars. Stage 30 guides visitors through the whole site, including designs, shipping and costs.
 
 ## Stage 05 · Connected habitat layouts, revised P02
 

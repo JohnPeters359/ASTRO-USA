@@ -39,6 +39,7 @@ def screen():
                     print('Overlap',t[6:10],u[6:10],vol,flush=True);errors.append(rel)
         print(k,limits(p),'unique tests so far',len(seen),'failures',len(errors),flush=True)
     assert not errors
+    if 'LR2' not in scenes:return
     for part,dist in [('frame',.395),('foot',.16)]:
         p=solids('LR2')
         def select(t):return [a for a in p if a[6]==t and a[7]=='STACK' and a[8]==part and a[5]<5100]

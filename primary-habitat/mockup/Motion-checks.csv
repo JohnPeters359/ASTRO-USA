@@ -1,0 +1,51 @@
+Model,Study,Station,Unit,OCC pairs after bounds filter,Intersections above 0.1 mm3
+BAY,Both leaves,0,deg,16,0
+BAY,Both leaves,5,deg,18,0
+BAY,Both leaves,10,deg,18,0
+BAY,Both leaves,15,deg,18,0
+BAY,Both leaves,20,deg,18,0
+BAY,Both leaves,25,deg,18,0
+BAY,Both leaves,30,deg,18,0
+BAY,Both leaves,35,deg,18,0
+BAY,Both leaves,40,deg,18,0
+BAY,Both leaves,45,deg,18,0
+BAY,Both leaves,50,deg,18,0
+BAY,Both leaves,55,deg,18,0
+BAY,Both leaves,60,deg,18,0
+BAY,Both leaves,65,deg,18,0
+BAY,Both leaves,70,deg,18,0
+BAY,Both leaves,75,deg,18,0
+BAY,Both leaves,80,deg,18,0
+BAY,Both leaves,85,deg,18,0
+BAY,Both leaves,90,deg,12,0
+LOCK,Both leaves,0,deg,16,0
+LOCK,Both leaves,5,deg,18,0
+LOCK,Both leaves,10,deg,18,0
+LOCK,Both leaves,15,deg,18,0
+LOCK,Both leaves,20,deg,18,0
+LOCK,Both leaves,25,deg,18,0
+LOCK,Both leaves,30,deg,18,0
+LOCK,Both leaves,35,deg,18,0
+LOCK,Both leaves,40,deg,18,0
+LOCK,Both leaves,45,deg,18,0
+LOCK,Both leaves,50,deg,18,0
+LOCK,Both leaves,55,deg,18,0
+LOCK,Both leaves,60,deg,18,0
+LOCK,Both leaves,65,deg,18,0
+LOCK,Both leaves,70,deg,18,0
+LOCK,Both leaves,75,deg,18,0
+LOCK,Both leaves,80,deg,18,0
+LOCK,Both leaves,85,deg,18,0
+LOCK,Both leaves,90,deg,12,0
+LINK,"Sleeves, bridge removed",0,percent,41,0
+LINK,"Sleeves, bridge removed",10,percent,36,0
+LINK,"Sleeves, bridge removed",20,percent,30,0
+LINK,"Sleeves, bridge removed",30,percent,30,0
+LINK,"Sleeves, bridge removed",40,percent,30,0
+LINK,"Sleeves, bridge removed",50,percent,30,0
+LINK,"Sleeves, bridge removed",60,percent,30,0
+LINK,"Sleeves, bridge removed",70,percent,20,0
+LINK,"Sleeves, bridge removed",80,percent,20,0
+LINK,"Sleeves, bridge removed",90,percent,20,0
+LINK,"Sleeves, bridge removed",100,percent,20,0
+ZR1,Adjacent assemblies,3600,mm,0,0

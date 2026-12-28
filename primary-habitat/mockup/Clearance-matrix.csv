@@ -1,0 +1,63 @@
+﻿Location,Check,Available mm,Demand mm,Margin mm,Screen,Notes
+Bay A,Opening at 90 degrees,1040,815,225,Fits envelope,Centred gauge. Front approach only.
+Bay A,Head clearance,2070,2032,38,Fits envelope,No hardware over lane. Measure installed clear height.
+Bay A,Front pull depth,1580.0,1525,55.0,Fits envelope,Keep clear in every operating state.
+Bay A,Pull side extension,1000,455,545,Fits envelope,Latch side only. Verify recessed approach.
+Bay A,Front push depth,2000,1220,780,Fits envelope,Flat datum proxy. Review outer platform.
+Bay A,Push extension with closer + latch,0,305,-305,Revise,No closer in fixture. Widen approach if this combination applies.
+Bay A,Centred port radius,1250,1209.34,40.66,Fits envelope,Nominal rough rectangle in collar.
+Bay B,Opening at 90 degrees,1040,815,225,Fits envelope,Centred gauge. Front approach only.
+Bay B,Head clearance,2070,2032,38,Fits envelope,No hardware over lane. Measure installed clear height.
+Bay B,Front pull depth,1580.0,1525,55.0,Fits envelope,Keep clear in every operating state.
+Bay B,Pull side extension,1000,455,545,Fits envelope,Latch side only. Verify recessed approach.
+Bay B,Front push depth,2000,1220,780,Fits envelope,Flat datum proxy. Review outer platform.
+Bay B,Push extension with closer + latch,0,305,-305,Revise,No closer in fixture. Widen approach if this combination applies.
+Bay B,Centred port radius,1250,1209.34,40.66,Fits envelope,Nominal rough rectangle in collar.
+Bay,Doors in series,8180,3520,4660,Fits envelope,Both end leaves open into the space. MID remains open.
+Lock A,Opening at 90 degrees,1040,815,225,Fits envelope,Centred gauge. Front approach only.
+Lock A,Head clearance,2070,2032,38,Fits envelope,No hardware over lane. Measure installed clear height.
+Lock A,Front pull depth,2545.0,1525,1020.0,Fits envelope,Keep clear in every operating state.
+Lock A,Pull side extension,800,455,345,Fits envelope,Latch side only. Verify recessed approach.
+Lock A,Front push depth,2000,1220,780,Fits envelope,Flat datum proxy. Review outer platform.
+Lock A,Push extension with closer + latch,0,305,-305,Revise,No closer in fixture. Widen approach if this combination applies.
+Lock A,Centred port radius,1250,1209.34,40.66,Fits envelope,Nominal rough rectangle in collar.
+Lock B,Opening at 90 degrees,1040,815,225,Fits envelope,Centred gauge. Front approach only.
+Lock B,Head clearance,2070,2032,38,Fits envelope,No hardware over lane. Measure installed clear height.
+Lock B,Front pull depth,2545.0,1525,1020.0,Fits envelope,Keep clear in every operating state.
+Lock B,Pull side extension,800,455,345,Fits envelope,Latch side only. Verify recessed approach.
+Lock B,Front push depth,3600,1220,2380,Fits envelope,Flat datum proxy. Review outer platform.
+Lock B,Push extension with closer + latch,0,305,-305,Revise,No closer in fixture. Widen approach if this combination applies.
+Lock B,Centred port radius,1250,1209.34,40.66,Fits envelope,Nominal rough rectangle in collar.
+Lock,Doors in series,5170,3520,1650,Fits envelope,Both end leaves open into the space. MID remains open.
+Bay,Front pull depth with setup reserve,1580,1545,35,Fits envelope,No furniture beyond the face marks.
+Bay,Clear turning circle,1560,1525,35,Fits envelope,"Centre in aisle, one spot. No person or rack staged."
+Bay,Turn with setup reserve,1560,1565,-5,Revise,20 mm each side. Move storage or widen the local bay.
+Lock,Turn beside open leaf,1920,1525,395,Fits envelope,Circle centre 320 mm toward clear side.
+Bay aisle,Full rotation / Suit,1560,1123.31,436.69,Fits envelope,Sufficient square test. Does not rule out a translated turn.
+Gallery,Full rotation / Suit,2000,1123.31,876.69,Fits envelope,Sufficient square test. Does not rule out a translated turn.
+Lock open leaf,Full rotation / Suit,1920,1123.31,796.69,Fits envelope,Sufficient square test. Does not rule out a translated turn.
+Cabin rear,Full rotation / Suit,2400,1123.31,1276.69,Fits envelope,Sufficient square test. Does not rule out a translated turn.
+Bay aisle,Full rotation / Basket,1560,2317.31,-757.31,Revise,Sufficient square test. Does not rule out a translated turn.
+Gallery,Full rotation / Basket,2000,2317.31,-317.31,Revise,Sufficient square test. Does not rule out a translated turn.
+Lock open leaf,Full rotation / Basket,1920,2317.31,-397.31,Revise,Sufficient square test. Does not rule out a translated turn.
+Cabin rear,Full rotation / Basket,2400,2317.31,82.69,Fits envelope,Sufficient square test. Does not rule out a translated turn.
+Bay aisle,Full rotation / Whole rack,1560,2430.16,-870.16,Revise,Sufficient square test. Does not rule out a translated turn.
+Gallery,Full rotation / Whole rack,2000,2430.16,-430.16,Revise,Sufficient square test. Does not rule out a translated turn.
+Lock open leaf,Full rotation / Whole rack,1920,2430.16,-510.16,Revise,Sufficient square test. Does not rule out a translated turn.
+Cabin rear,Full rotation / Whole rack,2400,2430.16,-30.16,Revise,Sufficient square test. Does not rule out a translated turn.
+Bay aisle,Full rotation / Split rack,1560,1292.22,267.78,Fits envelope,Sufficient square test. Does not rule out a translated turn.
+Gallery,Full rotation / Split rack,2000,1292.22,707.78,Fits envelope,Sufficient square test. Does not rule out a translated turn.
+Lock open leaf,Full rotation / Split rack,1920,1292.22,627.78,Fits envelope,Sufficient square test. Does not rule out a translated turn.
+Cabin rear,Full rotation / Split rack,2400,1292.22,1107.78,Fits envelope,Sufficient square test. Does not rule out a translated turn.
+Bay aisle,Full rotation / Basket + side helper,1560,2503.9,-943.9,Revise,Sufficient square test. Does not rule out a translated turn.
+Gallery,Full rotation / Basket + side helper,2000,2503.9,-503.9,Revise,Sufficient square test. Does not rule out a translated turn.
+Lock open leaf,Full rotation / Basket + side helper,1920,2503.9,-583.9,Revise,Sufficient square test. Does not rule out a translated turn.
+Cabin rear,Full rotation / Basket + side helper,2400,2503.9,-103.9,Revise,Sufficient square test. Does not rule out a translated turn.
+Link,Bore vs deck underside,1260,1244.23,15.77,Fits envelope,"40 mm deck, axis 1050 above floor. Verify support deflection."
+Link,Bore vs deck with 20 mm vertical error,1260,1261.78,-1.78,Revise,"Test case, not an installation tolerance."
+Link,Annular gap at witness,15,0,15,Fits envelope,Nominal only. 1350 minus 1330 minus 5 gives the same at stage 2.
+Ring,Centred pin radial gap,5,0,5,Fits envelope,Loose test gauge only.
+Ring,Offset pin trial,5,6,-1,Revise,Abort at interference. Never force a mismatch.
+Link,Parallel 1525 turn on deck,1200,1525,-325,Revise,Provide turn outside the link.
+CAB,West rear clear square,2400,1525,875,Fits envelope,Seatbacks fixed. No boarding platform credit.
+CAB,Space after nose on apron,6400,4224,2176,Fits envelope,Parked only. Excludes all movement and safety zones.
