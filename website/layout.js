@@ -38,7 +38,7 @@ const LayoutMap=(()=>{
    const footprints=new Set(s.bays.filter(t=>t.level===2).map(t=>String(t.mid)));
    if(!top)for(const t of up?s.bays.filter(t=>t.level===1):s.future)drawing+=box(t.box,up?'#233c51':'none',grey,'.5 .35');
    let segments=s.lines[up?1:0].concat(lo?s.hubLinks:[],top?s.lines[1]:[]);
-   for(const seg of segments)drawing+=line(seg,'#71899c',2.4);
+   for(const seg of segments)drawing+=line(seg,'#71899c',4);
    for(const seg of segments)drawing+=line(seg,'#a6bdcf',.115,'.45 .52');
    if(lo){
      drawing+=`<circle r="2.15" fill="#b4d8ff" stroke="#0e4263" stroke-width=".16"/>`+word(0,0,'HUB',ink,1.3);
@@ -85,7 +85,7 @@ const LayoutMap=(()=>{
      }
      drawing+='</g>';
    }
-   const svg=`<svg viewBox="${x0-3} -40 96 80" role="group" aria-label="${s.key} ${view} plan, fixed 90 by 70 metre study pad"><defs><pattern id="lmGrid" patternUnits="userSpaceOnUse" width="5" height="5"><path d="M 0 5 V 0 H 5" fill="none" stroke="#1f4059" stroke-width=".13"/></pattern></defs>${drawing}</svg>`;
+   const svg=`<svg viewBox="${x0-7} -45 104 90" role="group" aria-label="${s.key} ${view} plan, fixed 90 by 70 metre study pad"><defs><pattern id="lmGrid" patternUnits="userSpaceOnUse" width="5" height="5"><path d="M 0 5 V 0 H 5" fill="none" stroke="#1f4059" stroke-width=".13"/></pattern></defs>${drawing}</svg>`;
    return {paths,svg};
  }
  function neighbor(s,b,i){
@@ -132,7 +132,7 @@ function layoutStudy(host){
   </div>
   <section class="paper">
    <h2>Linear or radial?</h2>
-   <p>Carry the linear 4.30 m layout into the first CAD assembly. It preserves room for two more lower-level landings on the larger Purdue pads. The radial option has a shorter worst detour in the expanded two-exit case. Both need a continuous route from each landing to safety.</p>
+   <p>Each round passage and its ports reserve 4.00 m. Linear R leaves just 0.75 m at the closest edge with the two extra landings. The radial option has a shorter worst detour in the expanded two-exit case. Both need a continuous route from each landing to safety.</p>
    <div id="lmCompare"></div><p id="lmInterpret"></p>
   </section>
   <div class="lmPair">
@@ -144,7 +144,7 @@ function layoutStudy(host){
     <div class="subnav">${outside(docs+'.pdf#page=13','Door detail · A-212')}${download(prefix+'End-doors.csv','Door schedule')}${download(prefix+'Exit-transitions.csv','Exit changes')}</div>
    </section>
    <section class="paper"><h2>What fits in this footprint?</h2><div id="lmSpace"></div>
-    <p>These plans use the larger 90 × 70 m habitat pad at Discovery Park or Zucrow. Neither arrangement fits the current ADM reservation. Keep Mission Control in ADM or in a separate building on the larger plots.</p>
+    <p>These plans compare all options on a common 90 × 70 m pad. The <a href="#habitat/assembly/zucrow">Zucrow assembly</a> reserves 90 × 76 m for additional access. Neither arrangement fits the current ADM reservation. Keep Mission Control in ADM or in a separate building on the larger plots.</p>
     <div class="subnav"><a class="textlink" href="#site">Compare sites</a><a class="textlink" href="#mission/launch">Check transport</a>${download(prefix+'Wall-farms.csv','Wall farms')}</div>
    </section>
   </div>

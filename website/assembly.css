@@ -1,0 +1,41 @@
+.cd [hidden]{display:none!important}
+.cd{--cad:#102639;--edge:#dae1e3}
+.cdGrid,.cdInfo{display:grid;grid-template-columns:minmax(0,1fr) 333px;gap:18px}
+.cdInfo{grid-template-columns:1fr 1fr}
+.cdTabs{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;background:#e4eaed;border-radius:12px;padding:5px;margin:0 0 16px}
+.cd button{border:1px solid var(--edge);border-radius:9px;padding:10px 8px;font-size:.88rem;font-weight:660;background:white}
+.cd .cdTabs button{color:#465764;background:none;border-color:transparent}
+.cd button:hover,.cd .cdTabs button:hover{background:#edf5f6;color:#145866}
+.cd button[aria-pressed=true],.cd .cdTabs button[aria-pressed=true]{color:white;background:var(--cad);border-color:var(--cad);box-shadow:0 2px 4px #0e253725}
+.cd button:disabled{opacity:.4;cursor:default}
+.cdView{position:relative;overflow:hidden;color:white;background:radial-gradient(ellipse at 49% 34%,#25465e,#0f2336 90%);border-radius:15px;display:flex;flex-direction:column;min-width:0}
+.cdTop,.cdFoot,.cdNote,.cdRight dl div{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.cdTop,.cdFoot{padding:15px 18px;color:#dce9ee;font:13px 'DM Mono',monospace;border-bottom:1px solid #ffffff28}
+.cdFoot{font-size:12px;border-top:1px solid #ffffff28;border-bottom:0}
+.cdTop button{margin-left:6px;padding:7px 12px;color:#eff6fa;background:#0b1f3277;border-color:#f1fbff55;font:600 13px Inter,sans-serif}
+.cdFrame{position:relative;min-height:414px;flex:1}
+#cdCanvas{display:block;position:absolute;width:100%;height:100%;inset:0;touch-action:none;cursor:grab}
+#cdCanvas:active{cursor:grabbing}
+#cdMap{background:#10243cda;position:absolute;right:14px;bottom:14px;pointer-events:none;width:15%;min-width:82px;padding:6px;border-radius:10px;border:1px solid #ecf7ff33}
+#cdMap svg{display:block}
+.cdRight{display:flex;flex-direction:column;min-width:0;gap:14px;padding:19px;background:#fff;border:1px solid var(--edge);border-radius:15px}
+.cdRight label{display:block;font-size:.81rem;color:#465763;font-weight:650}
+.cdRight select,.cdRight input{accent-color:#266781;display:block;width:100%;min-width:0;flex:1 1 100%;padding:9px;border:1px solid var(--edge);border-radius:8px;font:14px Inter,sans-serif;color:#162a39;background:#f8fafb}
+.cdRight label select{margin-top:6px}
+.cdRight output{float:right;color:#125264}
+.cdLine{display:flex;flex-wrap:wrap;gap:6px}
+.cdLine+.cdLine{margin-top:6px}
+.cdLine button{flex:1 0 auto}
+#cdShort button{background:#ecf6f4;color:#14605a}
+#cdShort button:hover{background:#d1e9e6}
+.cdRight h2{font-size:1.18rem;margin:0 0 6px}
+.cd .cdRight p,.cdInfo p{line-height:1.54;color:#52626b;font-size:.88rem;margin:6px 0}
+.cdRight dl{margin:8px 0 0;font-size:.88rem}
+.cdRight dl div{border-bottom:1px solid #e5e9eb;padding:6px 0}
+.cdRight dt{color:#52616a}.cdRight dd{margin:0;font-weight:690}
+#cdActions{margin-top:auto}#cdActions a{width:100%}
+.cdNote{justify-content:flex-start;border-left:3px solid #d9ac4d;padding:15px 18px;gap:25px;color:#53493a;background:#fff9eb;line-height:1.5;border-radius:9px;font-size:.88rem;margin:16px 0}
+.cdNote b{white-space:nowrap}.cdInfo .subnav{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+@media(max-width:1050px){.cdGrid{grid-template-columns:minmax(0,1fr) 300px}.cdRight{padding:14px}}
+@media(max-width:865px){.cdGrid,.cdInfo{grid-template-columns:1fr}.cdFrame{min-height:0;aspect-ratio:1.38;flex:auto}.cdNote{display:block}.cdNote b{display:block}}
+@media(max-width:550px){.cdTabs{grid-template-columns:1fr 1fr}.cdTabs button:last-child{grid-column:span 2}.cdTop,.cdFoot{font-size:11px;padding:9px}.cdTop button{padding:7px}.cdFrame{aspect-ratio:1.13}}

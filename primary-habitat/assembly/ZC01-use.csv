@@ -1,0 +1,10 @@
+Zone,Local X m,Local Y m,Width m,Depth m,Area m2,Accounting
+D,16.0,18.0,150.0,225.0,33750.0,Top level
+PV1,24.0,24.0,134.0,134.0,17956.0,Inside D
+T,24.0,158.0,134.0,8.0,1072.0,Inside D
+H,46,166,90,76,6840,Inside D
+PV2,174.0,18.0,134.0,134.0,17956.0,Top level
+MC,238.0,185.0,8.0,6.0,48.0,Top level
+RV,16.0,263.0,110.0,120.0,13200.0,Top level
+Y,174.0,164.0,50.0,60.0,3000.0,Top level
+L,166.0,232.0,80.0,6.0,480.0,Top level

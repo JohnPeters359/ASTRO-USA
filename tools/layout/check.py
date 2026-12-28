@@ -35,7 +35,7 @@ for k,s in cases0.items():
     assert v['canopy']>=v['target'] and v['coreNet']>v['coreNeed']
     for a in s['dual']:
         assert any(r['Optional aligned discharge']==a['id'] and r['Door']==a['tag']+'-B' for r in doors)
-        assert all(overlap(span(*z,2.4),a['apron'])<1.e-5 for z in s['lines'][0])
+        assert all(overlap(span(*z,G),a['apron'])<1.e-5 for z in s['lines'][0])
         assert not any(overlap(a['apron'],t['box'])>1.e-5 for t in s['bays'])
     for lv in (1,2):
         group=[b for b in s['bays'] if b['level']==lv]
@@ -77,7 +77,7 @@ for k,s in cases0.items():
                     rr=next(t for t in doors if t['Door']==tag+'-'+'AB'[i])
                     assert tuple(float(rr['Door '+u+' m'])for u in 'XY')==pt0
                     assert tuple(float(rr['Gallery '+u+' m'])for u in 'XY')==b['ends'][i]
-                    match(norm(pt0,b['mid']),4.25);match(norm(pt0,b['ends'][i]),1.2)
+                    match(norm(pt0,b['mid']),4.25);match(norm(pt0,b['ends'][i]),H)
                 a,z=r['pair']
                 assert a['to']!=z['to'] and not set(a['path'][1:])&set(z['path'][1:])
                 assert all(edge(u,w) in edges for rr in [a,z] for u,w in zip(rr['path'][1:],rr['path'][2:]))
@@ -94,8 +94,8 @@ for k,s in cases0.items():
 for row in routes0:
     p=json.loads(row['Ordered path m XY'])
     match(sum(norm(i,j)for i,j in zip(p,p[1:])),float(row['Length m']))
-assert cases0['LR2']['stats']['opt']==5.55 and cases0['RR2']['stats']['opt']==-2.60
-assert cases0['LR2']['stats']['worst4']==48.5 and cases0['LR2']['levels'][0]['worst']==77.2
+assert cases0['LR2']['stats']['opt']==.75 and cases0['RR2']['stats']['opt']==-7.4
+assert cases0['LR2']['stats']['worst4']==50.9 and cases0['LR2']['levels'][0]['worst']==84.4
 print('8 variants, 488 interfaces, 1,248 paths and',num,'independent route comparisons passed.')
 files=[(Path(p),n)for p,n in data('files')]
 assert len(files)==27 and all(p.stat().st_size==n for p,n in files)

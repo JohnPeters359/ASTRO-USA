@@ -1,4 +1,4 @@
-# Stage 05 · Layout study P01
+# Stage 05 · Layout study P02
 
 [Interactive layout](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#mission/layout) · [19-sheet PDF](../../primary-habitat/layout/ASTRO-USA_Layout_Review.pdf) · [CAD and schedules](../../primary-habitat/layout/) · [Team action list](../../REVIEW_QUEUE.md)
 
@@ -34,7 +34,7 @@ Each DXF is independent model space in metres. Read the PDF alongside it. Print 
 
 A-217 shows the arithmetic. The reserved rectangle includes X1/X2 landing footprints, the lock and the rover apron. The building spans omit exterior landing and rover allowances. Neither rectangle is finished floor area. A negative margin means the footprint extends past the pad. The 3 m edge strip is a planning sensitivity. The two additional landing reservations and the future barrels represent mutually exclusive uses of the same positions. The next gallery, accessible route, grading, canopy and landing would need additional area.
 
-Gallery area is the union of 2.40 m strips, including square end caps and excluding hub spurs. Check a 0.40 m overhead utility band separately from the clear passage. The area and volume of the new links will affect support mass, transport, power, ventilation, leakage and cost. The original energy, cost and mass cases have separate boundaries. Reconcile them before claiming full-site capacity.
+Gallery area is the union of 4.00 m plan allowances for 3.80 m round cylinders with port faces, excluding hub spurs. Check a 0.40 m overhead utility band separately from the clear passage. The area and volume of the new links will affect support mass, transport, power, ventilation, leakage and cost. The original energy, cost and mass cases have separate boundaries. Reconcile them before claiming full-site capacity.
 
 Each route starts at a bay centre, follows one end to a gallery centreline, then follows a rectilinear network to a target. The graph splits at intersections, door stations and target stubs. It excludes travel through another occupied bay, hub, lock or vehicle. The paired calculation splits junctions into entry and exit nodes and allows one path through each. The stress calculation removes one segment at a time and permits a change of door. Removing an unused link cannot invalidate an existing shortest path, so the generator only needs to test the segments on one shortest path. The independent check recomputes distances from every target for every gallery cut and both door closures.
 

@@ -1,4 +1,4 @@
-"""Stage 05. Rectangular space reservations in metres. No construction authority."""
+"""Stage 05. Cylindrical links with port allowances in metres. No construction authority."""
 import csv, json, math, heapq, itertools
 from collections import defaultdict, deque, Counter
 from pathlib import Path
@@ -116,7 +116,7 @@ BANKS={
 with (SITE/'Bay-register.csv').open(encoding='utf-8-sig')as f:old=list(csv.DictReader(f))
 TAGS={k:{r['Tag'] for r in old if r['Option']==k}for k in ['pilot','expanded']}
 UPPER={t[1:]:t for t in TAGS['expanded']if t[0]=='U'}
-G=2.4;H=G/2;L=8.5;STEP=L+G
+G=4.;H=G/2;L=8.5;STEP=L+G
 PROGRAM={
  'C-A3':('Hygiene and laundry','A160',160),
  'C-A4':('Water and waste','D170',170),
@@ -134,8 +134,8 @@ def describe(tag):
 def layout(form,wide,expanded):
     linear=form=='L';suffix='W' if wide else 'R'
     phase='expanded' if expanded else 'pilot';key=form+suffix+('2' if expanded else '1')
-    d=4.7 if wide else 4.3;p=q(d+1.2);J=q((4 if linear else 2)*p+.6)
-    B=3.45 if linear else J
+    d=4.7 if wide else 4.3;p=q(d+1.2);J=q((4 if linear else 2)*p+1.4)
+    B=4.25 if linear else J
     def tr(bank,t,r):
         if linear:return pt(t+(-2*p if bank in 'NW' else 2*p),r if bank in 'NE' else -r)
         return pt(*(dict(N=(t,r),S=(t,-r),E=(r,t),W=(-r,t))[bank]))
@@ -197,12 +197,12 @@ def layout(form,wide,expanded):
             v=-s*(J-H-3)
             stair.append(rect(s*(J-H-2),v,4,6));landing=pt(s*J,v);st=pt(s*(J-H),v)
         goals[1][st]='S'+str(i);landings.append([landing,st])
-    # Gallery limits exclude the final 1.2 m face-to-centre stubs.
+    # Gallery limits exclude the final 2.0 m face-to-centre stubs.
     # Racks are paired in four two-metre alcove runs at grade.
     racks=[]
     for s in (-1,1):
         for side in (-1,1):
-            x=side*(p+1.2 if linear else J/2-1.60)
+            x=side*(p+1.2 if linear else J/2-1.93)
             for j in (-1,1):
                 tx=x+j*1.02
                 racks.append(dict(id='W'+str(len(racks)+1),box=rect(tx,s*(B-H-1.35),2,.45),

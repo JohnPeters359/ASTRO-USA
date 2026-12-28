@@ -13,7 +13,26 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The hosted site is owner-only. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
-## Stage 05 · Connected habitat layouts
+## Stage 06 · Cylindrical habitat and Zucrow site
+
+[Explore the assembly](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly) · [Walk inside](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/walk) · [Visit the proposed Zucrow layout](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/zucrow) · [13-sheet drawing set](primary-habitat/assembly/ASTRO-USA_Assembly_Review.pdf) · [DXFs and schedules](primary-habitat/assembly/Assembly-drawings.zip) · [CAD files](primary-habitat/assembly/) · [Model and checks](tools/assembly/README.md)
+
+Use the same windowless, cylindrical geometry for Purdue and the Moon and Mars studies. Each round passage has a flat internal deck. Select a sliding section and adjust the length to see how the sleeves nest. Remove the racks before retraction. The open route stays clear of grow trays, lockers and the spaces reserved for doors and joints.
+
+| Assembly | Primary positions | End doors on horizontal modules | Passage sections | Sliding sections | Grow cassettes in links | Nominal shelf area in links |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [Pilot LR1](primary-habitat/assembly/ASTRO-USA_LR1_P01.zip) | 19 | 36 | 167 | 53 | 161 | 259.14 m² |
+| [Expansion LR2](primary-habitat/assembly/ASTRO-USA_LR2_P01.zip) | 39 | 76 | 190 | 62 | 133 | 213.24 m² |
+
+Adding 20 growing bays displaces some link cassettes to clear the new doors. The expanded case allows 561.60 m² in dedicated bays and 213.24 m² along the links, or **774.84 m² of nominal shelf space**. The earlier wall-pocket options are separate estimates. The upper level keeps 135 dry storage units. Confirm actual usable growing area, structural capacity, lighting, cooling, water, food yield and crew access before crediting production.
+
+**Zucrow** uses a proposed 90 × 76 m habitat pad within the existing study block, taking 540 m² of its reserve. This leaves 3.75 m to the nearest pad edge with both extra end landings. Load the [ZC01 site](primary-habitat/assembly/ASTRO-USA_ZC01_P01.zip) and LR2 at the same origin. Mission Control is a separate 8 × 6 m building beside the terrain yard above PV2. The 110 × 120 m rover range is separate from the yard. Land availability, servicing, power, airport and propulsion compatibility require review.
+
+The static interference screen found no intersection above 0.1 mm³ across 1,570 distinct tested placements. Adjacent stack posts have a 395 mm gap and their bases have a 160 mm gap in the checked pair. Verify access, assembly sequence, seals, loads and tolerances on the mock-up. These are preliminary coordination models with no construction, flight, pressure or occupancy approval.
+
+**[Review sequence](REVIEW_QUEUE.md) · 6 of 30 released.** Stage 07 covers the crew bay, airlock, connector and parked rover mock-ups. Stage 27 retains the campus search. Stage 28 covers multiple-choice training. Stage 29 adds the walking game and drivable rover for Purdue, Moon and Mars. Stage 30 guides visitors through the whole site, including designs, shipping and costs.
+
+## Stage 05 · Connected habitat layouts, revised P02
 
 [Explore layouts and doors](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#mission/layout) · [19-sheet drawing set](primary-habitat/layout/ASTRO-USA_Layout_Review.pdf) · [PDF, DXF and CSV package](primary-habitat/layout/ASTRO-USA_Layout_Review.zip) · [Door register](primary-habitat/layout/End-doors.csv) · [Reproduce the study](tools/layout/README.md)
 
@@ -21,14 +40,12 @@ Start the 3D study with the **linear 4.30 m cylinder option**. Each horizontal c
 
 | Expanded R case | Base envelope | Smallest gap on 90 × 70 m pad | Gap with both proposed end landings | Longest lower detour, one link lost |
 | --- | --- | ---: | ---: | ---: |
-| Linear | 66.09 × 52.90 m | 8.55 m | 5.55 m | 77.20 m |
-| Radial | 84.69 × 69.20 m | 0.40 m | 2.60 m overrun | 71.50 m |
+| Linear | 69.29 × 62.50 m | 3.75 m | 0.75 m | 84.40 m |
+| Radial | 94.29 × 78.80 m | 4.40 m overrun | 7.40 m overrun | 78.70 m |
 
-The linear case reaches 48.50 m in the single-link test if both proposed end exits are available. Paths end at the exterior face or stair entry. The lower reference floor is 1.531 m above local grade. The study excludes travel to a safe discharge, smoke and assisted movement. Verify those routes, including stair separation and landing access, with Purdue and the design professionals. This is a team review issue, with no approval for construction or occupancy.
+The linear case reaches 50.90 m in the single-link test if both proposed end exits are available. Paths end at the exterior face or stair entry. The lower reference floor is 1.531 m above local grade. The study excludes travel to a safe discharge, smoke and assisted movement. Verify those routes, including stair separation and landing access, with Purdue and the design professionals. This is a team review issue, with no approval for construction or occupancy.
 
-The connected plans replace the early block assumptions for habitat fit. Neither fits the current ADM reservation. The larger Discovery and Zucrow pads remain candidates. The orbit and original walkthrough still show the earlier concept. See [all eight cases](primary-habitat/layout/Layout-comparison.csv) and [exit changes during expansion](primary-habitat/layout/Exit-transitions.csv).
-
-**[Review sequence](REVIEW_QUEUE.md) · 5 of 28 released.** Stage 06 brings the linear layout into 3D CAD and updates the walkthrough. Stage 27 retains the final Purdue site search. Stage 28 adds a dedicated Training tab with multiple-choice practice, scenario checks, feedback and retries for crew, Mission Control and SEARCH students. The training is planned. Hands-on work still requires the applicable practical sign-offs.
+The connected plans replace the early block assumptions for habitat fit. Neither fits the current ADM reservation. The larger Discovery and Zucrow pads remain candidates. This comparison holds the original 90 × 70 m pad fixed. B-312 revises the Zucrow allocation for Stage 06. See [all eight cases](primary-habitat/layout/Layout-comparison.csv) and [exit changes during expansion](primary-habitat/layout/Exit-transitions.csv).
 
 ## Stage 04 · Launch packaging and deployment
 
@@ -109,7 +126,7 @@ The proposed site is the open plot beside the ADM Agricultural Innovation Center
 | [Interface register](primary-habitat/worklists/02_Interface_Register.csv) | Identify who owns each connection on the systems drawing. |
 | [Cost requests](primary-habitat/worklists/03_Cost_Requests.csv) · [Instructions](primary-habitat/worklists/Start_here.txt) | Record comparable quotes. Blank prices mean unknown. |
 
-The planned cost comparison will show paid labor alongside a student-built case with donated student hours separated from cash costs. Required professional services stay visible in both cases. The site survey, coordinated assembly CAD, airflow and structural analyses remain open. The plan covers stowed and deployed module envelopes, winter heat demand, a solar farm and battery sizing separately for each environment. The planning documents do not establish construction or occupancy readiness.
+The planned cost comparison will show paid labor alongside a student-built case with donated student hours separated from cash costs. Required professional services stay visible in both cases. The site survey, detailed design, airflow and structural analyses remain open. The plan covers stowed and deployed module envelopes, winter heat demand, a solar farm and battery sizing separately for each environment. The planning documents do not establish construction or occupancy readiness.
 
 ## ICES 2026
 

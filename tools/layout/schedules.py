@@ -24,8 +24,8 @@ def run():
             *s['margins'],v['opt'],v['extension'],v['gradeGallery'],v['upperGallery'],v['peak'],v['roof'],0,v['farm'],v['farmEnds'],v['canopy'],v['target'],q(v['canopy']+10.8),q(v['canopy']+21.6),
             lev[0]['normal'],lev[0]['worst'],v['near4'],v['worst4'],lev[1]['normal'],lev[1]['worst'],v['coreNet'],v['coreNeed']])
         for j,lines in enumerate(s['lines']):
-            for i,(a,b)in enumerate(lines):galleries.append([k,j+1,f'G{j+1}-{i+1:02}',*a,*b,2.4,.4,dist(a,b),'Bidirectional gallery. Concealed service band, no floor obstruction.'])
-        for i,(a,b)in enumerate(s['hubLinks']):galleries.append([k,1,f'H-{i+1:02}',*a,*b,2.4,.4,dist(a,b),'Hub spur. Excluded from route model.'])
+            for i,(a,b)in enumerate(lines):galleries.append([k,j+1,f'G{j+1}-{i+1:02}',*a,*b,G,.4,dist(a,b),'Round gallery with radial port stand-offs in a 4.00 m planning strip.'])
+        for i,(a,b)in enumerate(s['hubLinks']):galleries.append([k,1,f'H-{i+1:02}',*a,*b,G,.4,dist(a,b),'Hub spur. Excluded from route model.'])
         for b in s['bays']:
             tag=b['tag'];lv=b['level'];r=b['routes']
             deck=v['deck'];ff=b['tag'][0]=='F'

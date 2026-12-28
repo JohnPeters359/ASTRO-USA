@@ -9,7 +9,7 @@ const {models,render,files}=vm.runInNewContext(src+'\n({models:LAYOUTS.cases,ren
 });
 for(const [file,size] of files)assert.equal(fs.statSync(file).size,size);
 const main=read('website/main.js'),mission=read('website/mission.js');
-assert.match(main,/const reviewed=5;/);
+assert.match(main,/const reviewed=6;/);
 assert.match(main,/LAUNCH_FILES,LAYOUT_FILES/);
 assert.match(main,/href="#mission\/layout"/);
 assert.match(mission,/return layoutStudy\(host\)/);
@@ -21,13 +21,13 @@ function choose(key,val){
 for(const [k,v] of Object.entries({Pattern:'L',Shell:'R',Phase:'2',Count:'4',View:'lower'}))field(k).value=v;
 const host={};
 render(host);
-assert.match(field('Report').innerHTML,/88.10 m/);
+assert.match(field('Report').innerHTML,/96.90 m/);
 field('loss').onclick();
-assert.match(field('Report').innerHTML,/77.20 m/);
+assert.match(field('Report').innerHTML,/84.40 m/);
 field('extra').onclick();
-assert.match(field('Report').innerHTML,/6.65 m/);
+assert.match(field('Report').innerHTML,/8.25 m/);
 choose('Pattern','R');
-assert.match(field('Edge').innerHTML,/2.60 m outside/);
+assert.match(field('Edge').innerHTML,/7.40 m outside/);
 let t=0;
 for(const [key,s] of Object.entries(models)){
  choose('Pattern',key[0]);choose('Shell',key[1]);choose('Phase',key[2]);

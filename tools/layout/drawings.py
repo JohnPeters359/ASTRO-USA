@@ -58,7 +58,7 @@ def title(j,code,name,typ,scale=0):
     path([(32,1533),(2560,1533)],ink);path([(32,164),(2560,164)],ink)
     word(75,108,'PRELIMINARY    /    FOR TEAM REVIEW ONLY',27,'b',red)
     word(75,65,'No fabrication, lifting, flight, pressure or occupancy release.',21,'r',gray)
-    word(1075,110,'P01      /      27 DEC 2026      /      ARCH D     36 × 24 IN',21,'m')
+    word(1075,110,'P02      /      27 DEC 2026      /      ARCH D     36 × 24 IN',21,'m')
     word(1075,65,'1 : '+str(scale)+' at 100%   •   DXF in metres   •   Verify 4 in bar' if scale else 'Reference schedule   /   dimensions in metres unless noted',21,'r',gray)
     for i in range(4):rect(1912+72*i,83,72,16,ink if i%2==0 else white,ink)
     word(2056,114,'4 in',17,'m',gray,150,'c')
@@ -114,7 +114,7 @@ class Plate:
     def finish(self,note=(-38,-46)):
         from ezdxf import zoom
         self.d.layers.add('REVIEW',color=1)
-        self.m.add_text('ASTRO-USA | '+self.code+' | P01 | METRES | STUDY ONLY - NO BUILD OR OCCUPANCY RELEASE',height=16/self.k,
+        self.m.add_text('ASTRO-USA | '+self.code+' | P02 | METRES | STUDY ONLY - NO BUILD OR OCCUPANCY RELEASE',height=16/self.k,
                         dxfattribs={'layer':'REVIEW'}).set_placement(note)
         zoom.extents(self.m)
         assert not self.d.audit().errors
@@ -176,7 +176,7 @@ def gallery(a,lines,roof=False,ghost=False):
 def plan(i,key,mode):
     s=P[key];v=s['stats'];upper=mode=='upper';roof=mode=='roof';pilot=key[-1]=='1'
     name=('Linear' if key[0]=='L'else'Radial')+'   /   '+('upper dry level'if upper else 'roof projection' if roof else 'pilot and growth' if pilot else 'wide shell alternative' if key[1]=='W' else 'expanded floor plan')
-    a=sheet(i,name,key+'   •   '+('ROOF'if roof else 'LEVEL 02' if upper else 'LEVEL 01'),200)
+    a=sheet(i,name,key+'   •   '+('ROOF'if roof else 'LEVEL 02' if upper else 'LEVEL 01'),225)
     panel()
     ctr=s['pad'][0]+45
     a.origin(845-ctr*a.k,858)
@@ -227,10 +227,10 @@ def plan(i,key,mode):
                 x,y,w,h=m['box'];box(a,[x+.15,y+.15,w-.30,h-.30],'UPPER',violet,None,[4,5],1.3)
     x,y,r,t=s['ext']
     if upper:x,y,r,t=extent([m['box']for m in s['bays']if m['level']==2]+[span(*z,G)for z in s['lines'][1]])
-    a.dim(x,r,y,-40)
-    a.dim(y,t,x,s['pad'][0]-4,True)
-    a.dim(s['pad'][0],s['pad'][0]+90,35,40)
-    a.dim(-35,35,s['pad'][0]+90,s['pad'][0]+94,True)
+    a.dim(x,r,y,-46)
+    a.dim(y,t,x,s['pad'][0]-6,True)
+    a.dim(s['pad'][0],s['pad'][0]+90,35,46)
+    a.dim(-35,35,s['pad'][0]+90,s['pad'][0]+97,True)
     word(80,1462,'LOCAL +Y UP      /      90 × 70 m PAD      /      3 m INSET TEST      /      ORIGIN AT HUB',19,'m',gray)
     word(80,216,'BROWN TICKS    DOORS       •       X1 / X2    BASE       •       X3 / X4    OPTIONS       •       M    SEPARATE FUNGAL BAY' if not roof else 'L1    SINGLE SHELL       •       L2    DRY UPPER SHELL       •       VIOLET    VERTICAL CORE       •       NO ROOF ACCESS CREDIT',18,'m',gray,1510)
     word(1715,1450,'Drawing assumptions',32,'h')
@@ -261,10 +261,10 @@ def cover():
     title(1,'A-200','Which layout leaves room to grow?','decision and drawing index')
     rect(72,1220,2442,266,ice)
     word(110,1418,'TEAM DECISION     /     SIX CREW     /     PURDUE ANALOG',22,'m',teal)
-    word(108,1343,'Carry the linear layout into CAD. Keep a door at both ends of every bay.',47,'h',ink,2365)
-    para(110,1276,2350,'Use the 4.30 m shell as the reference, with 4.70 m available if the room mock-up requires it. The linear arrangement fits two extra landing reservations on the larger pad. The radial arrangement needs more land or a different location for those exits.',24)
+    word(108,1343,'Use round connecting passages and two-way doors at both ends.',47,'h',ink,2365)
+    para(110,1276,2350,'Reserve 4.00 m for a 3.80 m cylinder with port stand-offs. Linear R leaves 3.75 m at the tightest edge, or 0.75 m with both extra landing pads. Radial R exceeds the available pad. Confirm service and rescue access.',24)
     for i,(key,name)in enumerate([('LR2','Linear'),('RR2','Radial')]):
-        s=P[key];k=10.15
+        s=P[key];k=9.4
         x=683+1225*i-(s['pad'][0]+45)*k;y=763
         def paint(b,fill,edge=None):
             l,t,w,h=b;rect(x+k*l,y+k*t,w*k,h*k,fill,edge)
@@ -360,31 +360,31 @@ for x,k in [(-4.15,'LR2'),(4.15,'LW2')]:
 col(1710,1450,800,[
  ('Keep the frame independent','Dashed members reserve an external frame. Determine full loads, connections, bracing and foundations later. Carry each upper barrel past the lower shell. No column or beam size is approved.'),
  ('Check all four corners','The centred 8 ft rectangle just clears a uniform 120 mm shell allowance. Corner surplus is only 18.4 mm on R and 32.1 mm on W. Replace this assumption with measured build-ups, tolerances and deflections before accepting either.'),
- ('Two layers or one','Stack six dry bays and reserve 0.80 m between barrels. On the expanded R layouts, adding one outer bank on both sides instead would add 2 × (8.50 + 2.40) m. Linear depth becomes 74.70 m and radial becomes 91.00 m. Both exceed 70 m in this arrangement.'),
+ ('Two layers or one','Stack six dry bays and reserve 0.80 m between barrels. On the expanded R layouts, adding one outer bank on both sides instead would add 2 × (8.50 + 4.00) m. Linear depth becomes 87.50 m and radial becomes 103.80 m. Both exceed 70 m in this arrangement.'),
  ('Keep liquid loads below','Tier symbols represent three growing surfaces per side. Verify crop height, PPFD, water containment, access, air mixing and loads at full saturation. Maintain the door approach from both directions.'),
  ('Upper exit check','Provide protected stairs and an accessible strategy with a separate rescue plan. The hub has a secured top and bottom connecting door. Neither serves as a stair or routine exit.')],22)
 a.finish((-7,-1.68))
 
-a=sheet(12,'End doors   /   One connection at each end','Typical bay   •   R',27)
+a=sheet(12,'End doors   /   One connection at each end','Typical bay   •   R',32)
 panel();a.origin(860,1084)
 a.tx(0,3.30,'PLAN     /     8.50 m R cylinder between two galleries',22,ink)
 for sign,tag,role in [(-1,'A','INBOARD'),(1,'B','OUTBOARD')]:
-    x=sign*5.45
-    box(a,centered(x,0,2.40,5.2),'SPINE',blue,ice)
+    x=sign*6.25
+    box(a,centered(x,0,4.00,5.2),'SPINE',blue,ice)
     a.tx(x,2.04,role,18,blue,2.10)
     a.tx(x,-1.93,'GALLERY',16,blue)
-    band(a,(sign*6.65,-2.15),(sign*6.65,2.15),'FUTURE',gold,3,[7,5])
+    band(a,(sign*8.25,-2.15),(sign*8.25,2.15),'FUTURE',gold,3,[7,5])
     a.tx(x,.92,'DOOR '+tag,18,orange,2.1)
-    a.dim(x-1.20,x+1.20,-2.6,-3.18)
+    a.dim(x-2.00,x+2.00,-2.6,-3.18)
 box(a,centered(0,0,8.50,4.3),'BAY',blue,tint)
 box(a,centered(0,0,7.20,3.2),'CLEAR',blue,white)
 for sign in [-1,1]:
     box(a,centered(0,sign*1.30,6,.6),'RACK',teal,mint)
     a.tx(0,sign*1.30,'THREE TIERS    /    6.00 × 0.60',19,teal)
     port(a,(4.25*sign,0),'X')
-    band(a,(4.30*sign,0),(6.65*sign,0),'PORT',orange,2.8,[5,4])
+    band(a,(4.30*sign,0),(8.25*sign,0),'PORT',orange,2.8,[5,4])
     for o in [-1,1]:
-        t=sign*5.45+o*.65
+        t=sign*6.25+o*.65
         a.poly([(t-o*.24,.18),(t,0),(t-o*.24,-.18)],'PORT',orange,weight=3)
 a.tx(0,0,'KEEP BOTH APPROACHES CLEAR',21,blue)
 a.dim(-4.25,4.25,2.15,2.61);a.dim(-3.60,3.60,-1.60,-2.70)
@@ -406,10 +406,10 @@ col(1714,1452,800,[
  ('Three connection conditions','Use a protected gallery to enter or leave a room. A matching module can connect across the gallery. At a perimeter location, test a protected route through the exterior wall to a landing. A join cannot also count as an outdoor exit.'),
  ('Leave the threshold clear','The 1.20 × 2.10 m opening is an assumed clear rectangle. Neither the blank band nor the 0.60 m rack setback proves space for the frame, hardware, approach, leaf sweep, litter, assisted turn, seal or door controls. Shorten racks if necessary and recalculate canopy.'),
  ('Carry across the interface','Use separate accessible service isolation on each side. Keep the walking surface free of cables, hoses and pipes. Preserve alarms, independent release and protected routes during changes. Verify operation under power loss with campus reviewers.'),
- ('Keep the boundary intact','Show inward and outward travel, without prescribing a double-swing leaf. Evaluate smoke separation, fire rating, latching and safe release for the Purdue analog. Pressure-rated docking and atmosphere isolation need a separate flight design.')],21)
+ ('Keep the boundary intact','Show inward and outward travel, without prescribing a double-swing leaf. Evaluate smoke separation, fire rating, latching and safe release for the Purdue analog. Qualify the shared interface for pressure and atmosphere isolation before flight.')],21)
 a.finish((-7,-8.30))
 
-a=sheet(13,'Alternate routes   /   What changes when a link closes?','Linear   •   LR2',150)
+a=sheet(13,'Alternate routes   /   What changes when a link closes?','Linear   •   LR2',168)
 panel();a.origin(858,837);s=P['LR2']
 gallery(a,s['lines'][0])
 for b in s['bays']:
@@ -426,13 +426,13 @@ for route,lay,co,w,dash in [(r['via'][0],'EGRESS',teal,7,None),(worst,'HOLD',red
     a.poly(route['path'],lay,co,dash=dash,weight=w)
 x,y=mid([*worst['cut'][0],worst['cut'][1][0]-worst['cut'][0][0],0])
 for sign in [-1,1]:band(a,(x-.70,y-.70*sign),(x+.70,y+.70*sign),'HOLD',red,5)
-a.dim(-22.60,22.60,25.25,28.2)
-a.dim(-14.35,14.35,22.60,27,True)
+a.dim(-23.40,23.40,29.25,33.8)
+a.dim(-16.75,16.75,23.40,28,True)
 word(88,1462,'F-C1     /     GREEN   NORMAL       •       RED   X1 LINK CLOSED       •       OCHRE   OPTIONAL X3',20,'m',ink)
 word(85,214,'Paths can be followed in either direction. Distances stop at exterior faces. Hub, airlock and rover excluded. See A-201 for overall limits.',19,'r',gray,1510)
-table(1710,1470,[330,225,245],[['Lower level','X1 + X2','With X3 + X4'],['Longest nearest','43.00 m','39.65 m'],['Single link lost','77.20 m','48.50 m'],['Pad edge','8.55 m','5.55 m']],58,22)
+table(1710,1470,[330,225,245],[['Lower level','X1 + X2','With X3 + X4'],['Longest nearest','45.90 m','45.90 m'],['Single link lost','84.40 m','50.90 m'],['Pad edge','3.75 m','0.75 m']],58,22)
 col(1710,1174,805,[
- ('Crew and assisted return','From F-C1 take A to X1 in 10.00 m. If its final link closes, the nearest remaining route via A to X2 is 77.20 m. Reverse the drawn line to study responder access. An independent pair without shared gallery nodes measures 10.00 and 88.10 m.'),
+ ('Crew and assisted return','From F-C1 take A to X1 in 12.40 m. If its final link closes, the nearest remaining route via A to X2 is 84.40 m. Reverse the drawn line to study responder access. An independent pair without shared gallery nodes measures 12.40 and 96.90 m.'),
  ('Transfer an exit during growth','Across the gallery from F-A7-B, the pilot X3 landing conflicts with F-C1-A. Move the terminal to the new outer gallery at F-C1-B. X4 similarly moves from F-B7-B to F-D8-B. Protect access during work. Accept a replacement before retiring any credited route.'),
  ('Check carts and rescue','Walk a meals cart from F-B4 to the lower stair approach. Provide a verified transfer method before moving supplies to U-B4. Pass a litter from C-A5 to a landing. Test turns, doors and two-person assistance with full-size mock-ups. V-B3 has no credited lift.'),
  ('Limits of the test','No smoke prediction, occupancy classification, time limit, door force, vertical travel, hazardous-room route, accessible exterior path or code compliance is established. Evaluate each during the life-safety review.')],20)
@@ -457,7 +457,7 @@ col(1605,1453,888,[
  ('This is an area test','The 300 ft² food laboratory is already inside the counted farm area. F-B4 and F-B5 supply 32.26 m² at 70% versus 27.87 m² required. Verify work surfaces and equipment clearances in a physical trial.'),
  ('Minimize wet work overhead','Keep hygiene, waste, systems and treatment on Level 1. Locate the 10 ft² B remainder, 10 ft² C remainder and 30 ft² D remainder in U-A6 for dry support. U-B5 carries 10 ft² of D spares. Preserve access on both sides of sleeping partitions.'),
  ('Airlock and rover','Reserve a 5.49 × 4.00 m lock and separate 10 × 10 m rover apron. A provisional 2.80 × 4.10 m usable rectangle gives 11.48 m² against 11.15 m² for entry. Check partitions, interlocks, accessible recovery, suit handling and emergency bypass in Stage 07.'),
- ('Watch the gallery allowance','Expanded linear R uses 891.84 m² below and 581.76 m² above in plan strips alone. These are additional reservations. The 3,000 ft² original gross allowance cannot represent the new spread of links, full farm and protected access. Reprice space, heating and power.'),
+ ('Watch the gallery allowance','Expanded linear R uses 1,563.20 m² below and 1,020.80 m² above in plan strips alone. These are additional reservations. The 3,000 ft² original gross allowance cannot represent the new spread of links, full farm and protected access. Reprice space, heating and power.'),
  ('Keep Mission Control separate','Use existing space inside ADM or reserve a detached staffed building elsewhere on the same parcel. Include a bathroom, break room, support, security, utilities and independent access. No operator floor space has been charged to this habitat plan.')],22)
 c.showPage()
 
@@ -467,13 +467,13 @@ table(82,1482,[234,244,260,270,244,260,286,292,346],[['Variant','Envelope','Edge
      f"{s['levels'][0]['normal']:.2f}",f"{s['levels'][0]['worst']:.2f}",f"{s['levels'][1]['worst']:.2f}",f"{v['gradeGallery']+v['upperGallery']:.2f} m²"]for k,s in P.items()for v in [s['stats']]],46,21)
 word(83,1027,'Key     L linear / R radial   •   R 4.30 / W 4.70   •   1 pilot / 2 expanded        ¹ Longest nearest path to wall or stair, with or without one failed link.        ² Gallery union without spurs.',20,'r',gray,2415)
 col(82,948,1140,[
- ('Build the envelope','R pitch = 4.30 + 1.20 = 5.50. Row step = 8.50 + 2.40 = 10.90. Linear half-run = 4 × 5.50 + 0.60 = 22.60. LR2 width = 2 × (22.60 + 1.20) + 3 + 5.49 + 10 = 66.09. Depth = 2 × (3.45 + 2 × 10.90 + 1.20) = 52.90. Take the minimum of all four edge gaps.'),
- ('Test the pad','Base LR2 rectangle = 66.09 × 52.90 = 3,496.16 m². RR2 = 84.69 × 69.20 = 5,860.55 m². Saving = 1 − 3,496.16 / 5,860.55 = 40.3%. LR2 edge = (70 − 52.90) / 2 = 8.55. Subtract 3 for landings, or 8.50 for bare future barrels. After adding a new gallery and landing, 0.05 − 2.40 − 3 = −5.35.'),
+ ('Build the envelope','R pitch = 4.30 + 1.20 = 5.50. Row step = 8.50 + 4.00 = 12.50. Linear half-run = 4 × 5.50 + 1.40 = 23.40. LR2 width = 2 × (23.40 + 2.00) + 3 + 5.49 + 10 = 69.29. Depth = 2 × (4.25 + 2 × 12.50 + 2.00) = 62.50. Take the minimum of all four edge gaps.'),
+ ('Test the pad','Base LR2 rectangle = 69.29 × 62.50 = 4,330.63 m². RR2 = 94.29 × 78.80 = 7,430.05 m². Reduction = 41.7%. LR2 edge = (70 − 62.50) / 2 = 3.75. Subtract 3 for landings, or 8.50 for bare future barrels. A further gallery and landing give −4.75 − 4.00 − 3 = −11.75.'),
  ('Separate room area from rack area','Core = 10 × 3.20 × 7.20 × 0.70 = 161.28 m². Need = 1,680 × 0.09290304 = 156.08 m². Farm = 2 × 6 × 0.60 × 3 = 21.60 m² per bay. Multiply by 6 or 26 for 129.60 or 561.60 m². Each wall pocket adds 2 × 0.45 × 3 = 2.70 m², excluding 1.10 m reach depth.')],21)
 col(1340,948,1160,[
  ('Count both faces','Pilot = 4 core + 6 dry + 6 farm + 1 fungal + hub + lock = 19. Expanded adds 20 farms. Including the lock, count 2 × (17 + 1) = 36 and 2 × (37 + 1) = 76 horizontal end doors. Add the hub axial pair and its 2 or 4 side portals separately. R crown = 0.60 + 2 × 4.30 + 0.80 = 10.00.'),
- ('Check each path','From centre to gallery centre = 8.50 / 2 + 2.40 / 2 = 5.45. F-C1 to X1 = 5.45 + 3.35 + 1.20 = 10.00. With X1 lost use X2 = 5.45 + 41.85 + 28.70 + 1.20 = 77.20. With X3 available use B = 5.45 + 1.20 = 6.65. Repeat for every bay and take the longest nearest path after each cut.'),
- ('Compute area and check alternatives','Expand each centreline by 1.20 on all sides. Slice at every x edge and multiply each slice width by the merged y lengths. Sum per level. Check both doors separately. For paired paths, cap each gallery node at one traversal and minimize total distance to two different targets. No route relies on the hub.')],21)
+ ('Check each path','From centre to gallery centre = 8.50 / 2 + 4.00 / 2 = 6.25. F-C1 to X1 = 6.25 + 4.15 + 2.00 = 12.40. With X1 lost use X2 = 6.25 + 42.65 + 33.50 + 2.00 = 84.40. With X3 available use B = 6.25 + 2.00 = 8.25. Repeat for every bay and take the longest nearest path after each cut.'),
+ ('Compute area and check alternatives','Expand each centreline by 2.00 on all sides. Slice at every x edge and multiply each slice width by the merged y lengths. Sum per level. Check both doors separately. For paired paths, cap each gallery node at one traversal and minimize total distance to two different targets. No route relies on the hub.')],21)
 c.showPage()
 title(19,'A-218','Review gates and sources','Coordination')
 col(79,1447,730,[('Before accepting the site','Use the larger 90 × 70 m habitat pad for this study. Rotate it 90° for Discovery and translate for Zucrow. Neither connected layout fits the current ADM reservation. Confirm survey limits, ground access and separation from the yard, parking, PV and rover route.')],21)

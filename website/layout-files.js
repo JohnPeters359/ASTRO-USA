@@ -1,75 +1,75 @@
 const LAYOUT_FILES = [
  [
   "primary-habitat/layout/A-201.dxf",
-  119926
+  117521
  ],
  [
   "primary-habitat/layout/A-202.dxf",
-  124103
+  122090
  ],
  [
   "primary-habitat/layout/A-203.dxf",
-  101636
+  100149
  ],
  [
   "primary-habitat/layout/A-204.dxf",
-  106523
+  104902
  ],
  [
   "primary-habitat/layout/A-205.dxf",
-  84431
+  83616
  ],
  [
   "primary-habitat/layout/A-206.dxf",
-  86985
+  86096
  ],
  [
   "primary-habitat/layout/A-207.dxf",
-  101287
+  99660
  ],
  [
   "primary-habitat/layout/A-208.dxf",
-  103554
+  102180
  ],
  [
   "primary-habitat/layout/A-209.dxf",
-  82265
+  82147
  ],
  [
   "primary-habitat/layout/A-210.dxf",
-  85467
+  85609
  ],
  [
   "primary-habitat/layout/A-211.dxf",
-  91287
+  91285
  ],
  [
   "primary-habitat/layout/A-212.dxf",
-  81546
+  82881
  ],
  [
   "primary-habitat/layout/A-213.dxf",
-  107356
+  106594
  ],
  [
   "primary-habitat/layout/A-214.dxf",
-  120708
+  118365
  ],
  [
   "primary-habitat/layout/A-215.dxf",
-  124475
+  123630
  ],
  [
   "primary-habitat/layout/ASTRO-USA_Layout_Review.pdf",
-  705915
+  705557
  ],
  [
   "primary-habitat/layout/ASTRO-USA_Layout_Review.zip",
-  764249
+  763001
  ],
  [
   "primary-habitat/layout/End-doors.csv",
-  109702
+  109674
  ],
  [
   "primary-habitat/layout/Exit-transitions.csv",
@@ -77,7 +77,7 @@ const LAYOUT_FILES = [
  ],
  [
   "primary-habitat/layout/Layout-comparison.csv",
-  2248
+  2252
  ],
  [
   "primary-habitat/layout/Layout-sources.csv",
@@ -85,7 +85,7 @@ const LAYOUT_FILES = [
  ],
  [
   "primary-habitat/layout/Module-positions.csv",
-  18682
+  18756
  ],
  [
   "primary-habitat/layout/Room-program.csv",
@@ -93,11 +93,11 @@ const LAYOUT_FILES = [
  ],
  [
   "primary-habitat/layout/Route-trials.csv",
-  257734
+  258491
  ],
  [
   "primary-habitat/layout/Service-runs.csv",
-  26674
+  26466
  ],
  [
   "primary-habitat/layout/Support-locations.csv",
