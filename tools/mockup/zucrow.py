@@ -6,13 +6,14 @@ sys.path.insert(0,'tools/assembly')
 import model as m, check, export
 spec=importlib.util.spec_from_file_location("network","tools/layout/model.py")
 g=importlib.util.module_from_spec(spec);spec.loader.exec_module(g)
-quarters='--quarters' in sys.argv
+farm='--farm' in sys.argv
+quarters=farm or '--quarters' in sys.argv
 flex=quarters or '--flex' in sys.argv
 if quarters:
     sys.path.insert(0,'tools/controls')
     import quarters as q9
-issue='P03' if quarters else 'P02' if flex else 'P01'
-out=Path('primary-habitat/controls' if quarters else 'primary-habitat/instruments' if flex else 'primary-habitat/mockup');out.mkdir(exist_ok=True)
+issue='P04' if farm else 'P03' if quarters else 'P02' if flex else 'P01'
+out=Path('primary-habitat/farm' if farm else 'primary-habitat/controls' if quarters else 'primary-habitat/instruments' if flex else 'primary-habitat/mockup');out.mkdir(exist_ok=True)
 def write(name,head,rows):
     if flex:name=name.replace('ZR1-','ZR1-'+issue+'-')
     with (out/(name+'.csv')).open('w',encoding='utf-8-sig',newline='')as f:
@@ -30,6 +31,13 @@ exits={'X1':(-30.9,16.75),'X2':(30.9,-16.75),'X3':(-30.9,-16.75),'X4':(30.9,16.7
 L=lines+[((28.9 if x>0 else -28.9,y),(x,y))for x,y in exits.values()]
 zones=[];points=[];orig={b['tag']:b for b in m.S['LR2']['bays']}
 flexes={(-24.75,23):'FX-01',(24.75,23):'FX-02',(-24.75,-23):'FX-03'}
+if farm:
+    sys.path.insert(0,'tools/farm')
+    import installation
+    flexes[(-24.75,23)]='CQ-03'
+    flexes[(24.75,23)]='ECL-01'
+    q9.names['CQ-03']=q9.names.pop('FX-01')
+    q9.out=out
 for y,row in grid:
     for j,t in enumerate(row.split()):
         x=(j-4.5)*5.5
@@ -39,7 +47,7 @@ for y,row in grid:
         sign=1 if y>0 else -1
         ends=[(x,y+v*sign) for v in (-6.25,6.25)]
         doors=[(x,y+v*sign) for v in (-4.25,4.25)]
-        zones.append(dict(tag=t,mid=(x,y),level=1,doors=doors,ends=ends,box=g.rect(x,y,4.3,8.5),axis='Y',use=('Crew quarters · '+str(q9.names[t][0])+'–'+str(q9.names[t][1])) if quarters and t in q9.names else 'Mission flex' if t.startswith('FX-') else g.describe(t)))
+        zones.append(dict(tag=t,mid=(x,y),level=1,doors=doors,ends=ends,box=g.rect(x,y,4.3,8.5),axis='Y',use=('Crew quarters · '+str(q9.names[t][0])+'–'+str(q9.names[t][1])) if quarters and t in q9.names else 'ECLSS backup' if t=='ECL-01' else 'Mission flex' if t.startswith('FX-') else g.describe(t)))
         for end,(u,v) in zip('AB',doors):points.append([t+'-'+end,u,v,1.5308,'Gallery'])
 assert {b['tag']for b in zones}==set(orig).union(flexes.values() if flex else []) and len(zones)==37+3*flex
 ports={b['tag']:b['ends']for b in zones}
@@ -70,12 +78,13 @@ if flex:
 
 if quarters:
     cabin=q9.insert(m,zones)
+    if farm:installation.bays(m)
 for b in zones:
     x,y=b['mid'];t=b['tag'];a=180 if y<0 else 0
     pair=quarters and t in q9.names
     isflex=not pair and t.startswith('FX-')
     m.place(t,'RFLEX' if isflex else 'R',x,y,m.C,a)
-    m.place(t,'PAIR' if pair else 'FLEX' if isflex else dict(F='FARM',M='MYCO',U='ROOM',C='SERVICE')[t[0]],x,y,m.C,a)
+    m.place(t,'ECLSS' if t=='ECL-01' else 'NFT10' if farm and t.startswith('F-') else 'PAIR' if pair else 'FLEX' if isflex else dict(F='FARM',M='MYCO',U='ROOM',C='SERVICE')[t[0]],x,y,m.C,a)
     m.place(t,'SUPPORT',x,y,0)
 m.place('HUB','HUB',0,0,.6);m.place('HUB','BASE',0,0,0)
 m.place('AL','AL',33.645,0,m.C,-90);m.place('AL','SHORT',33.645,0,0,-90)
@@ -93,6 +102,7 @@ assert sum(v[12]for v in links)==len(zones)*2+2+2*(5*2+2)+1
 def schedule(name,data):
     header=next(csv.reader((Path('primary-habitat/assembly')/(name+'.csv')).open(encoding='utf-8-sig')))
     write('ZR1-'+name,','.join(header),data)
+if farm: installation.plan(m,units,links,write)
 schedule('Link-modules',links);schedule('Link-furnishings',units)
 schedule('Placement-register',[[k,*row[:6],row[7],row[6],issue] for row in inst for k in ['ZR1']])
 parts={}
@@ -107,7 +117,8 @@ info=dict(links=len(links),tel=sum(a[3].startswith('SLIDE')for a in links),farm=
 print(info,s['stats'],sum(t['tag'].startswith('F-')for t in zones),'hydroponic bays',flush=True)
 doc={'layout':s,'info':info,'parts':parts,'scene':inst,'links':links}
 if quarters:doc['cabin']=cabin
-Path('website/zucrow-crew.js' if quarters else 'website/zucrow-flex.js' if flex else 'website/zucrow-one.js').write_text('const ZUCROW_ONE='+json.dumps(doc,separators=(',',':'))+';\n')
+if farm:info.update(farm=35,dry=135,area=42.24,installed=260,optional=44)
+Path('website/zucrow-farm.js' if farm else 'website/zucrow-crew.js' if quarters else 'website/zucrow-flex.js' if flex else 'website/zucrow-one.js').write_text('const ZUCROW_ONE='+json.dumps(doc,separators=(',',':'))+';\n')
 if '--check' in sys.argv:
     check.scenes={'ZR1':inst};check.screen()
 if '--export' in sys.argv:
@@ -124,4 +135,4 @@ if '--export' in sys.argv:
             f=z.namelist()[0];step=z.read(f)
         with zipfile.ZipFile(out/('ASTRO-USA_ZR1_'+issue+'.zip'),'w',zipfile.ZIP_DEFLATED,compresslevel=9)as z:
             z.writestr(f.replace("P01",issue),step)
-            z.writestr('READ-ME.txt',('ZR1 P03, six berths in U-A3, U-A4 and FX-01. See Stage 09 for the two-person detail. ' if quarters else 'ZR1 P02 with three mission flex bays. Refer to Stage 08 for current layout. ' if flex else '')+'One deck. Millimetres. Insert with ZC01 P02 at same origin. This replaces LR2 for Zucrow only. No pressure, construction or occupancy rating. See Stage 07 drawing set for details.')
+            z.writestr('READ-ME.txt',('ZR1 P04, CQ-03 is permanent crew quarters. ECL-01 reserves backup equipment. FX-03 remains assignable. Gallery tower placements are conditional only. ' if farm else 'ZR1 P03, six berths in U-A3, U-A4 and FX-01. See Stage 09 for the two-person detail. ' if quarters else 'ZR1 P02 with three mission flex bays. Refer to Stage 08 for current layout. ' if flex else '')+'One deck. Millimetres. Insert with ZC01 P02 at same origin. This replaces LR2 for Zucrow only. No pressure, construction or occupancy rating. See Stage 07 drawing set for details.')

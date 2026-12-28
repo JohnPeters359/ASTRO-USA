@@ -1,0 +1,33 @@
+.f10 .titlebar{margin-bottom:18px}.f10 .actions{flex-wrap:wrap}
+.fNav,.fBtns,.fKeys,.fRibbon{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.fNav{border-bottom:1px solid var(--rule);gap:0 22px;margin:0 0 22px}
+.fNav a{color:var(--muted);padding:10px 0 12px;font-weight:700;font-size:.96rem;border-bottom:3px solid transparent}
+.fNav a:hover,.fNav a[aria-current]{color:#172c40;border-color:#d08d15}
+.fPair{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(340px,1fr);gap:20px}
+.fPair>*{min-width:0}.f10 .paper{margin:0;padding:clamp(19px,2.2vw,32px);border:1px solid var(--rule);border-radius:17px;background:#fff}
+.f10 .fPack,.f10 .fBelow{margin-top:20px}
+.f10 h2,.f10 h3,.f10 p,.f10 details,.f10 .subnav,.fBtns{margin-bottom:16px}
+.f10 p{line-height:1.65;max-width:89ch;font-size:.96rem}.f10 .paper p{color:#455464}
+.f10 .paper>:last-child{margin-bottom:0}.f10 input[type=range]{width:100%;accent-color:#137068;display:block;margin-top:12px}
+.f10 label,.f10 summary{display:block;font-size:.91rem;font-weight:700;margin:0 0 18px}.f10 summary{display:list-item;cursor:pointer}
+.f10 output{float:right;color:#016a5e;font:15px var(--mono)}.f10 select{display:block;width:100%;margin-top:7px;background:#f6f8fa;border:1px solid #c9d2db;border-radius:9px;padding:11px;font:inherit;color:#17293d}
+.fBtns button,.fKeys button{font:700 .87rem Inter,Arial,sans-serif;color:#23384a;background:#f1f5f8;border:1px solid #d9e3eb;padding:9px 12px;border-radius:9px;cursor:pointer}
+.fBtns button:hover,.fBtns [aria-pressed=true]{color:#fff;background:#176b68;border-color:#176b68}
+.fBtns button:disabled{opacity:.48;cursor:default;background:#f1f5f8;color:#23384a}
+.fHero,.fModel{border-radius:17px;background:radial-gradient(ellipse at 70% 32%,#214960,#112c41 55%,#0b2133);color:#fff;padding:clamp(20px,2.8vw,42px)}
+.fHero h2{font-size:clamp(1.5rem,2.25vw,2.2rem);margin-bottom:9px}.fHero p{color:#d3e0ea}.fHero .fAlert{color:#ffcf76}
+.fSmall,.fRibbon{font:13px var(--mono);letter-spacing:.06em;color:#a5ede3;margin-bottom:16px}
+.fModel{padding:0;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;background-image:linear-gradient(#91c4e00a 1px,transparent 1px),linear-gradient(90deg,#91c4e00a 1px,transparent 1px),radial-gradient(ellipse at 50% 44%,#26465d,#0c2132 85%);background-size:32px 32px,32px 32px,100% 100%}
+.fModel canvas{width:100%;height:clamp(345px,48vh,540px);touch-action:none;cursor:grab;display:block}
+.fModel canvas:active{cursor:grabbing}.fModel canvas.fLens{height:auto;aspect-ratio:16/10;max-height:570px}
+.fKeys,.fRibbon{padding:15px 20px;margin:0;background:#0d2234cc}.fKeys{justify-content:center;gap:6px}.fRibbon{justify-content:space-between}.fRibbon span{color:#c6d3da;font-size:11px}
+.fKeys button{background:#254257;border-color:#385366;color:white;min-width:37px}.fKeys button:hover{background:#3c607c}
+.fStats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:20px 0}
+.fStats dt,.fRows dt{font-size:.91rem;opacity:.85}.fStats dd{font:700 clamp(1.26rem,2vw,1.95rem)/1.35 Space,Inter,sans-serif;letter-spacing:-.03em}
+.fRows{margin:14px 0 22px}.fRows div,.fMeter>div:first-child{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap}
+.fRows div{padding:11px 0;border-bottom:1px solid #879fab55;line-height:1.35}.fRows dd{font-weight:700;font-size:.94rem}
+.fMeter{margin:22px 0}.fMeter strong{font:700 1.65rem Space,Inter,sans-serif;color:#91e6c9}.fMeter small{color:#d7e5ed}
+.fRail{background:#ffffff30;height:10px;border-radius:8px;margin:7px 0}.fRail i{display:block;border-radius:8px;height:100%;background:linear-gradient(90deg,#4bb3af,#9ae5b9)}
+#fTrip{background:#eff5f6;color:#19364a;padding:14px;margin:12px 0;border-radius:10px}.o9feed canvas{display:block;width:100%;height:100%}
+@media(min-width:900px){.fBelow .fStats{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:850px){.fPair{grid-template-columns:minmax(0,1fr)}.f10 .titlebar{display:block}.fNav{gap:0 14px}.fNav a{font-size:.87rem}.fKeys{padding:10px}.fKeys button{padding:9px 7px;min-width:29px}.fRibbon{padding:12px 14px}.fModel canvas{height:360px}.fStats{gap:14px 8px}.f10 .actions{margin-top:15px}.f10 .subnav{flex-wrap:wrap}}

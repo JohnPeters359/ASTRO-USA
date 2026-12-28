@@ -1,0 +1,6 @@
+﻿Hours,Nominal oxygen kg,CO2 removed kg,Isolated drinks L,Hygiene L,Electrolysis water kg gross,Design oxygen kg with margin,Design CO2 kg with margin,Design electrolysis water kg,Separate drink and hygiene L with margin
+8,1.64,2.08,5.0,0.8,1.845,1.886,2.392,2.12175,6.67
+24,4.92,6.24,15.0,2.4,5.535,5.658,7.176,6.36525,20.01
+72,14.76,18.72,45.0,7.2,16.605,16.974,21.528,19.09575,60.03
+168,34.44,43.68,105.0,16.8,38.745,39.606,50.232,44.55675,140.07
+336,68.88,87.36,210.0,33.6,77.49,79.212,100.464,89.1135,280.14

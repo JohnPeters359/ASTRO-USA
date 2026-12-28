@@ -24,7 +24,7 @@ const InstStudy=(()=>{
  return {price,cash,list,unit,choices,change,csv};
 })();
 function instrumentPage(){
- const d=INSTRUMENTS, {price,cash,list,unit,choices,change}=InstStudy, path='primary-habitat/controls/';
+ const d=INSTRUMENTS, {price,cash,list,unit,choices,change}=InstStudy, path='primary-habitat/farm/';
  const local=(file,label)=>download(path+file,label);
  const tab=location.hash.split('/')[2]||'map',labs={map:'Device map',budget:'Parts & cost',wiring:'Connections',service:'Service & evidence'};
  const name=Object.hasOwn(labs,tab)?tab:'map';
@@ -34,15 +34,15 @@ function instrumentPage(){
  const options=a=>a.map(([v,t])=>'<option value="'+val(v)+'">'+val(t)+'</option>').join('');
  const ref=rid=>{const a=d.refs.find(t=>t[0]===rid);return a?outside(a[3],val(a[0])+' ↗'):'Quote'};
  const cards=items=>'<div class="insStats">'+items.map(([n,t])=>'<div><b>'+val(n)+'</b><span>'+val(t)+'</span></div>').join('')+'</div>';
- main.innerHTML='<div class="sheet mission ins">'+toolbar('Instrumentation','',outside(path+'ASTRO-USA_Controls.pdf','Review drawings','outline')+'<a class="primary" href="#habitat/assembly/quarters">3D quarters →</a>','STAGE 09  /  ZUCROW   •   ZR1 P03')+
+ main.innerHTML='<div class="sheet mission ins">'+toolbar('Instrumentation','',outside(path+'ASTRO-USA_Farm.pdf','Review drawings','outline')+'<a class="primary" href="#habitat/assembly/quarters">3D quarters →</a>','STAGE 10  /  ZUCROW   •   ZR1 P04')+
    '<nav class="mnav">'+Object.entries(labs).map(([k,v])=>link(k,v)).join('')+'<a href="#control/ground/cameras">Camera desk ↗</a></nav><div id="insMain"></div>'+
-   '<section class="paper insFiles"><h2>Team files</h2><div class="subnav">'+file('Instrumentation-BOM')+file('Device-schedule')+local('Cabin-fitout.csv','Cabin fit-out')+file('Service-log')+local('Stage09-Review.zip','DXF and data package')+local('ASTRO-USA_ZR1_P03.zip','ZR1 P03 STEP')+'</div><p>Earth analog concept for review. Coordinates are reservations in metres. Verify mounting, privacy, cable paths, licensing and life safety independently before installation.</p></section></div>';
+   '<section class="paper insFiles"><h2>Team files</h2><div class="subnav">'+file('Instrumentation-BOM')+file('Device-schedule')+local('Cabin-fitout.csv','Cabin fit-out')+file('Service-log')+local('Stage10-Review.zip','DXF and data package')+local('ASTRO-USA_ZR1_P04.zip','ZR1 P04 STEP')+'</div><p>Earth analog concept for review. Coordinates are reservations in metres. Verify mounting, privacy, cable paths, licensing and life safety independently before installation.</p></section></div>';
  const out=el('insMain');
  function map(){
     const l=ZUCROW_ONE.layout;
-    let t=location.hash.split('/')[3];if(!Object.hasOwn(d.units,t))t='FX-01';
+    let t=location.hash.split('/')[3];if(!Object.hasOwn(d.units,t))t='CQ-03';
     const field=['MC','Y','RV','PV1','PV2'],box=(x,y,w,h,c,r=3)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+c+'"/>';
-    out.innerHTML='<div class="insLayout"><section class="insView"><div><b id="insMapHead"></b><div><button id="insCabin">Habitat</button><button id="insField">Site</button></div></div><div id="insMap"></div><div class="insLegend"><span>F · crops</span><span>FX-02 / 03 · flex</span><span>LG · gallery</span><span>X · exits</span></div></section>'+
+    out.innerHTML='<div class="insLayout"><section class="insView"><div><b id="insMapHead"></b><div><button id="insCabin">Habitat</button><button id="insField">Site</button></div></div><div id="insMap"></div><div class="insLegend"><span>F · crops</span><span>ECL · backup</span><span>FX-03 · flex</span><span>LG · gallery</span><span>X · exits</span></div></section>'+
     '<aside class="paper"><label>Station<select id="insZone">'+options(Object.entries(d.units).map(([k,v])=>[k,k+' · '+v[3]]))+'</select></label><div id="insSummary"></div></aside></div>'+
     '<section class="paper"><div class="insHead"><h2 id="insTitle"></h2><label>Find tag or equipment<input id="insFind" type="search" placeholder="Try CAM-04 or pH"></label><button id="insAll" class="outline">All stations</button></div><div id="insRows" class="insRows"></div></section>';
     function draw(){
@@ -86,12 +86,12 @@ function instrumentPage(){
     }
     function choose(k){all=false;t=k;el('insFind').value='';draw()}
     el('insAll').onclick=()=>{all=!all;rows()};el('insFind').oninput=rows;
-    el('insZone').onchange=e=>choose(e.target.value);el('insField').onclick=()=>choose('MC');el('insCabin').onclick=()=>choose('FX-01');draw();
+    el('insZone').onchange=e=>choose(e.target.value);el('insField').onclick=()=>choose('MC');el('insCabin').onclick=()=>choose('CQ-03');draw();
  }
  function budget(){
     out.innerHTML='<div id="insCash"></div><section class="paper"><h2>Equipment prices · USD</h2><p id="insStatus"></p><p>Replace a benchmark or fill an open quote to compare costs. Clear a field to restore its original value. Session edits last until refresh. USD, excluding taxes, freight and unquoted labor.</p>'+
         '<div class="insHead"><label>Equipment group<select id="insFilter">'+options([['','All groups'],...[...new Set(list.map(p=>p.group))].map(v=>[v,v])])+'</select></label><label>Show<select id="insOpen">'+options([['','All items'],['Open','Unpriced only'],['Build','Initial equipment'],['Annual','Annual service']])+'</select></label><label>Search<input type="search" id="insQuery" placeholder="Name or SKU"></label><button class="outline" id="insReset">Reset prices</button><button class="primary" id="insCSV">Export prices</button></div><div class="insScroll" id="insPrices"></div></section>'+
-        '<section class="paper"><h2>Setup and verification labor</h2><p>Both cases retain technical review. Paid setup uses $31.94/h as a local trade proxy. Review uses $46.08/h. May 2023 BLS wage data exclude overhead. Durations are planning assumptions. Licensed work, recurring staffing and facilities remain open.</p>'+missionTable(['Work','Units','h each','Hours','Class','USD/h','Paid','Students'],d.job.map(r=>[...r.slice(0,5),...r.slice(5).map(cash)]))+'<div class="subnav">'+file('Integration-labor')+file('Mission-crosswalk')+'</div></section>';
+        '<section class="paper"><h2>Setup and verification labor</h2><p>Both cases retain technical review. Paid setup uses $31.87/h as a local trade proxy. Review uses $46.08/h. May 2023 BLS wage data exclude overhead. Durations are planning assumptions. Licensed work, recurring staffing and facilities remain open.</p>'+missionTable(['Work','Units','h each','Hours','Class','USD/h','Paid','Students'],d.job.map(r=>[...r.slice(0,5),...r.slice(5).map(cash)]))+'<div class="subnav">'+file('Integration-labor')+file('Mission-crosswalk')+'</div></section>';
     function totals(){
        const b=price('Build'),a=price('Annual');
        el('insCash').innerHTML=cards([[cash(b.sum),'Equipment + spares'],[cash(b.paid),'With paid setup'],[cash(b.student),'With donated setup'],[cash(a.sum),'Annual priced portion']]);
@@ -116,7 +116,7 @@ function instrumentPage(){
     el('insReset').onclick=()=>{choices.clear();renderPrices();totals()};
     el('insQuery').oninput=el('insFilter').onchange=el('insOpen').onchange=renderPrices;
     el('insCSV').onclick=()=>{
-       const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',InstStudy.csv()],{type:'text/csv;charset=utf-8'}));a.download='ZR1-P03-prices.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+       const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',InstStudy.csv()],{type:'text/csv;charset=utf-8'}));a.download='ZR1-P04-prices.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
     };
     totals();renderPrices();
  }

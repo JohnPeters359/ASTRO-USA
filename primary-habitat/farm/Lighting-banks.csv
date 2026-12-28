@@ -1,0 +1,27 @@
+﻿Bay,Role,Bank,Start local hour,On hours,PPFD target,Towers,Projected m2,LED capacity W
+F-A1,Air trial,1,0,18,540,10,9.6,3000
+F-A2,Air trial,2,6,18,540,10,9.6,3000
+F-A7,Air trial,3,12,18,540,10,9.6,3000
+F-A8,Air trial,4,18,18,540,10,9.6,3000
+F-B1,Air trial,1,0,18,540,10,9.6,3000
+F-B2,Air trial,2,6,18,540,10,9.6,3000
+F-B4,Air trial,3,12,18,540,10,9.6,3000
+F-B5,Air trial,4,18,18,540,10,9.6,3000
+F-B6,Air trial,1,0,18,540,10,9.6,3000
+F-B7,Air trial,2,6,18,540,10,9.6,3000
+F-C1,Air trial,3,12,18,540,10,9.6,3000
+F-C2,Air trial,4,18,18,540,10,9.6,3000
+F-C3,Air trial,1,0,18,540,10,9.6,3000
+F-C4,Air trial,2,6,18,540,10,9.6,3000
+F-C5,Air trial,3,12,18,540,10,9.6,3000
+F-C6,Air trial,4,18,18,540,10,9.6,3000
+F-C7,Air trial,1,0,18,540,10,9.6,3000
+F-C8,Air trial,2,6,18,540,10,9.6,3000
+F-D1,Air trial,3,12,18,540,10,9.6,3000
+F-D2,Air trial,4,18,18,540,10,9.6,3000
+F-D3,Food trial,1,0,16,200,10,9.6,1200
+F-D4,Food trial,2,8,16,200,10,9.6,1200
+F-D5,Food trial,3,16,16,200,10,9.6,1200
+F-D6,Food trial,1,0,16,200,10,9.6,1200
+F-D7,Food trial,2,8,16,200,10,9.6,1200
+F-D8,Food trial,3,16,16,200,10,9.6,1200

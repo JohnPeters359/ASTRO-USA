@@ -1,0 +1,10 @@
+﻿Block,Allowance,Quantity,Test target,Status
+R1,CO2 capture and regeneration,3,3.7 kg/d each at 2 mmHg benchmark. Two surviving units >7.176 kg/d.,"Verify vacuum or compressor and disposal path, cycle peaks, humidity and distribution."
+R2,Water electrolysis trains,2,9.2 kg/d each maximum comparator. One surviving unit >5.658 kg/d.,"Source tanks, analyzers, H2 handling, cooling and isolated distribution pending."
+R2,Stored oxygen bank,1,"72 h design example 16.974 kg usable before residual gas, leaks and EVA.",Separate from generator. Add independent carbon removal and mixing for power loss.
+R1,Separate CO2 removal reserve,1,72 h design removal 21.528 kg CO2. Sorbent mass requires measured capacity.,"Specify portable equipment, protected fan power and accessible conditions."
+R3,Independent atmosphere paths,2,"Each supports six. Separate detection, circulation, humidity, trace cleanup and cooling.","Airflow, equivalent clean-air delivery and heat rejection open."
+R3,Pressure control and buffer gas,1,Supply measured leak plus unrecovered lock and purge losses.,"Need nitrogen, oxygen and inert inventory by environment. No plant N2 credit."
+R4,Independent potable supply,1,72 h six people with 15% margin = 60.03 L. Electrolysis needs separate feed.,"Verify storage, purity release, drinking and minimum hygiene."
+R5,Waste isolation and hold,1,Divert off-spec streams for full outage. No return into crew or crop water.,Tankage and temporary collection need a stream balance.
+R6,Isolated local controller and essential bus,2,Each remains available after a single feeder or communications fault.,"Test separate rooms, penetrations, common losses, power and heat rejection."

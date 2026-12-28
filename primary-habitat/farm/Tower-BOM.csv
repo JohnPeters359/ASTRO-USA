@@ -1,0 +1,139 @@
+﻿Scope,Part,Quantity,Unit,Unit USD,Subtotal USD,Ref,Qualification
+Bench,25.4 square profile,758.551181,in,0.45,341.35,C1,Net cut lengths. Stock waste extra.
+Bench,Profile cuts,20,cuts,3,60,C1,One cut charge per member.
+Bench,Channel blanks,6,4 ft,6.2,37.2,C2,
+Bench,Channel ends,12,ea,1.95,23.4,C3,Equal closed and outlet counts.
+Bench,Pump including spares,2,ea,51.02,102.04,C4–5,"One pump per tower, 5% spare rounded up."
+Bench,LED power proxy,1,160 W equiv.,266.67,266.67,C6–7,Budget proxy only. Listed bars cannot fit.
+Bench,Mount kit,1,ea,,,,"Frame joints, corrosion barriers, deck restraints and retained drip trays"
+Bench,Sloping rails and bearers,12,ea,,,,6 side rails + 6 cross supports
+Bench,Base shelf,1,ea,,,,Dry load and spill separation
+Bench,Gutter lid,6,ea,,,,Five 50 mm seats at 200 mm pitch
+Bench,Plant holders,30,ea,,,,No seed or media quantity assumed
+Bench,Tank with removable lid,1,ea,,,,"960 × 300 × 170 mm. Verify freeboard, access, displacement and pump submersion"
+Bench,Catchment liner,1,ea,,,,1090 × 338 × 120 mm gross. Provide monitored drain and splash cover
+Bench,Pipework kit,1,ea,,,,"Separate supply, gravity return, filter, sampling port, drain, service disconnects, small fittings"
+Bench,Branch balancing and proof,6,ea,,,,Check each channel independently. One header flowmeter cannot locate a blockage
+Bench,Protected local power,1,ea,,,,"Sealed distribution, electrical protection, stop and local lockout"
+Bench,Light carriers,6,ea,,,,Two per strip. Replace oversized price reference with a qualified compact part
+Bench,Charge,30,L,,,,"L per complete isolated loop. Media, solution, consumables and cleaning open"
+Bench,Compact lights,3,40 W class,,,,Replace LED proxy when quoted
+Bench,Compact lights,0,100 W class,,,,Replace LED proxy when quoted
+Bench,RACK watch kit,1,sets,,,Instrument BOM,One kit per active tower. Do not add twice. Gallery and pilot are additional.
+Bench,Technician assembly,4,h,31.87,127.48,C9,Student-eligible. Two 2 h shifts per unit assumed.
+Bench,Retained review,1.5,h,46.08,69.12,C9,"Independent electrical and fluid checks, assumed hours."
+Bay,25.4 square profile,7585.511811,in,0.45,3413.48,C1,Net cut lengths. Stock waste extra.
+Bay,Profile cuts,200,cuts,3,600,C1,One cut charge per member.
+Bay,Channel blanks,60,4 ft,6.2,372.0,C2,
+Bay,Channel ends,120,ea,1.95,234.0,C3,Equal closed and outlet counts.
+Bay,Pump including spares,11,ea,51.02,561.22,C4–5,"One pump per tower, 5% spare rounded up."
+Bay,LED power proxy,8,160 W equiv.,266.67,2133.36,C6–7,Budget proxy only. Listed bars cannot fit.
+Bay,Mount kit,10,ea,,,,"Frame joints, corrosion barriers, deck restraints and retained drip trays"
+Bay,Sloping rails and bearers,120,ea,,,,6 side rails + 6 cross supports
+Bay,Base shelf,10,ea,,,,Dry load and spill separation
+Bay,Gutter lid,60,ea,,,,Five 50 mm seats at 200 mm pitch
+Bay,Plant holders,300,ea,,,,No seed or media quantity assumed
+Bay,Tank with removable lid,10,ea,,,,"960 × 300 × 170 mm. Verify freeboard, access, displacement and pump submersion"
+Bay,Catchment liner,10,ea,,,,1090 × 338 × 120 mm gross. Provide monitored drain and splash cover
+Bay,Pipework kit,10,ea,,,,"Separate supply, gravity return, filter, sampling port, drain, service disconnects, small fittings"
+Bay,Branch balancing and proof,60,ea,,,,Check each channel independently. One header flowmeter cannot locate a blockage
+Bay,Protected local power,10,ea,,,,"Sealed distribution, electrical protection, stop and local lockout"
+Bay,Light carriers,60,ea,,,,Two per strip. Replace oversized price reference with a qualified compact part
+Bay,Charge,300,L,,,,"L per complete isolated loop. Media, solution, consumables and cleaning open"
+Bay,Compact lights,30,40 W class,,,,Replace LED proxy when quoted
+Bay,Compact lights,0,100 W class,,,,Replace LED proxy when quoted
+Bay,RACK watch kit,10,sets,,,Instrument BOM,One kit per active tower. Do not add twice. Gallery and pilot are additional.
+Bay,Technician assembly,40,h,31.87,1274.8,C9,Student-eligible. Two 2 h shifts per unit assumed.
+Bay,Retained review,15.0,h,46.08,691.2,C9,"Independent electrical and fluid checks, assumed hours."
+Air bay,25.4 square profile,7585.511811,in,0.45,3413.48,C1,Net cut lengths. Stock waste extra.
+Air bay,Profile cuts,200,cuts,3,600,C1,One cut charge per member.
+Air bay,Channel blanks,60,4 ft,6.2,372.0,C2,
+Air bay,Channel ends,120,ea,1.95,234.0,C3,Equal closed and outlet counts.
+Air bay,Pump including spares,11,ea,51.02,561.22,C4–5,"One pump per tower, 5% spare rounded up."
+Air bay,LED power proxy,19,160 W equiv.,266.67,5066.73,C6–7,Budget proxy only. Listed bars cannot fit.
+Air bay,Mount kit,10,ea,,,,"Frame joints, corrosion barriers, deck restraints and retained drip trays"
+Air bay,Sloping rails and bearers,120,ea,,,,6 side rails + 6 cross supports
+Air bay,Base shelf,10,ea,,,,Dry load and spill separation
+Air bay,Gutter lid,60,ea,,,,Five 50 mm seats at 200 mm pitch
+Air bay,Plant holders,300,ea,,,,No seed or media quantity assumed
+Air bay,Tank with removable lid,10,ea,,,,"960 × 300 × 170 mm. Verify freeboard, access, displacement and pump submersion"
+Air bay,Catchment liner,10,ea,,,,1090 × 338 × 120 mm gross. Provide monitored drain and splash cover
+Air bay,Pipework kit,10,ea,,,,"Separate supply, gravity return, filter, sampling port, drain, service disconnects, small fittings"
+Air bay,Branch balancing and proof,60,ea,,,,Check each channel independently. One header flowmeter cannot locate a blockage
+Air bay,Protected local power,10,ea,,,,"Sealed distribution, electrical protection, stop and local lockout"
+Air bay,Light carriers,60,ea,,,,Two per strip. Replace oversized price reference with a qualified compact part
+Air bay,Charge,300,L,,,,"L per complete isolated loop. Media, solution, consumables and cleaning open"
+Air bay,Compact lights,0,40 W class,,,,Replace LED proxy when quoted
+Air bay,Compact lights,30,100 W class,,,,Replace LED proxy when quoted
+Air bay,RACK watch kit,10,sets,,,Instrument BOM,One kit per active tower. Do not add twice. Gallery and pilot are additional.
+Air bay,Technician assembly,40,h,31.87,1274.8,C9,Student-eligible. Two 2 h shifts per unit assumed.
+Air bay,Retained review,15.0,h,46.08,691.2,C9,"Independent electrical and fluid checks, assumed hours."
+Low light,25.4 square profile,197223.307087,in,0.45,88750.49,C1,Net cut lengths. Stock waste extra.
+Low light,Profile cuts,5200,cuts,3,15600,C1,One cut charge per member.
+Low light,Channel blanks,1560,4 ft,6.2,9672.0,C2,
+Low light,Channel ends,3120,ea,1.95,6084.0,C3,Equal closed and outlet counts.
+Low light,Pump including spares,273,ea,51.02,13928.46,C4–5,"One pump per tower, 5% spare rounded up."
+Low light,LED power proxy,195,160 W equiv.,266.67,52000.65,C6–7,Budget proxy only. Listed bars cannot fit.
+Low light,Mount kit,260,ea,,,,"Frame joints, corrosion barriers, deck restraints and retained drip trays"
+Low light,Sloping rails and bearers,3120,ea,,,,6 side rails + 6 cross supports
+Low light,Base shelf,260,ea,,,,Dry load and spill separation
+Low light,Gutter lid,1560,ea,,,,Five 50 mm seats at 200 mm pitch
+Low light,Plant holders,7800,ea,,,,No seed or media quantity assumed
+Low light,Tank with removable lid,260,ea,,,,"960 × 300 × 170 mm. Verify freeboard, access, displacement and pump submersion"
+Low light,Catchment liner,260,ea,,,,1090 × 338 × 120 mm gross. Provide monitored drain and splash cover
+Low light,Pipework kit,260,ea,,,,"Separate supply, gravity return, filter, sampling port, drain, service disconnects, small fittings"
+Low light,Branch balancing and proof,1560,ea,,,,Check each channel independently. One header flowmeter cannot locate a blockage
+Low light,Protected local power,260,ea,,,,"Sealed distribution, electrical protection, stop and local lockout"
+Low light,Light carriers,1560,ea,,,,Two per strip. Replace oversized price reference with a qualified compact part
+Low light,Charge,7800,L,,,,"L per complete isolated loop. Media, solution, consumables and cleaning open"
+Low light,Compact lights,780,40 W class,,,,Replace LED proxy when quoted
+Low light,Compact lights,0,100 W class,,,,Replace LED proxy when quoted
+Low light,RACK watch kit,260,sets,,,Instrument BOM,One kit per active tower. Do not add twice. Gallery and pilot are additional.
+Low light,Technician assembly,1040,h,31.87,33144.8,C9,Student-eligible. Two 2 h shifts per unit assumed.
+Low light,Retained review,390.0,h,46.08,17971.2,C9,"Independent electrical and fluid checks, assumed hours."
+Plant first,25.4 square profile,197223.307087,in,0.45,88750.49,C1,Net cut lengths. Stock waste extra.
+Plant first,Profile cuts,5200,cuts,3,15600,C1,One cut charge per member.
+Plant first,Channel blanks,1560,4 ft,6.2,9672.0,C2,
+Plant first,Channel ends,3120,ea,1.95,6084.0,C3,Equal closed and outlet counts.
+Plant first,Pump including spares,273,ea,51.02,13928.46,C4–5,"One pump per tower, 5% spare rounded up."
+Plant first,LED power proxy,420,160 W equiv.,266.67,112001.4,C6–7,Budget proxy only. Listed bars cannot fit.
+Plant first,Mount kit,260,ea,,,,"Frame joints, corrosion barriers, deck restraints and retained drip trays"
+Plant first,Sloping rails and bearers,3120,ea,,,,6 side rails + 6 cross supports
+Plant first,Base shelf,260,ea,,,,Dry load and spill separation
+Plant first,Gutter lid,1560,ea,,,,Five 50 mm seats at 200 mm pitch
+Plant first,Plant holders,7800,ea,,,,No seed or media quantity assumed
+Plant first,Tank with removable lid,260,ea,,,,"960 × 300 × 170 mm. Verify freeboard, access, displacement and pump submersion"
+Plant first,Catchment liner,260,ea,,,,1090 × 338 × 120 mm gross. Provide monitored drain and splash cover
+Plant first,Pipework kit,260,ea,,,,"Separate supply, gravity return, filter, sampling port, drain, service disconnects, small fittings"
+Plant first,Branch balancing and proof,1560,ea,,,,Check each channel independently. One header flowmeter cannot locate a blockage
+Plant first,Protected local power,260,ea,,,,"Sealed distribution, electrical protection, stop and local lockout"
+Plant first,Light carriers,1560,ea,,,,Two per strip. Replace oversized price reference with a qualified compact part
+Plant first,Charge,7800,L,,,,"L per complete isolated loop. Media, solution, consumables and cleaning open"
+Plant first,Compact lights,180,40 W class,,,,Replace LED proxy when quoted
+Plant first,Compact lights,600,100 W class,,,,Replace LED proxy when quoted
+Plant first,RACK watch kit,260,sets,,,Instrument BOM,One kit per active tower. Do not add twice. Gallery and pilot are additional.
+Plant first,Technician assembly,1040,h,31.87,33144.8,C9,Student-eligible. Two 2 h shifts per unit assumed.
+Plant first,Retained review,390.0,h,46.08,17971.2,C9,"Independent electrical and fluid checks, assumed hours."
+With optional,25.4 square profile,230599.559055,in,0.45,103769.8,C1,Net cut lengths. Stock waste extra.
+With optional,Profile cuts,6080,cuts,3,18240,C1,One cut charge per member.
+With optional,Channel blanks,1824,4 ft,6.2,11308.8,C2,
+With optional,Channel ends,3648,ea,1.95,7113.6,C3,Equal closed and outlet counts.
+With optional,Pump including spares,320,ea,51.02,16326.4,C4–5,"One pump per tower, 5% spare rounded up."
+With optional,LED power proxy,453,160 W equiv.,266.67,120801.51,C6–7,Budget proxy only. Listed bars cannot fit.
+With optional,Mount kit,304,ea,,,,"Frame joints, corrosion barriers, deck restraints and retained drip trays"
+With optional,Sloping rails and bearers,3648,ea,,,,6 side rails + 6 cross supports
+With optional,Base shelf,304,ea,,,,Dry load and spill separation
+With optional,Gutter lid,1824,ea,,,,Five 50 mm seats at 200 mm pitch
+With optional,Plant holders,9120,ea,,,,No seed or media quantity assumed
+With optional,Tank with removable lid,304,ea,,,,"960 × 300 × 170 mm. Verify freeboard, access, displacement and pump submersion"
+With optional,Catchment liner,304,ea,,,,1090 × 338 × 120 mm gross. Provide monitored drain and splash cover
+With optional,Pipework kit,304,ea,,,,"Separate supply, gravity return, filter, sampling port, drain, service disconnects, small fittings"
+With optional,Branch balancing and proof,1824,ea,,,,Check each channel independently. One header flowmeter cannot locate a blockage
+With optional,Protected local power,304,ea,,,,"Sealed distribution, electrical protection, stop and local lockout"
+With optional,Light carriers,1824,ea,,,,Two per strip. Replace oversized price reference with a qualified compact part
+With optional,Charge,9120,L,,,,"L per complete isolated loop. Media, solution, consumables and cleaning open"
+With optional,Compact lights,312,40 W class,,,,Replace LED proxy when quoted
+With optional,Compact lights,600,100 W class,,,,Replace LED proxy when quoted
+With optional,RACK watch kit,304,sets,,,Instrument BOM,One kit per active tower. Do not add twice. Gallery and pilot are additional.
+With optional,Technician assembly,1216,h,31.87,38753.92,C9,Student-eligible. Two 2 h shifts per unit assumed.
+With optional,Retained review,456.0,h,46.08,21012.48,C9,"Independent electrical and fluid checks, assumed hours."

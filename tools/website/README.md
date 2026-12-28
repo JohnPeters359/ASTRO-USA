@@ -2,6 +2,8 @@
 
 The site runs from the repository root. It uses plain HTML, CSS and JavaScript, with local fonts and assets. There is no compilation step. The navigation tabs use URL fragments, so they also work when the project sits below a path prefix.
 
+For the current ZR1 P04 study use [the tower and air review instructions](../farm/README.md). The main Habitat concept remains scheduled for replacement after the integrated module reviews.
+
 ## Preview
 
 Download the full tree and open `index.html`. For the most reliable behavior, serve the checkout on this computer's loopback interface. Browsers that isolate local files can block automatic highlighting when jumping from the interface register to the drawing.

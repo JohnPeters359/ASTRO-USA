@@ -13,25 +13,46 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The hosted site is owner-only. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
-## Stage 09 · Two-person quarters and operator controls
+## Stage 10 · Hydroponics and crew air
 
-[Open FX-01 in 3D](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/quarters) · [Inspect the door swing](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/mockup) · [Mission Control](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control) · [Crew lights and windows](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/crew/lights)
+**[Open the T10 tower](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/farm)** · [Plant air balance](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/farm/air) · [Backup](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/farm/backup) · [Costs](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/farm/cost) · [Size for six](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/farm/size) · [Virtual interiors](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/views)
 
-**ZR1 P03 is the current Zucrow habitat.** The crew of six now shares three cabins. FX-01 keeps its original identifier. FX-02 and FX-03 remain available for mission equipment. The single deck, 42 primary positions and 170 gallery racks remain unchanged.
+**ZR1 P04 is the current Zucrow assembly.** The Primary Habitat landing page retains the earlier concept until the Stage 23 CAD update. CQ-03 replaces FX-01 as permanent crew quarters and ECL-01 replaces FX-02 for independent backup services. Only FX-03 remains flexible. Required spaces take their function name when assigned. The 42 single-deck positions and 130 passage sections have virtual CAD viewpoints. Private rooms have no camera hardware in the schedule.
+
+| Six-person study | Working result | Open question |
+| --- | --- | --- |
+| 260 towers in 26 bays | 249.60 m² projected canopy | Confirm plant spacing and harvest yield. |
+| 135 gallery storage units | 44 extra towers on hold | Check support, drip containment, routes and temporary storage. |
+| Staggered lighting | 52.34 kW, 1,256.16 kWh/day for towers | Add cooling, dehumidification, ECLSS and building loads. |
+| Plants as primary air source | 92.7% of O₂ and up to 100% of CO₂ at the NASA chamber gas ratio | Demonstrate at least 99% of both over full crop cycles. Account for all process gases and losses. |
+| Independent ECLSS | 5.658 kg O₂ supply and 7.176 kg CO₂ removal per day including 15% margin | Verify separate power, cooling, mixing, gas handling and reserves for complete biological loss. |
+| Stage 21 sizing screen | 36 farm bays or 32 with all conditional towers | 300 m² food proxy, 90% use and one bay offline. Check menu and shared crop functions before resizing. |
+
+- [Eight drawing and calculation sheets](primary-habitat/farm/ASTRO-USA_Farm.pdf) · [DXF, PDF and CSV archive](primary-habitat/farm/Stage10-Review.zip) · [T10 detailed STEP](primary-habitat/farm/ASTRO-USA_Tower.zip) · [P04 habitat STEP](primary-habitat/farm/ASTRO-USA_ZR1_P04.zip)
+- [Tower parts and labor](primary-habitat/farm/Tower-BOM.csv) · [Instrument BOM](primary-habitat/farm/Instrumentation-BOM.csv) · [1,406 hardware tags](primary-habitat/farm/Device-schedule.csv) · [Independent backup](primary-habitat/farm/Backup-allocation.csv)
+- [Source register](primary-habitat/farm/Farm-sources.csv) · [Calculations and test commands](tools/farm/README.md) · [Review sequence](REVIEW_QUEUE.md)
+
+These are preliminary planning estimates. The partial prices include a lamp wattage proxy that will not fit this frame. Missing prices require quotes. Keep approved independent building services in place. Neither the model nor the exercises authorize construction, occupied testing or flight.
+
+**10 of 30 stages released.** Stage 11 integrates food production, mycoponics and research space. Stages 21 through 23 cover sizing, safety review and the integrated website model.
+
+## Stage 09 · Cabin detail and operator controls
+
+[Open CQ-03 in 3D](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/quarters) · [Inspect the door swing](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/mockup) · [Mission Control](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control) · [Crew lights and windows](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/crew/lights)
+
+The cabin detail remains at BAY P03. The P04 station register below supersedes the older labels.
 
 | Crew | Cabin | Change | Nearest landing threshold from bay centre |
 | --- | --- | --- | --- |
 | 1 and 2 | U-A3 | Two berths and a workstation | 34.4 m |
 | 3 and 4 | U-A4 | Two berths and a workstation | 34.4 m |
-| 5 and 6 | FX-01 | Former flex bay converted to crew quarters | 12.4 m |
+| 5 and 6 | CQ-03 | Former flex bay converted to crew quarters | 12.4 m |
 
 Each cabin includes two opposed berths with privacy tracks, two personal lockers, a worktop and a recessed display. All three cabins are camera-free. Both ends lead to galleries. Test real clearances, lighting, ventilation, privacy and evacuation before any occupancy decision.
 
-- Use the [current habitat STEP](primary-habitat/controls/ASTRO-USA_ZR1_P03.zip) with the [site STEP](primary-habitat/mockup/ASTRO-USA_ZC01_P02.zip). For the cabin interior, use the [two-person detail STEP](primary-habitat/controls/ASTRO-USA_BAY_P03.zip) and [placement table](primary-habitat/controls/Quarters.csv).
-- Review [the 23-sheet guide](primary-habitat/controls/ASTRO-USA_Controls.pdf), [DXF and CSV package](primary-habitat/controls/Stage09-Review.zip), [cabin fit-out](primary-habitat/controls/Cabin-fitout.csv), [instrument BOM](primary-habitat/controls/Instrumentation-BOM.csv) and [1,289 proposed tags](primary-habitat/controls/Device-schedule.csv). The new screen and gas monitor are unpriced. The earlier priced subtotal covers only 35 of 72 initial instrumentation items.
-- From the ground desk, request a lighting change for FX-01. In the same tab, switch to Crew terminal to accept or decline. Drop the link and compare what the two desks can see. Samples and camera images are synthetic. All [17 exercise cases](primary-habitat/controls/Exercise-checks.csv) have separate physical checks pending. See the [technical notes and reproduction steps](tools/controls/README.md).
-
-**[Review sequence](REVIEW_QUEUE.md) · 9 of 30 released.** Stage 10 covers autonomous hydroponic towers, distribution, sensing, fault isolation, maintenance, clearances and parts.
+- Use the [current habitat STEP](primary-habitat/farm/ASTRO-USA_ZR1_P04.zip) with the [site STEP](primary-habitat/mockup/ASTRO-USA_ZC01_P02.zip). For the cabin interior, use the [two-person detail STEP](primary-habitat/farm/ASTRO-USA_BAY_P03.zip) and [placement table](primary-habitat/farm/Quarters.csv).
+- The [archived operator guide](primary-habitat/controls/ASTRO-USA_Controls.pdf) and [archived DXFs](primary-habitat/controls/Stage09-Review.zip) preserve the old station labels. Refer to P04 for current assignments and hardware.
+- Request a change from Mission Control, switch to the crew terminal, and test local control, privacy and link loss. The 15 camera channels are simulated. Views in the six interior channels now use the CAD model.
 
 ## Stage 08 · Archived Zucrow P02 and instrument baseline
 

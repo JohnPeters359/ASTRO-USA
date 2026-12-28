@@ -3,10 +3,11 @@ import math,csv,json,sys
 from pathlib import Path
 from collections import Counter,defaultdict
 from decimal import Decimal
-pair='--quarters' in sys.argv
-D=Path('primary-habitat/controls' if pair else 'primary-habitat/instruments')
-issue='ZR1-P03-' if pair else 'ZR1-P02-'
-cfg=json.loads(Path('website/zucrow-crew.js' if pair else 'website/zucrow-flex.js').read_text().split('=',1)[1].strip().rstrip(';'))
+farm='--farm' in sys.argv
+pair=farm or '--quarters' in sys.argv
+D=Path('primary-habitat/farm' if farm else 'primary-habitat/controls' if pair else 'primary-habitat/instruments')
+issue='ZR1-P04-' if farm else 'ZR1-P03-' if pair else 'ZR1-P02-'
+cfg=json.loads(Path('website/zucrow-farm.js' if farm else 'website/zucrow-crew.js' if pair else 'website/zucrow-flex.js').read_text().split('=',1)[1].strip().rstrip(';'))
 S=cfg['layout']
 refs=json.loads(Path('tools/instruments/sources.json').read_text())
 def data(p):
@@ -20,7 +21,7 @@ units={b['tag']:[*b['mid'],1.5308,b['use']]for b in S['bays']}
 units.update(HUB=[0,0,1.5308,'Central hub'],AL=[33.645,0,1.5308,'Airlock'])
 primary=list(units)
 farms=[t for t in primary if t.startswith('F-')]
-assert len(primary)==42 and len(farms)==26 and cfg['info']['farm']==170
+assert len(primary)==42 and len(farms)==26 and cfg['info']['farm']==(35 if farm else 170)
 for t,(x,y) in S['goals'][0]:units[t]=[x,y,1.5308,'Side landing']
 zones=data('primary-habitat/mockup/ZC01-P02-use.csv')
 for key,x,y,w,h,_,_ in zones:
@@ -78,7 +79,7 @@ for t in ['AL','HUB','M-B8','U-A5','U-B4','C-A6']:
 for t in ['C-A4','C-A6','AL','M-B8','U-A5','U-B4','F-A1']+headers:
     put('DP',t,'At room boundary or filter bank','Local isolated I/O → EDGE-'+t)
     put('FAN',t,'Supply branch','Local isolated I/O → EDGE-'+t)
-for t in (('U-A3','U-A4','FX-01') if pair else ('U-A3','U-A4')):put('TV',t,'Linen wall, separate from the end doors','PLAY-U-A6 / dedicated video',-1.42,1.47,1.485)
+for t in (('U-A3','U-A4','CQ-03' if farm else 'FX-01') if pair else ('U-A3','U-A4')):put('TV',t,'Linen wall, separate from the end doors','PLAY-U-A6 / dedicated video',-1.42,1.47,1.485)
 put('PLAY','U-A6','Crew console service shelf','Wired LAN')
 group('Farms and fluids','Q16–17 / Q34–35','I058–063 / I134 / I136','Verify on a reference before use and after service. Log condition, lot, as-found and as-left readings. Follow the approved instrument interval.')
 item('PH','pH kit','EZO Complete USB with probe. One kit per segregated return. Verify compensation and liquid compatibility.','humi',chk='Check pH standards spanning use. Record slope, temperature and storage condition.')
@@ -110,13 +111,25 @@ put('CHEM','U-A5','Off-line service bench','Verified result → lab record')
 put('POT','C-A4','Isolated potable service boundary','Independent water QA / read-only status')
 for i,k in enumerate(['MABR','APMBR','SAMBR','FMBR','RO']):
     put('BIO','C-A4' if i!=3 else 'U-A5',k+' package boundary','Vendor panel → isolated gateway',label='BIO-'+k)
-for row in data(D/(issue+'Link-furnishings.csv')):
-    x,y,z=map(float,row[5:8]);t=min(headers,key=lambda k:abs(units[k][1]-y))
-    # Equipment centreline, not probe position. Wall and tier remain in the furnishing schedule.
-    put('RACK',t,row[2]+' / wall '+row[9],'BUS-'+t,xyz=(x,y,z),label='RACK-'+row[2])
-for t in headers:
-    N=sum(a[1]=='RACK' and a[2]==t for a in tags)
-    put('BUS',t,f'{N} cassettes, allow {math.ceil(N*2*1.25)} inputs',access(t,'Isolated fieldbus'))
+if farm:
+    parts['RACK'].update(reserve=13,how='One isolated watch kit per dedicated tower. Tracks leak, low level, high return, feed flow and local fault. Conditional gallery kits are outside this schedule.')
+    parts['BUS'].update(reserve=2,how='One isolated field collector per ten-tower bay. Reserve 8 points per tower and 25 percent expansion. No dependence on ground.')
+    for row in data(D/'Tower-locations.csv'):
+        if row[2]!='Bay':continue
+        k,t=row[:2]
+        put('RACK',t,k+' / independent local interlocks','BUS-'+t,xyz=tuple(map(float,row[3:6])),label='RACK-'+k)
+    for t in farms:put('BUS',t,'10 towers, 100 local points reserved',access(t,'Isolated fieldbus'))
+    item('ECL','Independent backup service','Dedicated power, controls, local indication and segregated connections. A package reservation only. Reconcile with Stage 23.',spare=0)
+    for i,title in enumerate(['CO2 removal','Oxygen and gas reserve','Air circulation and contaminants','Potable reserve and treatment','Waste isolation and temporary storage','Independent power and control'],1):
+        put('ECL','ECL-01',title,'Independent controller. Status only.',xyz=(24.75+(-1 if i<=3 else 1)*1.27,23+((i-1)%3-1)*1.80,1.5308),label='ECL-01-R'+str(i))
+else:
+    for row in data(D/(issue+'Link-furnishings.csv')):
+        x,y,z=map(float,row[5:8]);t=min(headers,key=lambda k:abs(units[k][1]-y))
+        # Equipment centreline, not probe position. Wall and tier remain in the furnishing schedule.
+        put('RACK',t,row[2]+' / wall '+row[9],'BUS-'+t,xyz=(x,y,z),label='RACK-'+row[2])
+    for t in headers:
+        N=sum(a[1]=='RACK' and a[2]==t for a in tags)
+        put('BUS',t,f'{N} cassettes, allow {math.ceil(N*2*1.25)} inputs',access(t,'Isolated fieldbus'))
 
 group('Access and safety','Q13 / Q31','I049–051 / I056–057 / I132–133','Independent system. Responsible authority sets coverage, listed devices and acceptance tests. Witness power and network loss before occupancy.')
 item('POS','Door-state contact','Unsupervised reed for a research trend only. Use a conditioned and isolated input. No inference of latch, seal or release.','contact',chk='Exercise each open and closed position. Trace faults locally. Never use the demo bit to permit entry.')
@@ -137,7 +150,7 @@ for i,(id,x,y,z,kind)in enumerate(points):
 for t in stations+['X1','X2','X3','X4']:
     put('CALL',t,'Approach, outside swing','Supervised call circuit')
 for t in stations:put('ALM',t,'Provisional coverage area','Independent local system')
-for t in ['HUB','AL','M-B8','C-A6','U-A5','C-A4','U-B4','U-A3','U-A4','MC']+headers+(['FX-01'] if pair else []):
+for t in ['HUB','AL','M-B8','C-A6','U-A5','C-A4','U-B4','U-A3','U-A4','MC']+headers+(['CQ-03','ECL-01'] if farm else ['FX-01'] if pair else []):
     put('GAS',t,'Location by hazard assessment','Independent local gas system')
 for t in ['C-A6','MC']:put('FIRE',t,'Local annunciator and infrastructure','Independent alarm network')
 for t in ['AL','MC']:put('MOB',t,'Portable issue dock','Local instrument')
@@ -317,9 +330,9 @@ write('Mission-crosswalk','Original|Stage 02 item|Stage 08 mapping|Accounting',c
 write('Evidence','Key|Title|Reference USD|Source URL|Review date',[[*r,'2026-12-28'] for r in refs.values()])
 # Explicit labor assumptions for two equivalent scopes. No labor dollars inferred for open vendor lines.
 for name,n,h,kind,rate in [
-    ('Stage and label network endpoints',len(routes),.5,'Student eligible',31.94),
-    ('Bench inventory and channel labels',len(stations),1,'Student eligible',31.94),
-    ('Prepare rack tag sheets',parts['RACK']['alloc'],.1,'Student eligible',31.94),
+    ('Stage and label network endpoints',len(routes),.5,'Student eligible',31.87 if farm else 31.94),
+    ('Bench inventory and channel labels',len(stations),1,'Student eligible',31.87 if farm else 31.94),
+    ('Prepare rack tag sheets',parts['RACK']['alloc'],.1,'Student eligible',31.87 if farm else 31.94),
     ('Check port mapping and test records',len(routes),.5,'Retained technical',46.08),
     ('Review rack and uplink budgets',len(sw),2,'Retained technical',46.08),
     ('Review camera framing and inhibit',len(views),.5,'Retained technical',46.08)]:
@@ -333,7 +346,7 @@ for period in ['Build','Annual']:
     totals[period]=[len(items),sum(t['rate']!=None for t in items),round(sum(t['amount']or 0 for t in items),2)]
 totals['paid'],totals['student']=[round(totals['Build'][2]+v,2)for v in staff]
 info=dict(parts=parts,tags=tags,units=units,refs=list(refs.values()),summary=summary,links=links,routes=routes,cameras=camera,channel=channel,job=job,totals=totals)
-Path('website/controls-data.js' if pair else 'website/instrument-data.js').write_text('const INSTRUMENTS='+json.dumps(info,ensure_ascii=False,separators=(',',':'))+';\n')
+Path('website/farm-instruments.js' if farm else 'website/controls-data.js' if pair else 'website/instrument-data.js').write_text('const INSTRUMENTS='+json.dumps(info,ensure_ascii=False,separators=(',',':'))+';\n')
 print(len(tags),'tags,',len(indoor),'indoor links',metres,'m',len(routes),'drops',len(points),'contacts')
 print(totals,staff)
 
