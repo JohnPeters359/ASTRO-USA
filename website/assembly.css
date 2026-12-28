@@ -45,3 +45,5 @@
  .cd .cdGrid>.cdView:has(#cdCanvas){position:sticky;top:14px;align-self:start;height:clamp(535px,calc(100dvh - 334px),840px)}
  .cd .cdGrid>.cdView:has(#cdCanvas) .cdFrame{min-height:0}
 }
+
+#cdFlex .sleep9 button[aria-pressed=true]{background:#096573}

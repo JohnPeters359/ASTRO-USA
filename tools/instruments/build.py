@@ -1,10 +1,12 @@
 """Stage 08. A physical instance is one tag. Spare parts and unopened supplies have no live tags."""
-import math,csv,json
+import math,csv,json,sys
 from pathlib import Path
 from collections import Counter,defaultdict
 from decimal import Decimal
-D=Path('primary-habitat/instruments')
-cfg=json.loads(Path('website/zucrow-flex.js').read_text().split('=',1)[1].strip().rstrip(';'))
+pair='--quarters' in sys.argv
+D=Path('primary-habitat/controls' if pair else 'primary-habitat/instruments')
+issue='ZR1-P03-' if pair else 'ZR1-P02-'
+cfg=json.loads(Path('website/zucrow-crew.js' if pair else 'website/zucrow-flex.js').read_text().split('=',1)[1].strip().rstrip(';'))
 S=cfg['layout']
 refs=json.loads(Path('tools/instruments/sources.json').read_text())
 def data(p):
@@ -63,7 +65,7 @@ item('DP','Differential pressure','Isolated transmitter with both sample ports. 
 item('FAN','Supply or return airflow','Duct flow and proof package with isolated readback. Require measured duct section and commissioned range.',spare=1)
 item('DIM','Research light control','One isolated local dimming group with status feedback and a local selector. Price driver matching and interface per zone. Excludes luminaires.',spare=3,chk='Verify readback, loss of data, local control and separation from emergency circuits.')
 item('TV','Recessed view assembly','Trim, retained screen, cabling, ventilation and manual blanking for a 1.50 × 0.85 m display envelope. No life safety role.',spare=0,chk='Check heat, scene scale, blanking and access with the view powered off.')
-item('PLAY','Paired display player','Synchronized local dual output, opt-in and offline scene cache. Verify link length and software.',spare=0)
+item('PLAY','Three-output display player' if pair else 'Paired display player',('Three independent locally blankable outputs and offline scene cache. Verify distribution, reach, isolation and cable paths.' if pair else 'Synchronized local dual output, opt-in and offline scene cache. Verify link length and software.'),spare=0)
 for t in stations:
     put('AIR',t,'Representative return, outside lamp or door plume',access(t,'I²C'),h=1.5)
     put('LUX',t,'Work-plane reference, away from screen',access(t,'I²C'),h=.85)
@@ -76,7 +78,7 @@ for t in ['AL','HUB','M-B8','U-A5','U-B4','C-A6']:
 for t in ['C-A4','C-A6','AL','M-B8','U-A5','U-B4','F-A1']+headers:
     put('DP',t,'At room boundary or filter bank','Local isolated I/O → EDGE-'+t)
     put('FAN',t,'Supply branch','Local isolated I/O → EDGE-'+t)
-for t in ('U-A3','U-A4'):put('TV',t,'Linen wall, separate from the end doors','PLAY-U-A6 / dedicated video',-1.42,1.47,1.485)
+for t in (('U-A3','U-A4','FX-01') if pair else ('U-A3','U-A4')):put('TV',t,'Linen wall, separate from the end doors','PLAY-U-A6 / dedicated video',-1.42,1.47,1.485)
 put('PLAY','U-A6','Crew console service shelf','Wired LAN')
 group('Farms and fluids','Q16–17 / Q34–35','I058–063 / I134 / I136','Verify on a reference before use and after service. Log condition, lot, as-found and as-left readings. Follow the approved instrument interval.')
 item('PH','pH kit','EZO Complete USB with probe. One kit per segregated return. Verify compensation and liquid compatibility.','humi',chk='Check pH standards spanning use. Record slope, temperature and storage condition.')
@@ -108,7 +110,7 @@ put('CHEM','U-A5','Off-line service bench','Verified result → lab record')
 put('POT','C-A4','Isolated potable service boundary','Independent water QA / read-only status')
 for i,k in enumerate(['MABR','APMBR','SAMBR','FMBR','RO']):
     put('BIO','C-A4' if i!=3 else 'U-A5',k+' package boundary','Vendor panel → isolated gateway',label='BIO-'+k)
-for row in data(D/'ZR1-P02-Link-furnishings.csv'):
+for row in data(D/(issue+'Link-furnishings.csv')):
     x,y,z=map(float,row[5:8]);t=min(headers,key=lambda k:abs(units[k][1]-y))
     # Equipment centreline, not probe position. Wall and tier remain in the furnishing schedule.
     put('RACK',t,row[2]+' / wall '+row[9],'BUS-'+t,xyz=(x,y,z),label='RACK-'+row[2])
@@ -126,7 +128,7 @@ item('FIRE','Life safety head end','Fire and gas design, supervised loops, indep
 item('MOB','Portable multi-gas provision','Hazard-selected portable monitoring including certified dock, accessories and service. Final allocation by safety team.',spare=1)
 item('FIELD','Field stop and call station','Independent yard safety and dispatch interface. Excludes motion and lifting hardware.',spare=0)
 item('LOCK','Transfer status package','Midpoint stow, two overlap positions, restraint and bridge status. Open-marker midpoint only. No pressure cycle or motion enable.',spare=0)
-points=data(D/'ZR1-P02-datums.csv')+[[k,x,y,1.5308,'Side exit']for k,(x,y)in S['goals'][0]]
+points=data(D/(issue+'datums.csv'))+[[k,x,y,1.5308,'Side exit']for k,(x,y)in S['goals'][0]]
 for i,(id,x,y,z,kind)in enumerate(points):
     t=id.rsplit('-',1)[0] if '-' in id else id
     xyz=tuple(map(float,(x,y,z)))
@@ -135,7 +137,7 @@ for i,(id,x,y,z,kind)in enumerate(points):
 for t in stations+['X1','X2','X3','X4']:
     put('CALL',t,'Approach, outside swing','Supervised call circuit')
 for t in stations:put('ALM',t,'Provisional coverage area','Independent local system')
-for t in ['HUB','AL','M-B8','C-A6','U-A5','C-A4','U-B4','U-A3','U-A4','MC']+headers:
+for t in ['HUB','AL','M-B8','C-A6','U-A5','C-A4','U-B4','U-A3','U-A4','MC']+headers+(['FX-01'] if pair else []):
     put('GAS',t,'Location by hazard assessment','Independent local gas system')
 for t in ['C-A6','MC']:put('FIRE',t,'Local annunciator and infrastructure','Independent alarm network')
 for t in ['AL','MC']:put('MOB',t,'Portable issue dock','Local instrument')
@@ -331,6 +333,32 @@ for period in ['Build','Annual']:
     totals[period]=[len(items),sum(t['rate']!=None for t in items),round(sum(t['amount']or 0 for t in items),2)]
 totals['paid'],totals['student']=[round(totals['Build'][2]+v,2)for v in staff]
 info=dict(parts=parts,tags=tags,units=units,refs=list(refs.values()),summary=summary,links=links,routes=routes,cameras=camera,channel=channel,job=job,totals=totals)
-Path('website/instrument-data.js').write_text('const INSTRUMENTS='+json.dumps(info,ensure_ascii=False,separators=(',',':'))+';\n')
+Path('website/controls-data.js' if pair else 'website/instrument-data.js').write_text('const INSTRUMENTS='+json.dumps(info,ensure_ascii=False,separators=(',',':'))+';\n')
 print(len(tags),'tags,',len(indoor),'indoor links',metres,'m',len(routes),'drops',len(points),'contacts')
 print(totals,staff)
+
+if pair:
+    # Map the detailed insert into single-owner purchasing groups, without pricing it twice.
+    cabin=data(D/'Cabin-components.csv')
+    groups=[
+        ('Bed base and drawer set',[42,53], [46,47,48,49,57,58,59,60],'Furniture','Include two fronts and two pulls per base.'),
+        ('Mattress',[43,54],[],'Furniture','Review fit, cleaning and replacement cover.'),
+        ('Pillow',[44,55],[],'Textiles','No loose storage in door arcs.'),
+        ('Bedding set',[45,56],[],'Textiles','Folded envelope only. Specify sheets and cleaning stock.'),
+        ('Reading rail',[50,61],[],'Lighting','Include service access and mounting.'),
+        ('Curtain and track',[51,62],[52,63],'Privacy','Check deployed motion, material and ventilation.'),
+        ('Linen case',[64],[65,66],'Furniture','Include sliding fronts.'),
+        ('Retained display and trim',[68],[67,69,70,71,72],'TV','In instrumentation BOM. Include support, heat removal and cabling.'),
+        ('Shared worktop',[73],[],'Furniture','Resolve support, anchorage and seating.'),
+        ('Personal locker',[74,77],[75,76,78,79],'Furniture','Include front and pull.'),
+        ('Control panel and rail',[81],[80,82],'DIM','Coordinate with the dimmer and include backing.'),
+        ('Task light',[83],[],'Lighting','Coordinate with room lighting and controller.')]
+    covered=[]
+    scopes=[]
+    for name,ids,other,owner,detail in groups:
+        covered+=ids+other
+        rr=[cabin[n-1]for n in ids]
+        assert len({tuple(r[6:9])for r in rr})==1
+        scopes.append([name,*rr[0][6:9],len(ids),len(ids)*len(data(D/'Quarters.csv')), ' + '.join(cabin[n-1][0]for n in sorted(ids+other)),owner,'Quote needed',detail])
+    assert sorted(covered)==list(range(42,84))
+    write('Cabin-fitout','Package|Principal L mm|Principal W mm|Principal H mm|Each room|Three rooms|Detail IDs|Owner or instrument SKU|Price status|Boundary',scopes)

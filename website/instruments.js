@@ -1,5 +1,5 @@
 'use strict';
-// The six demonstration feeds remain synthetic. This page only queries the Stage 08 design record.
+// The instrument schedule backs both simulated desks. No hardware drivers.
 const InstStudy=(()=>{
  const d=INSTRUMENTS,choices=new Map(),list=Object.values(d.parts);
  const unit=p=>choices.has(p.id)?choices.get(p.id):p.rate;
@@ -24,7 +24,7 @@ const InstStudy=(()=>{
  return {price,cash,list,unit,choices,change,csv};
 })();
 function instrumentPage(){
- const d=INSTRUMENTS, {price,cash,list,unit,choices,change}=InstStudy, path='primary-habitat/instruments/';
+ const d=INSTRUMENTS, {price,cash,list,unit,choices,change}=InstStudy, path='primary-habitat/controls/';
  const local=(file,label)=>download(path+file,label);
  const tab=location.hash.split('/')[2]||'map',labs={map:'Device map',budget:'Parts & cost',wiring:'Connections',service:'Service & evidence'};
  const name=Object.hasOwn(labs,tab)?tab:'map';
@@ -34,15 +34,15 @@ function instrumentPage(){
  const options=a=>a.map(([v,t])=>'<option value="'+val(v)+'">'+val(t)+'</option>').join('');
  const ref=rid=>{const a=d.refs.find(t=>t[0]===rid);return a?outside(a[3],val(a[0])+' ↗'):'Quote'};
  const cards=items=>'<div class="insStats">'+items.map(([n,t])=>'<div><b>'+val(n)+'</b><span>'+val(t)+'</span></div>').join('')+'</div>';
- main.innerHTML='<div class="sheet mission ins">'+toolbar('Instrumentation','',outside(path+'ASTRO-USA_Instrumentation.pdf','Review drawings','outline')+'<a class="primary" href="#habitat/assembly/flex">3D flex bays →</a>','STAGE 08  /  ZUCROW   •   ZR1 P02')+
-   '<nav class="mnav">'+Object.entries(labs).map(([k,v])=>link(k,v)).join('')+'<a href="#control">Camera demo ↗</a></nav><div id="insMain"></div>'+
-   '<section class="paper insFiles"><h2>Team files</h2><div class="subnav">'+file('Instrumentation-BOM')+file('Device-schedule')+file('Service-log')+local('Stage08-Review.zip','DXF and data package')+local('ASTRO-USA_ZR1_P02.zip','ZR1 P02 STEP')+'</div><p>Earth analog concept for review. Coordinates are reservations in metres. Verify mounting, privacy, cable paths, licensing and life safety independently before installation.</p></section></div>';
+ main.innerHTML='<div class="sheet mission ins">'+toolbar('Instrumentation','',outside(path+'ASTRO-USA_Controls.pdf','Review drawings','outline')+'<a class="primary" href="#habitat/assembly/quarters">3D quarters →</a>','STAGE 09  /  ZUCROW   •   ZR1 P03')+
+   '<nav class="mnav">'+Object.entries(labs).map(([k,v])=>link(k,v)).join('')+'<a href="#control/ground/cameras">Camera desk ↗</a></nav><div id="insMain"></div>'+
+   '<section class="paper insFiles"><h2>Team files</h2><div class="subnav">'+file('Instrumentation-BOM')+file('Device-schedule')+local('Cabin-fitout.csv','Cabin fit-out')+file('Service-log')+local('Stage09-Review.zip','DXF and data package')+local('ASTRO-USA_ZR1_P03.zip','ZR1 P03 STEP')+'</div><p>Earth analog concept for review. Coordinates are reservations in metres. Verify mounting, privacy, cable paths, licensing and life safety independently before installation.</p></section></div>';
  const out=el('insMain');
  function map(){
     const l=ZUCROW_ONE.layout;
     let t=location.hash.split('/')[3];if(!Object.hasOwn(d.units,t))t='FX-01';
     const field=['MC','Y','RV','PV1','PV2'],box=(x,y,w,h,c,r=3)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+c+'"/>';
-    out.innerHTML='<div class="insLayout"><section class="insView"><div><b id="insMapHead"></b><div><button id="insCabin">Habitat</button><button id="insField">Site</button></div></div><div id="insMap"></div><div class="insLegend"><span>F · crops</span><span>FX · flexible</span><span>LG · gallery</span><span>X · exits</span></div></section>'+
+    out.innerHTML='<div class="insLayout"><section class="insView"><div><b id="insMapHead"></b><div><button id="insCabin">Habitat</button><button id="insField">Site</button></div></div><div id="insMap"></div><div class="insLegend"><span>F · crops</span><span>FX-02 / 03 · flex</span><span>LG · gallery</span><span>X · exits</span></div></section>'+
     '<aside class="paper"><label>Station<select id="insZone">'+options(Object.entries(d.units).map(([k,v])=>[k,k+' · '+v[3]]))+'</select></label><div id="insSummary"></div></aside></div>'+
     '<section class="paper"><div class="insHead"><h2 id="insTitle"></h2><label>Find tag or equipment<input id="insFind" type="search" placeholder="Try CAM-04 or pH"></label><button id="insAll" class="outline">All stations</button></div><div id="insRows" class="insRows"></div></section>';
     function draw(){
@@ -60,7 +60,7 @@ function instrumentPage(){
          art+='<text x="366" y="598" fill="#d5e7ed" font-size="14">Local planning grid · MC marker enlarged</text>';
       }else{
          for(const [[a,b],[x,y]]of l.lines[0])art+='<path d="M'+X(a)+' '+Y(b)+'L'+X(x)+' '+Y(y)+'" stroke="#36516a" stroke-width="32" stroke-linecap="round"/>';
-         for(const b of l.bays)art+=pick(b.tag,X(b.mid[0]),Y(b.mid[1]),40,66,b.tag.startsWith('FX')?'#805ead':b.tag.startsWith('F-')?'#16736b':b.tag[0]==='M'?'#87583e':'#466c92',11.8);
+         for(const b of l.bays)art+=pick(b.tag,X(b.mid[0]),Y(b.mid[1]),40,66,ZUCROW_ONE.cabin?.crew[b.tag]?'#14668b':b.tag.startsWith('FX')?'#805ead':b.tag.startsWith('F-')?'#16736b':b.tag[0]==='M'?'#87583e':'#466c92',11.8);
          for(const [k,[x,y]]of Object.entries(d.units))if(k.startsWith('LG')||k==='AL'||k==='HUB'||/^X\d/.test(k)||k.startsWith('IDF')){
              const offset=k.startsWith('LG')?39:0;
              art+=pick(k,X(x)+offset,Y(y),k==='AL'?52:k.startsWith('IDF')?44:34,24,k.startsWith('X')?'#92533c':'#152c41',11);
@@ -73,7 +73,7 @@ function instrumentPage(){
       const here=d.tags.filter(r=>r[2]===t),[x,y,z,use]=d.units[t],rack=d.routes.filter(r=>here.some(tag=>tag[0]===r[0]));
       const coord=[x,y,z].map(a=>a.toFixed(2)).join(' / ');
       el('insSummary').innerHTML='<h2>'+val(use)+'</h2><div class="insBig">'+here.length+'<small> location tags</small></div><p>Hub X / Y / Z in m<br><b>'+coord+'</b></p>'+
-         '<p>'+val(rack.length?'Cable assignments · '+rack.map(r=>r[1]+':'+r[2]).join(', '):'See device schedule for the connection boundary.')+'</p><p>'+val(t.startsWith('FX')?'A and B remain open for passage. Only common services are included. A change of mission needs a fit and load review.':site?'The station point represents a service area. Verify field positions and routes on site.':'Tag anchors identify the room or interface. Positions sharing an anchor still need a mounting survey.')+'</p><a class="textlink" href="#control/instruments/budget">Price the equipment →</a>';
+         '<p>'+val(rack.length?'Cable assignments · '+rack.map(r=>r[1]+':'+r[2]).join(', '):'See device schedule for the connection boundary.')+'</p><p>'+val(ZUCROW_ONE.cabin?.crew[t]?'Two berths with a local display and independent gas allowance. Exclude all camera sightlines.':t.startsWith('FX')?'A and B remain open for passage. Only common services are included. A change of mission needs a fit and load review.':site?'The station point represents a service area. Verify field positions and routes on site.':'Tag anchors identify the room or interface. Positions sharing an anchor still need a mounting survey.')+'</p><a class="textlink" href="#control/instruments/budget">Price the equipment →</a>';
       for(const el0 of $$('[data-station]',out)){el0.onclick=()=>choose(el0.dataset.station);el0.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();el0.click()}}}
       rows();
     }
@@ -116,7 +116,7 @@ function instrumentPage(){
     el('insReset').onclick=()=>{choices.clear();renderPrices();totals()};
     el('insQuery').oninput=el('insFilter').onchange=el('insOpen').onchange=renderPrices;
     el('insCSV').onclick=()=>{
-       const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',InstStudy.csv()],{type:'text/csv;charset=utf-8'}));a.download='ZR1-P02-prices.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+       const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',InstStudy.csv()],{type:'text/csv;charset=utf-8'}));a.download='ZR1-P03-prices.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
     };
     totals();renderPrices();
  }

@@ -1,7 +1,8 @@
 """Review drawings I-500 to I-517. Shared sheet style with A-200."""
 import csv,sys,json
 from pathlib import Path
-D=Path("primary-habitat/instruments")
+crew9="--quarters" in sys.argv
+D=Path("primary-habitat/controls" if crew9 else "primary-habitat/instruments")
 def data(path):return json.loads(Path(path).read_text().split("=",1)[1].strip().rstrip(";"))
 def centered(x,y,w,h):return [x-w/2,y-h/2,w,h]
 import ezdxf, zipfile
@@ -18,9 +19,9 @@ logos=[ImageReader(Image.open('website/'+n+'.webp').convert('RGBA')) for n in ('
 W,H=2592,1728
 ink='#142f49';teal='#006b62';blue='#225788';gold='#95631d';red='#a33e2e';gray='#48627a'
 line='#b2c8d5';ice='#eff5f8';mint='#d4ede5';sand='#fbefcc';tint='#dcebf6';pink='#fbe7df';white='#ffffff'
-stem='ASTRO-USA_Instrumentation'
+stem='ASTRO-USA_Controls' if crew9 else 'ASTRO-USA_Instrumentation'
 c=Canvas(str(D/(stem+'.pdf')),pagesize=(W,H),invariant=1)
-c.setTitle('ASTRO-USA   /   Instrument review   •   08')
+c.setTitle('ASTRO-USA   /   Quarters and controls   •   09' if crew9 else 'ASTRO-USA   /   Instrument review   •   08')
 c.setAuthor('ASTRO-USA   /   Purdue SEARCH team review')
 def word(x,y,t,s=24,f='r',col=ink,maxw=None,align='l',angle=0):
     t=str(t)
@@ -48,22 +49,28 @@ def rect(x,y,w,h,fill=white,edge=None):
     c.setFillColor(color(fill));c.setStrokeColor(color(edge or fill))
     c.rect(x,y,w,h,stroke=int(bool(edge)),fill=1)
 def title(j,code,name,typ,scale=0):
+    if crew9 and code.startswith("I-"):j+=5
+    if crew9:typ=typ.replace("ZR1 P02","ZR1 P03").replace("FX-01 to FX-03","FX-02 and FX-03")
     c.bookmarkPage(code);c.addOutlineEntry(code+'   '+name,code)
     rect(32,32,W-64,H-64,white,ink)
     for i,l in enumerate(logos):c.drawImage(l,62+i*120,1559,112,116,mask='auto',preserveAspectRatio=True)
     word(321,1646,'ASTRO-USA     /     PURDUE SEARCH     /     INSTRUMENTATION',21,'m',teal)
     word(318,1573,name,54,'h',ink,1640)
-    word(2515,1646,'08     /     '+typ.upper(),20,'m',gray,512,'r')
+    word(2515,1646,('09' if crew9 else '08')+'     /     '+typ.upper(),20,'m',gray,512,'r')
     word(2515,1584,code,51,'h',blue,540,'r')
     path([(32,1533),(2560,1533)],ink);path([(32,164),(2560,164)],ink)
     word(75,108,'PRELIMINARY    /    FOR TEAM REVIEW ONLY',27,'b',red)
     word(75,65,'No fabrication, lifting, flight, pressure or occupancy release.',21,'r',gray)
-    word(1075,110,'P01      /      28 DEC 2026      /      ARCH D     36 × 24 IN',21,'m')
+    word(1075,110,('P03' if crew9 else 'P01')+'      /      28 DEC 2026      /      ARCH D     36 × 24 IN',21,'m')
     word(1075,65,'1 : '+str(scale)+' at 100%   •   DXF in metres   •   Verify 4 in bar' if scale else 'Reference schedule   /   dimensions in metres unless noted',21,'r',gray)
     for i in range(4):rect(1912+72*i,83,72,16,ink if i%2==0 else white,ink)
     word(2056,114,'4 in',17,'m',gray,150,'c')
-    word(2484,80,f'{j:02} / 18',33,'m',ink,220,'r')
+    word(2484,80,f'{j:02} / '+('23' if crew9 else '18'),33,'m',ink,220,'r')
 def note(x,y,w,head,body,n='',s=24):
+    if crew9:
+        body=body.replace('The violet FX positions are unassigned.', 'Green marks paired cabins U-A3, U-A4 and FX-01. Violet marks FX-02 and FX-03.').replace('site +Y for FX-01 and FX-02','site +Y for FX-02')
+        body=body.replace('Stage 09 should test network loss and independent local access.', 'OP-605 tests simulated loss. Verify independent local access on hardware.').replace('The existing 12 readings and six tiles are simulations. No live crew monitoring is enabled. Controlled failure exercises, overrides, screen logic and crew actions belong to Stage 09.', 'The console has 12 simulated readings and 15 synthetic previews. The crew can inhibit each preview. OP-603 to OP-605 cover the controls and tests.')
+        body=body.replace('Stage 08 replaces MC01','The updated schedule replaces MC01')
     if n:word(x,y,n,21,'m',teal)
     word(x+(64 if n else 0),y,head,30,'h',ink,w-70)
     return para(x,y-44,w,body,s)
@@ -114,7 +121,7 @@ class Plate:
     def finish(self,note=(-38,-46)):
         from ezdxf import zoom
         self.d.layers.add('REVIEW',color=1)
-        self.m.add_text('ASTRO-USA | '+self.code+' | P01 | METRES | STUDY ONLY - NO BUILD OR OCCUPANCY RELEASE',height=16/self.k,
+        self.m.add_text('ASTRO-USA | '+self.code+(' | P03' if crew9 else ' | P01')+' | METRES | STUDY ONLY - NO BUILD OR OCCUPANCY RELEASE',height=16/self.k,
                         dxfattribs={'layer':'REVIEW'}).set_placement(note)
         zoom.extents(self.m)
         assert not self.d.audit().errors
@@ -122,7 +129,7 @@ class Plate:
         c.showPage()
 
 # H is the drawing height in this file. Geometry constants stay in model.py.
-P=data("website/zucrow-flex.js")["layout"]
+P=data("website/zucrow-crew.js" if crew9 else "website/zucrow-flex.js")["layout"]
 violet='#705592';lav='#eae3f5';teal2='#007360';orange='#af5427'
 def sheet(i,head,cat,scale):
     code=f'I-{500+i}';title(i+1,code,head,cat,scale)
@@ -163,7 +170,7 @@ def caption(x,y,w,t):
     rect(x,y-45,w,45,tint)
     word(x+14,y-30,t,21,'b',ink,w-28)
 
-M=data('website/instrument-data.js')
+M=data('website/controls-data.js' if crew9 else 'website/instrument-data.js')
 B=M['parts'];tot=M['totals'];T=M['tags']
 cash=lambda x:'Open' if x==None else f'\u0024{x:,.2f}'
 def caption(x,y,w,t):
@@ -174,6 +181,7 @@ def base(a,key=''):
     for b in P['bays']:
         x,y=b['mid'];t=b['tag']
         col,fill=(violet,lav)if t.startswith('FX')else(teal,mint)if t.startswith('F-')else(gold,sand)if t[0]=='M'else(blue,tint)
+        if crew9 and t in {'U-A3','U-A4','FX-01'}:col,fill='#00665a','#95daca'
         if key=='cam':col,fill=gray,ice
         box(a,b['box'],'BAY',col,fill)
         if key!='cam':
@@ -187,16 +195,21 @@ def base(a,key=''):
     if key!='cam':a.tx(0,0,'H',17);a.tx(33.645,0,'AL',17)
 def heads(n,items,y=1463):
     for i,(h,b)in enumerate(items):note(82+int(2440/n)*i,y,int(2440/n)-64,h,b,s=21)
-textsheet(0,'Zucrow instrumentation and flex bays','Stage 08   /   coordination')
-pic('P02',78,334,1540)
-caption(78,334,1540,'ZR1 P02   /   40 long bays, one hub and one airlock. Three violet bands identify the new mission spaces.')
-panel()
-notes([
- ('Review scope','I-501 to I-505 locate the acquisition stations, dual-end interfaces, camera proposals and field links. Use the location register to find individual tags. All positions are planning references and require a mounting survey.'),
- ('Revised assembly','FX-01, FX-02 and FX-03 fill the three open positions. The same 90 × 76 m pad accommodates the revised arrangement. The three bays share the standard shell and are open for dry mission equipment.'),
- ('Budget boundary',f'Of 72 initial lines, 35 have public price references. Their subtotal is {cash(tot["Build"][2])}. Including the limited setup hours gives {cash(tot["student"])} with student setup or {cash(tot["paid"])} paid. See I-514 for exclusions.'),
- ('Before ordering','Review the 37 unpriced initial packages, confirm campus permissions, and resolve power, mounting, metrology, emergency coverage and network capacity. Obtain written acceptance for wet areas and field work. No life safety function relies on the research system.')])
-c.showPage()
+if crew9:
+    sys.path.insert(0,'tools/controls')
+    import sheets9
+    sheets9.intro(globals())
+else:
+    textsheet(0,'Zucrow instrumentation and flex bays','Stage 08   /   coordination')
+    pic('P02',78,334,1540)
+    caption(78,334,1540,'ZR1 P02   /   40 long bays, one hub and one airlock. Three violet bands identify the new mission spaces.')
+    panel()
+    notes([
+     ('Review scope','I-501 to I-505 locate the acquisition stations, dual-end interfaces, camera proposals and field links. Use the location register to find individual tags. All positions are planning references and require a mounting survey.'),
+     ('Revised assembly','FX-01, FX-02 and FX-03 fill the three open positions. The same 90 × 76 m pad accommodates the revised arrangement. The three bays share the standard shell and are open for dry mission equipment.'),
+     ('Budget boundary',f'Of 72 initial lines, 35 have public price references. Their subtotal is {cash(tot["Build"][2])}. Including the limited setup hours gives {cash(tot["student"])} with student setup or {cash(tot["paid"])} paid. See I-514 for exclusions.'),
+     ('Before ordering','Review the 37 unpriced initial packages, confirm campus permissions, and resolve power, mounting, metrology, emergency coverage and network capacity. Obtain written acceptance for wet areas and field work. No life safety function relies on the research system.')])
+    c.showPage()
 a=plate(1,'Habitat instrument stations','ZR1 P02  /  deck',160,819,848)
 base(a)
 for i,y in enumerate([-29.25,-16.75,-4.25,4.25,16.75,29.25],1):
@@ -360,8 +373,8 @@ for j in range(2):
     para(80,326,2370,'Reference prices reviewed December 28, 2026. A blank rate denotes a specification, policy or wage source. Recheck surcharges, units and pack size. These are comparison prices. Hardware, installation compatibility and purchase terms are unconfirmed. Full links appear in Evidence.csv.',22)
     c.showPage()
 c.save()
-with zipfile.ZipFile(D/'Stage08-Review.zip','w',zipfile.ZIP_DEFLATED)as z:
+with zipfile.ZipFile(D/('Stage09-Review.zip' if crew9 else 'Stage08-Review.zip'),'w',zipfile.ZIP_DEFLATED)as z:
     for p in sorted(D.iterdir()):
         if p.suffix in {'.csv','.dxf'}:z.write(p,p.name)
-Path('website/instrument-files.js').write_text('const INSTRUMENT_FILES='+json.dumps([[p.as_posix(),p.stat().st_size]for p in sorted(D.iterdir())])+';\n')
-print('18 sheets, 5 scaled plans, ZIP and file index built')
+Path('website/controls-files.js' if crew9 else 'website/instrument-files.js').write_text(('const CONTROLS_FILES=' if crew9 else 'const INSTRUMENT_FILES=')+json.dumps([[p.as_posix(),p.stat().st_size]for p in sorted(D.iterdir())])+';\n')
+print(('23 sheets, 7 scaled plans' if crew9 else '18 sheets, 5 scaled plans')+', ZIP and file index built')

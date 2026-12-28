@@ -19,70 +19,15 @@ function control(){
  if(location.hash.startsWith('#control/instruments'))return instrumentPage();
  if(location.hash==='#control/cad')return assemblyPage();
  let [,section,node]=location.hash.split('/');
- const tabs={'':'Camera wall',crew:'Crew terminal',walk:'Walkthrough',windows:'Virtual windows',links:'Connections',instruments:'Instruments',kit:'Early allowances'};
- const active=Object.hasOwn(tabs,section)?section:'';
- const crew=active==='crew',watch=!active;
- let room=Object.hasOwn(roomSet,node)?node:crew?'B':active==='walk'?'H':'M';
- if(watch&&(!cams.includes(room)||section!=='camera'))room='M';
- main.innerHTML=`<div class="sheet mission mc">${toolbar(crew?'Crew terminal':'Mission Control','',`<a class="outline" href="#mission">${ico('BookOpen',16)}Mission brief</a>`,'Purdue analog   /   Simulation only')}${navTabs('control',tabs,active)}<section id="mcbody"></section></div>`;
+ if(!['walk','windows','links','kit'].includes(section))return consolePage();
+ const tabs={'':'Operator console',crew:'Crew terminal',walk:'Walkthrough',windows:'Window study',links:'Connections',instruments:'Instruments',kit:'Early allowances'};
+ const room=Object.hasOwn(roomSet,node)?node:'H';
+ main.innerHTML='<div class="sheet mission mc">'+toolbar('Mission Control','', '<a class="outline" href="#control">Operator console</a>', 'Concept archive   /   Separate simulation')+navTabs('control',tabs,section)+'<section id="mcbody"></section></div>';
  const host=el('mcbody');
- if(active==='windows')return windowStudy(host);
- if(active==='walk')return tour(host,room);
- if(active==='kit')return quoteDesk(host,'Control_equipment');
- if(active==='links')return connectionPanel(host);
- host.innerHTML=`<div class="ribbon"><div><span id="online"></span><b id="time"></b></div><button id="fault"></button></div>
- <div class="mcgrid"><div class="visual-block"><section id="cameras"></section><div id="readouts"></div></div>
- <aside><div class="paper"><div class="eyeline">${tag(crew?'B  /  local computer':'M  /  two operator desks')}<span class="statusTag">MOCK</span></div><h2>${crew?'Inside the commons':'Outside the habitat'}</h2>${locationMap(room,crew?'sensor':'watch')}
- <p>${crew?'Crew can see local instruments through a ground outage. Select a module to find its channels.':'The ground room is planned inside ADM. Discovery Park and Zucrow use a separate building with a restroom and break room. All locations await assignment. The dashed line represents the data link. Positions are schematic.'}</p>
- <a class="primary wide" href="#control/walk/${room}">${ico('Move3d',19)}Enter ${esc(roomSet[room].toLowerCase())}</a></div>
- <div class="paper"><h3>Exercise log</h3><div id="events"></div><p>Local demonstration only. No audio, recording, real sensors or control commands.</p></div></aside></div>`;
- const fault=el('fault');
- function connections(){
-   fault.textContent=sim.hold===null?'Test ground link loss':'Restore ground link';
-   el('online').textContent=sim.hold===null?(crew?'Onboard data • Ground linked':'Ground linked • Simulated'):crew?'Onboard data • Ground offline':'Ground offline • Last values held';
-   el('online').parentNode.parentNode.classList.toggle('fail',sim.hold!==null);
-   el('events').innerHTML=sim.history.map(line=>`<div>${esc(line)}</div>`).join('')||'<div>00:00:00   Simulation started</div>';
-   const camera=(k,large=false)=>{
-     const blocked=sim.hold!==null||sim.black.has(k);
-     const info=sim.hold!==null?'Link lost':'View inhibited';
-     return `<a href="#control${large?'':'/camera/'+k}" class="feed ${large?'large':''}" aria-label="${large?'All cameras':camID(k)+' '+roomSet[k]}">${blocked?`<b>${ico('EyeOff')} ${info}</b>`:`<img src="${roomUrl(k,true)}" alt="Illustration of ${roomSet[k]}">`}<span>${camID(k)} &nbsp; ${roomSet[k]}</span><i>SIM</i></a>`;
-   };
-   if(watch)el('cameras').innerHTML=room==='M'?`<div class="imagegrid">${cams.map(k=>camera(k)).join('')}</div><p class="foot">Six rendered camera positions. Select a view to inspect its route or test privacy mode. Private areas have no cameras.</p>`:
-    `${camera(room,true)}<div class="subnav"><a class="textlink" href="#control">${ico('ArrowLeft')}Camera wall</a><a class="textlink" href="#control/walk/${room}">Walk inside ${ico('Move3d')}</a><button class="outline" id="privacy">${sim.black.has(room)?'Restore view':'Test privacy mode'}</button></div><p class="foot">${camID(room)} → PoE port 0${1+cams.indexOf(room)} → local gateway → ground viewer. The still image represents the proposed field of view. ${room==='E'?'Inhibit during changing.':''}</p>`;
-   if(el('privacy'))el('privacy').onclick=()=>{const hide=!sim.black.has(room);if(hide)sim.black.add(room);else sim.black.delete(room);logDemo(camID(room)+(hide?' hidden':' restored'));connections();el('privacy').focus()};
-   tick();
- }
- const channels=MISSION.Telemetry;
- function tick(){
-   const now=mcTime(),held=sim.hold!==null&&!crew,t=Math.floor((held?sim.hold:now)/Field.dt)*Field.dt;
-   const v=Field.values(t);
-   el('time').textContent='T+ '+stamp(now);
-   const precision=[2,3,0,1,1,1,1,1,1,1,3,1];
-   const order=channels.map((r,i)=>i).sort((a,b)=>Number(channels[b][3]===room)-Number(channels[a][3]===room));
-   const card=i=>{
-     let [id,name,u,k,place]=channels[i];
-     const history=Array.from({length:31},(_,j)=>Field.values(t-60+j*2)[i]);
-     const lo=Math.min(...history),hi=Math.max(...history);
-     const trace=history.map((x,n)=>`${n*3},${25-21*(x-lo)/(hi-lo||1)}`).join(' ');
-     return `<a class="point ${k===room?'selected':''}" href="#control/walk/${k}" title="${esc(place)} · Enter ${roomSet[k]}"><div><b>${name}</b><small>${id}</small></div><strong>${v[i].toFixed(precision[i])} <em>${u}</em></strong><svg viewBox="0 0 90 30" aria-hidden="true"><polyline points="${trace}" fill="none" stroke="${held?'#b34d26':'#137774'}" stroke-width="2"/></svg><small>${place}</small></a>`;
-   };
-   const target=el('readouts');
-   if(!target.children.length){
-     target.innerHTML=`<div class="streambar"><h2>${crew?'Local readings':'Habitat sensors'}</h2><span id="sampleage"></span></div><div class="pointgrid"></div><p class="foot">Synthetic data every 2 s. Each trace shows 60 s on its own scale, including simulated history. Select a reading to visit its location. ${crew&&room==='M'?'Ground room has no habitat sensor.':''} <a href="#control/links">Model and units</a></p>`;
-   }
-   el('sampleage').textContent=(held?'STALE  ·  ':'')+stamp(t)+'   /   '+(now-t)+' s old';
-   el('sampleage').classList.toggle('stale',held);
-   const grid=$('.pointgrid',target);
-   if(!grid.childElementCount)grid.innerHTML=order.map(card).join('');
-   else for(const [n,i] of order.entries()){
-     const tile=grid.children[n],tmp=document.createElement('div');tmp.innerHTML=card(i);
-     $('strong',tile).innerHTML=$('strong',tmp).innerHTML;
-     $('polyline',tile).setAttribute('points',$('polyline',tmp).getAttribute('points'));
-     $('polyline',tile).setAttribute('stroke',$('polyline',tmp).getAttribute('stroke'));
-   }
- }
- fault.onclick=()=>{sim.hold=sim.hold===null?mcTime():null;logDemo(sim.hold===null?'Ground link restored':'Link lost • Crew data local');connections()};
- connections();let timer=setInterval(tick,1000);clean=()=>clearInterval(timer);
+ if(section==='windows')return windowStudy(host);
+ if(section==='walk')return tour(host,room);
+ if(section==='kit')return quoteDesk(host,'Control_equipment');
+ return connectionPanel(host);
 }
 function connectionPanel(host){
  host.innerHTML=`<div class="pair"><div class="paper"><h2>How the two desks connect</h2>
@@ -153,7 +98,7 @@ function tour(host,k){
 function quoteDesk(host,key){
  const crew=key==='Control_equipment',rows=MISSION[key],q=sim.quotes;
  host.innerHTML=`<div class="paper"><h2>${crew?'Early ground and crew allowances':'Surface equipment and farm prototypes'}</h2><p>${crew?'Two ground desks, one local terminal, six observation zones and one spare camera. Each row maps to the indoor and outdoor cost alternatives. Choose one project option.':'Prototype quantities include two analog suits and one parked transfer test article. Price the yard as an engineered package and avoid double counting supplier scope. Farm rows are unit prototypes.'} Enter unit quotes in USD. Blank values stay unpriced. Export before reloading.</p><div class="subnav">${download(loadout(key),'Blank quote CSV')}<button class="primary" id="outquote">Export entries</button></div><div id="costread"></div></div>
- ${crew?'<p><a class="textlink" href="#control/instruments">Use the Stage 08 tag schedule and prices →</a> The early rows below overlap the current budget. Keep the two estimates separate.</p>':''}<div class="tabular"><table><thead><tr><th>Tag</th><th>Item and scope</th><th>Count</th><th>${crew?'Cost IDs':'Package'}</th><th>Unit USD</th><th>Extended</th></tr></thead><tbody>${rows.map(([id,name,n,u,period,pack,loc,maint])=>`<tr><td class="mono">${id}</td><td><b>${esc(name)}</b><small>${esc(loc)}</small><small>${esc(maint)}</small></td><td>${n} ${u}<small>${period}</small></td><td>${esc(pack)}</td><td><input class="mcprice" data-quote="${id}" value="${q[id]??''}" type="number" min="0" max="999999999" step="0.01" placeholder="Open" aria-label="${id} unit price"></td><td id="tot${id}"></td></tr>`).join('')}</tbody></table></div>`;
+ ${crew?'<p><a class="textlink" href="#control/instruments">Use the Current tag schedule and prices →</a> The early rows below overlap the current budget. Keep the two estimates separate.</p>':''}<div class="tabular"><table><thead><tr><th>Tag</th><th>Item and scope</th><th>Count</th><th>${crew?'Cost IDs':'Package'}</th><th>Unit USD</th><th>Extended</th></tr></thead><tbody>${rows.map(([id,name,n,u,period,pack,loc,maint])=>`<tr><td class="mono">${id}</td><td><b>${esc(name)}</b><small>${esc(loc)}</small><small>${esc(maint)}</small></td><td>${n} ${u}<small>${period}</small></td><td>${esc(pack)}</td><td><input class="mcprice" data-quote="${id}" value="${q[id]??''}" type="number" min="0" max="999999999" step="0.01" placeholder="Open" aria-label="${id} unit price"></td><td id="tot${id}"></td></tr>`).join('')}</tbody></table></div>`;
  const cash=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD'});
  function calc(){
   const sums={Build:0,Annual:0};let open=0;

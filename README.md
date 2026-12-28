@@ -13,19 +13,37 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The hosted site is owner-only. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
-## Stage 08 · Zucrow flex bays and instruments
+## Stage 09 · Two-person quarters and operator controls
 
-[Explore the three flex modules](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/flex) · [Device map](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/instruments) · [Compare price quotes](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/instruments/budget) · [Connections](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/instruments/wiring)
+[Open FX-01 in 3D](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/quarters) · [Inspect the door swing](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/mockup) · [Mission Control](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control) · [Crew lights and windows](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/crew/lights)
 
-Open [ZR1 P02 in STEP](primary-habitat/instruments/ASTRO-USA_ZR1_P02.zip) and [ZC01 P02](primary-habitat/mockup/ASTRO-USA_ZC01_P02.zip) together at the same origin. **P02 replaces the 39-position P01 habitat.** The three previously empty positions now hold 8.50 m × Ø4.30 m cylinders. FX-01, FX-02 and FX-03 have two ends open to galleries, a clear central route, two side rails and four capped panels. Assign a provisional role in the viewer. Confirm the fit, utility allowance and exit paths before fitting out any bay. There is no assumed increase in crew size or food yield.
+**ZR1 P03 is the current Zucrow habitat.** The crew of six now shares three cabins. FX-01 keeps its original identifier. FX-02 and FX-03 remain available for mission equipment. The single deck, 42 primary positions and 170 gallery racks remain unchanged.
+
+| Crew | Cabin | Change | Nearest landing threshold from bay centre |
+| --- | --- | --- | --- |
+| 1 and 2 | U-A3 | Two berths and a workstation | 34.4 m |
+| 3 and 4 | U-A4 | Two berths and a workstation | 34.4 m |
+| 5 and 6 | FX-01 | Former flex bay converted to crew quarters | 12.4 m |
+
+Each cabin includes two opposed berths with privacy tracks, two personal lockers, a worktop and a recessed display. All three cabins are camera-free. Both ends lead to galleries. Test real clearances, lighting, ventilation, privacy and evacuation before any occupancy decision.
+
+- Use the [current habitat STEP](primary-habitat/controls/ASTRO-USA_ZR1_P03.zip) with the [site STEP](primary-habitat/mockup/ASTRO-USA_ZC01_P02.zip). For the cabin interior, use the [two-person detail STEP](primary-habitat/controls/ASTRO-USA_BAY_P03.zip) and [placement table](primary-habitat/controls/Quarters.csv).
+- Review [the 23-sheet guide](primary-habitat/controls/ASTRO-USA_Controls.pdf), [DXF and CSV package](primary-habitat/controls/Stage09-Review.zip), [cabin fit-out](primary-habitat/controls/Cabin-fitout.csv), [instrument BOM](primary-habitat/controls/Instrumentation-BOM.csv) and [1,289 proposed tags](primary-habitat/controls/Device-schedule.csv). The new screen and gas monitor are unpriced. The earlier priced subtotal covers only 35 of 72 initial instrumentation items.
+- From the ground desk, request a lighting change for FX-01. In the same tab, switch to Crew terminal to accept or decline. Drop the link and compare what the two desks can see. Samples and camera images are synthetic. All [17 exercise cases](primary-habitat/controls/Exercise-checks.csv) have separate physical checks pending. See the [technical notes and reproduction steps](tools/controls/README.md).
+
+**[Review sequence](REVIEW_QUEUE.md) · 9 of 30 released.** Stage 10 covers autonomous hydroponic towers, distribution, sensing, fault isolation, maintenance, clearances and parts.
+
+## Stage 08 · Archived Zucrow P02 and instrument baseline
+
+[Explore the two remaining flex modules](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/flex) · [Device map](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/instruments) · [Compare price quotes](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/instruments/budget) · [Connections](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/instruments/wiring)
+
+Open [ZR1 P02 in STEP](primary-habitat/instruments/ASTRO-USA_ZR1_P02.zip) and [ZC01 P02](primary-habitat/mockup/ASTRO-USA_ZC01_P02.zip) together at the same origin. **This P02 study predates the FX-01 conversion.** The three previously empty positions now hold 8.50 m × Ø4.30 m cylinders. FX-01, FX-02 and FX-03 have two ends open to galleries, a clear central route, two side rails and four capped panels. Assign a provisional role in the viewer. Confirm the fit, utility allowance and exit paths before fitting out any bay. There is no assumed increase in crew size or food yield.
 
 All **42 primary positions** stay on the same deck. The reservation remains 80.29 × 62.50 m. The six new doors displace six racks. The 170 remaining passage racks provide 300.36 m² of nominal shelves, down 22.32 m². Review the [40 paired routes](primary-habitat/instruments/ZR1-P02-routes.csv) and retain the prior storage and discharge issues.
 
 [18-sheet review set](primary-habitat/instruments/ASTRO-USA_Instrumentation.pdf) · [DXFs and schedules](primary-habitat/instruments/Stage08-Review.zip) · [Parts and spares](primary-habitat/instruments/Instrumentation-BOM.csv) · [Tagged locations](primary-habitat/instruments/Device-schedule.csv) · [Checks and assumptions](tools/instruments/README.md)
 
 Only 35 of 72 initial equipment lines have reference prices. The priced portion is $81,743.76 with spares. Retaining technical review gives $84,577.68 with donated student setup or $87,899.44 with paid setup. Another $1,147.17 covers four of eight annual allowances. These are incomplete planning estimates for instrumentation. Replace overlapping earlier allowances using the [crosswalk](primary-habitat/instruments/Mission-crosswalk.csv). The 1,287 proposed tags include components and provisions as well as measuring devices. No equipment is connected.
-
-**[Review sequence](REVIEW_QUEUE.md) · 8 of 30 released.** Stage 09 covers controls, local and remote displays, alarms, overrides and simulated faults.
 
 ## Stage 07 · Single-story Zucrow and crew fit trials
 
