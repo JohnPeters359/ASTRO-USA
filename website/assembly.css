@@ -39,3 +39,9 @@
 @media(max-width:1050px){.cdGrid{grid-template-columns:minmax(0,1fr) 300px}.cdRight{padding:14px}}
 @media(max-width:865px){.cdGrid,.cdInfo{grid-template-columns:1fr}.cdFrame{min-height:0;aspect-ratio:1.38;flex:auto}.cdNote{display:block}.cdNote b{display:block}}
 @media(max-width:550px){.cdTabs{grid-template-columns:1fr 1fr}.cdTabs button:last-child{grid-column:span 2}.cdTop,.cdFoot{font-size:11px;padding:9px}.cdTop button{padding:7px}.cdFrame{aspect-ratio:1.13}}
+
+/* Keep the full assembly in view alongside the longer flex-bay controls. */
+@media(min-width:866px){
+ .cd .cdGrid>.cdView:has(#cdCanvas){position:sticky;top:14px;align-self:start;height:clamp(535px,calc(100dvh - 334px),840px)}
+ .cd .cdGrid>.cdView:has(#cdCanvas) .cdFrame{min-height:0}
+}

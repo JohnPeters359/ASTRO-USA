@@ -78,10 +78,10 @@ const HabitatCAD=(()=>{
    const n=labels.push(site&&!landscape?'H':tag)-1,lib=landscape?terrain:ASSEMBLY;
    const z=Z+(mode==='split'&&f===2?6.5:0);
    for(const [m,a,b,c,w,d,h] of lib.parts[g]){
-    if(site&&!landscape&&!siteOut.has(m))continue;
+    if(site&&!landscape&&!siteOut.has(m)&&!(g==='RFLEX'&&m==='rack'))continue;
     if(solo&&slide&&stroke<1&&!['jacket','sleeve','join','trim'].includes(m))continue;
-    if(cut&&!walk&&(outer.has(m)||['duct','light','door'].includes(m)||slide&&m==='trim'))continue;
-    if(walk&&m==='door'&&(g==='R'||g==='AL'&&b<2.5||g==='HUB'&&Math.abs(b)>1))continue;
+    if(cut&&!walk&&(outer.has(m)||g==='RFLEX'&&m==='rack'||['duct','light','door'].includes(m)||slide&&m==='trim'))continue;
+    if(walk&&m==='door'&&(g==='R'||g==='RFLEX'||g==='AL'&&b<2.5||g==='HUB'&&Math.abs(b)>1))continue;
     const delta=solo&&slide&&m==='sleeve'?(1-stroke)*(g==='SLIDE720'?3.4:.95):0;
     const at=v.length,tri=h===undefined?b:boxFaces;
     function vertex(i,j,k){
@@ -96,7 +96,11 @@ const HabitatCAD=(()=>{
     if(site&&lunar&&['RV','Y'].includes(tag))rgb=({dune:0x9a9b9d,sand:0xb5b8bc,dust:0xd2d2d6,lip:0x747b81,rust:0x6e737c,clay:0xb7b9be,basalt:0x53565b,lane:0xbabfc2,light:0xececed})[m]??rgb;
     if(site&&!landscape&&m==='skin')rgb=tag[0]==='U'?0xb5cbdc:tag[0]==='F'?0xd1e7df:0xe5e9ec;
     if(!walk&&!site&&!solo&&focus===tag&&['skin','jacket','hub','sleeve','cap'].includes(m))rgb=0xffbd4b;
-    if(!walk&&m==='rib')rgb=tag.startsWith('F')?0x318b79:tag.startsWith('U')?0x7b79b7:0x497696;
+    if(!walk&&m==='rib')rgb=tag.startsWith('F-')?0x318b79:tag.startsWith('U')?0x7b79b7:0x497696;
+    if(g==='RFLEX'&&!walk){
+       if(m==='skin'&&(site||focus!==tag))rgb=0xd6cced;
+       if(['rib','rack'].includes(m))rgb=0x7c5daa;
+    }
     for(let i=0;i<tri.length;i+=3){
       const l=3*tri[i]+at,o=3*tri[i+1]+at,p=3*tri[i+2]+at;
       const ax=v[o]-v[l],ay=v[o+1]-v[l+1],az=v[o+2]-v[l+2],bx=v[p]-v[l],by=v[p+1]-v[l+1],bz=v[p+2]-v[l+2];
@@ -200,21 +204,23 @@ const HabitatCAD=(()=>{
  return {geometry,renderer,free,move,relief};
 })();
 
+const flexUse={'FX-01':'Unassigned','FX-02':'Unassigned','FX-03':'Unassigned'};
 function assemblyPage(){
  const root='primary-habitat/assembly/',pdf=root+'ASTRO-USA_Assembly_Review.pdf';
  const modes={ZR1:'Zucrow · 1 floor',ZC01:'Zucrow site',LR2:'Stacked',LR1:'Pilot',PACK:'Stowed',DEPLOY:'Deployed'};
- const pathFor=k=>k==='ZC01'?'primary-habitat/mockup/ASTRO-USA_ZC01_P02.zip':k==='ZR1'?'primary-habitat/mockup/ASTRO-USA_ZR1_P01.zip':root+'ASTRO-USA_'+k+'_P01.zip';
- const zones={ALL:['Full site',[83,18,0],646,'Select a label or choose a zone. All 39 habitat positions share one floor. The 28.27-acre team outline is approximate.'],H:['One-story habitat',[6,0,2.6],108,'39 primary positions on one deck with four side landings. The nearest pad edge is 4.855 m away.'],MC:['Mission Control',[157,-16,1],30,'A detached 8 × 6 m building with an operations room, break room and restroom. See A-103.'],Y:['Crew Moon / Mars yard',[114,-10,2],96,'Proposed 50 × 60 m terrain area above PV2. The gantry represents a research envelope only.'],RV:['Rover Moon / Mars yard',[-14,119,1],188,'Vehicle-only terrain with a loop, crater rims, rough ground, corrugations and west staging. Review the route before any driving.'],PV1:['Solar field',[6,-113,0],226,'A 134 × 134 m allowance. Row spacing is illustrative. Sizing and winter output remain open.'],PV2:['Solar expansion',[156,-119,0],224,'The lighter field reserves 134 × 134 m. No generation credited.']};
+ const pathFor=k=>k==='ZC01'?'primary-habitat/mockup/ASTRO-USA_ZC01_P02.zip':k==='ZR1'?'primary-habitat/instruments/ASTRO-USA_ZR1_P02.zip':root+'ASTRO-USA_'+k+'_P01.zip';
+ const zones={ALL:['Full site',[83,18,0],646,'Select a label or choose a zone. All 42 habitat positions share one floor. The 28.27-acre team outline is approximate.'],H:['One-story habitat',[6,0,2.6],108,'42 primary positions on one deck with four side landings. The nearest pad edge is 4.855 m away.'],MC:['Mission Control',[157,-16,1],30,'A detached 8 × 6 m building with an operations room, break room and restroom. See A-103.'],Y:['Crew Moon / Mars yard',[114,-10,2],96,'Proposed 50 × 60 m terrain area above PV2. The gantry represents a research envelope only.'],RV:['Rover Moon / Mars yard',[-14,119,1],188,'Vehicle-only terrain with a loop, crater rims, rough ground, corrugations and west staging. Review the route before any driving.'],PV1:['Solar field',[6,-113,0],226,'A 134 × 134 m allowance. Row spacing is illustrative. Sizing and winter output remain open.'],PV2:['Solar expansion',[156,-119,0],224,'The lighter field reserves 134 × 134 m. No generation credited.']};
  const btn=(id,t)=>'<button type="button" id="cd'+id+'">'+t+'</button>';
  const opt=(id,n)=>'<option value="'+id+'">'+esc(n)+'</option>';
  const keys=o=>Object.entries(o).map(([id,t])=>btn(id,t)).join('');
  const files=Object.keys(modes).map(k=>download(pathFor(k),modes[k]+' STEP')).join('');
- main.innerHTML='<div class="sheet cd">'+toolbar('Habitat assembly','',outside('primary-habitat/mockup/ASTRO-USA_Mockup_Review.pdf','Zucrow drawings','outline')+'<a class="primary" href="#habitat/mockup">Fit lab →</a>','STAGES 06 + 07  /  CAD REVIEW')+
+ main.innerHTML='<div class="sheet cd">'+toolbar('Habitat assembly','',outside('primary-habitat/instruments/ASTRO-USA_Instrumentation.pdf','Zucrow drawings','outline')+'<a class="primary" href="#habitat/mockup">Fit lab →</a>','STAGES 06–08  /  CAD REVIEW')+
  '<div class="cdTabs mSix">'+keys(modes)+'</div><div class="cdGrid"><section class="cdView"><div class="cdTop"><b id="cdLabel"></b><div>'+keys({Minus:'−',Plus:'+',Reset:'Reset view'})+'</div></div>'+
  '<div class="cdFrame"><canvas id="cdCanvas" tabindex="0" aria-label="Interactive habitat model. Drag to look. Focus the model to walk with WASD."></canvas><div id="cdMap"></div></div><div class="cdFoot"><span id="cdHint"></span><span id="cdCoord"></span></div></section>'+
  '<aside class="cdRight"><div class="overline">Inspect the model</div><div id="cdViews" class="cdLine">'+keys({orbit:'Orbit',detail:'Isolate',walk:'Walk inside'})+'</div>'+
  '<label id="cdMenu">Module or link<select id="cdSelect"></select></label><label id="cdSite">Explore the site<select id="cdZone">'+Object.keys(zones).map(k=>opt(k,zones[k][0])).join('')+'</select></label>'+
  '<div id="cdSurface" class="cdLine">'+keys({Mars:'Mars terrain',Moon:'Moon terrain'})+'</div>'+
+ '<div id="cdFlex"><div class="overline">Mission flex bays</div><div class="cdLine">'+keys({FX1:'FX-01',FX2:'FX-02',FX3:'FX-03'})+'</div><label id="cdPurpose">Planning use<select id="cdRole">'+['Unassigned','Dry storage','Science workspace','Crew training','Repair staging'].map(n=>opt(n,n)).join('')+'</select></label><span id="cdFlexNote"></span></div>'+
  '<div id="cdCover"><div class="overline">Soil / regolith</div><div class="cdLine">'+keys({Bare:'Exposed',Thin:'12 in',Deep:'3 ft'})+'</div><label id="cdSoil">Cover appearance<select id="cdMaterial"><option>Earth</option><option>Moon</option><option>Mars</option></select></label><div class="cdLine" id="cdKey">'+btn('Access','Access labels')+'</div><p id="cdCaption" aria-live="polite"></p></div>'+
  '<div id="cdOptions" class="cdLine">'+keys({Cut:'Cutaway',Split:'Separate levels'})+'<select id="cdLevel" aria-label="Visible level"><option value="0">Both levels</option><option value="1">Lower level</option><option value="2">Upper level</option></select></div>'+
  '<div id="cdShort" class="cdLine">'+keys({Farm:'Farm link',Slide:'Telescope'})+'</div>'+
@@ -223,12 +229,12 @@ function assemblyPage(){
  '<div id="cdReport" aria-live="polite"></div><div id="cdActions"></div></aside></div>'+
  '<div class="cdNote"><b>Spatial study</b> <span id="cdNote"></span></div>'+
  '<div class="cdInfo"><section class="paper"><h2>Working passages</h2><p>Round shells enclose a flat deck. Select <b>Farm link</b> to inspect a growing rack. Select <b>Telescope</b> to retract the sleeve without equipment. Zucrow uses one level. The stacked alternative has a separate upper storage level. Junctions stay clear.</p>'+
- '<p>Zucrow omits the 135 upper lockers. Reallocate storage before counting all 322.68 m² of link shelves for plants. Port loads, dust, sealing, deployment, heat loss and pressure survival still need testing. The interior view assumes open doors and skips vertical travel.</p>'+
- '<div class="subnav"><a class="textlink" href="#habitat/assembly/zucrow">Site plan →</a><a class="textlink" href="#habitat/mockup/cover">Cover studies →</a><a class="textlink" href="#mission/layout">Stacked routes →</a><a class="textlink" href="#mission/launch">Shipping study →</a><a class="textlink" href="#control/walk/H">Concept panoramas →</a></div></section>'+
- '<section class="paper"><h2>Assembly files</h2><p>Extract STEP files in millimetres. Insert ZC01 P02 and ZR1 at the same origin. The stacked reference uses LR2. The drawing archive uses metres.</p><div class="subnav">'+files+download('primary-habitat/mockup/ZR1-routes.csv','Zucrow exit paths')+outside(pdf,'Stacked drawings','outline')+download('primary-habitat/mockup/Stage07-Review.zip','Zucrow DXFs and schedules')+download(root+'Assembly-drawings.zip','Stacked DXFs')+download(root+'Link-modules.csv','Links')+download(root+'Link-furnishings.csv','Rack locations')+'</div></section></div></div>';
+ '<p>Three flex modules add six doors and displace six racks. Zucrow also omits 135 upper lockers. Reallocate storage before counting all 300.36 m² of link shelves for plants. Port loads, dust, sealing, deployment, heat loss and pressure survival still need testing. The interior view assumes open doors and skips vertical travel.</p>'+
+ '<div class="subnav"><a class="textlink" href="#habitat/assembly/zucrow">Site plan →</a><a class="textlink" href="#control/instruments">Instrument map →</a><a class="textlink" href="#habitat/mockup/cover">Cover studies →</a><a class="textlink" href="#mission/layout">Stacked routes →</a><a class="textlink" href="#mission/launch">Shipping study →</a><a class="textlink" href="#control/walk/H">Concept panoramas →</a></div></section>'+
+ '<section class="paper"><h2>Assembly files</h2><p>Extract STEP files in millimetres. Insert ZC01 P02 and ZR1 P02 at the same origin. The stacked reference uses LR2. The drawing archive uses metres.</p><div class="subnav">'+files+download('primary-habitat/instruments/ZR1-P02-routes.csv','Zucrow exit paths')+outside(pdf,'Stacked drawings','outline')+download('primary-habitat/instruments/Stage08-Review.zip','Zucrow DXFs and schedules')+download(root+'Assembly-drawings.zip','Stacked DXFs')+download('primary-habitat/instruments/ZR1-P02-Link-modules.csv','Zucrow links')+download('primary-habitat/instruments/ZR1-P02-Link-furnishings.csv','Zucrow racks')+download(root+'Link-modules.csv','Stacked links')+download(root+'Link-furnishings.csv','Stacked racks')+'</div></section></div></div>';
  const e=id=>el('cd'+id),canvas=e('Canvas'),ctx=canvas.getContext('2d'),temp=document.createElement('canvas'),buf=temp.getContext('2d'),draw=HabitatCAD.renderer();
  let lunar=false,access=true,cover=location.hash.endsWith('/cover')?.9144:0,material='Earth';
- let key=location.hash.endsWith('/zucrow')||location.hash.endsWith('/rover')?'ZC01':location.hash.endsWith('/stacked')?'LR2':'ZR1',mode='#control/cad'===location.hash||location.hash.endsWith('/walk')?'walk':'orbit',focus='F-C1',zone=location.hash.endsWith('/rover')?'RV':'ALL',lv=1,level=0,cut=false,split=false,stroke=1;
+ let key=location.hash.endsWith('/zucrow')||location.hash.endsWith('/rover')?'ZC01':location.hash.endsWith('/stacked')?'LR2':'ZR1',mode='#control/cad'===location.hash||location.hash.endsWith('/walk')?'walk':'orbit',focus=location.hash.endsWith('/flex')?'FX-01':'F-C1',zone=location.hash.endsWith('/rover')?'RV':'ALL',lv=1,level=0,cut=false,split=false,stroke=1;
  let yaw,pitch,zoom,span,target,mesh,hit,drag,frame,timer,removed=false;
  const lists={};
  for(const k of ['LR1','LR2','ZR1']){
@@ -260,6 +266,12 @@ function assemblyPage(){
    for(const k in modes)e(k).setAttribute('aria-pressed',String(k===key));
    for(const m of ['orbit','detail','walk'])e(m).setAttribute('aria-pressed',String(m===mode));
    e('Views').hidden=e('Menu').hidden=e('Short').hidden=!r;
+   const isFX=key==='ZR1'&&Object.hasOwn(flexUse,focus);
+   e('Flex').hidden=key!=='ZR1'&&!(site()&&zone==='H');
+   for(let i=1;i<=3;i++)e('FX'+i).setAttribute('aria-pressed',String(isFX&&focus==='FX-0'+i));
+   e('Purpose').hidden=!isFX;
+   if(isFX)e('Role').value=flexUse[focus];
+   e('FlexNote').textContent=isFX?'Session label only. Base utilities stay unchanged.':'Pick a violet bay to set its use.';
    e('Cover').hidden=!site()&&!r;
    for(const [label,n]of [['Bare',0],['Thin',.3048],['Deep',.9144]]) e(label).setAttribute('aria-pressed',String(n===cover));
    e('Soil').hidden=!cover;e('Material').value=material;
@@ -287,15 +299,16 @@ function assemblyPage(){
       e('Select').dataset.stamp=stamp;
    }
    e('Select').value=focus;
+   if(isFX)return renderReport(focus+' · '+flexUse[focus],'Blank mission deck, side rails and four capped service panels. Keep both ends clear.',[['Shell','8.50 × Ø4.30 m'],['Centre',r.mid.join(', ')+' m'],['Deck','+1.5308 m'],['Ports','A and B']],'The base instrument package stays active. No added occupants or food yield are assumed.');
    if(r.g)return renderReport(r.use,r.ov?'Two overlapping shells. The slider removes the interior fit-out before retraction.':'Side ports belong on a fixed section. The flat deck runs inside the circular shell.',[['Section',r.tag],[demo?'Extended span':'Span',r.len.toFixed(2)+' m'],['Side ports',r.p],['Rack units',demo&&stroke<1?'Removed':r.n]],'All lower passages reserve '+data.area.toFixed(2)+' m² of shelf area. Crop yield is unverified.');
-   const pair=focus==='HUB'?'Side doors and secured top and bottom provisions.':focus==='AL'?'A faces the gallery and B faces the parked rover.':'Both ends accept a connection. '+(focus.startsWith('F')?'The rack aisle is 2.00 m wide.':'Keep both approaches clear.');
-   renderReport(r.use,pair,walk()?[['Level',lv],['Eye height','1.58 m'],['Transfer',key==='ZR1'?'Single floor':'S1 or S2']]:[['Primary positions',model().bays.length+2],['Passage sections',data.links],['Telescoping',data.tel],['Plan allowance',model().stats.width.toFixed(2)+' × '+model().stats.depth.toFixed(2)+' m']],key==='ZR1'?'All six former upper rooms now share the main deck. U tags retain the room IDs. Exit paths stop at the four proposed landings.':walk()?'Change floor jumps to the nearest stair entry.':split?'Upper level raised by 6.5 m for inspection.':'Gold highlights the selected cylinder. Racks occupy lower links and dry storage uses upper links.');
+   const pair=focus==='HUB'?'Side doors and secured top and bottom provisions.':focus==='AL'?'A faces the gallery and B faces the parked rover.':'Both ends accept a connection. '+(focus.startsWith('F-')?'The rack aisle is 2.00 m wide.':'Keep both approaches clear.');
+   renderReport(r.use,pair,walk()?[['Level',lv],['Eye height','1.58 m'],['Transfer',key==='ZR1'?'Single floor':'S1 or S2']]:[['Primary positions',model().bays.length+2],['Passage sections',data.links],['Telescoping',data.tel],['Plan allowance',model().stats.width.toFixed(2)+' × '+model().stats.depth.toFixed(2)+' m']],key==='ZR1'?'The violet cylinders are flexible mission spaces. Use FX-01, FX-02 and FX-03 to review them. Exit paths stop at the four proposed landings.':walk()?'Change floor jumps to the nearest stair entry.':split?'Upper level raised by 6.5 m for inspection.':'Gold highlights the selected cylinder. Racks occupy lower links and dry storage uses upper links.');
  }
 
  function map(){
    const s=model(),[x,y]=target;
    const lines=s.lines[lv-1].map(([[a,b],[c,d]])=>'<path d="M'+a+' '+(-b)+'L'+c+' '+(-d)+'" stroke="#8baec0" stroke-width="3.80"/>').join('');
-   const bays=s.bays.filter(b=>b.level===lv).map(b=>'<rect x="'+b.box[0]+'" y="'+(-b.box[1]-8.5)+'" width="4.30" height="8.50" fill="'+(b.tag===focus?'#ffbc45':b.tag.startsWith('F')?'#8cd1b9':'#d9e4eb')+'"/>').join('');
+   const bays=s.bays.filter(b=>b.level===lv).map(b=>'<rect x="'+b.box[0]+'" y="'+(-b.box[1]-8.5)+'" width="4.30" height="8.50" fill="'+(b.tag===focus?'#ffbc45':b.tag.startsWith('FX-')?'#c2a5ed':b.tag.startsWith('F-')?'#8cd1b9':'#d9e4eb')+'"/>').join('');
    e('Map').innerHTML='<svg viewBox="-37 -35 79 70" aria-label="Position on floor '+lv+'">'+lines+bays+(lv===1?'<circle r="2.15" fill="#e1e5ee"/><rect x="'+(key==='ZR1'?30.9:25.4)+'" y="-2" width="5.49" height="4" fill="#eda675"/>':'')+'<path d="M0 -2.2 L1.2 1.4L0 .9L-1.2 1.4Z" transform="translate('+x+' '+(-y)+') rotate('+(-yaw*180/Math.PI)+')" fill="#ff634f" stroke="#152d3f" stroke-width=".42"/></svg>';
  }
  function paint(fast=false){
@@ -324,6 +337,15 @@ function assemblyPage(){
     ctx.stroke();
     ctx.save();ctx.shadowColor='#071322b0';ctx.shadowOffsetY=6*factor;ctx.shadowBlur=fast?0:14*factor;
     ctx.drawImage(temp,0,0);ctx.restore();
+    if(!cover&&!cut&&mode==='orbit'&&(key==='ZR1'||site()&&zone==='H')){
+       ctx.font='600 '+Math.round(12*factor)+'px Inter, sans-serif';ctx.textAlign='center';
+       for(const b of ZUCROW_ONE.layout.bays.filter(t=>t.tag.startsWith('FX-'))){
+          const [x,y]=pic.xy(...b.mid,5.3),w=49*factor;
+          ctx.fillStyle=b.tag===focus&&!site()?'#ffbe49':'#57457e';ctx.fillRect(x-w/2,y-11*factor,w,22*factor);
+          ctx.fillStyle=b.tag===focus&&!site()?'#132b41':'white';ctx.fillText(b.tag,x,y+4*factor);
+          callouts.push({x,y,half:w/2,k:b.tag});
+       }
+    }
     if(access&&!e('Key').hidden){
        const markers=ZUCROW_ONE.layout.goals[0].map(([k,[x,y]])=>[k,x+Math.sign(x)*1.55,y,1.53]);
        markers.push(['Hub',0,0,6.09],[cw<470?'AL':'Airlock',35.9,0,2.6]);
@@ -379,6 +401,11 @@ function assemblyPage(){
  e('Access').onclick=()=>{access=!access;report();paint()};
  e('Material').onchange=()=>{material=e('Material').value;build(false)};
  e('Zone').onchange=()=>{zone=e('Zone').value;reset();report();paint()};
+ for(let i=1;i<=3;i++)e('FX'+i).onclick=()=>{
+    const swap=site()||walk()||cut||!!cover;
+    key='ZR1';level=0;split=false;cover=0;mode='orbit';cut=false;focus='FX-0'+i;build(swap);
+ };
+ e('Role').onchange=()=>{if(Object.hasOwn(flexUse,focus)){flexUse[focus]=e('Role').value;report();paint()}};
  e('Select').onchange=()=>select(e('Select').value);
  e('Level').onchange=()=>{level=+e('Level').value;split=false;if(level&&room().level!==level)focus=level===1?'F-A7':'U-A3';build()};
  e('Stroke').oninput=()=>{stroke=+e('Stroke').value/100;cut=false;build(false)};
@@ -428,7 +455,7 @@ function assemblyPage(){
  canvas.onpointerup=ev=>{
    if(drag&&drag.moved<5&&!walk()&&hit){
       const r=canvas.getBoundingClientRect(),t=hit((ev.clientX-r.left)*canvas.width/r.width,(ev.clientY-r.top)*canvas.height/r.height);
-      if(site()&&zones[t]){e('Zone').value=t;e('Zone').onchange()}
+      if(site()&&Object.hasOwn(flexUse,t)){e('FX'+t.slice(-1)).click()}else if(site()&&zones[t]){e('Zone').value=t;e('Zone').onchange()}
       else if(lists[key]?.some(b=>b.tag===t))select(t);
    }
    drag=null;

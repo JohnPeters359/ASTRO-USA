@@ -1,0 +1,28 @@
+.ins .paper{padding:clamp(16px,2.3vw,32px);margin-top:18px;min-width:0}
+.ins h2{margin:0 0 12px}.ins .subnav{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0 0}
+.insLayout{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(280px,1fr);gap:18px;margin-top:16px}
+.insLayout .paper{margin:0}.insLayout svg{display:block;width:100%;max-height:552px;font-family:Inter,sans-serif;font-weight:650;text-anchor:middle}
+.insView{color:white;border-radius:17px;background:radial-gradient(ellipse at 55% 35%,#193e58,#0f2436);overflow:hidden;align-self:start}
+.insView>div:first-child,.insLegend{display:flex;gap:10px;justify-content:space-between;align-items:center;background:#0c2436aa;padding:14px 22px;flex-wrap:wrap;font-size:14px}
+.insView button{border:1px solid #7491a3;border-radius:7px;padding:6px 10px;margin-left:6px;color:white;background:none;cursor:pointer}
+.insView button[aria-pressed=true]{background:#f2ba53;color:#142f49;border-color:#f2ba53}
+.insSpace{cursor:pointer}.insSpace:hover rect,.insSpace:focus rect{stroke:white;stroke-width:2px}
+.insBig,.insStats b{font:700 clamp(25px,2.5vw,40px)/1.28 "Space Grotesk",sans-serif;letter-spacing:-.04em}
+.insBig small,.insStats span{font:500 14px/1.4 Inter,sans-serif;letter-spacing:0;color:#516777}
+.ins label,#cdFlexNote{display:block;font-weight:600;font-size:13px;color:#496377}
+.ins label select,.ins input{display:block;width:100%;padding:10px 11px;font:inherit;background:white;border:1px solid #cbd7df;min-height:43px;border-radius:9px;color:#132c41;margin-top:7px}
+.insLayout h2{margin-top:23px}.insLayout .paper p{font-size:15px;line-height:1.6}
+.insHead{display:flex;align-items:end;flex-wrap:wrap;gap:12px;margin-bottom:15px}.insHead h2{margin-right:auto}
+.insHead label{flex:1;min-width:160px;max-width:320px}
+.insStats,.insPath,.insRefs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px}
+.insStats>div{padding:16px;background:white;border-radius:14px;border:1px solid #d7e2e8}
+.insStats b,.insPath b{display:block;margin-bottom:7px}.insStats>div:first-child{background:#122e44;color:white}.insStats>div:first-child span{color:#dbe8ec}
+.insPath{grid-template-columns:repeat(3,minmax(0,1fr))}.insPath>div{background:#edf5f5;padding:19px;border-left:4px solid #17776d;line-height:1.55}
+.insRefs{grid-template-columns:repeat(2,minmax(0,1fr))}.insRefs a{overflow-wrap:anywhere}
+.insRows,.insScroll{overflow:auto;max-height:620px}
+.insScroll table{border-collapse:collapse;width:100%;font-size:14px;min-width:880px}.insScroll th,.insScroll td{border-bottom:1px solid #dbe3ec;text-align:left;padding:11px 9px}
+.insScroll th{position:sticky;top:0;background:#122f46;color:white;z-index:1}.insScroll td:first-child{width:35%}.insScroll summary{cursor:pointer;font-weight:650}.insScroll p{font-size:13px}.insScroll input{width:112px;min-height:35px;padding:7px;margin:0}
+.insScroll input::placeholder{color:#456377}.insScroll input[aria-invalid=true]{outline:2px solid #a83628}
+#cdFlex .cdLine{margin:8px 0}#cdFlexNote{font-weight:450;margin:5px 0 10px}#cdFlex button[aria-pressed=true]{background:#654f91}
+@media(max-width:900px){.insStats{grid-template-columns:repeat(2,minmax(0,1fr))}.insLayout{grid-template-columns:1fr}.insPath,.insRefs{grid-template-columns:1fr}}
+@media(max-width:520px){.insStats b{font-size:20px}.insStats>div{padding:10px}.insView>div:first-child,.insLegend{font-size:12px;padding:12px;gap:7px}.insView svg{min-width:480px}#insMap{overflow:auto}}

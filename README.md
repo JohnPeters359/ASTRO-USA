@@ -13,19 +13,31 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The hosted site is owner-only. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
+## Stage 08 · Zucrow flex bays and instruments
+
+[Explore the three flex modules](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/flex) · [Device map](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/instruments) · [Compare price quotes](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/instruments/budget) · [Connections](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/instruments/wiring)
+
+Open [ZR1 P02 in STEP](primary-habitat/instruments/ASTRO-USA_ZR1_P02.zip) and [ZC01 P02](primary-habitat/mockup/ASTRO-USA_ZC01_P02.zip) together at the same origin. **P02 replaces the 39-position P01 habitat.** The three previously empty positions now hold 8.50 m × Ø4.30 m cylinders. FX-01, FX-02 and FX-03 have two ends open to galleries, a clear central route, two side rails and four capped panels. Assign a provisional role in the viewer. Confirm the fit, utility allowance and exit paths before fitting out any bay. There is no assumed increase in crew size or food yield.
+
+All **42 primary positions** stay on the same deck. The reservation remains 80.29 × 62.50 m. The six new doors displace six racks. The 170 remaining passage racks provide 300.36 m² of nominal shelves, down 22.32 m². Review the [40 paired routes](primary-habitat/instruments/ZR1-P02-routes.csv) and retain the prior storage and discharge issues.
+
+[18-sheet review set](primary-habitat/instruments/ASTRO-USA_Instrumentation.pdf) · [DXFs and schedules](primary-habitat/instruments/Stage08-Review.zip) · [Parts and spares](primary-habitat/instruments/Instrumentation-BOM.csv) · [Tagged locations](primary-habitat/instruments/Device-schedule.csv) · [Checks and assumptions](tools/instruments/README.md)
+
+Only 35 of 72 initial equipment lines have reference prices. The priced portion is $81,743.76 with spares. Retaining technical review gives $84,577.68 with donated student setup or $87,899.44 with paid setup. Another $1,147.17 covers four of eight annual allowances. These are incomplete planning estimates for instrumentation. Replace overlapping earlier allowances using the [crosswalk](primary-habitat/instruments/Mission-crosswalk.csv). The 1,287 proposed tags include components and provisions as well as measuring devices. No equipment is connected.
+
+**[Review sequence](REVIEW_QUEUE.md) · 8 of 30 released.** Stage 09 covers controls, local and remote displays, alarms, overrides and simulated faults.
+
 ## Stage 07 · Single-story Zucrow and crew fit trials
 
 [Compare exposed, 12 in and 3 ft of cover](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/cover) · [Crew fit lab](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/mockup) · [Rover terrain](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/rover) · [Exit paths](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/mockup/route) · [First layout costs](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/mockup/budget)
 
-Use [ZR1](primary-habitat/mockup/ASTRO-USA_ZR1_P01.zip) and [ZC01 P02](primary-habitat/mockup/ASTRO-USA_ZC01_P02.zip) together at the same origin. These supersede LR2 and ZC01 P01 for the Zucrow site. All 39 positions share a deck with four proposed side landings and a rover interface. The 80.29 × 62.50 m reservation fits the 90 × 76 m pad. The detached Mission Control building sits east of the crew yard. The rover has a separate 110 × 120 m lunar and Martian terrain field. Site use remains subject to Purdue review.
+The [archived ZR1 P01](primary-habitat/mockup/ASTRO-USA_ZR1_P01.zip) replaced LR2 at Zucrow. Its original 39 positions shared a deck with four proposed side landings and a rover interface. The 80.29 × 62.50 m reservation fits the 90 × 76 m pad. The detached Mission Control building sits east of the crew yard. The rover has a separate 110 × 120 m lunar and Martian terrain field. Site use remains subject to Purdue review.
 
 The soil and regolith display leaves four side approaches, the airlock, rover connection and top hatch open. Use **Access labels** to locate them. The layer is illustrative. Compare thermal, structural and radiation performance in the [planned cases](primary-habitat/mockup/Cover-cases.csv) before choosing a depth or assuming shielding.
 
-**Design decisions still open** include safe discharge to grade, emergency transport, hatch visibility and replacement space for the 135 upper lockers. The 176 proposed passage racks offer 322.68 m² of shelves before reallocating storage. Do not count the total as productive area. The fit study identified 19 geometry and 48 transit exceptions. All 12 physical trials are pending.
+**Design decisions still open** include safe discharge to grade, emergency transport, hatch visibility and replacement space for the 135 upper lockers. The earlier 176 passage racks offered 322.68 m² of shelves before reallocating storage. Do not count the total as productive area. The fit study identified 19 geometry and 48 transit exceptions. All 12 physical trials are pending.
 
 [16-sheet review set](primary-habitat/mockup/ASTRO-USA_Mockup_Review.pdf) · [9 DXFs and schedules](primary-habitat/mockup/Stage07-Review.zip) · [Six STEP details](primary-habitat/mockup/Stage07-Models.zip) · [Trial log](primary-habitat/mockup/Trial-log.csv) · [Materials and quote list](primary-habitat/mockup/Mockup-BOM.csv) · [Rebuild and checks](tools/mockup/README.md)
-
-**[Review sequence](REVIEW_QUEUE.md) · 7 of 30 released.** Next is the Stage 08 instrumentation bill, tag schedule and location plans.
 
 ## Stage 06 · Cylindrical habitat and Zucrow site
 

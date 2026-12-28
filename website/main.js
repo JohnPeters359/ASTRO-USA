@@ -86,7 +86,7 @@ function habitat(){
       '<div class="metrics"><div>'+ico("UsersRound",21)+'<strong>6</strong><span>Crew members</span></div><div>'+ico("Ruler",21)+'<strong>3,000 <em>ft²</em></strong><span>Original gross target</span></div></div>'+
       '<div class="zonehead"><h3>Habitat zones</h3><span>Net area</span></div><div class="zonelist">'+zoneKeys.map(id=>'<button class="zrow" data-zone="'+id+'"><i>'+ico(zones[id].icon,19)+'</i><span>'+zones[id].title+'</span><small>'+zones[id].area+' ft²</small>'+ico('ChevronRight',16)+'</button>').join('')+
       '</div><div class="subtotal"><span>Assigned area</span><b>'+num(areaTotal)+' ft²</b></div>'+
-      '<div class="panelbottom"><a class="primary wide" href="#systems">'+ico('Network',19)+'Explore systems</a><a class="tourLink" href="#habitat/assembly">Explore the 3D assembly →</a><a class="tourLink" href="#habitat/assembly/cover">Compare soil and regolith cover →</a><a class="tourLink" href="#habitat/assembly/walk">Walk inside the model →</a><a class="tourLink" href="#habitat/mockup">Stage 07 · Fit lab →</a></div>';
+      '<div class="panelbottom"><a class="primary wide" href="#systems">'+ico('Network',19)+'Explore systems</a><a class="tourLink" href="#habitat/assembly">Explore the 3D assembly →</a><a class="tourLink" href="#habitat/assembly/cover">Compare soil and regolith cover →</a><a class="tourLink" href="#habitat/assembly/walk">Walk inside the model →</a><a class="tourLink" href="#habitat/assembly/flex">Explore the three flex bays →</a><a class="tourLink" href="#control/instruments">Instruments and pricing →</a><a class="tourLink" href="#habitat/mockup">Crew fit lab →</a></div>';
     }else{
      const z=zones[k];
      panel.innerHTML='<button id="allzones" class="textlink">'+ico('LayoutGrid',16)+'All zones</button><div class="ztitle"><i>'+ico(z.icon,25)+'</i><div>'+tag('Zone '+k)+'<h2>'+z.title+'</h2></div></div><p>'+z.copy+'</p>'+
@@ -242,7 +242,7 @@ function costs(){
  '<div class="pair"><div class="paper"><h2>Historical Purdue projects</h2><p>Adjust the gross area to see the arithmetic at each published rate.</p><div class="rangehead"><label for="size">Gross area</label><output id="sq" for="size"></output></div><input type="range" min="2800" max="3500" value="3000" id="size" step="25">'+
  '<div class="scale"><span>2,800 ft²</span><button id="base" class="textlink">Reset to 3,000 ft²</button><span>3,500 ft²</span></div><div id="bars"></div></div>'+
  '<aside class="paper"><h2>What the figures mean</h2><p>Each total multiplies the selected square footage by a historical project rate. The scopes and years differ. The figures have no inflation adjustment.</p><div class="note">'+ico('Info')+'<p>These examples cannot establish a bid or funding target for ASTRO-USA. '+citePlan(5)+'</p></div>'+
- '<h3>Labor comparison</h3><p><a class="textlink" href="#habitat/mockup/budget">Compare the Stage 07 trial costs →</a> The master quote register has 57 unpriced items. Paid labor and donated student hours will be compared separately after the scope and hours are defined. Essential professional services remain in both cases. See the <a class="textlink" href="#control/kit">control room</a> and <a class="textlink" href="#mission/bill">field equipment</a> lists for additional detail.</p><a class="primary wide" href="#costs/requests">'+ico('ClipboardList',18)+'Review quote requests</a></aside></div>')+'</div>';
+ '<h3>Labor comparison</h3><p><a class="textlink" href="#control/instruments/budget">Stage 08 instrumentation and labor →</a> · <a class="textlink" href="#habitat/mockup/budget">Compare the Stage 07 trial costs →</a> The master quote register has 57 unpriced items. Paid labor and donated student hours will be compared separately after the scope and hours are defined. Essential professional services remain in both cases. See the <a class="textlink" href="#control/kit">control room</a> and <a class="textlink" href="#mission/bill">field equipment</a> lists for additional detail.</p><a class="primary wide" href="#costs/requests">'+ico('ClipboardList',18)+'Review quote requests</a></aside></div>')+'</div>';
  if(list){
   filters(()=>{
    let rows=ASTRO.quotes.filter(r=>matches(r,el('filter').value)&&(!el('period').value||r[2]===el('period').value)&&(!el('option').value||r[1]===el('option').value));
@@ -290,7 +290,7 @@ const queue=[
 ,["Playable habitat and drivable rover","Build a first-person game using the final habitat, rover, solar farm and Moon/Mars yard. Use WASD, simple collisions, a perimeter fence and a button to change modules or go outside. Board the drivable rover, steer, accelerate, brake, reverse, park and get out to walk. Include a vehicle reset and safe exit checks. Switch between Earth (Purdue grass and blue sky), Moon (gray regolith, black sky and sharp shadows) and Mars (rust soil, dusty sky and haze). Preserve position, doors and collisions across settings. Test both walking and driving. No special animation required. Use the single-floor Zucrow plan. Drive only in the separate rover Moon/Mars yard and cleared approach, away from the crew yard and overhead rig.",[1,8,20,30]],
  ["Guided tour tab","Guide visitors through the entire website starting at the overview. Open each tab in context. Explain research goals, CAD, expansion, launch packaging, lunar shipping, costs with and without paid labor, site selection, energy, life support, food and waste loops, sensors, Mission Control, CFD, FEA, safety, training, documents and the work plan. Include walking and driving the rover as one stop. Give controls for progress, previous, next, skip, pause, resume and restart.",[1,8,9,10,20,30,34]]
 ];
-const reviewed=7;
+const reviewed=8;
 const tid=n=>'T'+String(n).padStart(2,'0');
 const taskTags=arr=>arr.map(n=>'<a class="code" href="#plan/'+tid(n)+'">'+tid(n)+'</a>').join(' ');
 function plan(){
@@ -310,8 +310,9 @@ function plan(){
  }
 }
 const docnames={
+ 'ASTRO-USA_ZR1_P02':'Zucrow with three mission-flex bays · STEP','Stage08-Review':'Stage 08 drawings and instrument records','ASTRO-USA_Instrumentation':'Instrumentation plans and procurement review','Device-schedule':'Device tag and location schedule','Instrumentation-BOM':'Instrument BOM and reference prices','Camera-privacy':'Camera placement and privacy checklist','Integration-labor':'Setup and technical review labor','Demo-map':'Demo channels to physical tags',
  'ASTRO-USA_Mockup_Review':'Stage 07 · Fit trials and one-story Zucrow','Stage07-Models':'Six Stage 07 STEP mock-ups','Stage07-Review':'Mock-up drawings, trials and quote sheets',
- 'ASTRO-USA_ZR1_P01':'Current one-story Zucrow habitat · STEP','ASTRO-USA_ZC01_P02':'Current Zucrow site · two terrain yards','ASTRO-USA_ZC01_P01':'Superseded Zucrow context · archive',
+ 'ASTRO-USA_ZR1_P01':'Prior single-deck ZR1 P01 · archived','ASTRO-USA_ZC01_P02':'Current Zucrow site · two terrain yards','ASTRO-USA_ZC01_P01':'Superseded Zucrow context · archive',
  'Transit-tests':'Four-door cargo trials','Mockup-BOM':'Stage 07 experimental parts list','Trial-log':'Physical trial record','Cover-cases':'Exposed and covered test plan','ZR1-routes':'Single-floor route checks', 
  'ASTRO-USA_Assembly_Review':'P01 · Habitat assembly and access review','Assembly-drawings':'P01 · Assembly drawings and schedules','Link-modules':'Connecting module schedule','Link-furnishings':'Passage racks and dry storage','ZC01-use':'Zucrow allocations','ASTRO-USA_LR1_P01':'Pilot STEP','ASTRO-USA_LR2_P01':'Expanded STEP','ASTRO-USA_PACK_P01':'Stowed STEP','ASTRO-USA_DEPLOY_P01':'Deployment STEP','Door-datums':'Door coordinates','Assembly-register':'STEP checksums and envelopes','Material-study':'Material candidates','Placement-register':'CAD positions',
  'ASTRO-USA_Layout_Review':'P02 · Connected habitat floor plans and sections','Layout-comparison':'Eight layouts and access results','Layout-sources':'Layout references',
@@ -354,7 +355,7 @@ function library(){
  const groups={'publications':'ICES 2026','primary-habitat':'Primary habitat','systems':'Systems','moon-base-challenge':'Moon Base Challenge','downloads':'Team bundles'};
  const extensions={pdf:"FileText",docx:"FileText",xlsx:"FileSpreadsheet",csv:"Table2",pptx:"Presentation",zip:"Archive",html:"Network",png:"Scan",svg:"Scan",webp:"Scan",drawio:"Network",txt:"FileText"};
  let sorted={};
- const libFiles=ASTRO.files.concat(MISSION.files,SITE_FILES,LAUNCH_FILES,LAYOUT_FILES,ASSEMBLY_FILES,MOCK_FILES);
+ const libFiles=ASTRO.files.concat(MISSION.files,SITE_FILES,LAUNCH_FILES,LAYOUT_FILES,ASSEMBLY_FILES,MOCK_FILES,INSTRUMENT_FILES);
  libFiles.forEach(([path,size])=>{
   const group=groups[path.split('/')[0]],name=path.split('/').pop(),base=name.slice(0,name.lastIndexOf(".")),ext=name.split(".").pop();
   if(!sorted[base])sorted[base]={group,title:docnames[base]||base,items:[],ext};
