@@ -6,6 +6,8 @@ The site runs from the repository root. It uses plain HTML, CSS and JavaScript, 
 
 [Stage 13](../waste/README.md) adds the shared material and level cover controls, the pressure load comparison and the recovery study. Check #site/zucrow/cover, #habitat/assembly/zucrow/cover, #habitat/pressure and #habitat/waste. Run node tools/waste/check.cjs after updating the manifest.
 
+[Stage 14](../air/README.md) adds the air model, Earth service risers and failure review. Check #habitat/air, #habitat/air/inventory, #habitat/air/routes and #habitat/air/backup. Run `node tools/air/check.cjs` after regenerating the air package.
+
 ## Publication and archive
 
 The public source includes the website, active project files and linked downloads. Exclude `Old/`, tools and development notes from site output. When replacing a website file, preserve the previous bytes in the private repository by prepending `Old/` to the exact repository path. For example, archive `website/main.js` at `Old/website/main.js`. Git history retains earlier snapshots when the same path changes again.

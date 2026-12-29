@@ -13,9 +13,19 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The explorer is public. The source repository is private. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
+## Stage 14 · Ventilation and air management
+
+**14 of 30 stages released.** [Crop cycle](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/air) · [Atmosphere and losses](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/air/inventory) · [Air routes](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/air/routes) · [Failure review](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/air/backup)
+
+The six-person P07 model averages 99.55% of crew oxygen demand over 90 days with ideal transfer and the assumed crop response. Only 78.91% overlaps within the same 15 minutes. The mission needs 2.01 kg additional O₂ and 71.51 kg additional CO₂ before leakage, plus 1.77 kg O₂ and 2.36 kg CO₂ of working storage at constant makeup. A 1% gross oxygen transfer loss cuts modeled supply to 95.98%. Chamber measurements and a qualified atmosphere system are still needed.
+
+The proposed A and B paths use different gallery junctions for 82 bays and the hub. Core fallback adds a fourth CO₂ unit to support two independently powered pairs. Neither loop has passed installed flow, containment, cooling or power tests. Pressure extremes remain structural cases. Neither proposed lunar atmosphere has approval for crew use.
+
+[Seven sheets](primary-habitat/air/ASTRO-USA_Air14.pdf) · [Drawings and calculations](primary-habitat/air/Stage14-Review.zip) · [Methods and tests](tools/air/README.md) · [Next up, Stage 15 thermal model](REVIEW_QUEUE.md)
+
 ## Stage 13 · Level cover, pressure loads and waste recovery
 
-**13 of 30 stages released.** [Covered Zucrow site](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/zucrow/cover) · [3D site](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/zucrow/cover) · [Pressure cases](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/pressure) · [Resource recovery](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/waste)
+[Covered Zucrow site](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/zucrow/cover) · [3D site](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/zucrow/cover) · [Pressure cases](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/pressure) · [Resource recovery](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/waste)
 
 The P07 site and habitat share Earth, Moon and Mars surface controls. The 12 in and 3 ft options create a single flat-topped mound across all 82 rooms and four tunnels. Depth is measured over the central hub. The north dock and 16 exit thresholds have access reservations. The toe reaches within 0.5 m of three pad edges. Grading, access from the two enclosed wells, supports and ventilation remain open.
 
@@ -23,7 +33,7 @@ The P07 site and habitat share Earth, Moon and Mars surface controls. The 12 in 
 
 The reference farm requires an additional 0.793 kg CO₂/day at assumed 96% crop and 90% separate solids carbon return. Holding all surplus increases that to 1.682 kg/day. One unavailable receiver per stream still leaves the proposed capacities above three days of design inputs when empty. Full condensate rejection exceeds the proposed storage in about two hours. Physical measurements and approved disposal paths remain open.
 
-[Review sheets](primary-habitat/waste/ASTRO-USA_Review13.pdf) · [STEP surfaces](primary-habitat/waste/ZR7-Level-Cover.zip) · [Stage 13 package](primary-habitat/waste/Stage13-Review.zip) · [Methods and checks](tools/waste/README.md) · [Next up, Stage 14 ventilation](REVIEW_QUEUE.md)
+[Review sheets](primary-habitat/waste/ASTRO-USA_Review13.pdf) · [STEP surfaces](primary-habitat/waste/ZR7-Level-Cover.zip) · [Stage 13 package](primary-habitat/waste/Stage13-Review.zip) · [Methods and checks](tools/waste/README.md)
 
 ## Stage 12 · Connected Zucrow habitat and water services
 

@@ -1,0 +1,17 @@
+.airnav{display:flex;gap:0 22px;flex-wrap:wrap;margin-top:10px}
+.airnav a{padding:10px 1px;border-bottom:3px solid transparent;font:700 14px Inter,sans-serif;color:#435e72;text-decoration:none}
+.airnav a[aria-current],.airnav a:hover{color:#00645a;border-color:#098676}
+.airnav a:hover{background:#e5f5f1}
+.airchart{margin-top:22px}
+.airchart svg{display:block;width:100%;margin-bottom:10px;overflow:visible}
+.airchart text{font:15px Mono,monospace;fill:#cddeee}
+.airchart div,.airfields{display:flex;gap:8px 18px;flex-wrap:wrap}
+.airfields label{flex:1 1 125px;margin:8px 0;min-width:0}
+.airchart span,.z12 .airchart p{font:13px/1.5 Inter,sans-serif}
+.airevidence{padding:15px 0 0;margin:24px 0 0;border-top:1px solid #ffffff36;color:#9be4d5}
+.airmap .zdeck{height:clamp(405px,58vh,635px);width:100%}
+.airkey b:first-child{color:#005c89}
+.airkey b:last-child{color:#993850}
+.zblue .zread div{border-color:#ffffff2d;color:#fff}
+.z12 .airrefs{background:#eaf1f4}
+@media(max-width:620px){.airnav{gap:0 13px}.airnav a{font-size:13px}.airchart text{font-size:21px}.airchart svg{margin:6px 0}}

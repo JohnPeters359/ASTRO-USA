@@ -1,0 +1,21 @@
+﻿Room,Case,Free m3,Clean supply m3 per h,Supply CO2 mmHg,Peak CO2 mmHg,Max 1h CO2 mmHg,3 mmHg screen
+U-A3,One full path,74.85486576,100,2,2.22889407,2.22888833,Below comparator
+U-A3,Pair peak,74.85486576,100,2,2.22889407,2.22888833,Below comparator
+U-A3,Restricted path,74.85486576,50.0,2,2.45561116,2.4546867,Below comparator
+U-A3,No flow for a day,74.85486576,0,2,4.44632648,4.29343108,Review
+U-A4,One full path,74.85486576,100,2,2.22889407,2.22888833,Below comparator
+U-A4,Pair peak,74.85486576,100,2,2.22889407,2.22888833,Below comparator
+U-A4,Restricted path,74.85486576,50.0,2,2.45561116,2.4546867,Below comparator
+U-A4,No flow for a day,74.85486576,0,2,4.44632648,4.29343108,Review
+CQ-03,One full path,74.85486576,100,2,2.22889407,2.22888833,Below comparator
+CQ-03,Pair peak,74.85486576,100,2,2.22889407,2.22888833,Below comparator
+CQ-03,Restricted path,74.85486576,50.0,2,2.45561116,2.4546867,Below comparator
+CQ-03,No flow for a day,74.85486576,0,2,4.44632648,4.29343108,Review
+U-B4,One full path,74.85486576,260,2,2.40497851,2.33435833,Below comparator
+U-B4,Pair peak,74.85486576,260,2,2.40497851,2.33435833,Below comparator
+U-B4,Restricted path,74.85486576,130.0,2,2.68879607,2.53974591,Below comparator
+U-B4,No flow for a day,74.85486576,0,2,6.35499879,6.35499879,Review
+C-A5,One full path,74.85486576,420,2,2.34042678,2.28730645,Below comparator
+C-A5,Pair peak,74.85486576,420,2,2.56101474,2.32125881,Below comparator
+C-A5,Restricted path,74.85486576,210.0,2,2.64436382,2.52825551,Below comparator
+C-A5,No flow for a day,74.85486576,0,2,7.75121947,7.75121947,Review

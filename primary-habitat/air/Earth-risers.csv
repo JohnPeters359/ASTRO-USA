@@ -1,0 +1,6 @@
+﻿Tag,X,Y,Opening Z m,Air service,Clear above 12 in m,Clear above 3 ft m,Nearest opposite stream m plan
+IA,-8.25,16.75,9,Outdoor A,2.6052,1.9956,37.3430047
+IB,8.25,29.25,9,Outdoor B,2.6052,1.9956,46.0
+EA,-8.25,-29.25,10.5,Discharge A,4.1052,3.4956,46.0
+EB,8.25,-16.75,10.5,Discharge B,4.1052,3.4956,37.3430047
+SG,0,-23,10.5,Subgrade gas,4.1052,3.4956,40.59710581

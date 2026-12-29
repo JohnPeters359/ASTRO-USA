@@ -1,0 +1,174 @@
+﻿ID,Item,Count,Service X,Service Y,Capacity per item,Unit,Header allowance ID mm,Max straight friction Pa,Fan input kW per item,Basis or gap
+CA,Recirculation train,1,-8.25,-4.25,2740,m3/h,450,134.01718611,0.76111111,"Per loop at 600 Pa and 60%. Check filter loading, sound, terminals and space."
+CA,CO2 removal,2,-8.25,-4.25,3.7,kg/d each,,,,Inlet 2 mmHg. Dedicated regeneration and disposal.
+CA,Oxygen generation,1,-8.25,-4.25,9.2,kg/d max,,,,"Separate feed, product quality and H2 handling."
+CA,Outside air,1,-8.25,-4.25,324,m3/h,,,,Earth upper comparison only. Separate intake and discharge.
+CA,Trace control and sensing,1,-8.25,-4.25,TBD,mg/h,,,,Sample upstream and downstream. No common sample or power dependency.
+CB,Recirculation train,1,-2.75,-16.75,2740,m3/h,450,184.52566006,0.76111111,"Per loop at 600 Pa and 60%. Check filter loading, sound, terminals and space."
+CB,CO2 removal,2,-2.75,-16.75,3.7,kg/d each,,,,Inlet 2 mmHg. Dedicated regeneration and disposal.
+CB,Oxygen generation,1,-2.75,-16.75,9.2,kg/d max,,,,"Separate feed, product quality and H2 handling."
+CB,Outside air,1,-2.75,-16.75,324,m3/h,,,,Earth upper comparison only. Separate intake and discharge.
+CB,Trace control and sensing,1,-2.75,-16.75,TBD,mg/h,,,,Sample upstream and downstream. No common sample or power dependency.
+WA,Recirculation train,1,-50.5,-32.25,2640,m3/h,450,189.83939399,0.73333333,"Per loop at 600 Pa and 60%. Check filter loading, sound, terminals and space."
+WA,Trace control and sensing,1,-50.5,-32.25,TBD,mg/h,,,,Sample upstream and downstream. No common sample or power dependency.
+WB,Recirculation train,1,-50.5,32.25,2640,m3/h,450,133.34900697,0.73333333,"Per loop at 600 Pa and 60%. Check filter loading, sound, terminals and space."
+WB,Trace control and sensing,1,-50.5,32.25,TBD,mg/h,,,,Sample upstream and downstream. No common sample or power dependency.
+EA,Recirculation train,1,50.5,32.25,2640,m3/h,450,189.83939399,0.73333333,"Per loop at 600 Pa and 60%. Check filter loading, sound, terminals and space."
+EA,Trace control and sensing,1,50.5,32.25,TBD,mg/h,,,,Sample upstream and downstream. No common sample or power dependency.
+EB,Recirculation train,1,50.5,-32.25,2640,m3/h,450,133.34900697,0.73333333,"Per loop at 600 Pa and 60%. Check filter loading, sound, terminals and space."
+EB,Trace control and sensing,1,50.5,-32.25,TBD,mg/h,,,,Sample upstream and downstream. No common sample or power dependency.
+SA,Recirculation train,1,32.25,-52.5,2640,m3/h,450,189.83939399,0.73333333,"Per loop at 600 Pa and 60%. Check filter loading, sound, terminals and space."
+SA,Trace control and sensing,1,32.25,-52.5,TBD,mg/h,,,,Sample upstream and downstream. No common sample or power dependency.
+SB,Recirculation train,1,-32.25,-52.5,2640,m3/h,450,133.34900697,0.73333333,"Per loop at 600 Pa and 60%. Check filter loading, sound, terminals and space."
+SB,Trace control and sensing,1,-32.25,-52.5,TBD,mg/h,,,,Sample upstream and downstream. No common sample or power dependency.
+F-E04A,Local drying,1,44.25,11.0,2.85692633,kg/h,,,0.14879825,Independent duty and spare. Bay center denotes service area only.
+F-E04B,Local drying,1,44.25,11.0,2.85692633,kg/h,,,0.14879825,Independent duty and spare. Bay center denotes service area only.
+F-E11A,Local drying,1,44.25,-27.5,2.85692633,kg/h,,,0.14879825,Independent duty and spare. Bay center denotes service area only.
+F-E11B,Local drying,1,44.25,-27.5,2.85692633,kg/h,,,0.14879825,Independent duty and spare. Bay center denotes service area only.
+F-S07A,Local drying,1,-5.5,-46.25,2.85692633,kg/h,,,0.14879825,Independent duty and spare. Bay center denotes service area only.
+F-S07B,Local drying,1,-5.5,-46.25,2.85692633,kg/h,,,0.14879825,Independent duty and spare. Bay center denotes service area only.
+F-S14A,Local drying,1,16.5,-58.75,2.6982082,kg/h,,,0.14053168,Independent duty and spare. Bay center denotes service area only.
+F-S14B,Local drying,1,16.5,-58.75,2.6982082,kg/h,,,0.14053168,Independent duty and spare. Bay center denotes service area only.
+F-S21A,Local drying,1,-22.0,-58.75,2.6982082,kg/h,,,0.14053168,Independent duty and spare. Bay center denotes service area only.
+F-S21B,Local drying,1,-22.0,-58.75,2.6982082,kg/h,,,0.14053168,Independent duty and spare. Bay center denotes service area only.
+F-W01A,Local drying,1,-44.25,-27.5,2.85692633,kg/h,,,0.14879825,Independent duty and spare. Bay center denotes service area only.
+F-W01B,Local drying,1,-44.25,-27.5,2.85692633,kg/h,,,0.14879825,Independent duty and spare. Bay center denotes service area only.
+F-W08A,Local drying,1,-44.25,11.0,2.6982082,kg/h,,,0.14053168,Independent duty and spare. Bay center denotes service area only.
+F-W08B,Local drying,1,-44.25,11.0,2.6982082,kg/h,,,0.14053168,Independent duty and spare. Bay center denotes service area only.
+F-W15A,Local drying,1,-56.75,-11.0,2.6982082,kg/h,,,0.14053168,Independent duty and spare. Bay center denotes service area only.
+F-W15B,Local drying,1,-56.75,-11.0,2.6982082,kg/h,,,0.14053168,Independent duty and spare. Bay center denotes service area only.
+F-E02A,Local drying,1,44.25,22.0,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-E02B,Local drying,1,44.25,22.0,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-E03A,Local drying,1,44.25,16.5,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-E03B,Local drying,1,44.25,16.5,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-E10A,Local drying,1,44.25,-22.0,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-E10B,Local drying,1,44.25,-22.0,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-E17A,Local drying,1,56.75,0.0,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-E17B,Local drying,1,56.75,0.0,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-E18A,Local drying,1,56.75,-5.5,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-E18B,Local drying,1,56.75,-5.5,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-S05A,Local drying,1,5.5,-46.25,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-S05B,Local drying,1,5.5,-46.25,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-S06A,Local drying,1,0.0,-46.25,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-S06B,Local drying,1,0.0,-46.25,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-S12A,Local drying,1,27.5,-58.75,3.43224,kg/h,,,0.1787625,Independent duty and spare. Bay center denotes service area only.
+F-S12B,Local drying,1,27.5,-58.75,3.43224,kg/h,,,0.1787625,Independent duty and spare. Bay center denotes service area only.
+F-S13A,Local drying,1,22.0,-58.75,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-S13B,Local drying,1,22.0,-58.75,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-S20A,Local drying,1,-16.5,-58.75,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-S20B,Local drying,1,-16.5,-58.75,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-W06A,Local drying,1,-44.25,0.0,3.43224,kg/h,,,0.1787625,Independent duty and spare. Bay center denotes service area only.
+F-W06B,Local drying,1,-44.25,0.0,3.43224,kg/h,,,0.1787625,Independent duty and spare. Bay center denotes service area only.
+F-W07A,Local drying,1,-44.25,5.5,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-W07B,Local drying,1,-44.25,5.5,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-W14A,Local drying,1,-56.75,-16.5,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-W14B,Local drying,1,-56.75,-16.5,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-W21A,Local drying,1,-56.75,22.0,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-W21B,Local drying,1,-56.75,22.0,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-W22A,Local drying,1,-56.75,27.5,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-W22B,Local drying,1,-56.75,27.5,3.62292,kg/h,,,0.18869375,Independent duty and spare. Bay center denotes service area only.
+F-E09A,Local drying,1,44.25,-16.5,2.58012284,kg/h,,,0.1343814,Independent duty and spare. Bay center denotes service area only.
+F-E09B,Local drying,1,44.25,-16.5,2.58012284,kg/h,,,0.1343814,Independent duty and spare. Bay center denotes service area only.
+F-E16A,Local drying,1,56.75,5.5,2.42835091,kg/h,,,0.12647661,Independent duty and spare. Bay center denotes service area only.
+F-E16B,Local drying,1,56.75,5.5,2.42835091,kg/h,,,0.12647661,Independent duty and spare. Bay center denotes service area only.
+F-S19A,Local drying,1,-11.0,-58.75,2.58012284,kg/h,,,0.1343814,Independent duty and spare. Bay center denotes service area only.
+F-S19B,Local drying,1,-11.0,-58.75,2.58012284,kg/h,,,0.1343814,Independent duty and spare. Bay center denotes service area only.
+F-W13A,Local drying,1,-56.75,-22.0,2.58012284,kg/h,,,0.1343814,Independent duty and spare. Bay center denotes service area only.
+F-W13B,Local drying,1,-56.75,-22.0,2.58012284,kg/h,,,0.1343814,Independent duty and spare. Bay center denotes service area only.
+F-W20A,Local drying,1,-56.75,16.5,2.58012284,kg/h,,,0.1343814,Independent duty and spare. Bay center denotes service area only.
+F-W20B,Local drying,1,-56.75,16.5,2.58012284,kg/h,,,0.1343814,Independent duty and spare. Bay center denotes service area only.
+F-E01A,Local drying,1,44.25,27.5,1.75768421,kg/h,,,0.09154605,Independent duty and spare. Bay center denotes service area only.
+F-E01B,Local drying,1,44.25,27.5,1.75768421,kg/h,,,0.09154605,Independent duty and spare. Bay center denotes service area only.
+F-S04A,Local drying,1,11.0,-46.25,1.75768421,kg/h,,,0.09154605,Independent duty and spare. Bay center denotes service area only.
+F-S04B,Local drying,1,11.0,-46.25,1.75768421,kg/h,,,0.09154605,Independent duty and spare. Bay center denotes service area only.
+F-W05A,Local drying,1,-44.25,-5.5,1.75768421,kg/h,,,0.09154605,Independent duty and spare. Bay center denotes service area only.
+F-W05B,Local drying,1,-44.25,-5.5,1.75768421,kg/h,,,0.09154605,Independent duty and spare. Bay center denotes service area only.
+F-E08A,Local drying,1,44.25,-11.0,2.24052632,kg/h,,,0.11669408,Independent duty and spare. Bay center denotes service area only.
+F-E08B,Local drying,1,44.25,-11.0,2.24052632,kg/h,,,0.11669408,Independent duty and spare. Bay center denotes service area only.
+F-S11A,Local drying,1,-27.5,-46.25,2.48947368,kg/h,,,0.12966009,Independent duty and spare. Bay center denotes service area only.
+F-S11B,Local drying,1,-27.5,-46.25,2.48947368,kg/h,,,0.12966009,Independent duty and spare. Bay center denotes service area only.
+F-W12A,Local drying,1,-56.75,-27.5,2.24052632,kg/h,,,0.11669408,Independent duty and spare. Bay center denotes service area only.
+F-W12B,Local drying,1,-56.75,-27.5,2.24052632,kg/h,,,0.11669408,Independent duty and spare. Bay center denotes service area only.
+F-E06A,Local drying,1,44.25,0.0,1.79555925,kg/h,,,0.09351871,Independent duty and spare. Bay center denotes service area only.
+F-E06B,Local drying,1,44.25,0.0,1.79555925,kg/h,,,0.09351871,Independent duty and spare. Bay center denotes service area only.
+F-E07A,Local drying,1,44.25,-5.5,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-E07B,Local drying,1,44.25,-5.5,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-E14A,Local drying,1,56.75,16.5,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-E14B,Local drying,1,56.75,16.5,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-E15A,Local drying,1,56.75,11.0,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-E15B,Local drying,1,56.75,11.0,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-E21A,Local drying,1,56.75,-22.0,1.79555925,kg/h,,,0.09351871,Independent duty and spare. Bay center denotes service area only.
+F-E21B,Local drying,1,56.75,-22.0,1.79555925,kg/h,,,0.09351871,Independent duty and spare. Bay center denotes service area only.
+F-E22A,Local drying,1,56.75,-27.5,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-E22B,Local drying,1,56.75,-27.5,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-S02A,Local drying,1,22.0,-46.25,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-S02B,Local drying,1,22.0,-46.25,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-S03A,Local drying,1,16.5,-46.25,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-S03B,Local drying,1,16.5,-46.25,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-S09A,Local drying,1,-16.5,-46.25,1.79555925,kg/h,,,0.09351871,Independent duty and spare. Bay center denotes service area only.
+F-S09B,Local drying,1,-16.5,-46.25,1.79555925,kg/h,,,0.09351871,Independent duty and spare. Bay center denotes service area only.
+F-S10A,Local drying,1,-22.0,-46.25,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-S10B,Local drying,1,-22.0,-46.25,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-S16A,Local drying,1,5.5,-58.75,1.79555925,kg/h,,,0.09351871,Independent duty and spare. Bay center denotes service area only.
+F-S16B,Local drying,1,5.5,-58.75,1.79555925,kg/h,,,0.09351871,Independent duty and spare. Bay center denotes service area only.
+F-S17A,Local drying,1,0.0,-58.75,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-S17B,Local drying,1,0.0,-58.75,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-S18A,Local drying,1,-5.5,-58.75,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-S18B,Local drying,1,-5.5,-58.75,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-W03A,Local drying,1,-44.25,-16.5,1.79555925,kg/h,,,0.09351871,Independent duty and spare. Bay center denotes service area only.
+F-W03B,Local drying,1,-44.25,-16.5,1.79555925,kg/h,,,0.09351871,Independent duty and spare. Bay center denotes service area only.
+F-W04A,Local drying,1,-44.25,-11.0,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-W04B,Local drying,1,-44.25,-11.0,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-W10A,Local drying,1,-44.25,22.0,1.79555925,kg/h,,,0.09351871,Independent duty and spare. Bay center denotes service area only.
+F-W10B,Local drying,1,-44.25,22.0,1.79555925,kg/h,,,0.09351871,Independent duty and spare. Bay center denotes service area only.
+F-W11A,Local drying,1,-44.25,27.5,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-W11B,Local drying,1,-44.25,27.5,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-W18A,Local drying,1,-56.75,5.5,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-W18B,Local drying,1,-56.75,5.5,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-W19A,Local drying,1,-56.75,11.0,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-W19B,Local drying,1,-56.75,11.0,1.89006237,kg/h,,,0.09844075,Independent duty and spare. Bay center denotes service area only.
+F-E05A,Local drying,1,44.25,5.5,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-E05B,Local drying,1,44.25,5.5,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-E12A,Local drying,1,56.75,27.5,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-E12B,Local drying,1,56.75,27.5,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-E13A,Local drying,1,56.75,22.0,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-E13B,Local drying,1,56.75,22.0,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-E19A,Local drying,1,56.75,-11.0,7.49213163,kg/h,,,0.39021519,Independent duty and spare. Bay center denotes service area only.
+F-E19B,Local drying,1,56.75,-11.0,7.49213163,kg/h,,,0.39021519,Independent duty and spare. Bay center denotes service area only.
+F-E20A,Local drying,1,56.75,-16.5,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-E20B,Local drying,1,56.75,-16.5,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-S01A,Local drying,1,27.5,-46.25,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-S01B,Local drying,1,27.5,-46.25,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-S08A,Local drying,1,-11.0,-46.25,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-S08B,Local drying,1,-11.0,-46.25,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-S15A,Local drying,1,11.0,-58.75,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-S15B,Local drying,1,11.0,-58.75,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-S22A,Local drying,1,-27.5,-58.75,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-S22B,Local drying,1,-27.5,-58.75,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-W02A,Local drying,1,-44.25,-22.0,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-W02B,Local drying,1,-44.25,-22.0,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-W09A,Local drying,1,-44.25,16.5,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-W09B,Local drying,1,-44.25,16.5,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-W16A,Local drying,1,-56.75,-5.5,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-W16B,Local drying,1,-56.75,-5.5,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-W17A,Local drying,1,-56.75,0.0,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+F-W17B,Local drying,1,-56.75,0.0,7.75970776,kg/h,,,0.40415145,Independent duty and spare. Bay center denotes service area only.
+CA,Crew drying,1,-8.25,-4.25,1.13215175,kg/h,,,0.05896624,"Crew moisture only. Add wet tasks, occupancy and outside air."
+TN-WA,Local sealed loop,1,,,350,m3/h,,,,"Opposing end packages. Independent mixing, cleanup and gas monitoring required. Siting open."
+TN-EA,Local sealed loop,1,,,350,m3/h,,,,"Opposing end packages. Independent mixing, cleanup and gas monitoring required. Siting open."
+TN-SA,Local sealed loop,1,,,120,m3/h,,,,"Opposing end packages. Independent mixing, cleanup and gas monitoring required. Siting open."
+TN-NA,Local sealed loop,1,,,130,m3/h,,,,"Opposing end packages. Independent mixing, cleanup and gas monitoring required. Siting open."
+AL-InnerA,Local sealed loop,1,,,50,m3/h,,,,"Opposing end packages. Independent mixing, cleanup and gas monitoring required. Siting open."
+AL-OuterA,Local sealed loop,1,,,50,m3/h,,,,"Opposing end packages. Independent mixing, cleanup and gas monitoring required. Siting open."
+DOCKA,Local sealed loop,1,,,40,m3/h,,,,"Opposing end packages. Independent mixing, cleanup and gas monitoring required. Siting open."
+CB,Crew drying,1,-2.75,-16.75,1.13215175,kg/h,,,0.05896624,"Crew moisture only. Add wet tasks, occupancy and outside air."
+TN-WB,Local sealed loop,1,,,350,m3/h,,,,"Opposing end packages. Independent mixing, cleanup and gas monitoring required. Siting open."
+TN-EB,Local sealed loop,1,,,350,m3/h,,,,"Opposing end packages. Independent mixing, cleanup and gas monitoring required. Siting open."
+TN-SB,Local sealed loop,1,,,120,m3/h,,,,"Opposing end packages. Independent mixing, cleanup and gas monitoring required. Siting open."
+TN-NB,Local sealed loop,1,,,130,m3/h,,,,"Opposing end packages. Independent mixing, cleanup and gas monitoring required. Siting open."
+AL-InnerB,Local sealed loop,1,,,50,m3/h,,,,"Opposing end packages. Independent mixing, cleanup and gas monitoring required. Siting open."
+AL-OuterB,Local sealed loop,1,,,50,m3/h,,,,"Opposing end packages. Independent mixing, cleanup and gas monitoring required. Siting open."
+DOCKB,Local sealed loop,1,,,40,m3/h,,,,"Opposing end packages. Independent mixing, cleanup and gas monitoring required. Siting open."
+R-O,Stored oxygen,1,,,27.55129301,usable kg,,,,72 h whole Lunar A example only. Independent of working storage. Qualify actual capacity and delivery.
+R-N,Inert reserve,1,,,17.8435935,usable kg,,,,72 h whole Lunar A example only. Independent of working storage. Qualify actual capacity and delivery.
+R-C,Independent removal,1,,,21.528,kg CO2,,,,72 h whole Lunar A example only. Independent of working storage. Qualify actual capacity and delivery.

@@ -12,9 +12,9 @@ const ZR7=(()=>{
  const a=(url,txt,cl='')=>`<a class="${cl}" href="${url}">${txt}</a>`;
  const metrics=rows=>`<dl class="zread">${rows.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
  const bar=current=>`<nav class="ztabs" aria-label="Habitat views">${[
-   ['model',base,'3D model'],['plan','#mission/layout','Floor plan'],['site',pad,'Zucrow site'],['walk',walk,'Walkthrough'],['food','#habitat/food','Food & oxygen'],['water','#habitat/water','Water'],['waste','#habitat/waste','Waste'],['pressure','#habitat/pressure','Pressure'],['map','#control/instruments','Instruments'],['files','#habitat/files','Drawings']
+   ['model',base,'3D model'],['plan','#mission/layout','Floor plan'],['site',pad,'Zucrow site'],['walk',walk,'Walkthrough'],['food','#habitat/food','Food & oxygen'],['water','#habitat/water','Water'],['waste','#habitat/waste','Waste'],['pressure','#habitat/pressure','Pressure'],['air','#habitat/air','Air'],['map','#control/instruments','Instruments'],['files','#habitat/files','Drawings']
  ].map(([key,path,title])=>`<a href="${path}" ${current===key?'aria-current="page"':''}>${title}</a>`).join('')}</nav>`;
- const frame=(title,tab,body,actions='')=>{main.innerHTML=`<div class="sheet z12">${toolbar(title,'',actions||outside(D+'ASTRO-USA_ZR7.pdf','Review sheets','outline')+file('ASTRO-USA_ZR7_P07.zip','Habitat STEP'),'Zucrow    /    ZR7 P07     ·     Stage 13')}${bar(tab)}${body}</div>`};
+ const frame=(title,tab,body,actions='')=>{main.innerHTML=`<div class="sheet z12">${toolbar(title,'',actions||outside(D+'ASTRO-USA_ZR7.pdf','Review sheets','outline')+file('ASTRO-USA_ZR7_P07.zip','Habitat STEP'),'Zucrow    /    ZR7 P07     ·     Stage 14')}${bar(tab)}${body}</div>`};
  const stats=()=>`<div class="zkpis">${[['Crew','6','Three shared cabins'],['Core','16','Crew and service bays'],['Farms','3 × 22','66 food bays'],['Tunnels','4','Three farms + rover'],['Site pad','148 × 132 m','Zucrow P03']].map(([k,v,n])=>`<div><small>${k}</small><strong>${v}</strong><span>${n}</span></div>`).join('')}</div>`;
  const buttons=()=>`<div class="zbuttons"><button data-zone="all">All</button>${Object.entries(names).map(([id,name])=>`<button data-zone="${id}"><i style="--col:${colors[id]}"></i>${name}</button>`).join('')}</div>`;
  const picker=(current='')=>`<label class="zselect">Inspect a room or farm bay<select id="zroom"><option value="">Select a location</option>${Object.entries(names).filter(([k])=>k!=='N').map(([k,title])=>`<optgroup label="${title}">${R.bays.filter(b=>b.z===k).map(b=>`<option value="${b.tag}" ${b.tag===current?'selected':''}>${b.tag} · ${b.name}</option>`).join('')}</optgroup>`).join('')}</select></label>`;
@@ -40,6 +40,15 @@ const ZR7=(()=>{
       parts.COVER=Terrain13.skin(cover).parts;
       scene=scene.concat([['MOUND','COVER',0,0,0,0,1,0]]);
    }
+   if(world==='Earth'&&!eye&&!detail&&!cut&&(land||zone==='all'||zone==='C')){
+      Object.assign(pal,{supply14:'086f87',discharge14:'b24730',soil14:'664e89',collar14:'e5eef1'});
+      for(const [id,x,y,h] of AIR14.stacks){
+        const mat=id.startsWith('I')?'supply14':id==='SG'?'soil14':'discharge14',z=id==='SG'?0:4.5;
+        const g='RISER-'+id;
+        parts[g]=[[mat,0,0,(h+z)/2,.55,.55,h-z],['collar14',0,0,h-.26,.63,.63,.09],[mat,0,0,h+.16,.94,.94,.18]];
+        scene=scene.concat([[g,g,x,y,0,0,1,0]]);
+      }
+   }
    return HabitatCAD.geometry('ZR7',{mode:eye?'walk':detail?'detail':'orbit',catalog:{scene,parts,colors:pal},cut,focus});
  }
  function preview(canvas,id,kind){
@@ -51,12 +60,13 @@ const ZR7=(()=>{
    const pic=HabitatCAD.renderer()(mesh,{walk:inside,target,yaw,pitch:inside?.13:1.14,scale:inside?w*.62:h/(['PV1','PV2','RV'].includes(id)?155:id==='Y'?77:30)},w,h);
    canvas.getContext('2d').putImageData(new ImageData(pic.image,w,h),0,0);
  }
- const coverPanel=()=>`<section class="paper zafter zcoverrow"><div id="zcsection"></div><div class="zlinks">
-   ${a(standard+'/zucrow','3D site') }${a(pad,'Whole site map') }${a(standard,'Habitat only') }${a('#habitat/pressure','Structural load cases') }
+ const coverPanel=()=>`<section class="paper zafter zcoverrow"><div id="zcsection"></div><div id="airLegend"></div><div class="zlinks">
+   ${a(standard+'/zucrow','3D site') }${a(pad,'Whole site map') }${a(standard,'Habitat only') }${a('#habitat/pressure','Structural load cases') }${a('#habitat/air/routes','Air routes and Earth risers')}
    ${download('primary-habitat/waste/ZR7-Level-Cover.zip','Level cover · STEP')}
    ${download('primary-habitat/waste/Cover-openings.csv','Access openings')}</div></section>`;
  function showSurface(hidden=false){
    Terrain13.note(hidden);el('zcsection').innerHTML=Terrain13.section();
+   el('airLegend').innerHTML=Terrain13.world==='Earth'&&!hidden?'<p><b>Earth air services</b> · Blue intakes, red discharges and a violet soil-gas vent mark proposed positions on exterior models and the site plan.</p>':'';
  }
  function model(mode,station='',z='all',covered=false){
     const land=mode==='site';let id=by[station]?station:'',detail=!!id,zone=land?'land':id?by[id].z:z;
@@ -176,7 +186,7 @@ const ZR7=(()=>{
        result+=`<g transform="translate(${x} ${-y}) rotate(${-b.yaw})" ${land||small||showID&&zone!==b.z?'':`data-bay="${b.tag}" tabindex="0" role="button" aria-label="${b.tag} · ${b.name}"`}><title>${b.tag} · ${b.name}</title>
         <rect x="-2.15" y="-4.25" width="4.3" height="8.5" rx=".68" fill="${selected?'#ffbd31':colors[b.z]}" stroke="${selected?'#7c3e0a':'#253f57'}" stroke-width="${selected?.6:.23}"/>
         <path d="M-1.9 -3.45H1.9M-1.9 3.45H1.9" stroke="#345068" opacity=".7" stroke-width=".22"/>
-        ${showID?`<text text-anchor="middle" dominant-baseline="central" fill="#102d42" transform="rotate(${b.yaw==90?-90:90})" style="font:700 1.22px Mono">${b.tag.replace('F-','')}</text>`:'<path d="M0 -2.65V2.65" stroke="#ffffff" stroke-width=".58" opacity=".86"/>'}</g>`;
+        ${showID?`<text text-anchor="middle" dominant-baseline="central" fill="#102d42" transform="rotate(${b.yaw===180?-90:(b.yaw||90)})" style="font:700 1.22px Mono">${b.tag.replace('F-','')}</text>`:'<path d="M0 -2.65V2.65" stroke="#ffffff" stroke-width=".58" opacity=".86"/>'}</g>`;
     }
     if(zone==='all'&&!land&&!small)for(const [x,y,t]of [[-51,40,'WEST  /  22'],[51,40,'EAST  /  22'],[0,-72,'SOUTH  /  22'],[0,57,'ROVER  /  N'],[-25,4,'CORE']])result+=`<text fill="#1c4056" x="${x}" y="${-y}" text-anchor="middle" style="font:700 2.45px Mono">${t}</text>`;
     if(active&&!by[active]&&STATIONS12.centers[active]){
@@ -193,6 +203,7 @@ const ZR7=(()=>{
       ${L.records.map(([k,n,x,y,w,d])=>`<rect x="${x}" y="${-y-d}" width="${w}" height="${d}" fill="${k==='H'?'#fff':({Y:'#'+p.sand,RV:'#'+p.dune,PV1:'#b3d3ed',PV2:'#dce9ef'})[k]||'#bbc7d1'}" stroke="${k===key?'#b55916':'#577283'}" stroke-width="${k===key?3:1}"><title>${n}</title></rect>`).join('')}
       <g transform="translate(91 -231)">
         ${deckSVG({land:true})}${Terrain13.bermSVG()}
+        ${Terrain13.world==='Earth'?AIR14.stacks.map(([id,x,y,h,t])=>`<circle cx="${x}" cy="${-y}" r="2.3" fill="${id.startsWith('I')?'#086f87':id==='SG'?'#664e89':'#b24730'}" stroke="white" stroke-width=".7"><title>${id} · ${t} · opening ${h} m</title></circle>`).join(''):''}
       </g>
       <g transform="translate(-9 -29)">
        <rect x="37" y="-370.5" width="68" height="95" rx="34" stroke="#${p.lane}" stroke-width="8" fill="none"/>
@@ -340,6 +351,10 @@ const ZR7=(()=>{
  function files(){
     frame('Drawings and CAD','files',`<section class="paper zafter"><h2>ZR7 P07 and ZC01 P03</h2><p>Open both STEP files at their original millimeter coordinates. The site and habitat share the hub origin. All DXFs use meters. The drawing set includes room and tunnel dimensions, the Zucrow plan, farm schedules and water routes.</p>
     <div class="zlinks">${outside(D+'ASTRO-USA_ZR7.pdf','Eight review sheets')}${file('ASTRO-USA_ZR7_P07.zip','Habitat STEP')}${file('ASTRO-USA_ZC01_P03.zip','Site STEP')}${file('ASTRO-USA_BAY_P03.zip','Cabin detail')}${file('Stage12-Review.zip','Drawings and calculations')}</div></section>
+    <section class="paper zafter"><h2>Stage 14 · Ventilation and air management</h2>
+    <p>Open the air route plan at the hub datum and the section at its own zero elevation. The routes reserve circulation space. Equipment fit, gas handling, independent power and pressure qualification remain open.</p>
+    <div class="zlinks">${Air14.actions()}${a('#habitat/air','Crop cycle')}${a('#habitat/air/inventory','Atmosphere')}${a('#habitat/air/routes','Air routes')}${a('#habitat/air/backup','Fault review')}</div>
+    <div class="zfilegrid">${['Crew and crop cycles','Ventilation and humidity','Gas and backup'].map((n,i)=>`<div><h3>${n}</h3>${AIR_FILES.filter(([p])=>/\.(dxf|csv)$/.test(p)&&(/Bay-cycles|Crew-profile|Daily-cycle|Mission-balances|Peak-day|Transfer-loss/.test(p)?0:/M-14|Room-mixing|Paths|Duct-|Earth-|Humidity|Moisture|Condensate|Trace-|Service-/.test(p)?1:2)===i).map(([p])=>download(p,p.split('/').pop(),'textlink')).join('')}</div>`).join('')}</div></section>
     <section class="paper zafter"><h2>Stage 13 · Level cover, pressure and waste</h2><p>Choose one level cover surface at the ZR7 hub origin. The STEP surfaces describe the proposed outside shape. Support design, pressure qualification and verification of physical waste collection remain open.</p>
     <div class="zlinks">${Review13.actions()}${a('#habitat/pressure','Pressure cases') }${a('#habitat/waste','Recovery study') }${a('#site/zucrow/cover','Covered site') }</div>
     <div class="zfilegrid">${['Cover and pressure','Recovery and logistics','Instruments and checks'].map((n,i)=>`<div><h3>${n}</h3>${REVIEW_FILES.filter(([p])=>!p.endsWith('.pdf')&&!p.endsWith('Review.zip')&&( /Pressure|Hatch|Load-checks|Cover|Structural/.test(p)?0:/Gas-|Stock-log|Sources|gates|Utility/.test(p)?2:1)===i).map(([p])=>download(p,p.split('/').pop(),'textlink')).join('')}</div>`).join('')}</div></section>
@@ -356,6 +371,7 @@ const ZR7=(()=>{
     else if(top==='habitat'&&part==='food'&&detail==='campus')model('farm');
     else if(top==='habitat'&&part==='food'&&detail==='plan')plan('plan','','C');
     else if(top==='habitat'&&part==='food'&&detail==='P06'){foodPage('campus');context(true)}
+    else if((top==='habitat'||top==='systems')&&part==='air')Air14.page({frame,metrics,fmt,deckSVG,a},detail);
     else if((top==='habitat'||top==='systems')&&part==='water')water();
     else if((top==='habitat'||top==='systems')&&part==='waste')Review13.recovery({frame,metrics,fmt,deckSVG,a});
     else if((top==='habitat'||top==='systems')&&part==='pressure')Review13.pressure({frame,metrics,fmt,a});
@@ -381,7 +397,7 @@ const ZR7=(()=>{
     if(!/^#(habitat|mission|control|site)/.test(hash))return;
     old=old||!hash.endsWith('/route')&&/archive|stacked|mockup|^#habitat\/farm|^#control\/instruments\/|^#habitat\/food\/(air|food|power)/.test(hash);
     const nav=document.createElement('div');nav.className='zcontext';
-    nav.innerHTML=`<b>${old?'Earlier design study':'ZR7 P07 · 3 × 22 bays'}</b>${a('#habitat','Current model')}${a('#mission/layout','Floor plan')}${a(pad,'Zucrow')}${a('#habitat/water','Water')}${a('#habitat/waste','Waste')}${a('#habitat/pressure','Pressure')}${a('#habitat/files','Drawings')}`;
+    nav.innerHTML=`<b>${old?'Earlier design study':'ZR7 P07 · 3 × 22 bays'}</b>${a('#habitat','Current model')}${a('#mission/layout','Floor plan')}${a(pad,'Zucrow')}${a('#habitat/water','Water')}${a('#habitat/waste','Waste')}${a('#habitat/pressure','Pressure')}${a('#habitat/air','Air')}${a('#habitat/files','Drawings')}`;
     main.prepend(nav);
     if(hash.startsWith('#mission/land'))el('mbody')?.insertAdjacentHTML('afterbegin','<section class="paper zafter"><h2>P07 land allocation</h2><p>Use the 19,536 m² pad and 17,956 m² primary solar allocation for Zucrow. The second plot is a reserve. P07 has 1,077.12 m² of active canopy in three wings. The older area calculator below is a separate sizing exercise.</p></section>');
  }

@@ -1,0 +1,10 @@
+﻿Review item,Required observations,Owner,Date,Measured value,Instrument ID,Uncertainty,Acceptance basis,Reviewer,Status
+Crop day,"Tray age and harvest, light, mixed inlet and outlet dry gas mass flow, moisture and storage change",,,,,,,,Open
+Process debit,"Time-correlated oxygen and carbon, fraction accepted, byproducts and gas losses",,,,,,,,Open
+Volume and shell,"Survey free volume and rated pressure boundaries. Professional leak, relief and hatch review",,,,,,,,Open
+Core and farm,Separate gas quality verification and failed-closed isolation for each route,,,,,,,,Open
+Crew zone,"Calibrated local O2, CO2, pressure, velocity, temperature, RH and occupancy proxy. Unoccupied tests first",,,,,,,,Open
+Trace and fire,"Species-specific release, media life, flame propagation, smoke and material compatibility",,,,,,,,Open
+Heat and power,Trends during loss of either complete train including drains and heat rejection,,,,,,,,Open
+Soil and discharge,"Radon, infiltration, wind, exhaust entrainment and access observations",,,,,,,,Open
+Medical,"Atmosphere, exposure duration, transitions, alarms and rescue reviewed by qualified personnel",,,,,,,,Open

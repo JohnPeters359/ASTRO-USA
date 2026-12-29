@@ -31,7 +31,7 @@ const Review13=(()=>{
     <p>NASA’s reference surface habitat includes 8.2 and 10.2 psia. Both fall inside the design range. The team still needs to select a crew atmosphere and evaluate oxygen partial pressure, fire risk, decompression, isolation and rescue. Physical mock-ups remain at ordinary room pressure.</p>
     <p>These estimates use a 2.03 m reference radius. For a closed cylinder, hoop force per unit length equals the pressure difference times the radius. Axial force per unit length is half that value. End and hatch loads use projected area. The full end and closed hatch are separate comparisons. A hatch between equal-pressure rooms sees zero differential.</p>
     <p>Stage 20 must combine pressure, thermal cycles, support reactions, local imperfections and cover loads. Soil weight cannot be subtracted uniformly from gas pressure. No material strength has been assumed.</p>
-    <div class="zlinks">${outside(sources[1][3],'NASA lunar reference') }${outside(sources[5][3],'ASME PVHO-1') }${csv('Pressure-sources','Sources') }${a('#site/zucrow/cover','Inspect the mound')}</div></section>`,actions());
+    <div class="zlinks">${outside(sources[1][3],'NASA lunar reference') }${outside(sources[5][3],'ASME PVHO-1') }${csv('Pressure-sources','Sources') }${a('#habitat/air/inventory','Compare breathing atmospheres') }${a('#site/zucrow/cover','Inspect the mound')}</div></section>`,actions());
    function update(){
      const i=+el('pin13').value,j=+el('pout13').value,pin=points[i][1],pout=env[j][1];
      const {d,hoop,axial,end,hatch}=loadCase(pin,pout);
@@ -132,7 +132,7 @@ const Review13=(()=>{
        <div class="zey">Food and air</div>
        ${metrics([['Usable harvest',fmt(g.usableKcal,0)+' kcal/day'],['Outside food needed for menu',fmt(g.replaceKg,3)+' kg/day'],['Stored surplus',fmt(g.heldKg*days,2)+' kg'],['Quarantined storage losses',fmt(g.lostKg*days,2)+' kg'],['Net oxygen vs. crew',fmt(g.netPct,2)+'%'],[g.netO2>4.92?'O₂ surplus':'O₂ shortfall',fmt(Math.abs(4.92-g.netO2),3)+' kg/day']])}
        <p>${g.replaceKg>1e-6?'Use separate food stocks to replace missing ingredients.':'All seven ingredient quantities are covered at the modeled mean.'} Net oxygen includes oxidation. No credit for unverified recovery in emergency sizing.</p>
-       <div class="zlinks">${csv('Daily-balances','Daily cases') }${csv('Mission-stocks','Mission totals') }${csv('Recovery-grid','Sensitivity')}</div>`;
+       <div class="zlinks">${csv('Daily-balances','Daily cases') }${csv('Mission-stocks','Mission totals') }${csv('Recovery-grid','Sensitivity')}${a('#habitat/air','Model hourly gas balance')}</div>`;
     }
     function holds(){
       el('ofill').value=val('fill')+'%';
