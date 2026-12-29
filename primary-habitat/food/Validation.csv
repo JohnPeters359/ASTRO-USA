@@ -1,0 +1,9 @@
+﻿Discipline,Test,Decision,Status,Owner,Measured,Review date
+Plant science,Repeat seed-to-harvest runs for each compact cultivar through turnover,"Verify edible yield, nutrients, disease losses, usable seeds and processing yield before reducing stores",OPEN,,,
+Lighting,Measure 3 by 3 PPFD grid per tray at full canopy and meter branch energy,"Check DLI, leaf temperature, access, dry space and crop clearance",OPEN,,,
+Life support,Compare 24-hour paired gas mass flow over complete crop cycles with biomass C and humidity,"Resolve leaks, storage and dark periods. Demonstrate independent emergency response without crew.",OPEN,,,
+Food safety,"Review iron, P to Ca, allergy, B12, salt, cooking losses and storage",Flight and dietetics release required,OPEN,,,
+Waste,"Close dry matter, O2 demand, recovered CO2, NPK, trace gases and off-spec streams together",Credit only verified recovery. Trace each waste lot once.,OPEN,,,
+Mechanical,"Full-size loaded tray, service and two-way evacuation mockup","Prove support, fire separation, clearance, exit routes and sealed transfers",OPEN,,,
+Operations,"Exercise one rack, bay, whole building and total harvest loss",Keep full oxygen and food backup through longest credible outage and restart,OPEN,,,
+Electrical,"Meter pumps, cooling and lighting through dark and winter periods","Confirm protection, shed order and independent power before sizing batteries",OPEN,,,

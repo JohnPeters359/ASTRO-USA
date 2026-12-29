@@ -11,13 +11,30 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 [Systems and interfaces](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#systems) · [Earth, Moon and Mars](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site) · [Planning costs](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs) · [Review queue](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#plan/queue) · [Library](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#library)
 
-The hosted site is owner-only. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
+The explorer is public. The source repository is private. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
+
+## Stage 11 · Food and oxygen for six
+
+**11 of 30 stages released.** [Test the harvest and air balance](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/food) · [Inspect the farm CAD](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/food/campus) · [Check the diet](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/food/diet) · [Estimate resupply](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/food/cargo)
+
+The ZR6 P06 study retains the single-story ZR1 P05 core with three two-person cabins. Two 20-bay farm wings bring the total to 66 crop bays. PK-01 is now food inspection. Research in U-A5 and culinary mycoponics in M-B8 are separate from the crops that supply the menu. The site plan needs more room at the edges and protected transfers between buildings.
+
+| Design question | Modeled result at steady state |
+| --- | --- |
+| Can the crew grow its planned portions? | 20,552 kcal/day available for a target of 18,210 at 80% reference yield and 90% handling retention. The lowest of 66 individual bay outage tests yields 19,950 kcal/day. Each still covers all seven ingredients. |
+| Can plants cover crew oxygen? | The historical chamber ratio gives 4.897 of 4.920 kg/day after modeled process demand. This assumes 96% residue carbon return and 90% separate solids carbon return. Keep full independent ECLSS and emergency provisions. |
+| What comes from outside the farm? | About 15.5 kg/year of routine food supplements, salt and packaging plus a CO₂ deficit of 0.793 kg/day. Without added carbon at those settings, production falls to 16,711 kcal/day. These two accounts exclude other habitat supplies. |
+| What needs testing? | The menu exceeds the standard flight iron screen. Reassess ingredients, cultivar height, actual yield, nutrient losses, recovery rates, light, heat rejection and stored food before committing to an area. |
+
+[Ten review sheets](primary-habitat/food/ASTRO-USA_Food.pdf) · [Calculations, reference tables and DXFs](primary-habitat/food/Stage11-Review.zip) · [Full campus STEP](primary-habitat/food/ASTRO-USA_ZR6_P06.zip) · [Core STEP](primary-habitat/food/ASTRO-USA_ZR1_P05.zip) · [Rack STEP](primary-habitat/food/ASTRO-USA_T11.zip) · [Reproduce the analysis](tools/food/README.md)
+
+The next review covers water services. Keep condensate recovery separate from potable water production in that balance.
 
 ## Stage 10 · Hydroponics and crew air
 
 **[Open the T10 tower](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/farm)** · [Plant air balance](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/farm/air) · [Backup](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/farm/backup) · [Costs](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/farm/cost) · [Size for six](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/farm/size) · [Virtual interiors](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/views)
 
-**ZR1 P04 is the current Zucrow assembly.** The Primary Habitat landing page retains the earlier concept until the Stage 23 CAD update. CQ-03 replaces FX-01 as permanent crew quarters and ECL-01 replaces FX-02 for independent backup services. Only FX-03 remains flexible. Required spaces take their function name when assigned. The 42 single-deck positions and 130 passage sections have virtual CAD viewpoints. Private rooms have no camera hardware in the schedule.
+**ZR1 P04 is the Stage 10 comparison model.** The Primary Habitat landing page retains the earlier concept until the Stage 23 CAD update. CQ-03 replaces FX-01 as permanent crew quarters and ECL-01 replaces FX-02 for independent backup services. The last flexible bay in P04 became food inspection in P05. Required spaces take their function name when assigned. The 42 single-deck positions and 130 passage sections have virtual CAD viewpoints. Private rooms have no camera hardware in the schedule.
 
 | Six-person study | Working result | Open question |
 | --- | --- | --- |
@@ -34,7 +51,7 @@ The hosted site is owner-only. Repository collaborators can download or clone th
 
 These are preliminary planning estimates. The partial prices include a lamp wattage proxy that will not fit this frame. Missing prices require quotes. Keep approved independent building services in place. Neither the model nor the exercises authorize construction, occupied testing or flight.
 
-**10 of 30 stages released.** Stage 11 integrates food production, mycoponics and research space. Stages 21 through 23 cover sizing, safety review and the integrated website model.
+The Stage 11 crop plan supersedes the Stage 10 area estimate. Stages 21 through 23 cover sizing, safety review and the integrated website model.
 
 ## Stage 09 · Cabin detail and operator controls
 
@@ -50,8 +67,8 @@ The cabin detail remains at BAY P03. The P04 station register below supersedes t
 
 Each cabin includes two opposed berths with privacy tracks, two personal lockers, a worktop and a recessed display. All three cabins are camera-free. Both ends lead to galleries. Test real clearances, lighting, ventilation, privacy and evacuation before any occupancy decision.
 
-- Use the [current habitat STEP](primary-habitat/farm/ASTRO-USA_ZR1_P04.zip) with the [site STEP](primary-habitat/mockup/ASTRO-USA_ZC01_P02.zip). For the cabin interior, use the [two-person detail STEP](primary-habitat/farm/ASTRO-USA_BAY_P03.zip) and [placement table](primary-habitat/farm/Quarters.csv).
-- The [archived operator guide](primary-habitat/controls/ASTRO-USA_Controls.pdf) and [archived DXFs](primary-habitat/controls/Stage09-Review.zip) preserve the old station labels. Refer to P04 for current assignments and hardware.
+- Use the [current habitat and farms STEP](primary-habitat/food/ASTRO-USA_ZR6_P06.zip) with the [site STEP](primary-habitat/mockup/ASTRO-USA_ZC01_P02.zip). For the cabin interior, use the [two-person detail STEP](primary-habitat/food/ASTRO-USA_BAY_P03.zip) and [placement table](primary-habitat/food/Quarters.csv).
+- The [archived operator guide](primary-habitat/controls/ASTRO-USA_Controls.pdf) and [archived DXFs](primary-habitat/controls/Stage09-Review.zip) preserve the old station labels. Refer to P05 for the current core assignments and P06 for the farm expansion.
 - Request a change from Mission Control, switch to the crew terminal, and test local control, privacy and link loss. The 15 camera channels are simulated. Views in the six interior channels now use the CAD model.
 
 ## Stage 08 · Archived Zucrow P02 and instrument baseline

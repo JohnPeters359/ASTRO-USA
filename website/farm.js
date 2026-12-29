@@ -93,8 +93,8 @@ function farmPage(route){
  const meter=(n,t,label)=>`<div class="fMeter"><div><b>${t}</b><strong>${fmt(n,1)}%</strong></div><div class="fRail"><i style="width:${n}%"></i></div><small>${label}</small></div>`;
  const put=(id,s)=>el(id).innerHTML=s,val=id=>+el(id).value;
  const nav=Object.entries(pages).map(([k,v])=>`<a href="${path(k)}" ${k===page?'aria-current="page"':''}>${v}</a>`).join('');
- main.innerHTML=`<div class="sheet f10">${toolbar(cam?'Inside the habitat':'Hydroponics & crew air','',outside(dir+'ASTRO-USA_Farm.pdf','Review drawings','outline')+`<a class="primary" href="${cam?'#control/ground/cameras':'#habitat/assembly'}">${cam?'Camera desk':'3D assembly'} →</a>`,'STAGE 10   /   ZUCROW    ·    ZR1 P04')}<nav class="fNav">${nav}</nav><div id="fBody"></div>
- <section class="paper fPack"><h2>Engineering files</h2><div class="subnav">${doc('ASTRO-USA_Tower.zip','T10 STEP')}${doc('ASTRO-USA_ZR1_P04.zip','Habitat STEP')}${doc('Stage10-Review.zip','DXF & schedules')}${csv('Tower-BOM','Parts & labor')}${csv('Farm-sources','Evidence')}</div><p>Preliminary Earth analog design. Stage 21 will resize the layout around six people, food production, air and essential rooms. The team still needs measured gas exchange, electrical and structural review, and hardware tests before occupied use.</p>
+ main.innerHTML=`<div class="sheet f10">${toolbar(cam?'Inside the habitat':'Hydroponics & crew air','',outside(cam?'primary-habitat/food/ASTRO-USA_Food.pdf':dir+'ASTRO-USA_Farm.pdf','Review drawings','outline')+`<a class="primary" href="${cam?'#control/ground/cameras':'#habitat/assembly'}">${cam?'Camera desk':'3D assembly'} →</a>`,cam?'STAGE 11   /   ZUCROW   ·   ZR1 P05':'ARCHIVE   /   STAGE 10   ·   P04')} <nav class="fNav"><a href="#habitat/food">P06 · Current crop plan →</a>${nav}</nav><div id="fBody"></div>
+ <section class="paper fPack"><h2>Stage 10 archive</h2><p>The T10 comparisons use the previous bay size and historical gas ratio. Current CAD cameras show P05.</p><div class="subnav">${doc('ASTRO-USA_Tower.zip','T10 STEP')}${doc('ASTRO-USA_ZR1_P04.zip','Habitat STEP')}${doc('Stage10-Review.zip','DXF & schedules')}${csv('Tower-BOM','Parts & labor')}${csv('Farm-sources','Evidence')}</div><p>Preliminary Earth analog design. Stage 21 will resize the layout around six people, food production, air and essential rooms. The team still needs measured gas exchange, electrical and structural review, and hardware tests before occupied use.</p>
  <details><summary>Evidence and assumptions</summary>${FARM10.refs.map(([id,t,n,url])=>`<p><b>${id}</b> · ${outside(url.startsWith('..')?dir+url:url,t)} — ${n}</p>`).join('')}</details></section></div>`;
  const hero=(tag,title,content)=>`<section class="fHero"><div class="fSmall">${tag}</div><h2>${title}</h2>${content}</section>`;
  const panel=(title,body)=>`<aside class="paper"><h2>${title}</h2>${body}</aside>`;
@@ -120,7 +120,7 @@ function farmPage(route){
     function loadScene(){
       mesh=cam?F.interior(which):HabitatCAD.geometry('T10'+layer);
       if(cam){
-        const b=F.positions.find(b=>b.tag===which),bank=F.banks.find(r=>r[0]===which);
+        const b=F.positions.find(b=>b.tag===which),bank=FOOD11.assign[which];
         const priv=Object.hasOwn(ZUCROW_ONE.cabin.crew,which);
         const station=INSTRUMENTS.cameras.find(r=>r[1]===which&&r[3]==='Inside');
         const group=b.len?F.passages:F.stations;
@@ -130,7 +130,7 @@ function farmPage(route){
         put('fID',which+'  /  '+(rev?'B → A':'A → B'));
         el('fvRev').setAttribute('aria-pressed',rev);
         put('fDesc',`<h3>${b.use}</h3>${steps([['Position',(group.indexOf(b)+1)+' of '+group.length],['Center X, Y',b.mid.join(', ')+' m'],['Planned camera',priv?'None · private':station?station[0]:'None']])}
-          <p>${priv?'Two-person sleep space. This CAD view contains no crew data.':bank?bank[1]+' · Bank '+bank[2]+' · Ten independent towers.':which==='ECL-01'?'Six equipment reservations. These blocks show space claims only.':'Drag to look around or reverse the view to check the opposite approach.'}</p>
+          <p>${priv?'Two-person sleep space. This CAD view contains no crew data.':bank?FOOD11.crops[bank.i].name+' · '+bank.active+' of 20 trays · 1.60 m aisle.':which==='ECL-01'?'Six equipment reservations. These blocks show space claims only.':'Drag to look around or reverse the view to check the opposite approach.'}</p>
           ${b.len?link('#habitat/assembly','Inspect gallery connections'):link('#control/instruments/map/'+which,'View sensor tags')}`);
       }else{
         Object.keys(F.layers).forEach(k=>el('fv'+k).setAttribute('aria-pressed',layer===k));

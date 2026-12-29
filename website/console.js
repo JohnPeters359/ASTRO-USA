@@ -17,7 +17,7 @@ function consolePage(){
  const title=i=>['Hub pressure','Hub oxygen','Commons CO₂','Commons RH','Crew corridor','Dry lab','Crop rack','Crop humidity','Utilities','Service tank','Food pilot','Entry'][i];
  const mainArea=crew?'Crew terminal':'Mission Control';
  main.innerHTML=`<div class="sheet mission o9">
- ${toolbar(mainArea,'',`<div class="o9roles">${go(roles('ground',mode),'Ground desk',!crew)}${go(roles('crew',mode),'Crew terminal',crew)}</div>`,'Stage 10   /   Zucrow   ·   Simulation only')}
+ ${toolbar(mainArea,'',`<div class="o9roles">${go(roles('ground',mode),'Ground desk',!crew)}${go(roles('crew',mode),'Crew terminal',crew)}</div>`,'Stage 11   /   Zucrow core   ·   Simulation only')}
  <nav class="mnav">${Object.entries(modes).map(([id,label])=>go(roles(by.toLowerCase(),id),label,id===mode)).join('')}${go('#control/instruments','Instruments ↗')}${go('#habitat/assembly/quarters','Crew quarters ↗')}</nav>
  <div class="o9bar"><b>${crew?'U-A6 · Onboard':'MC · Detached building'}</b><strong id="o9link"></strong><span id="o9age"></span><div id="o9clock"></div></div>
  <div id="o9notice" role="status"></div>
@@ -58,7 +58,7 @@ function consolePage(){
     const status=op.viewCam(s,id,by),active=status==='Preview';
     const pic=kind==='Inside'?null:'website/stations/'+id+'.png';
     put('camview',`<div class="o9feed">${active?(pic?`<img alt="${lab} · CAD location" src="${pic}">`:`<canvas id="fCam" aria-label="${lab} CAD preview"></canvas>`):`<div class="o9blocked">${ico('EyeOff',29)}<b>${status}</b><span>${held?'Ground video is blank.':status==='Signal lost'?'Restore signal, then re-enable locally.':crew?'Choose Allow preview to show this synthetic view.':'Only crew can allow a preview.'}</span></div>`}
-       <div class="o9feedhead">${id}  /  ${zone}</div><div class="o9feedfoot">${active?kind==='Inside'?'CAD P04':'CAD LOCATION':'VIDEO OFF'} · SIM</div></div>
+       <div class="o9feedhead">${id}  /  ${zone}</div><div class="o9feedfoot">${active?kind==='Inside'?'CAD P05':'CAD LOCATION':'VIDEO OFF'} · SIM</div></div>
        <div class="o9box"><div class="o9row"><h2>${lab} · ${kind}</h2>${equipment(zone)}</div>
        <p>${frame} · ${data[7]}. Mount reference ${data.slice(3,6).map(x=>x.toFixed(2)).join(' / ')} m.${zone==='PV2'?' Reserved solar expansion plot.':''}</p>
        <div class="o9actions">${crew?control('permit',active?'Inhibit preview':'Allow preview',false,status==='Signal lost')+control('hideAll','Inhibit all'):go(nextDesk,'Manage from crew terminal →')}</div></div>`);
@@ -95,7 +95,7 @@ function consolePage(){
  const display={
  overview:()=>`<section id="o9hero" class="o9dark"></section><div class="o9row"><h2>Habitat sensors</h2><span class="o9small">12 CHANNELS · 2 s</span></div><div class="o9tiles">${d.channel.map((r,i)=>`<button id="ch9${i}" data-op="metric/${i}"></button>`).join('')}</div><p>Pick a channel to inspect its trend and station. Relative humidity is shown as RH. Readings use the earlier six-person demonstration model.</p>`,
  cameras:()=>`<div class="o9actions"><a href="#control/views" class="o9link">Explore 42 CAD interiors and 130 passages →</a></div><section id="o9camview"></section><div class="o9row"><h2>Camera directory</h2><span class="o9small">6 INSIDE · 9 OUTSIDE</span></div><div class="o9cams">${cards()}</div>
- <p>All previews start inhibited. The crew grants each separately. No audio, capture or recording. Inside previews use the ZR1 P04 model. Outside previews show site locations. Commissioning requires an independent sightline and privacy check with doors open.</p>`,
+ <p>All previews start inhibited. The crew grants each separately. No audio, capture or recording. Inside previews use the ZR1 P05 model. Outside previews show site locations. Commissioning requires an independent sightline and privacy check with doors open.</p>`,
  lights:()=>`<div class="o9actions" id="o9zone"></div><section id="o9lamp" class="o9dark"></section><section class="o9box"><div class="o9row"><h2>Room lighting</h2><strong id="o9desired">${ui.level}%</strong></div>
  <input type="range" aria-label="Proposed light level" min="10" max="100" step="5" id="o9level" value="${ui.level}"><div class="o9actions"><button id="o9apply" data-op="apply"></button>${crew?control('auto','Resume auto'):go(nextDesk,'Review as crew →')}</div>
  <div id="o9request"></div><p>${crew?'Manual changes replace any pending request. Auto resumes after 15 simulated minutes.':'Only the crew can approve. Unanswered requests expire in two simulated minutes.'} Values are illustrative dimmer settings. Emergency lights remain separate.</p>

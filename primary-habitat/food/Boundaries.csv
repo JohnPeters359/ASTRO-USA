@@ -1,0 +1,7 @@
+﻿Zone,In,Out,Hold condition
+66 bays,"Approved seed, tested nutrient stream, filtered gas","Traceable crop, condensate, separate residue","Hold for leak, uncertain nutrient quality, sensor or contamination fault"
+M-B8,Segregated culinary work only,Sealed samples or rejected waste,Keep air and drains isolated. Verify containment and particulate control.
+U-A5,Research and repair only,Held lab material,"Never route product, drainage or tools into meal preparation"
+PK-01,Labeled crop lot,Released food to U-B4 or quarantined batch,No bypass. Segregate allergen tools and waste.
+C-A4,Rejected material and utility waste,Assayed utility streams only,"Untreated waste has no direct route to food, crew air or potable store."
+ECL-01,Stored reserves and protected power,Backup oxygen and contaminant removal,"Independent of crop output, science bus and mission control"

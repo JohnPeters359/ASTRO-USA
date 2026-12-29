@@ -2,7 +2,7 @@
 
 The site runs from the repository root. It uses plain HTML, CSS and JavaScript, with local fonts and assets. There is no compilation step. The navigation tabs use URL fragments, so they also work when the project sits below a path prefix.
 
-For the current ZR1 P04 study use [the tower and air review instructions](../farm/README.md). The main Habitat concept remains scheduled for replacement after the integrated module reviews.
+Use the [Stage 11 food study](../food/README.md) for the current ZR6 P06 campus and ZR1 P05 core. The [Stage 10 tower and air comparison](../farm/README.md) uses ZR1 P04. The main Habitat concept remains scheduled for replacement after the integrated module reviews.
 
 ## Preview
 
@@ -46,7 +46,7 @@ node tools/website/check.cjs
 2. In Systems, open Interfaces, filter for V5, and select the path. Confirm the direction warning. Switch to portrait and back.
 3. Check all three site cases. Confirm that the measured land area appears only in the Purdue case.
 4. Exercise the cost slider and reset it. Check quote filters, a work-plan deep link, the review queue, a PDF and an editable download.
-5. Publish the matching files to owner-only hosting. Include `index.html`, `website/`, `views/`, the five original project directories and `SHA256SUMS`. Keep developer tools and Git metadata out of the web root. Check audience settings before any change. A GitHub push alone does not update this separate private deployment.
+5. Publish the matching files to the existing public site. Include `index.html`, `website/`, `views/`, the five original project directories and `SHA256SUMS`. Keep developer tools and Git metadata out of the web root. Check audience settings before any change. A GitHub push alone does not update the public deployment.
 
 ## Mission study
 

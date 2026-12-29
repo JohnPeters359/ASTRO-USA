@@ -3,11 +3,12 @@ import math,csv,json,sys
 from pathlib import Path
 from collections import Counter,defaultdict
 from decimal import Decimal
-farm='--farm' in sys.argv
+food='--food' in sys.argv
+farm=food or '--farm' in sys.argv
 pair=farm or '--quarters' in sys.argv
-D=Path('primary-habitat/farm' if farm else 'primary-habitat/controls' if pair else 'primary-habitat/instruments')
-issue='ZR1-P04-' if farm else 'ZR1-P03-' if pair else 'ZR1-P02-'
-cfg=json.loads(Path('website/zucrow-farm.js' if farm else 'website/zucrow-crew.js' if pair else 'website/zucrow-flex.js').read_text().split('=',1)[1].strip().rstrip(';'))
+D=Path('primary-habitat/food' if food else 'primary-habitat/farm' if farm else 'primary-habitat/controls' if pair else 'primary-habitat/instruments')
+issue='ZR1-P05-' if food else 'ZR1-P04-' if farm else 'ZR1-P03-' if pair else 'ZR1-P02-'
+cfg=json.loads(Path('website/zucrow-food.js' if food else 'website/zucrow-farm.js' if farm else 'website/zucrow-crew.js' if pair else 'website/zucrow-flex.js').read_text().split('=',1)[1].strip().rstrip(';'))
 S=cfg['layout']
 refs=json.loads(Path('tools/instruments/sources.json').read_text())
 def data(p):
@@ -346,7 +347,7 @@ for period in ['Build','Annual']:
     totals[period]=[len(items),sum(t['rate']!=None for t in items),round(sum(t['amount']or 0 for t in items),2)]
 totals['paid'],totals['student']=[round(totals['Build'][2]+v,2)for v in staff]
 info=dict(parts=parts,tags=tags,units=units,refs=list(refs.values()),summary=summary,links=links,routes=routes,cameras=camera,channel=channel,job=job,totals=totals)
-Path('website/farm-instruments.js' if farm else 'website/controls-data.js' if pair else 'website/instrument-data.js').write_text('const INSTRUMENTS='+json.dumps(info,ensure_ascii=False,separators=(',',':'))+';\n')
+Path('website/food-instruments.js' if food else 'website/farm-instruments.js' if farm else 'website/controls-data.js' if pair else 'website/instrument-data.js').write_text('const INSTRUMENTS='+json.dumps(info,ensure_ascii=False,separators=(',',':'))+';\n')
 print(len(tags),'tags,',len(indoor),'indoor links',metres,'m',len(routes),'drops',len(points),'contacts')
 print(totals,staff)
 

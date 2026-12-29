@@ -1,0 +1,4 @@
+﻿Floors held,Fixed kcal,Minimum mg iron,Flight ceiling mg,Pass this screen only,Energy coefficient,Protein coefficient,Fat coefficient,Carbohydrate coefficient,Fiber coefficient,LA coefficient,ALA coefficient
+"Protein + Fat, 20% floor + Carbs, 45% floor",3041.0,7.70364769,8,True,-0.00312951,0.12917685,0.0,0.01277347,0.0,0.0,0.0
+"Protein + Fat, 20% floor + Carbs, 45% floor + Fiber",3041.0,9.20285968,8,False,-0.000553,0.0,0.0,0.00922368,0.20339497,0.0,0.0
+"Protein + Fat, 20% floor + Carbs, 45% floor + Fiber + LA proxy + ALA proxy",3041.0,23.07863307,8,False,0.00071868,0.02047461,0.0,0.0,0.04675052,0.0,10.6748638

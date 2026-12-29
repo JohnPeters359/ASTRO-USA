@@ -1,0 +1,13 @@
+﻿Demo,Reading,Unit,Original location,Proposed tag,Boundary
+H-P01,Pressure,kPa,Hub air return,BAR-HUB,Demo only
+H-O02,Oxygen,% dry,Hub return manifold,OXY-HUB,Demo only
+B-C01,CO₂,ppm,Commons breathing zone,AIR-U-B4,Demo only
+B-R02,Humidity,% RH,Commons wall,AIR-U-B4,Demo only
+A-T01,Temperature,°C,Crew corridor,AIR-U-A6,"Crew corridor proxy, verify location"
+C-T01,Temperature,°C,Lab bench aisle,AIR-U-A5,Demo only
+G-T01,Temperature,°C,Crop rack return,AIR-F-A1,Demo only
+G-R02,Humidity,% RH,Crop rack aisle,AIR-F-A1,Demo only
+D-T01,Temperature,°C,Utility cabinet intake,AIR-C-A6,Demo only
+D-L02,Tank level,%,Service water tank,LT-C-A4,Research tank proxy only
+D-P03,Power,kW,Mini-Hab food branch proxy,PWR-F-A1,Demo only
+E-T01,Temperature,°C,Return vestibule,AIR-AL,Demo only

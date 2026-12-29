@@ -6,7 +6,8 @@ const [f,o,d,e,z,t,j,files]=vm.runInNewContext(scripts.map(name=>fs.readFileSync
 const near=(a,b)=>assert.ok(Math.abs(a-b)<.000001,a+' vs '+b);
 const read=file=>fs.readFileSync('website/'+file+'.js','utf8');
 const index=fs.readFileSync('index.html','utf8');
-for(const k of ['zucrow-farm','farm-instruments','farm-data','farm-files','farm','tower-data'])assert.ok(index.includes('website/'+k+'.js'));
+// P04 geometry and devices are retained as fixtures. The browser loads the P05 replacements.
+for(const k of ['zucrow-food','food-instruments','farm-data','farm-files','farm','tower-data'])assert.ok(index.includes('website/'+k+'.js'));
 for(const k of ['zucrow-farm','farm-instruments','farm','instruments','operator','console','assembly','mockup'])assert.doesNotMatch(read(k),/FX-0[12]/);
 assert.doesNotMatch(read('farm')+read('console'),/getUserMedia|views\/interior\/cam-/);
 assert.equal(t.parts.length,92);

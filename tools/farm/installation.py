@@ -17,12 +17,12 @@ def plan(m,units,links,write):
     def tower(k,n,x,y,z,yaw,site):
         grid.append([k,n,site,round(x,5),round(y,5),z,yaw,k+'-P',k+'-LOW',k+'-WET',k+'-Q',k+'-L',k+'-HI'])
     for k,g,x,y,z,yaw,*_ in m.scenes['ZR1']:
-        if g!='NFT10':continue
+        if g not in ('NFT10','T11'):continue
         for side in [-1,1]:
             for j in range(-2,3):
                 sidecode='L' if side<0 else 'R'
                 sign=1 if not yaw else -1
-                tower(k+'-'+sidecode+str(j+3),k,x+sign*1.32*side,y+sign*1.18*j,1.5308,(yaw-side*90)%360,'Bay')
+                tower(k+'-'+sidecode+str(j+3),k,x+sign*(1.19 if g=='T11' else 1.32)*side,y+sign*1.18*j,1.5308,(yaw-side*90)%360,'Bay')
     for r in units:
         key=r[2];stored=hold.get(key);w=r[10];s=r[9];pose=where[key]
         n=0 if stored else 1+(w>=2.35)
