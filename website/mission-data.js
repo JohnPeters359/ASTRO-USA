@@ -1070,8 +1070,8 @@ const MISSION = {
    "Structural limits",
    "All",
    "04",
-   "The render has no rated load paths.",
-   "Issue a case matrix for foundations, wind, snow, transport, deployment, pressure, joints and cycling. Separate gravity cases. Verify analysis with independent checks and tests.",
+   "Design the entire connected pressure boundary for 0.5–2.0 atm absolute inside. No rated capacity yet.",
+   "Include zero outside at 0.5, 1 and 2 atm inside. Check inward Earth pressure, isolation in both directions, buckling, fatigue, joints, foundations, transport, deployment, wind, snow and the two level cover depths by gravity case. Require independent analysis and qualification.",
    "Structures",
    "T13 T14 T18",
    "20"
@@ -1123,9 +1123,9 @@ const MISSION = {
   [
    "R12",
    "Airlock and atmosphere retention",
-   "Moon + Mars",
+   "All",
    "04 05 12",
-   "A simulated room-pressure vestibule cannot establish flight performance.",
+   "Design airlock, docking sleeve and isolation barriers for signed differential loads, including one side depressurized. The mock-up remains at room pressure.",
    "Test pressure isolation, transfer and dust boundaries. Account separately for O2, N2 and other gas losses to leakage, cycling, purges and sampling with measured pump-back and makeup.",
    "Air and HVAC",
    "T22 T23",
@@ -1136,7 +1136,7 @@ const MISSION = {
    "Atmosphere and fallback",
    "All",
    "05 08 12",
-   "Crew metabolic source terms exist. Net treatment and gas capacity remain unverified.",
+   "Compare lunar 8.2 and 10.2 psia references within the 0.5–2.0 atm absolute structural range. Crew atmosphere, fire safety and decompression remain open.",
    "Balance crew, plants, fungi, reactor gas loads and buffer storage at peaks and lights-off. Demonstrate independent ventilation, contaminant control and local alarms with research offline.",
    "Air and HVAC",
    "T23",
@@ -1191,7 +1191,7 @@ const MISSION = {
    "Residuals and nutrients",
    "All",
    "15 17 18 19",
-   "Recovery fractions and product suitability remain unknown.",
+   "Stage 13 projects a 0.793 kg CO2/day gap at 96% crop and 90% separate solids return. Recovery and product suitability remain unverified.",
    "Track stocks and losses of water, carbon and elemental N, P and K separately from atmospheric N2. Reconcile rejects and external inputs. Verify containment and permitted disposal.",
    "Water and Waste",
    "T26 T27",
@@ -1821,7 +1821,7 @@ const MISSION = {
   ],
   [
    "primary-habitat/mission/Mission_requirements.csv",
-   10995
+   11397
   ],
   [
    "primary-habitat/mission/Site_scenarios.csv",

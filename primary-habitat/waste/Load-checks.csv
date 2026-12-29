@@ -1,0 +1,76 @@
+﻿Exterior,Case,Facets,Analytical end kN,Facet sum kN,Absolute error percent,Hoop kN per m,Half cylinder check kN per m,Scope
+Vacuum,Low limit,32,655.88630863,651.6800121,0.64131489,102.844875,102.844875,Load integration only
+Vacuum,Low limit,128,655.88630863,655.62293955,0.04015469,102.844875,102.844875,Load integration only
+Vacuum,Low limit,512,655.88630863,655.8698462,0.00250995,102.844875,102.844875,Load integration only
+Vacuum,Lunar reference A,32,731.93879269,727.24476026,0.64131489,114.77012502,114.77012502,Load integration only
+Vacuum,Lunar reference A,128,731.93879269,731.64488497,0.04015469,114.77012502,114.77012502,Load integration only
+Vacuum,Lunar reference A,512,731.93879269,731.92042138,0.00250995,114.77012502,114.77012502,Load integration only
+Vacuum,Lunar reference B,32,910.46044944,904.62153105,0.64131489,142.76283844,142.76283844,Load integration only
+Vacuum,Lunar reference B,128,910.46044944,910.09485692,0.04015469,142.76283844,142.76283844,Load integration only
+Vacuum,Lunar reference B,512,910.46044944,910.43759733,0.00250995,142.76283844,142.76283844,Load integration only
+Vacuum,One atmosphere,32,1311.77261726,1303.3600242,0.64131489,205.68975,205.68975,Load integration only
+Vacuum,One atmosphere,128,1311.77261726,1311.2458791,0.04015469,205.68975,205.68975,Load integration only
+Vacuum,One atmosphere,512,1311.77261726,1311.73969241,0.00250995,205.68975,205.68975,Load integration only
+Vacuum,High limit,32,2623.54523453,2606.72004841,0.64131489,411.3795,411.3795,Load integration only
+Vacuum,High limit,128,2623.54523453,2622.4917582,0.04015469,411.3795,411.3795,Load integration only
+Vacuum,High limit,512,2623.54523453,2623.47938482,0.00250995,411.3795,411.3795,Load integration only
+Zucrow proxy,Low limit,32,-628.37565665,-624.34579003,0.64131489,-98.531125,-98.531125,Load integration only
+Zucrow proxy,Low limit,128,-628.37565665,-628.12333439,0.04015469,-98.531125,-98.531125,Load integration only
+Zucrow proxy,Low limit,512,-628.37565665,-628.35988473,0.00250995,-98.531125,-98.531125,Load integration only
+Zucrow proxy,Lunar reference A,32,-552.32317259,-548.78104187,0.64131489,-86.60587498,-86.60587498,Load integration only
+Zucrow proxy,Lunar reference A,128,-552.32317259,-552.10138896,0.04015469,-86.60587498,-86.60587498,Load integration only
+Zucrow proxy,Lunar reference A,512,-552.32317259,-552.30930955,0.00250995,-86.60587498,-86.60587498,Load integration only
+Zucrow proxy,Lunar reference B,32,-373.80151584,-371.40427108,0.64131489,-58.61316156,-58.61316156,Load integration only
+Zucrow proxy,Lunar reference B,128,-373.80151584,-373.65141702,0.04015469,-58.61316156,-58.61316156,Load integration only
+Zucrow proxy,Lunar reference B,512,-373.80151584,-373.79213361,0.00250995,-58.61316156,-58.61316156,Load integration only
+Zucrow proxy,One atmosphere,32,27.51065198,27.33422207,0.64131489,4.31375,4.31375,Load integration only
+Zucrow proxy,One atmosphere,128,27.51065198,27.49960516,0.04015469,4.31375,4.31375,Load integration only
+Zucrow proxy,One atmosphere,512,27.51065198,27.50996147,0.00250995,4.31375,4.31375,Load integration only
+Zucrow proxy,High limit,32,1339.28326924,1330.69424628,0.64131489,210.0035,210.0035,Load integration only
+Zucrow proxy,High limit,128,1339.28326924,1338.74548426,0.04015469,210.0035,210.0035,Load integration only
+Zucrow proxy,High limit,512,1339.28326924,1339.24965388,0.00250995,210.0035,210.0035,Load integration only
+Standard Earth,Low limit,32,-655.88630863,-651.6800121,0.64131489,-102.844875,-102.844875,Load integration only
+Standard Earth,Low limit,128,-655.88630863,-655.62293955,0.04015469,-102.844875,-102.844875,Load integration only
+Standard Earth,Low limit,512,-655.88630863,-655.8698462,0.00250995,-102.844875,-102.844875,Load integration only
+Standard Earth,Lunar reference A,32,-579.83382457,-576.11526394,0.64131489,-90.91962498,-90.91962498,Load integration only
+Standard Earth,Lunar reference A,128,-579.83382457,-579.60099413,0.04015469,-90.91962498,-90.91962498,Load integration only
+Standard Earth,Lunar reference A,512,-579.83382457,-579.81927103,0.00250995,-90.91962498,-90.91962498,Load integration only
+Standard Earth,Lunar reference B,32,-401.31216782,-398.73849315,0.64131489,-62.92691156,-62.92691156,Load integration only
+Standard Earth,Lunar reference B,128,-401.31216782,-401.15102218,0.04015469,-62.92691156,-62.92691156,Load integration only
+Standard Earth,Lunar reference B,512,-401.31216782,-401.30209508,0.00250995,-62.92691156,-62.92691156,Load integration only
+Standard Earth,One atmosphere,32,0.0,0.0,0,0.0,0.0,Load integration only
+Standard Earth,One atmosphere,128,0.0,0.0,0,0.0,0.0,Load integration only
+Standard Earth,One atmosphere,512,0.0,0.0,0,0.0,0.0,Load integration only
+Standard Earth,High limit,32,1311.77261726,1303.3600242,0.64131489,205.68975,205.68975,Load integration only
+Standard Earth,High limit,128,1311.77261726,1311.2458791,0.04015469,205.68975,205.68975,Load integration only
+Standard Earth,High limit,512,1311.77261726,1311.73969241,0.00250995,205.68975,205.68975,Load integration only
+Mars low,Low limit,32,648.11859513,643.96211411,0.64131489,101.626875,101.626875,Load integration only
+Mars low,Low limit,128,648.11859513,647.85834515,0.04015469,101.626875,101.626875,Load integration only
+Mars low,Low limit,512,648.11859513,648.10232767,0.00250995,101.626875,101.626875,Load integration only
+Mars low,Lunar reference A,32,724.17107919,719.52686226,0.64131489,113.55212502,113.55212502,Load integration only
+Mars low,Lunar reference A,128,724.17107919,723.88029057,0.04015469,113.55212502,113.55212502,Load integration only
+Mars low,Lunar reference A,512,724.17107919,724.15290285,0.00250995,113.55212502,113.55212502,Load integration only
+Mars low,Lunar reference B,32,902.69273594,896.90363306,0.64131489,141.54483844,141.54483844,Load integration only
+Mars low,Lunar reference B,128,902.69273594,902.33026252,0.04015469,141.54483844,141.54483844,Load integration only
+Mars low,Lunar reference B,512,902.69273594,902.6700788,0.00250995,141.54483844,141.54483844,Load integration only
+Mars low,One atmosphere,32,1304.00490376,1295.64212621,0.64131489,204.47175,204.47175,Load integration only
+Mars low,One atmosphere,128,1304.00490376,1303.4812847,0.04015469,204.47175,204.47175,Load integration only
+Mars low,One atmosphere,512,1304.00490376,1303.97217388,0.00250995,204.47175,204.47175,Load integration only
+Mars low,High limit,32,2615.77752103,2599.00215041,0.64131489,410.1615,410.1615,Load integration only
+Mars low,High limit,128,2615.77752103,2614.7271638,0.04015469,410.1615,410.1615,Load integration only
+Mars low,High limit,512,2615.77752103,2615.71186628,0.00250995,410.1615,410.1615,Load integration only
+Mars high,Low limit,32,642.94011947,638.81684877,0.64131489,100.814875,100.814875,Load integration only
+Mars high,Low limit,128,642.94011947,642.68194889,0.04015469,100.814875,100.814875,Load integration only
+Mars high,Low limit,512,642.94011947,642.92398198,0.00250995,100.814875,100.814875,Load integration only
+Mars high,Lunar reference A,32,718.99260352,714.38159693,0.64131489,112.74012502,112.74012502,Load integration only
+Mars high,Lunar reference A,128,718.99260352,718.70389431,0.04015469,112.74012502,112.74012502,Load integration only
+Mars high,Lunar reference A,512,718.99260352,718.97455716,0.00250995,112.74012502,112.74012502,Load integration only
+Mars high,Lunar reference B,32,897.51426028,891.75836773,0.64131489,140.73283844,140.73283844,Load integration only
+Mars high,Lunar reference B,128,897.51426028,897.15386625,0.04015469,140.73283844,140.73283844,Load integration only
+Mars high,Lunar reference B,512,897.51426028,897.49173311,0.00250995,140.73283844,140.73283844,Load integration only
+Mars high,One atmosphere,32,1298.8264281,1290.49686088,0.64131489,203.65975,203.65975,Load integration only
+Mars high,One atmosphere,128,1298.8264281,1298.30488844,0.04015469,203.65975,203.65975,Load integration only
+Mars high,One atmosphere,512,1298.8264281,1298.79382819,0.00250995,203.65975,203.65975,Load integration only
+Mars high,High limit,32,2610.59904536,2593.85688508,0.64131489,409.3495,409.3495,Load integration only
+Mars high,High limit,128,2610.59904536,2609.55076754,0.04015469,409.3495,409.3495,Load integration only
+Mars high,High limit,512,2610.59904536,2610.5335206,0.00250995,409.3495,409.3495,Load integration only

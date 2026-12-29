@@ -1,0 +1,7 @@
+﻿Basis,Carbon g,N g,P g,K g,Limit
+Edible harvest,2082.17388582,119.80803069,13.80892798,47.64498811,Daily dry-element estimates in usable harvest only
+Planned menu,1829.87190129,106.45061074,12.0270411,37.9744611,Subset of edible harvest
+Edible surplus,252.30198453,13.35741995,1.78188688,9.67052701,Subtract stock and losses before return
+Separate crew solids proxy,98.0226,19.4454,,,Post-consumption flow. Do not add to food exports.
+Approved return to fertilizer,0,0,0,0,No cleared product or complete assay
+"Unmeasured roots, salt inputs, liquid effluent, purge, filters, accumulated stores",,,,,Measure independently. Blank means unknown.

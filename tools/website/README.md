@@ -4,6 +4,8 @@ The site runs from the repository root. It uses plain HTML, CSS and JavaScript, 
 
 [Stage 12](../water/README.md) defines the current ZR7 P07 habitat and ZC01 P03 site. The plan, room selector, walkthrough, exit study, site view, farm and water calculators use the generated Stage 12 data. See `website/zr7.js` for routing. Earlier reviewed designs are retained as reference studies.
 
+[Stage 13](../waste/README.md) adds the shared material and level cover controls, the pressure load comparison and the recovery study. Check #site/zucrow/cover, #habitat/assembly/zucrow/cover, #habitat/pressure and #habitat/waste. Run node tools/waste/check.cjs after updating the manifest.
+
 ## Publication and archive
 
 The public source includes the website, active project files and linked downloads. Exclude `Old/`, tools and development notes from site output. When replacing a website file, preserve the previous bytes in the private repository by prepending `Old/` to the exact repository path. For example, archive `website/main.js` at `Old/website/main.js`. Git history retains earlier snapshots when the same path changes again.

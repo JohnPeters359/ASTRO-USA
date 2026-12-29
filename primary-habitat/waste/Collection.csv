@@ -1,0 +1,9 @@
+﻿ID,Stream,At,Unit,Mean per day,Independent sets,Usable each,Limit,Three day design quantity,Required with margin,Usable after one failed,Spare after one failed
+UR,Urine,C-A3,L,9,2,40,1.50 kg per seat-day at 1 kg/L. No flush water.,27,31.05,40,8.95
+HY,Hygiene,C-A3,L,2.4,2,12,Full minimum use collected. Local fallback for WW-H.,7.2,8.28,12,3.72
+FS,Separate solids,C-A3,kg wet,1.17,2,6,0.234 kg dry at 20% dry fraction. Liners excluded.,3.51,4.0365,6,1.9635
+RJ,Technical reject,C-A4,L,73.65944643,3,150,Only at 98% capture and 98% technical yield.,220.9783393,254.1250902,300,45.8749098
+PK,Edible rejects,PK-01,kg,2.97989202,2,16,Three days pooled by food with existing timing stocks. Test total quarantine separately.,13.1483557,15.12060905,16,0.87939095
+CR-W,West residues,Wing W,kg dry,3.35316425,2,37,Sum of crop maxima over a rolling 3-day window. Wet mass and space open.,31.58348631,36.32100926,37,0.67899074
+CR-E,East residues,Wing E,kg dry,3.44091629,2,37,Sum of crop maxima over a rolling 3-day window. Wet mass and space open.,31.58348631,36.32100926,37,0.67899074
+CR-S,South residues,Wing S,kg dry,3.28522219,2,37,Sum of crop maxima over a rolling 3-day window. Wet mass and space open.,31.58348631,36.32100926,37,0.67899074

@@ -1,0 +1,49 @@
+﻿Case,Stream,Unit,Mean per day,Starting free,72h need with 15 percent,Spare,Screen,Raw hours at mean rate
+All available,UR,L,9,80,31.05,48.95,Fits mass or volume,213.33333333
+All available,HY,L,2.4,24,8.28,15.72,Fits mass or volume,240.0
+All available,FS,kg wet,1.17,12,4.0365,7.9635,Fits mass or volume,246.15384615
+All available,RJ,L,73.65944643,450,254.1250902,195.8749098,Fits mass or volume,146.62070546
+All available,PK,kg,2.97989202,32,15.12060905,16.87939095,Fits mass or volume,257.72745911
+All available,CR-W,kg dry,3.35316425,74,36.32100926,37.67899074,Fits mass or volume,529.64897268
+All available,CR-E,kg dry,3.44091629,74,36.32100926,37.67899074,Fits mass or volume,516.14158826
+All available,CR-S,kg dry,3.28522219,74,36.32100926,37.67899074,Fits mass or volume,540.60270435
+One set out per stream,UR,L,9,40,31.05,8.95,Fits mass or volume,106.66666667
+One set out per stream,HY,L,2.4,12,8.28,3.72,Fits mass or volume,120.0
+One set out per stream,FS,kg wet,1.17,6,4.0365,1.9635,Fits mass or volume,123.07692308
+One set out per stream,RJ,L,73.65944643,300,254.1250902,45.8749098,Fits mass or volume,97.74713697
+One set out per stream,PK,kg,2.97989202,16,15.12060905,0.87939095,Fits mass or volume,128.86372956
+One set out per stream,CR-W,kg dry,3.35316425,37,36.32100926,0.67899074,Fits mass or volume,264.82448634
+One set out per stream,CR-E,kg dry,3.44091629,37,36.32100926,0.67899074,Fits mass or volume,258.07079413
+One set out per stream,CR-S,kg dry,3.28522219,37,36.32100926,0.67899074,Fits mass or volume,270.30135217
+One out and 20% occupied,UR,L,9,32.0,31.05,0.95,Fits mass or volume,85.33333333
+One out and 20% occupied,HY,L,2.4,9.6,8.28,1.32,Fits mass or volume,96.0
+One out and 20% occupied,FS,kg wet,1.17,4.8,4.0365,0.7635,Fits mass or volume,98.46153846
+One out and 20% occupied,RJ,L,73.65944643,240.0,254.1250902,-14.1250902,HOLD,78.19770958
+One out and 20% occupied,PK,kg,2.97989202,12.8,15.12060905,-2.32060905,HOLD,103.09098364
+One out and 20% occupied,CR-W,kg dry,3.35316425,29.6,36.32100926,-6.72100926,HOLD,211.85958907
+One out and 20% occupied,CR-E,kg dry,3.44091629,29.6,36.32100926,-6.72100926,HOLD,206.4566353
+One out and 20% occupied,CR-S,kg dry,3.28522219,29.6,36.32100926,-6.72100926,HOLD,216.24108174
+All condensate rejected,UR,L,9,40,31.05,8.95,Fits mass or volume,106.66666667
+All condensate rejected,HY,L,2.4,12,8.28,3.72,Fits mass or volume,120.0
+All condensate rejected,FS,kg wet,1.17,6,4.0365,1.9635,Fits mass or volume,123.07692308
+All condensate rejected,RJ,L,3682.97232168,300,12706.2545098,-12406.2545098,HOLD,1.95494274
+All condensate rejected,PK,kg,2.97989202,16,15.12060905,0.87939095,Fits mass or volume,128.86372956
+All condensate rejected,CR-W,kg dry,3.35316425,37,36.32100926,0.67899074,Fits mass or volume,264.82448634
+All condensate rejected,CR-E,kg dry,3.44091629,37,36.32100926,0.67899074,Fits mass or volume,258.07079413
+All condensate rejected,CR-S,kg dry,3.28522219,37,36.32100926,0.67899074,Fits mass or volume,270.30135217
+Hold full harvest,UR,L,9,40,31.05,8.95,Fits mass or volume,106.66666667
+Hold full harvest,HY,L,2.4,12,8.28,3.72,Fits mass or volume,120.0
+Hold full harvest,FS,kg wet,1.17,6,4.0365,1.9635,Fits mass or volume,123.07692308
+Hold full harvest,RJ,L,73.65944643,300,254.1250902,45.8749098,Fits mass or volume,97.74713697
+Hold full harvest,PK,kg,12.25587559,16,47.12275234,-31.12275234,HOLD,31.33191075
+Hold full harvest,CR-W,kg dry,3.35316425,37,36.32100926,0.67899074,Fits mass or volume,264.82448634
+Hold full harvest,CR-E,kg dry,3.44091629,37,36.32100926,0.67899074,Fits mass or volume,258.07079413
+Hold full harvest,CR-S,kg dry,3.28522219,37,36.32100926,0.67899074,Fits mass or volume,270.30135217
+All biology off,UR,L,9,40,31.05,8.95,Fits mass or volume,106.66666667
+All biology off,HY,L,2.4,12,8.28,3.72,Fits mass or volume,120.0
+All biology off,FS,kg wet,1.17,6,4.0365,1.9635,Fits mass or volume,123.07692308
+All biology off,RJ,L,0,300,0.0,300.0,No new flow,
+All biology off,PK,kg,0,16,0.0,16.0,No new flow,
+All biology off,CR-W,kg dry,0,37,0.0,37.0,No new flow,
+All biology off,CR-E,kg dry,0,37,0.0,37.0,No new flow,
+All biology off,CR-S,kg dry,0,37,0.0,37.0,No new flow,

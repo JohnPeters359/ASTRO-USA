@@ -1,0 +1,34 @@
+.zc13{background:#f2f6f8;border:1px solid #d3dfe5;border-radius:10px;padding:15px;margin:12px 0;color:#253d54}
+.zc13 .zey{font-size:11px;margin:0 0 11px;color:#36576d}
+.zworld{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.zworld button{display:flex;align-items:center;justify-content:center;gap:6px;font:700 13px Inter,sans-serif;background:white;border:1px solid #d3dfe5;padding:10px 2px;border-radius:6px;color:#22394d;cursor:pointer}
+.zworld i{width:11px;height:11px;border-radius:50%;border:1px solid #65738555}
+.zworld button[aria-pressed=true]{background:#15344d;color:white;border-color:#15344d}
+.zworld button:hover{border-color:#006b62}
+.zc13 .zselect{margin:12px 0 7px}.zc13 select{margin-top:3px}
+#zcoatnote{font:13px/1.48 Inter,sans-serif;color:#395469}
+.zsection13 svg{width:100%;max-width:880px;display:block;margin:auto}
+.zsection13 text{font:600 13px Inter,sans-serif;text-anchor:middle;fill:#1b4158}
+.zsection13 .zey{color:#006b62;margin:0 0 10px}
+.zcoverrow{display:grid;grid-template-columns:minmax(0,2fr) minmax(238px,1fr);gap:20px;align-items:center}
+.zcoverrow .zlinks{display:grid}
+@media(max-width:760px){.zcoverrow{grid-template-columns:1fr}.zcoverrow .zlinks{display:flex}}
+.psection{width:100%;max-height:200px;display:block;margin:8px auto}
+.warn13{padding:13px 15px;background:#fff3dc;color:#64491f;border-radius:6px;font:600 13px/1.55 Inter,sans-serif}
+.pcomparison{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px;margin-top:22px}
+.pcomparison>div{background:#f2f6f9;padding:18px 18px 5px;border-radius:9px;color:#223b51}
+.z12 .pr13{display:flex;align-items:center;gap:7px;flex-wrap:wrap;font:600 13px Inter,sans-serif;margin-top:12px}
+.pr13 input{accent-color:#14675d}
+.z12 .zblue .pbar{border-radius:5px;display:flex;height:17px;overflow:hidden;background:#26516a;margin:21px 0}
+.z12 .pbar i{display:block}
+.z12 .zblue .zread dd{font-variant-numeric:tabular-nums}
+.z12 .zblue .zread dt{color:#d0e3ee}
+.z12 .zblue .znum{overflow-wrap:anywhere}
+.z12 .zblue .zread div{border-color:#ffffff35}
+.z12 .pfilter{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:12px}
+.z12 .ztabs a{padding:10px 12px}
+.z12 .zblue .zlinks .outline{background:#f8fbfc;color:#15384b}
+.z12 .zread dt,.z12 .zread dd{overflow-wrap:anywhere}
+.z12 .pfilter .zrange{align-self:center}
+.z12 .zblue .zey:not(:first-child){margin-top:22px}
+.z12 .zblue .pbar+div{margin-top:10px}

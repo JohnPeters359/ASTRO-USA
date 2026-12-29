@@ -1,0 +1,15 @@
+﻿ID,At,Service,Boundary,Disposition
+CR-W/E/S,66 farm bays,Dedicated local holds by wing and lot,Weigh wet and dry material separately. Measure packing density and moisture.,Retain on tunnel isolation. Transfer only sealed lots to the separate C-A4 crop station.
+PK,PK-01,Edible rejects and spoiled stocks,"Record crop, lot, storage change and reason for rejection.","Hold allergen lots apart. Account once on release, return or disposal."
+GL,U-B4,Table scraps and packaging,"Separate liquid, food, recyclables and foreign items. No assumed rate.",Hold locally without capacity evidence. Deduct scraps from consumed food before updating crew balances.
+UR,C-A3,Liquid excreta,Independent local capture. No common drain or clean feed connection.,Dedicated secondary containment. Track dissolved solids and N separately.
+FS,C-A3,Crew solids,Independent local collection including a spare set. Weigh liners separately.,Separate C-A4 receiver. No direct transfer to crops or crew air.
+WW-H,C-A3,Hygiene only,Use separate WW-H and local backup. Add laundry and cleaning when measured.,Separate contained hold in C-A4. No potable or irrigation credit.
+RJ-T,WT-01,Technical reject,Dedicated C-A4 hold. Check remaining space before accepting more flow.,Hold failed batches at WT-01. Suspend affected supply if storage cannot be assured.
+RJ-L,U-A5,Research returns,Keep lab materials isolated. No assumed flow or production credit.,Dedicated locked hold pending classification and authorized removal.
+MY,M-B8,Culinary discards,"Keep tools, rejects, air and liquids isolated. Capacity TBD.",Separate local hold until the review team accepts a transfer plan.
+MD,C-A5,Medical and sharp items,No general waste route. Separate controlled inventory.,Use the approved institutional collection route only.
+SP,Service rooms,"Spent filters, chemicals, batteries","Segregate by compatibility, container and lot.","Keep separate from food, crew and crop holds. Classify before removal."
+EX,C-A4,Outgoing residuals,"Weigh, record destination and obtain acceptance by waste class.",Earth requires an approved receiver. Space cases retain material or allocate return cargo. No discharge assumed.
+PW,PW-01,Protected clean water,Keep dedicated supplies physically separate.,"No shared transfer, drain or recovery credit."
+GA,All sources,"Headspace, bypass and relief",Inventory all destinations and all gas species. Unknown gases receive no recovery credit.,Isolate returns if unverified. No untreated release to the cabin or greenhouse.
