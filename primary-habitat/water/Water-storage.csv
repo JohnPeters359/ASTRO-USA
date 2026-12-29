@@ -1,0 +1,8 @@
+﻿Tank,Location,Service,Proposed working L,Required usable L,Hours if fully available,Basis
+TK-W,WT-01,Unreleased W condensate,550,455.23883632,7.24894217,Free volume at start. Separate high-level trip.
+TK-E,WT-01,Unreleased E condensate,550,477.80955971,6.90651732,Free volume at start. Separate high-level trip.
+TK-S,WT-01,Unreleased S condensate,550,448.0662246,7.36498272,Free volume at start. Separate high-level trip.
+TK-P,PW-01,Clean service buffer,550,17.4,,One day minimum. Protect emergency reserve.
+TK-U,PW-01,Independent drinking and hygiene,550,60.03,,Usable 72-hour charge including 15% margin
+TK-O,PW-01,Electrolysis only,550,21.23630766,,Separate high-purity supply and independent power
+MED,C-A5,Protected medical bottles,5,5,,One event allowance

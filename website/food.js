@@ -36,19 +36,20 @@ function foodPage(page){
  const {crops,bays,assign,summary,totals:t,expenses:e,hours}=FOOD11,dir='primary-habitat/food/';
  const fmt=(v,n=2)=>v.toLocaleString('en-US',{maximumFractionDigits:n,minimumFractionDigits:n});
  const cash=v=>'$'+fmt(v,0),pct=n=>fmt(n*100,1)+'%';
- const file=(f,n)=>download(dir+f,n),csv=(n,l)=>file(n+'.csv',l);
+ const file=(f,n)=>download((full&&WATER_FILES.some(a=>a[0]==='primary-habitat/water/'+f)?'primary-habitat/water/':dir)+f,n),csv=(n,l)=>file(n+'.csv',l);
  const link=(u,n)=>`<a class="textlink" href="${u}">${n}</a>`;
  const camera=t=>link('#control/views/'+t,'Inside '+t);
  const row=rs=>`<dl class="fRows">${rs.map(([l,r])=>`<div><dt>${l}</dt><dd>${r}</dd></div>`).join('')}</dl>`;
  const stats=rs=>`<dl class="fStats">${rs.map(([l,r])=>`<div><dt>${l}</dt><dd>${r}</dd></div>`).join('')}</dl>`;
  const grid=(h,d)=>`<div class="t11table" tabindex="0"><table><thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${d.map(r=>`<tr>${r.map((x,j)=>j?`<td>${x}</td>`:`<th scope="row">${x}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
- const nav={harvest:'Food & oxygen',diet:'Nutrition',cargo:'Resupply',campus:'Farm CAD',resource:'Loads & costs',research:'Food safety',air:'Core trial',plan:'Core layout',food:'Core harvest',power:'Core costs'};
- const full=['harvest','campus','diet','cargo','resource','research'].includes(page)||!Object.hasOwn(nav,page);
+ const nav={harvest:'Food & oxygen',diet:'Nutrition',cargo:'Resupply',campus:'Farm CAD',resource:'Loads & costs',research:'Food safety',plan:'Core layout',air:'P05 trial',food:'P05 harvest',power:'P05 costs'};
+ const archive=page==='campus'&&location.hash.endsWith('/P06');
+ const full=!archive&&['harvest','campus','diet','cargo','resource','research'].includes(page)||!Object.hasOwn(nav,page);
  if(!Object.hasOwn(nav,page))page='harvest';
  const go=p=>'#habitat/food/'+p;
- main.innerHTML=`<div class="sheet f10 t11">${toolbar('Food & crew air','',outside(dir+'ASTRO-USA_Food.pdf','Review sheets','outline')+'<a class="primary" href="#habitat/food/campus">Farm assembly</a>',full?'STAGE 11   /   ZUCROW   •   ZR6 P06':'CORE STUDY   /   26 BAYS   •   ZR1 P05')}
+ main.innerHTML=`<div class="sheet f10 t11">${toolbar('Food & crew air','',outside(full?'primary-habitat/water/ASTRO-USA_ZR7.pdf':dir+'ASTRO-USA_Food.pdf','Review sheets','outline')+'<a class="primary" href="#habitat/food/campus">Farm assembly</a>',archive?'ARCHIVE   /   ZR6 P06':full?'STAGE 12   /   ZUCROW   •   ZR7 P07':'CORE STUDY   /   26 BAYS   •   ZR1 P05')}
  <nav class="fNav">${Object.entries(nav).map(([k,l])=>`<a href="${go(k)}" ${k===page?'aria-current="page"':''}>${l}</a>`).join('')}</nav>
- <div id="tView"></div><section class="paper fPack"><h2>Engineering files</h2><div class="subnav">${full?file('ASTRO-USA_ZR6_P06.zip','Full farm STEP'):file('ASTRO-USA_ZR1_P05.zip','P05 habitat STEP')}${file('Stage11-Review.zip','DXF & schedules')}${csv(full?'Full-crops':'Output','Crop outputs')}${csv(full?'Full-gases':'Air-cases','Gas scenarios')}${csv('Evidence-11','Sources')}</div>
+ <div id="tView"></div><section class="paper fPack"><h2>Engineering files</h2><div class="subnav">${archive?file('ASTRO-USA_ZR6_P06.zip','P06 farm STEP'):full?file('ASTRO-USA_ZR7_P07.zip','Connected habitat STEP'):file('ASTRO-USA_ZR1_P05.zip','P05 habitat STEP')}${full?file('Stage12-Review.zip','P07 drawings & schedules'):file('Stage11-Review.zip','Stage 11 archive')}${csv(full||archive?'Full-crops':'Output','Crop outputs')}${csv(full?'Farm-sensitivity':archive?'Full-gases':'Air-cases','Gas scenarios')}${csv('Evidence-11','Sources')}</div>
  <p>Preliminary Earth analog. Treat every plant value as a test target. Keep independent six-person air, water and outage supplies. Lunar and Martian liquid handling, loads, atmosphere and power require separate qualification.</p>
  <div class="subnav">${link('#habitat/farm/backup','Full ECLSS reserve')}${link('#habitat/farm','Stage 10 archive')}${link('#control/instruments','Sensor map')}</div></section></div>`;
  const view=el('tView'),put=s=>view.innerHTML=s;
@@ -58,7 +59,7 @@ function foodPage(page){
  const select=(id,l,options)=>`<label>${l}<select id="${id}">${options.map(([k,t])=>`<option value="${k}">${t}</option>`).join('')}</select></label>`;
  const range=(id,l,m,v,s)=>`<label>${l}<output id="${id}Val"></output><input type="range" id="${id}" min="0" max="${m}" step="${s}" value="${v}"></label>`;
  const list=Object.keys(assign).sort();
- if(full && page!=='research')return settlement11(page,{duo,panel,link,stats,csv,file,fmt,pct,grid,row,select,range,put,hero});
+ if((full||archive) && page!=='research')return settlement11(page,{duo,panel,link,stats,csv,file,fmt,pct,grid,row,select,range,put,hero});
  if(page==='air'){
   put(duo(`<div id="tRead" class="fHero" aria-live="polite"></div>`,`<h2>Test the crop plan</h2>
      ${select('tMode','Operating case',[['plan','312 trays · current crop mix'],['balance','Replant after a full crop cycle'],['historic','Historical chamber ratio'],['unity','1 mol O₂ per mol CO₂']])}
@@ -132,7 +133,7 @@ function foodPage(page){
  }
  if(page==='research'){
    put(duo(hero('FOOD RELEASE   /   THREE CONTROLLED SPACES','Keep research separate',`<p>Edible crops move in closed, identified containers to PK-01. Only accepted lots continue to the meal station. Rejected material stays isolated for waste handling.</p><div class="tChain">${[['F • 66','Crop lots'],['PK-01','Inspect & hold'],['U-B4','Crew meals']].map(([k,l])=>`<span>${k}<br><b>${l}</b></span>`).join('')}</div><p>Sealed culinary mushroom lots require a separate acceptance check. No samples, untreated waste or laboratory tools may enter the food stream.</p>`),
-   `<h2>PK-01 · Food release</h2><p>The last open bay is now dedicated to receiving, clean handling, inspection and held lots. Keep both exits clear. Separate incoming containers from released food, and document source, time and disposition.</p><div class="subnav">${camera('PK-01')}${camera('U-B4')}</div>`)
+   `<h2>PK-01 · Food release</h2><p>This room in the central habitat is dedicated to receiving, clean handling, inspection and held lots. Keep both exits clear. Separate incoming containers from released food, and document source, time and disposition.</p><div class="subnav">${camera('PK-01')}${camera('U-B4')}</div>`)
    +panel('M-B8 · Culinary mycoponics',`<p>Reserve six enclosed cases with separate air and drains. Verify particulate containment and occupied-zone pressures before use. A 20 kg wet-substrate comparison consumes 67 g O₂/day and releases 92 g CO₂/day. Isolate this exhaust. The mass is a sensitivity assumption independent of edible yield.</p><div class="subnav">${camera('M-B8')}${link(go('air'),'Simulate respiration')}</div>`)
    +panel('U-A5 · Research and repair',`<p>Hold instruments, service benches and research specimens here. Require separately reviewed ventilation, backflow protection, segregated waste collection and a controlled transfer log. No shared room return, process water or product path to the kitchen. Test isolation with doors cycling before any occupied study.</p><div class="subnav">${camera('U-A5')}${csv('Boundaries','Room interfaces')}${csv('Validation','Open test log')}</div>`));
  }

@@ -1,0 +1,4 @@
+﻿Station,Crew seats,Hub X mm,Hub Y mm,Deck Z mm,Yaw deg,A via,B via,Closest threshold m,Worst one segment blocked m,Display,Gas zone,Camera
+U-A3,1 + 2,-2750.0,23000,1530.8,90,C-X5B,C-X5A,18.5,31.0,TV-U-A3,GAS-U-A3,None
+U-A4,3 + 4,2750.0,23000,1530.8,90,C-X5A,C-X5B,18.5,31.0,TV-U-A4,GAS-U-A4,None
+CQ-03,5 + 6,8250.0,23000,1530.8,90,C-X5A,C-X5B,13.0,29.5,TV-CQ-03,GAS-CQ-03,None

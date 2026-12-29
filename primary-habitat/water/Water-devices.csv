@@ -1,0 +1,73 @@
+﻿Tag,Station,Service,Role,Check
+XV1-CD-W,W,CD-W,Isolation at source,"Review separation, loss of power and isolation"
+XV2-CD-W,WT-01,CD-W,Isolation at destination,"Review separation, loss of power and isolation"
+FT-CD-W,W,CD-W,Flow totalizer,"Review separation, loss of power and isolation"
+LD-CD-W,WT-01,CD-W,Leak indication,"Review separation, loss of power and isolation"
+XV1-RT-W,WT-01,RT-W,Isolation at source,"Review separation, loss of power and isolation"
+XV2-RT-W,W,RT-W,Isolation at destination,"Review separation, loss of power and isolation"
+FT-RT-W,WT-01,RT-W,Flow totalizer,"Review separation, loss of power and isolation"
+LD-RT-W,W,RT-W,Leak indication,"Review separation, loss of power and isolation"
+OK-W,WT-01,RT-W,Release permissive,Close return if sample is pending
+SP-W,WT-01,CD-W,Sample point,Hold unverified water
+XV1-CD-E,E,CD-E,Isolation at source,"Review separation, loss of power and isolation"
+XV2-CD-E,WT-01,CD-E,Isolation at destination,"Review separation, loss of power and isolation"
+FT-CD-E,E,CD-E,Flow totalizer,"Review separation, loss of power and isolation"
+LD-CD-E,WT-01,CD-E,Leak indication,"Review separation, loss of power and isolation"
+XV1-RT-E,WT-01,RT-E,Isolation at source,"Review separation, loss of power and isolation"
+XV2-RT-E,E,RT-E,Isolation at destination,"Review separation, loss of power and isolation"
+FT-RT-E,WT-01,RT-E,Flow totalizer,"Review separation, loss of power and isolation"
+LD-RT-E,E,RT-E,Leak indication,"Review separation, loss of power and isolation"
+OK-E,WT-01,RT-E,Release permissive,Close return if sample is pending
+SP-E,WT-01,CD-E,Sample point,Hold unverified water
+XV1-CD-S,S,CD-S,Isolation at source,"Review separation, loss of power and isolation"
+XV2-CD-S,WT-01,CD-S,Isolation at destination,"Review separation, loss of power and isolation"
+FT-CD-S,S,CD-S,Flow totalizer,"Review separation, loss of power and isolation"
+LD-CD-S,WT-01,CD-S,Leak indication,"Review separation, loss of power and isolation"
+XV1-RT-S,WT-01,RT-S,Isolation at source,"Review separation, loss of power and isolation"
+XV2-RT-S,S,RT-S,Isolation at destination,"Review separation, loss of power and isolation"
+FT-RT-S,WT-01,RT-S,Flow totalizer,"Review separation, loss of power and isolation"
+LD-RT-S,S,RT-S,Leak indication,"Review separation, loss of power and isolation"
+OK-S,WT-01,RT-S,Release permissive,Close return if sample is pending
+SP-S,WT-01,CD-S,Sample point,Hold unverified water
+XV1-PW-G,PW-01,PW-G,Isolation at source,"Review separation, loss of power and isolation"
+XV2-PW-G,U-B4,PW-G,Isolation at destination,"Review separation, loss of power and isolation"
+FT-PW-G,PW-01,PW-G,Flow totalizer,"Review separation, loss of power and isolation"
+LD-PW-G,U-B4,PW-G,Leak indication,"Review separation, loss of power and isolation"
+XV1-PW-H,PW-01,PW-H,Isolation at source,"Review separation, loss of power and isolation"
+XV2-PW-H,C-A3,PW-H,Isolation at destination,"Review separation, loss of power and isolation"
+FT-PW-H,PW-01,PW-H,Flow totalizer,"Review separation, loss of power and isolation"
+LD-PW-H,C-A3,PW-H,Leak indication,"Review separation, loss of power and isolation"
+XV1-WW-H,C-A3,WW-H,Isolation at source,"Review separation, loss of power and isolation"
+XV2-WW-H,C-A4,WW-H,Isolation at destination,"Review separation, loss of power and isolation"
+FT-WW-H,C-A3,WW-H,Flow totalizer,"Review separation, loss of power and isolation"
+LD-WW-H,C-A4,WW-H,Leak indication,"Review separation, loss of power and isolation"
+XV1-OG-A,PW-01,OG-A,Isolation at source,"Review separation, loss of power and isolation"
+XV2-OG-A,ECL-01,OG-A,Isolation at destination,"Review separation, loss of power and isolation"
+FT-OG-A,PW-01,OG-A,Flow totalizer,"Review separation, loss of power and isolation"
+LD-OG-A,ECL-01,OG-A,Leak indication,"Review separation, loss of power and isolation"
+XV1-RW-L,WT-01,RW-L,Isolation at source,"Review separation, loss of power and isolation"
+XV2-RW-L,U-A5,RW-L,Isolation at destination,"Review separation, loss of power and isolation"
+FT-RW-L,WT-01,RW-L,Flow totalizer,"Review separation, loss of power and isolation"
+LD-RW-L,U-A5,RW-L,Leak indication,"Review separation, loss of power and isolation"
+XV1-RJ-L,U-A5,RJ-L,Isolation at source,"Review separation, loss of power and isolation"
+XV2-RJ-L,C-A4,RJ-L,Isolation at destination,"Review separation, loss of power and isolation"
+FT-RJ-L,U-A5,RJ-L,Flow totalizer,"Review separation, loss of power and isolation"
+LD-RJ-L,C-A4,RJ-L,Leak indication,"Review separation, loss of power and isolation"
+XV1-RJ-T,WT-01,RJ-T,Isolation at source,"Review separation, loss of power and isolation"
+XV2-RJ-T,C-A4,RJ-T,Isolation at destination,"Review separation, loss of power and isolation"
+FT-RJ-T,WT-01,RJ-T,Flow totalizer,"Review separation, loss of power and isolation"
+LD-RJ-T,C-A4,RJ-T,Leak indication,"Review separation, loss of power and isolation"
+LT-TK-W,WT-01,TK-W,Level indication,Verify usable inventory and independent alarm
+LS-TK-W,WT-01,TK-W,Independent limit,Verify usable inventory and independent alarm
+LT-TK-E,WT-01,TK-E,Level indication,Verify usable inventory and independent alarm
+LS-TK-E,WT-01,TK-E,Independent limit,Verify usable inventory and independent alarm
+LT-TK-S,WT-01,TK-S,Level indication,Verify usable inventory and independent alarm
+LS-TK-S,WT-01,TK-S,Independent limit,Verify usable inventory and independent alarm
+LT-TK-P,PW-01,TK-P,Level indication,Verify usable inventory and independent alarm
+LS-TK-P,PW-01,TK-P,Independent limit,Verify usable inventory and independent alarm
+LT-TK-U,PW-01,TK-U,Level indication,Verify usable inventory and independent alarm
+LS-TK-U,PW-01,TK-U,Independent limit,Verify usable inventory and independent alarm
+LT-TK-O,PW-01,TK-O,Level indication,Verify usable inventory and independent alarm
+LS-TK-O,PW-01,TK-O,Independent limit,Verify usable inventory and independent alarm
+QI-P,PW-01,TK-P,Potable acceptance,Qualified release only
+QI-O,PW-01,TK-O,Feed acceptance,Verify generator quality spec

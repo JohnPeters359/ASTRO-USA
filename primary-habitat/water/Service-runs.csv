@@ -1,0 +1,14 @@
+﻿Run,From,To,Use,Reference Ld,Plan m,Two risers m,Length with 15 percent m,Basis,Contingency Ld
+CD-W,W,WT-01,Raw capture,1213.97023018,58.25,3.4616,70.96834,Dedicated receiver TK-W,0
+RT-W,WT-01,W,Technical return,1189.69082557,58.25,3.4616,70.96834,Release to same wing only,0
+CD-E,E,WT-01,Raw capture,1274.1588259,63.75,3.4616,77.29334,Dedicated receiver TK-E,0
+RT-E,WT-01,E,Technical return,1248.67564938,63.75,3.4616,77.29334,Release to same wing only,0
+CD-S,S,WT-01,Raw capture,1194.84326561,19.75,3.4616,26.69334,Dedicated receiver TK-S,0
+RT-S,WT-01,S,Technical return,1170.94640029,19.75,3.4616,26.69334,Release to same wing only,0
+PW-G,PW-01,U-B4,Hydration and galley,15.0,54.0,3.4616,66.08084,No additional cooking volume,0
+PW-H,PW-01,C-A3,Minimum hygiene,2.4,66.5,3.4616,80.45584,No laundry allowance,0
+WW-H,C-A3,C-A4,Hygiene collection,2.4,55.5,3.4616,67.80584,Upper estimate if fully collected,0
+OG-A,PW-01,ECL-01,Electrolysis supply,0.02887467,23.5,3.4616,31.00584,Full-loss rate in last column,7.07876922
+RW-L,WT-01,U-A5,Isolated laboratory service,0,23.5,3.4616,31.00584,Separate technical source. Volume TBD,0
+RJ-L,U-A5,C-A4,Segregated lab returns,0,29.0,3.4616,37.33084,Dedicated closed hold. Volume TBD,0
+RJ-T,WT-01,C-A4,Treatment reject,73.65944643,18.0,3.4616,24.68084,Separate hold. No direct discharge or mixing,0

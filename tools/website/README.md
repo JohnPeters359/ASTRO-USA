@@ -2,7 +2,13 @@
 
 The site runs from the repository root. It uses plain HTML, CSS and JavaScript, with local fonts and assets. There is no compilation step. The navigation tabs use URL fragments, so they also work when the project sits below a path prefix.
 
-Use the [Stage 11 food study](../food/README.md) for the current ZR6 P06 campus and ZR1 P05 core. The [Stage 10 tower and air comparison](../farm/README.md) uses ZR1 P04. The main Habitat concept remains scheduled for replacement after the integrated module reviews.
+[Stage 12](../water/README.md) defines the current ZR7 P07 habitat and ZC01 P03 site. The plan, room selector, walkthrough, exit study, site view, farm and water calculators use the generated Stage 12 data. See `website/zr7.js` for routing. Earlier reviewed designs are retained as reference studies.
+
+## Publication and archive
+
+The public source includes the website, active project files and linked downloads. Exclude `Old/`, tools and development notes from site output. When replacing a website file, preserve the previous bytes in the private repository by prepending `Old/` to the exact repository path. For example, archive `website/main.js` at `Old/website/main.js`. Git history retains earlier snapshots when the same path changes again.
+
+Stage 30 includes a site-wide audit. Review every route, selector, text block, label, diagram, illustration, virtual view, calculator default, cost, CAD model, table and downloadable file against the final design. Update or remove obsolete content, correct incoming links and clear retired copies from the public site. Check the guided tour, deep links, screen sizes, archive exclusions and downloaded versions against the release manifest before publishing.
 
 ## Preview
 

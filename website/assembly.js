@@ -64,10 +64,10 @@ const HabitatCAD=(()=>{
      }
    }
  }
- function geometry(key,{mode='orbit',level=0,focus='',lv=1,cut=false,stroke=1,lunar=false,cover=0,material='Earth'}={}){
+ function geometry(key,{catalog=null,mode='orbit',level=0,focus='',lv=1,cut=false,stroke=1,lunar=false,cover=0,material='Earth'}={}){
   const site=key==='ZC01',walk=mode==='walk',solo=mode==='detail',v=[],idx=[],sh=[],ids=[],labels=[''];
   const terrain=site?(typeof ZC_CURRENT==='undefined'?ZC_SITE:ZC_CURRENT):null;
-  const rows=site?[...terrain.scene,...(ASSEMBLY.scenes.ZR1||ASSEMBLY.scenes.LR2)]:ASSEMBLY.scenes[key];
+  const rows=catalog?catalog.scene:site?[...terrain.scene,...(ASSEMBLY.scenes.ZR1||ASSEMBLY.scenes.LR2)]:ASSEMBLY.scenes[key];
   for(const [id,g,x,y,Z,yaw,f,roll] of rows){
    const landscape=g.startsWith('Z-'),tray=g.startsWith('TRAY'),slide=g.startsWith('SLIDE');
    const tag=tray?id.split('-').slice(0,3).join('-'):id;
@@ -75,19 +75,20 @@ const HabitatCAD=(()=>{
    if(walk&&['SUPPORT','STACK','BASE','APRON','SHORT','TUNNEL','EXIT'].includes(g))continue;
    if(solo&&stroke<1&&tray)continue;
    if(site&&!landscape&&(['SUPPORT','STACK','BASE','SHORT','SERVICE','FARM','MYCO','ROOM','PAIR','FLEX'].includes(g)||tray))continue;
-   const n=labels.push(site&&!landscape?'H':tag)-1,lib=landscape?terrain:ASSEMBLY;
+   const n=labels.push(site&&!landscape?'H':tag)-1,lib=catalog||(landscape?terrain:ASSEMBLY);
    const z=Z+(mode==='split'&&f===2?6.5:0);
    for(const [m,a,b,c,w,d,h] of lib.parts[g]){
     if(site&&!landscape&&!siteOut.has(m)&&!(g==='RFLEX'&&m==='rack'))continue;
     if(solo&&slide&&stroke<1&&!['jacket','sleeve','join','trim'].includes(m))continue;
     if(cut&&!walk&&(outer.has(m)||g==='RFLEX'&&m==='rack'||['duct','light','door'].includes(m)||slide&&m==='trim'))continue;
-    if(walk&&m==='door'&&(g==='R'||g==='RFLEX'||g==='AL'&&b<2.5||g==='HUB'&&Math.abs(b)>1))continue;
+    if(walk&&m==='door'&&(catalog||g==='R'||g==='RFLEX'||g==='AL'&&b<2.5||g==='HUB'&&Math.abs(b)>1))continue;
     const delta=solo&&slide&&m==='sleeve'?(1-stroke)*(g==='SLIDE720'?3.4:.95):0;
     const at=v.length,tri=h===undefined?b:boxFaces;
     function vertex(i,j,k){
       if(roll)[j,k]=[-k,j];i-=delta;
       if(yaw===180){i=-i;j=-j}
-      if(yaw===-90)[i,j]=[j,-i];
+      if(yaw===-90||yaw===270)[i,j]=[j,-i];
+      if(yaw===90||yaw===-270)[i,j]=[-j,i];
       v.push(i+x,j+y,k+z);
     }
     if(h===undefined){for(let i=0;i<a.length;i+=3)vertex(a[i],a[i+1],a[i+2])}
@@ -102,6 +103,13 @@ const HabitatCAD=(()=>{
        if(['rib','band'].includes(m))rgb=0x247785;
     }
     if(tag==='ECL-01'&&!walk&&m==='rib')rgb=0xd69443;
+    if(catalog&&!walk){
+       if(g.length===2&&g[0]==='R'&&m==='skin')rgb=({RW:0xaddfce,RE:0xaccfe8,RS:0xf0cf92,RC:0xc3ccd6})[g];
+       if(g.length===2&&g[0]==='R'&&m==='rib')rgb=parseInt(catalog.colors['rim'+g[1]],16);
+       if(m==='jacket'||m==='sleeve')rgb=id.startsWith('TN-')?0xe2a651:0xa6b7c7;
+       if((g==='AL'||g==='TUNNEL')&&m==='skin')rgb=0xe69a78;
+       if(focus===tag&&!solo&&['skin','jacket','cap','hub'].includes(m))rgb=0xffb83c;
+    }
     if(g==='RFLEX'&&!walk){
        if(m==='skin'&&(site||focus!==tag))rgb=0xd6cced;
        if(['rib','rack'].includes(m))rgb=0x7c5daa;

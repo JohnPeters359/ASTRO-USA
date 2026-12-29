@@ -1,0 +1,84 @@
+﻿ID,Component,Finish,Local X mm,Local Y mm,Above deck mm,Length mm,Width mm,Height mm,Motion
+BAY-001,Hull -4250,rim,-4212.5,0.0,144.2,75.0,4300.0,2150.0,skirt
+BAY-002,Hull -4250,rim,-4212.5,0.0,2294.2,75.0,4300.0,2150.0,lid
+BAY-003,Hull -4175,seam,-4151.0,0.0,144.2,48.0,4300.0,2150.0,skirt
+BAY-004,Hull -4175,seam,-4151.0,0.0,2294.2,48.0,4300.0,2150.0,lid
+BAY-005,Hull -4127,panel,0.0,0.0,144.2,8254.0,4300.0,2150.0,skirt
+BAY-006,Hull -4127,shell,0.0,0.0,2294.2,8254.0,4300.0,2150.0,lid
+BAY-007,Hull 4127,seam,4151.0,0.0,144.2,48.0,4300.0,2150.0,skirt
+BAY-008,Hull 4127,seam,4151.0,0.0,2294.2,48.0,4300.0,2150.0,lid
+BAY-009,Hull 4175,rim,4212.5,0.0,144.2,75.0,4300.0,2150.0,skirt
+BAY-010,Hull 4175,rim,4212.5,0.0,2294.2,75.0,4300.0,2150.0,lid
+BAY-011,End wall -1,silver,-4190.0,0.0,1219.2,120.0,4060.0,4060.0,end
+BAY-012,A jamb,frame,-4190.0,-590.0,1035.0,120.0,20.0,2070.0,Fixed
+BAY-013,A jamb,frame,-4190.0,590.0,1035.0,120.0,20.0,2070.0,Fixed
+BAY-014,A head,frame,-4190.0,0.0,2085.0,120.0,1200.0,30.0,Fixed
+BAY-015,A leaf,seam,-4090.0,5.0,1035.0,36.0,1130.0,2050.0,doorA
+BAY-016,A grip,lever,-4129.0,405.0,980.0,42.0,180.0,40.0,doorA
+BAY-017,A sight stripe,gold,-4110.0,5.0,1850.0,4.0,985.0,50.0,doorA
+BAY-018,A grip,lever,-4051.0,405.0,980.0,42.0,180.0,40.0,doorA
+BAY-019,A sight stripe,gold,-4070.0,5.0,1850.0,4.0,985.0,50.0,doorA
+BAY-020,A hinge reference,dark,-4090.0,-580.0,235.0,40.0,40.0,115.0,Fixed
+BAY-021,A hinge reference,dark,-4090.0,-580.0,1035.0,40.0,40.0,115.0,Fixed
+BAY-022,A hinge reference,dark,-4090.0,-580.0,1835.0,40.0,40.0,115.0,Fixed
+BAY-023,A catch target,lever,-4118.0,590.0,980.0,24.0,20.0,130.0,Fixed
+BAY-024,A witness,gasket,-4125.0,-620.0,1040.0,10.0,22.0,2080.0,Fixed
+BAY-025,A witness,gasket,-4125.0,620.0,1040.0,10.0,22.0,2080.0,Fixed
+BAY-026,End wall 1,silver,4190.0,0.0,1219.2,120.0,4060.0,4060.0,end
+BAY-027,B jamb,frame,4190.0,-590.0,1035.0,120.0,20.0,2070.0,Fixed
+BAY-028,B jamb,frame,4190.0,590.0,1035.0,120.0,20.0,2070.0,Fixed
+BAY-029,B head,frame,4190.0,0.0,2085.0,120.0,1200.0,30.0,Fixed
+BAY-030,B leaf,seam,4090.0,5.0,1035.0,36.0,1130.0,2050.0,doorB
+BAY-031,B grip,lever,4051.0,405.0,980.0,42.0,180.0,40.0,doorB
+BAY-032,B sight stripe,gold,4070.0,5.0,1850.0,4.0,985.0,50.0,doorB
+BAY-033,B grip,lever,4129.0,405.0,980.0,42.0,180.0,40.0,doorB
+BAY-034,B sight stripe,gold,4110.0,5.0,1850.0,4.0,985.0,50.0,doorB
+BAY-035,B hinge reference,dark,4090.0,-580.0,235.0,40.0,40.0,115.0,Fixed
+BAY-036,B hinge reference,dark,4090.0,-580.0,1035.0,40.0,40.0,115.0,Fixed
+BAY-037,B hinge reference,dark,4090.0,-580.0,1835.0,40.0,40.0,115.0,Fixed
+BAY-038,B catch target,lever,4118.0,590.0,980.0,24.0,20.0,130.0,Fixed
+BAY-039,B witness,gasket,4125.0,-620.0,1040.0,10.0,22.0,2080.0,Fixed
+BAY-040,B witness,gasket,4125.0,620.0,1040.0,10.0,22.0,2080.0,Fixed
+BAY-041,Flat deck,floor,0.0,0.0,-56.0,8260.0,3200.0,112.0,Fixed
+BAY-042,Bunk 1 base,frame,-1470.0,-1166.0,230.0,2080.0,728.0,460.0,Fixed
+BAY-043,Bunk 1 mattress,bed,-1470.0,-1155.0,525.0,2040.0,730.0,130.0,Fixed
+BAY-044,Bunk 1 pillow,shell,-2275.0,-1155.0,630.0,370.0,595.0,80.0,Fixed
+BAY-045,Bunk 1 blanket,seat,-1152.0,-1155.0,608.0,1380.0,724.0,36.0,Fixed
+BAY-046,Bunk 1 storage,rim,-1967.0,-795.0,240.0,960.0,14.0,335.0,Fixed
+BAY-047,Bunk 1 pull,dark,-1967.0,-784.0,302.0,180.0,8.0,23.0,Fixed
+BAY-048,Bunk 1 storage,rim,-973.0,-795.0,240.0,960.0,14.0,335.0,Fixed
+BAY-049,Bunk 1 pull,dark,-973.0,-784.0,302.0,180.0,8.0,23.0,Fixed
+BAY-050,Bunk 1 reading rail,frame,-1470.0,-1465.0,1170.0,1970.0,90.0,54.0,Fixed
+BAY-051,Bunk 1 privacy track,pad,-1470.0,-815.0,1750.0,2080.0,42.0,32.0,Fixed
+BAY-052,Bunk 1 curtain stack,seat,-505.0,-815.0,1187.0,118.0,52.0,1080.0,Fixed
+BAY-053,Bunk 2 base,frame,-1470.0,1166.0,230.0,2080.0,728.0,460.0,Fixed
+BAY-054,Bunk 2 mattress,bed,-1470.0,1155.0,525.0,2040.0,730.0,130.0,Fixed
+BAY-055,Bunk 2 pillow,shell,-2275.0,1155.0,630.0,370.0,595.0,80.0,Fixed
+BAY-056,Bunk 2 blanket,seat,-1152.0,1155.0,608.0,1380.0,724.0,36.0,Fixed
+BAY-057,Bunk 2 storage,rim,-1967.0,795.0,240.0,960.0,14.0,335.0,Fixed
+BAY-058,Bunk 2 pull,dark,-1967.0,784.0,302.0,180.0,8.0,23.0,Fixed
+BAY-059,Bunk 2 storage,rim,-973.0,795.0,240.0,960.0,14.0,335.0,Fixed
+BAY-060,Bunk 2 pull,dark,-973.0,784.0,302.0,180.0,8.0,23.0,Fixed
+BAY-061,Bunk 2 reading rail,frame,-1470.0,1465.0,1170.0,1970.0,90.0,54.0,Fixed
+BAY-062,Bunk 2 privacy track,pad,-1470.0,815.0,1750.0,2080.0,42.0,32.0,Fixed
+BAY-063,Bunk 2 curtain stack,seat,-505.0,815.0,1187.0,118.0,52.0,1080.0,Fixed
+BAY-064,Linen case,pad,1470.0,1200.0,365.0,2080.0,660.0,730.0,Fixed
+BAY-065,Linen sliding front,rim,968.0,859.0,370.0,990.0,22.0,635.0,Fixed
+BAY-066,Linen sliding front,rim,1972.0,859.0,370.0,990.0,22.0,635.0,Fixed
+BAY-067,Display support,dark,1470.0,1480.0,1485.0,1700.0,75.0,1060.0,Fixed
+BAY-068,TV surface,blue,1470.0,1420.0,1485.0,1500.0,45.0,850.0,Fixed
+BAY-069,Window reveal,shell,673.0,1330.0,1485.0,106.0,120.0,1060.0,Fixed
+BAY-070,Window lintel,shell,1470.0,1330.0,1008.0,1488.0,120.0,106.0,Fixed
+BAY-071,Window reveal,shell,2267.0,1330.0,1485.0,106.0,120.0,1060.0,Fixed
+BAY-072,Window lintel,shell,1470.0,1330.0,1962.0,1488.0,120.0,106.0,Fixed
+BAY-073,Worktop,shell,1470.0,-1190.0,730.0,2080.0,680.0,48.0,Fixed
+BAY-074,Personal locker,frame,704.0,-1195.0,353.0,500.0,650.0,706.0,Fixed
+BAY-075,Locker front,rim,704.0,-855.0,358.0,466.0,30.0,630.0,Fixed
+BAY-076,Flush pull,dark,704.0,-835.0,522.0,95.0,10.0,26.0,Fixed
+BAY-077,Personal locker,frame,2236.0,-1195.0,353.0,500.0,650.0,706.0,Fixed
+BAY-078,Locker front,rim,2236.0,-855.0,358.0,466.0,30.0,630.0,Fixed
+BAY-079,Flush pull,dark,2236.0,-835.0,522.0,95.0,10.0,26.0,Fixed
+BAY-080,Panel rail,pad,1470.0,-1515.0,1160.0,2080.0,60.0,812.0,Fixed
+BAY-081,Local room controls,dark,1470.0,-1460.0,1200.0,450.0,50.0,250.0,Fixed
+BAY-082,Light control face,blue,1470.0,-1430.0,1200.0,410.0,10.0,210.0,Fixed
+BAY-083,Task light,gold,1470.0,-1425.0,1530.0,1440.0,120.0,40.0,Fixed

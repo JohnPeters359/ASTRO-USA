@@ -2,10 +2,11 @@
 // All values are daily steady-state estimates. No control connections or sensor measurements.
 const Settlement11=(()=>{
  const {t,rows,plan}=HARVEST11;
- function run({rate=80,ret=96,ratio='prior',cost=1,extra=true,fail='',loss=0,solids=true,hold=false}={}){
+ function run({current=false,rate=80,ret=96,ratio='prior',cost=1,extra=true,fail='',loss=0,solids=true,hold=false}={}){
+    const live=current?HARVEST12:null;
     const lost={};
-    for(const [k,name,,n] of plan){
-      if(fail==='all'||k===fail||CAMPUS11.program[k][2]===fail)lost[name]=(lost[name]||0)+n;
+    for(const [k,name,,n] of (live?live.plan:plan)){
+      if(fail==='all'||k===fail||(live||CAMPUS11).program[k][2]===fail)lost[name]=(lost[name]||0)+n;
     }
     const share=rows.map(r=>1-(lost[r.name]||0)/r.tray);
     const f=share.map(v=>rate/80*v);
@@ -48,7 +49,7 @@ const Settlement11=(()=>{
 })();
 function settlement11(page,u){
  const {duo,panel,link,stats,csv,file,fmt,pct,grid,row,select,range,put,hero}=u;
- const {t,rows,nut,plan,hours}=HARVEST11;
+ const {t,rows,plan,hours}=page==='campus'?HARVEST11:HARVEST12,{nut}=HARVEST11;
  const tab=p=>'#habitat/food/'+p;
  if(page==='cargo')return supplyPanel(u);
  if(page==='harvest'){
@@ -57,24 +58,24 @@ function settlement11(page,u){
     ${range('hYield','Yield vs. trial basis (%)',100,80,5)}${range('hReturn','Crop carbon returned (%)',100,96,1)}
     ${select('hQuot','Oxygen estimate',[['prior','Historical chamber ratio'],['crop','Individual crop factors'],['unity','1 mol O₂ per mol CO₂']])}
     ${select('hOx','O₂ per mole of crop CO₂ returned',[[1,'1.00 mol · reference'],[1.1,'1.10 mol · higher demand']])}
-    ${select('hFail','Crop production offline',[['','All bays available'],['W','Entire west farm'],['E','Entire east farm'],['Core','All core crops'],['all','All crops'],...choices])}
+    ${select('hFail','Crop production offline',[['','All bays available'],['W','Entire west farm'],['E','Entire east farm'],['S','Entire south farm'],['all','All crops'],...choices])}
     <label><input type="checkbox" id="hSol" checked> Return 90% of separate solids carbon</label>
     <label><input type="checkbox" id="hSupply" checked> Supply the CO₂ shortfall</label>
     <label><input type="checkbox" id="hHold"> Store all surplus food</label>
     <div class="fBtns"><button id="hNorm">Reset</button><button id="hStrict">No added CO₂</button><button id="hLean">99% recovery</button></div>`)
     +panel('Daily harvest for six','<div id="hFood"></div>')
     +panel('Oxygen and carbon dioxide','<div id="hAir"></div>')
-    +panel('What a bay failure changes',`<p>The design uses 1,360 of 1,490 tray slots. Each crop is split between at least two bays. Losing any one of the 66 bays leaves at least <b>${fmt(OUTAGE11.worst,0)} kcal/day</b> and all seven daily ingredient quantities on average, provided the CO₂ deficit is filled. Losing an entire building breaks the menu.</p>
+    +panel('What a bay failure changes',`<p>The design uses 1,360 of 1,480 tray slots. Each wing grows all seven foods. Losing any one of the 66 bays leaves at least <b>${fmt(HARVEST12.out.worst,0)} kcal/day</b> and all seven daily ingredient quantities on average, provided the CO₂ deficit is filled. Losing an entire wing leaves 13,379 to 14,049 kcal/day. Keep independent stores.</p>
     <p>The smaller 1,218-tray case saves 510 kWh/day but has only 51 kcal/day of margin. Both cases assume 80% of the reference yields, a separate 10% handling loss and established, staggered crops. Harvests arrive in batches. Storage and processing must bridge the intervals between them.</p>
     <div class="subnav">${csv('Bay-outages','66 bay failures')}${csv('Harvest-buffer','Pantry timing')}${csv('Farm-sensitivity','Full comparison')}${link(tab('air'),'26-bay study')}</div>`));
    const update=()=>{
      const v=k=>el('h'+k).value;
      const opts={rate:+v('Yield'),ret:+v('Return'),ratio:v('Quot'),cost:+v('Ox'),fail:v('Fail'),extra:el('hSupply').checked,solids:el('hSol').checked,hold:el('hHold').checked};
-     const r=Settlement11.run(opts);
+     const r=Settlement11.run({...opts,current:true});
      for(const k of ['Yield','Return'])el('h'+k+'Val').value=v(k)+'%';
      const meter=(s,p,l,c)=>`<div class="tGauge"><div><b>${s} · ${pct(p)}</b><span>${l}</span></div><div class="tRail"><i style="width:${Math.max(0,Math.min(1,p)*100)}%;background:${c}"></i></div></div>`;
      const remark=r.limit<.999999?'Carbon limits the harvest. Full output would require another '+fmt(r.unmet,3)+' kg CO₂/day.':r.need>.000001?'This output requires '+fmt(r.need*365,1)+' kg/year of additional CO₂ from a local source or resupply.':'The modeled carbon supply covers this level of production.';
-     el('harvestHead').innerHTML=`<div class="fSmall">ZR6  /  SIX CREW   •   DAILY PROJECTION</div><div class="tNum">${fmt(r.kcal,0)} <small>kcal</small></div>
+     el('harvestHead').innerHTML=`<div class="fSmall">ZR7  /  SIX CREW   •   DAILY PROJECTION</div><div class="tNum">${fmt(r.kcal,0)} <small>kcal</small></div>
        <h2>${r.ok?'All seven ingredient targets met':'One or more ingredients fall short'}</h2>
        ${meter('Food energy',r.kcal/18210,'18,210 kcal target','#ffd080')}
        ${meter('Crew oxygen',r.o,'4.92 kg target','#77e0c6')}
@@ -114,7 +115,7 @@ function settlement11(page,u){
     ${stats([['Daily load',fmt(t.energy,0)+' kWh'],['Peak',fmt(t.peak,1)+' kW'],['Condensate',fmt(t.water,0)+' L/day'],['Energy only',cash(t.usd)+'/year']])}`),
     `<h2>What must circulate</h2>${row([['Dry material outside menu',fmt(t.wet,2)+' kg/day'],['Harvest nitrogen',fmt(t.n,1)+' g/day'],['Harvest phosphorus',fmt(t.p,1)+' g/day'],['Harvest potassium',fmt(t.k,1)+' g/day']])}
      <p>Nutrient export in edible material is only part of root demand. Measure losses and recovery, seed retention and water quality. The Indiana electricity comparison uses $0.137/kWh. Add cooling, processing, waste, utilities, batteries and backup loads separately.</p>${csv('Full-power','24-hour loads')} · ${csv('Full-survey','Tray light survey')}`)
-    +panel('Partial cost for 660 wall racks',row([['Materials only',cash(CARGO11.parts[0])],['Student preparation + paid trades',cash(CARGO11.parts[1])],['All labor paid',cash(CARGO11.parts[2])]])+'<p>Frame, cuts, pump and lighting estimates. Excludes shells, root beds, utilities, instrumentation, installation beyond the allowance and launch.</p>'+csv('Full-partial-cost','Cost inputs'))
+    +panel('Partial cost for 660 wall racks',row([['Materials only',cash(HARVEST12.parts[0])],['Student preparation + paid trades',cash(HARVEST12.parts[1])],['All labor paid',cash(HARVEST12.parts[2])]])+'<p>Frame, cuts, pump and lighting estimates. Excludes shells, root beds, utilities, instrumentation, installation beyond the allowance and launch.</p>'+csv('Full-partial-cost','Cost inputs'))
    +panel('What each crop contributes',grid(['Product','Usable kg/d','kcal/d','O₂ kg/d¹','CO₂ kg/d¹','Lights kWh/d','Days'],rows.map(x=>[x.name,fmt(x.kg,3),fmt(x.kcal,0),fmt(x.o,3),fmt(x.c,3),fmt(x.led,1),x.days]))+'<p>¹ Net crop growth before the separate residue and waste oxygen demand. Dwarf rice productivity and turnip leaf yields require full-cycle trials. NASA chamber results were obtained under Earth conditions.</p>'));
    return;
  }

@@ -1,0 +1,350 @@
+'use strict';
+// Stage 12. All views read the P07 assembly placements and share the hub datum.
+const ZR7=(()=>{
+ const R=RADIAL12,H=HARVEST12,L=LAND12,S=SOLIDS12,W=WATER12,D='primary-habitat/water/';
+ const base='#habitat',standard=base+'/assembly',details=standard+'/bay/',walk=standard+'/walk',pad='#site/zucrow';
+ const names={C:'Central habitat',W:'West farm',E:'East farm',S:'South farm',N:'Rover connection'};
+ const colors={W:'#62c8ac',E:'#72b7e8',S:'#f2c367',C:'#e4edf6',N:'#ee966f'};
+ const center={all:[0,-6,148,135],N:[0,42,24,29],C:[0,0,45,70],W:[-50.5,0,37,78],E:[50.5,0,37,78],S:[0,-52.5,78,39],land:[77,24,353,535]};
+ const by=Object.fromEntries(R.bays.map(b=>[b.tag,b]));
+ const fmt=(n,d=1)=>Number(n).toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:d});
+ const file=(f,n)=>download(D+f,n);
+ const a=(url,txt,cl='')=>`<a class="${cl}" href="${url}">${txt}</a>`;
+ const metrics=rows=>`<dl class="zread">${rows.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
+ const bar=current=>`<nav class="ztabs" aria-label="Habitat views">${[
+   ['model',base,'3D model'],['plan','#mission/layout','Floor plan'],['site',pad,'Zucrow site'],['walk',walk,'Walkthrough'],['food','#habitat/food','Food & oxygen'],['water','#habitat/water','Water'],['map','#control/instruments','Instruments'],['files','#habitat/files','Drawings']
+ ].map(([key,path,title])=>`<a href="${path}" ${current===key?'aria-current="page"':''}>${title}</a>`).join('')}</nav>`;
+ const frame=(title,tab,body,actions='')=>{main.innerHTML=`<div class="sheet z12">${toolbar(title,'',actions||outside(D+'ASTRO-USA_ZR7.pdf','Review sheets','outline')+file('ASTRO-USA_ZR7_P07.zip','Habitat STEP'),'Zucrow    /    Stage 12     ·     ZR7 P07')}${bar(tab)}${body}</div>`};
+ const stats=()=>`<div class="zkpis">${[['Crew','6','Three shared cabins'],['Core','16','Crew and service bays'],['Farms','3 × 22','66 food bays'],['Tunnels','4','Three farms + rover'],['Site pad','148 × 132 m','Zucrow P03']].map(([k,v,n])=>`<div><small>${k}</small><strong>${v}</strong><span>${n}</span></div>`).join('')}</div>`;
+ const buttons=()=>`<div class="zbuttons"><button data-zone="all">All</button>${Object.entries(names).map(([id,name])=>`<button data-zone="${id}"><i style="--col:${colors[id]}"></i>${name}</button>`).join('')}</div>`;
+ const picker=(current='')=>`<label class="zselect">Inspect a room or farm bay<select id="zroom"><option value="">Select a location</option>${Object.entries(names).filter(([k])=>k!=='N').map(([k,title])=>`<optgroup label="${title}">${R.bays.filter(b=>b.z===k).map(b=>`<option value="${b.tag}" ${b.tag===current?'selected':''}>${b.tag} · ${b.name}</option>`).join('')}</optgroup>`).join('')}</select></label>`;
+ const tagsFor=k=>STATIONS12.tags.filter(t=>t[2]===k);
+ const tagList=k=>`<div class="ztags">${tagsFor(k).map(([id,,,,,,name])=>`<div><b>${id}</b> · ${name}</div>`).join('')}</div>`;
+ function info(z,id='',ins=false){
+   const b=by[id],g=H.groups.find(v=>v[0]===z),r=b?.routes;
+   if(b)return `<div class="zey">${names[z]}   /   ${id}</div><h2>${b.name}</h2><p>Hub coordinates X ${b.mid[0]} m, Y ${b.mid[1]} m. Both doors open onto galleries.</p>
+   ${metrics([...(b.n?[['Active trays',b.n+' / '+10*b.tiers],['Rack levels',b.tiers],['Canopy',fmt(.792*b.n,2)+' m²']]:[]),['Door A → '+r.pair[0].to,fmt(r.pair[0].m,2)+' m'],['Door B → '+r.pair[1].to,fmt(r.pair[1].m,2)+' m'],['One segment blocked',fmt(r.worst.m,2)+' m']])}
+   <div class="zlinks">${a(details+id,'3D detail')}${a(walk+'/'+id,'Visit room')}${ins?'':a('#control/instruments/map/'+id,'Instruments')}</div>${ins?tagList(id):''}`;
+   if(z==='all')return `<div class="zey">Zucrow   /   single deck</div><h2>Three farms, one core</h2><p>Each farm has two banks of eleven bays and its own tunnel to the central habitat. The north tunnel leads to the airlock and rover dock.</p>${metrics([['Overall width','130 m'],['North to south','121.24 m'],['Active growing area','1,077.12 m²']])}<div class="zlinks">${a('#mission/layout','Explore the plan →')}${a('#site/zucrow','See site')}</div>`;
+   if(z==='N')return `<h2>Rover and airlock</h2><p>Crew use the north tunnel, pass through the airlock and cross a telescoping sleeve to the parked rover. The vehicle stays outside on a dedicated apron.</p>${metrics([['TN-N','7.50 m'],['Airlock','5.49 m'],['Rover sleeve','3.60 m'],['Apron','10 × 10 m']])}<div class="zlinks">${a(walk+'/AL','Visit the airlock')}${a(pad,'Rover course')}</div>`;
+   if(g)return `<div class="zey">Farm   /   ${z}</div><h2>${names[z]} · 22 bays</h2><p>Each wing grows all seven ingredients. Individual bays can be isolated. A full wing outage requires stored meals and independent air support.</p>${metrics([['TN-'+z+' span',fmt(R.tunnels.find(t=>t.z===z).length,2)+' m'],['Active trays',g[3]+' of '+g[2]],['Canopy',fmt(g[4])+' m²'],['Modeled energy in food',fmt(g[5],0)+' kcal/day']])}<div class="zlinks">${a('#habitat/food','Test a wing outage')}</div>`;
+   return `<h2>Central habitat</h2><p>Three two-person cabins and thirteen service rooms share a central hub and galleries. The galley, food inspection, labs, hygiene, medical, water, waste, air and power systems stay in the core.</p><div class="zlinks">${a(details+'CQ-03','Crew cabin')}${a(base+'/water','Water systems')}</div>`;
+ }
+ function multi(land=false,zone='all',focus='',eye=false,detail=false,cut=false,cover=0){
+   let scene=land?L.scene.concat(S.scene):S.scene;
+   if(zone==='N'&&!land)scene=scene.filter(([k,g,x,y])=>y>=26&&Math.abs(x)<16);
+   const parts={...S.parts,...(land?L.parts:{})},pal={...S.colors,...(land?L.colors:{})};
+   if(!eye&&!detail&&!cut)for(const k of ['T11','T11x3','PAIR','SERVICE','ROOM','PACK11','MY11','LAB11','ECLSS','WET12','CLEAN12'])parts[k]=[];
+   if(cover&&!eye&&!detail&&!land&&!cut){
+      pal.shield='a78a63';
+      const cap=[];
+      for(let j=0;j<28;j++){
+        let a=Math.PI*j/28,b=Math.PI*(j+1)/28,r=2.15+cover;
+        cap.push(['shield',[r*Math.cos(a),-4,r*Math.sin(a),r*Math.cos(a),4,r*Math.sin(a),r*Math.cos(b),4,r*Math.sin(b),r*Math.cos(b),-4,r*Math.sin(b)],[0,1,2,0,2,3]]);
+      }
+      for(const k of ['RW','RE','RS','RC'])parts[k]=parts[k].concat(cap);
+   }
+   return HabitatCAD.geometry('ZR7',{mode:eye?'walk':detail?'detail':'orbit',catalog:{scene,parts,colors:pal},cut,focus});
+ }
+ function preview(canvas,id,kind){
+   const inside=kind==='Inside',p=STATIONS12.centers[id]||[0,0],b=by[id],yaw=(b?.yaw||0)*Math.PI/180;
+   const dist=id==='HUB'?1.36:id==='AL'?2:3.6;
+   const target=inside?[p[0]+Math.sin(yaw)*dist,p[1]-Math.cos(yaw)*dist,3.18]:[...p,1.1];
+   const mesh=multi(!inside,'all',id,inside);
+   const w=680,h=360;canvas.width=w;canvas.height=h;
+   const pic=HabitatCAD.renderer()(mesh,{walk:inside,target,yaw,pitch:inside?.13:1.14,scale:inside?w*.62:h/(['PV1','PV2','RV'].includes(id)?155:id==='Y'?77:30)},w,h);
+   canvas.getContext('2d').putImageData(new ImageData(pic.image,w,h),0,0);
+ }
+ function model(mode,station='',z='all',covered=false){
+    const land=mode==='site';let id=by[station]?station:'',detail=!!id,zone=land?'land':id?by[id].z:z;
+    frame(land?'Zucrow in 3D':mode==='farm'?'Farm assembly':'Connected habitat',land?'site':'model',`<div class="zgrid">
+     <section class="zstage"><div class="zcaption"><span id="zviewname"></span><span>+Y &nbsp; / &nbsp; N</span></div>
+      <div class="zviewport"><canvas tabindex="0" id="zorbit" aria-label="Rotate CAD with arrow keys or drag. Plus and minus zoom. Home restores the view."></canvas><div id="zlabels"></div></div>
+      <div class="ztools">${[['left','↶','Rotate left'],['right','↷','Rotate right'],['out','−','Zoom out'],['in','+','Zoom in'],['top','Top'],['reset','Reset'],['labels','Labels']].map(([id,n,l])=>`<button data-work="${id}" aria-label="${l||n}">${n}</button>`).join('')}</div>
+      <div class="zfoot">Drag to rotate · scroll to zoom · select a location</div>
+     </section>
+     <aside class="zpanel">${land?`<div class="zey">ZC01 / P03</div><h2>Site context</h2><p>The north apron lines up with the rover course. Mission Control stays outside the habitat, next to the crew yard.</p><div class="zbuttons">${[['land','Entire plot'],['H','Habitat'],['RV','Rover course'],['Y','Crew yard'],['MC','Control'],['PV1','Solar field'],['PV2','PV reserve']].map(([k,v])=>`<button data-site="${k}">${v}</button>`).join('')}</div><p id="zarea"></p><div class="zlinks">${a(pad,'Site plan') }${a(standard,'Habitat only')}</div>`:
+       `${buttons()}${picker(id)}
+        <div class="zswitch"><label><input type="checkbox" id="zcut" ${detail?'checked':''}> Cutaway</label><label>Cover <select id="zcoat"><option value="0">Exposed</option><option value=".3048">12 in</option><option value=".9144" ${covered?'selected':''}>3 ft</option></select></label></div>
+        <div id="zinfo"></div><p id="zcoatnote"></p>`}</aside></div>
+      ${stats()}<div class="zbottom"><p>Concept for six crew. Dimensions and transfer clearances need physical review.</p>${land?file('ASTRO-USA_ZC01_P03.zip','Site STEP'):a('#habitat/areas','Open deck plan →','textlink')}</div>`,land?file('ASTRO-USA_ZC01_P03.zip','Site STEP')+file('ASTRO-USA_ZR7_P07.zip','Habitat STEP'):'');
+    const can=el('zorbit'),draw=HabitatCAD.renderer(),box=el('zlabels');
+    let scene,pic,drag,queued=0,yaw=land?.2:-.17,pitch=land?1.04:.96,zoom=1,show=true,rect;
+    const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+    function redraw(){
+      const fast=!!drag,mul=fast?.86:Math.min(1.75,window.devicePixelRatio||1.4),w=Math.max(10,Math.round(can.clientWidth*mul)),h=Math.max(10,Math.round(can.clientHeight*mul));
+      can.width=w;can.height=h;
+      const [x,y,width,height]=rect,co=Math.abs(Math.cos(yaw)),si=Math.abs(Math.sin(yaw));
+      const scale=zoom*.96*Math.min(w/(width*co+height*si),h/((width*si+height*co)*Math.sin(pitch)+(detail?5:8)*Math.cos(pitch)));
+      pic=draw(scene,{target:[x,y,detail?2.6:2],yaw,pitch,scale,fast},w,h);
+      can.getContext('2d').putImageData(new ImageData(pic.image,w,h),0,0);
+      box.innerHTML='';
+      if(!show||detail||fast||!['all','land'].includes(zone))return;
+      const marks=land?[['H','Habitat',0,-3],['RV','Rover course',-29,122],['Y','Crew yard',107,-37],['PV1','Solar',0,-148],['PV2','PV reserve',149,-145]]:
+        [['C','Habitat',0,0],['W','West · 22',-51,0],['E','East · 22',51,0],['S','South · 22',0,-52],['N','Rover',0,59]];
+      for(const [k,title,u,v]of marks){
+        const [x,y]=pic.xy(u,v,5.1);
+        if(x<0||x>w||y<0||y>h)continue;
+        let btn=document.createElement('button');btn.textContent=title;
+        btn.style.cssText=`left:${clamp(x/w*100,12,88)}%;top:${clamp(y/h*100,6,94)}%;--col:${colors[k]||'#bdd2e1'}`;
+        btn.onclick=()=>choose(k);box.append(btn);
+      }
+    }
+    function queue(){if(!queued)queued=requestAnimationFrame(()=>{queued=0;redraw()})}
+    function choose(k,mark=''){
+      zone=k;id=mark;detail=!!mark;zoom=1;yaw=land?.2:-.17;pitch=land?1.04:.96;
+      if(!land){el('zroom').value=id;el('zcut').checked=detail}
+      refresh();
+    }
+    function refresh(){
+      rect=center[zone];let cut=false,coat=0;
+      if(land){
+        const r=L.records.find(v=>v[0]===zone);
+        if(r)rect=[r[8]+r[4]/2,r[9]+r[5]/2,r[4]+15,r[5]+15];
+        el('zarea').textContent=r?r[1]+' · '+r[4]+' × '+r[5]+' m':'28.27 acres · digitized study outline';
+      }else{
+        if(detail)rect=[...by[id].mid,11,11];
+        cut=el('zcut').checked;coat=+el('zcoat').value;el('zcoat').disabled=detail||cut;
+        el('zinfo').innerHTML=info(zone,id);
+        el('zcoatnote').textContent=coat&&!cut&&!detail?'Cover only over straight bay shells. Structural support and drainage need review.':'';
+      }
+      el('zviewname').textContent=id||(land?'ZC01 P03  /  '+zone:names[zone]||'ZR7 P07  /  full deck');
+      for(const b of $$('[data-zone],[data-site]',main))b.setAttribute('aria-pressed',String((b.dataset.zone||b.dataset.site)===zone));
+      scene=multi(land,zone,id,false,detail,cut,coat);queue();
+    }
+    for(const b of $$('[data-zone],[data-site]',main))b.onclick=()=>choose(b.dataset.zone||b.dataset.site);
+    if(!land){
+      el('zroom').onchange=e=>choose(by[e.target.value]?.z||'all',e.target.value);
+      el('zcut').onchange=el('zcoat').onchange=refresh;
+    }
+    function act(n){
+      if(n==='reset')return choose(land?'land':'all');
+      if(n==='labels')show=!show;
+      if(n==='top'){pitch=Math.PI/2;yaw=0}
+      if(['left','right'].includes(n))yaw+=n==='left'?-.22:.22;
+      if(['in','out'].includes(n))zoom=clamp(zoom*(n==='in'?1.2:1/1.2),.55,5);
+      queue();
+    }
+    for(const b of $$('[data-work]',main))b.onclick=()=>act(b.dataset.work);
+    can.onpointerdown=e=>{can.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,yaw,pitch]};
+    can.onpointermove=e=>{if(!drag)return;yaw=drag[2]+(e.clientX-drag[0])*.009;pitch=clamp(drag[3]+(e.clientY-drag[1])*.008,.08,Math.PI/2);queue()};
+    can.onpointerup=e=>{
+      const click=drag&&Math.hypot(e.clientX-drag[0],e.clientY-drag[1])<5;drag=null;
+      if(click&&pic&&!land&&!detail){
+        const k=pic.hit(e.offsetX*can.width/can.clientWidth,e.offsetY*can.height/can.clientHeight);
+        if(by[k])return choose(by[k].z,k);
+        if(['AL','DOCK','APRON'].includes(k))return choose('N');
+      }
+      queue();
+    };
+    can.onpointercancel=()=>{drag=null;queue()};
+    can.onwheel=e=>{e.preventDefault();act(e.deltaY<0?'in':'out')};
+    can.onkeydown=e=>{const k={ArrowLeft:'left',ArrowRight:'right',Home:'reset','+':'in','=':'in','-':'out'}[e.key];if(k){e.preventDefault();act(k)}};
+    refresh();
+    const ro=new ResizeObserver(queue);ro.observe(can);clean=()=>{ro.disconnect();cancelAnimationFrame(queued)};
+ }
+ function deckSVG({active='',zone='all',land=false,small=false,route=[],ghost=false}={}){
+    const q=zone==='all'?[-72,-62,144,136]:{C:[-25,-36,50,72],N:[-15,-59,30,34],W:[-74,-42,46,84],E:[28,-42,46,84],S:[-44,31,88,42]}[zone];
+    let result='';
+    for(const [co,w]of [['#728ca1',3.8],['#c7d8e3',2.8]])for(const [x,y,X,Y]of R.links)result+=`<path d="M${x} ${-y}L${X} ${-Y}" stroke="${co}" stroke-width="${w}" stroke-linecap="round"/>`;
+    for(const t of R.tunnels)result+=`<path d="M${t.a[0]} ${-t.a[1]}L${t.b[0]} ${-t.b[1]}" stroke="#dc863a" stroke-width="3.2" />`;
+    for(const [k,[x,y]]of Object.entries(R.exits))result+=`<rect x="${x-1.1}" y="${-y-1.1}" width="2.2" height="2.2" fill="#4b9883" rx=".3"><title>${k} · exit landing</title></rect>`;
+    result+=`<rect x="-5" y="-54.24" width="10" height="10" fill="#d0d9df" stroke="#829ca9" stroke-width=".3"/><path d="M0 -44.24V-47.84" stroke="#b1613c" stroke-width="2.9"/><rect x="-2" y="-44.24" width="4" height="5.49" rx="1" fill="#c96843"/><rect x="-1.55" y="-53" width="3.1" height="4.9" rx=".5" fill="#536a78"/><circle cx="0" cy="0" r="2.15" fill="#fff" stroke="#284861" stroke-width=".45"/>`;
+    for(const b of R.bays){
+       const [x,y]=b.mid,selected=active===b.tag;
+       const showID=zone!=='all'&&!land;
+       result+=`<g transform="translate(${x} ${-y}) rotate(${-b.yaw})" ${land||small||showID&&zone!==b.z?'':`data-bay="${b.tag}" tabindex="0" role="button" aria-label="${b.tag} · ${b.name}"`}><title>${b.tag} · ${b.name}</title>
+        <rect x="-2.15" y="-4.25" width="4.3" height="8.5" rx=".68" fill="${selected?'#ffbd31':colors[b.z]}" stroke="${selected?'#7c3e0a':'#253f57'}" stroke-width="${selected?.6:.23}"/>
+        <path d="M-1.9 -3.45H1.9M-1.9 3.45H1.9" stroke="#345068" opacity=".7" stroke-width=".22"/>
+        ${showID?`<text text-anchor="middle" dominant-baseline="central" fill="#102d42" transform="rotate(${b.yaw==90?-90:90})" style="font:700 1.22px Mono">${b.tag.replace('F-','')}</text>`:'<path d="M0 -2.65V2.65" stroke="#ffffff" stroke-width=".58" opacity=".86"/>'}</g>`;
+    }
+    if(zone==='all'&&!land&&!small)for(const [x,y,t]of [[-51,40,'WEST  /  22'],[51,40,'EAST  /  22'],[0,-72,'SOUTH  /  22'],[0,57,'ROVER  /  N'],[-25,4,'CORE']])result+=`<text fill="#1c4056" x="${x}" y="${-y}" text-anchor="middle" style="font:700 2.45px Mono">${t}</text>`;
+    if(active&&!by[active]&&STATIONS12.centers[active]){
+        const [x,y]=STATIONS12.centers[active];
+        result+=`<circle cx="${x}" cy="${-y}" r="2.7" fill="#ffbd31" stroke="#803519" stroke-width=".6"><title>${active}</title></circle>`;
+    }
+    if(route.length)result+=`<polyline points="${route.map(([x,y])=>x+','+-y).join(' ')}" fill="none" stroke="#9e3131" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" pointer-events="none"/>`;
+    return land?result:`<svg class="zdeck" viewBox="${q.join(' ')}" role="group" aria-label="Plan looking down. North points up.">${result}${ghost?'<g id="zghost"><circle r="3.2" fill="white"/><path d="M0 -4 L3 3 L0 2 L-3 3Z" fill="#b12b28"/></g>':''}</svg>`;
+ }
+ function siteMap(key){
+   return `<svg class="zdeck" viewBox="-20 -530 385 550" role="img" aria-label="Zucrow concept site plan. North up.">
+      <polygon points="${L.trace.map(([x,y])=>x+','+-y).join(' ')}" fill="#e5efe8" stroke="#607261" stroke-width="1.6"/>
+      ${L.records.map(([k,n,x,y,w,d])=>`<rect x="${x}" y="${-y-d}" width="${w}" height="${d}" fill="${k==='H'?'#fff':({Y:'#c9e7d5',RV:'#f4deb5',PV1:'#b3d3ed',PV2:'#dce9ef'})[k]||'#bbc7d1'}" stroke="${k===key?'#b55916':'#577283'}" stroke-width="${k===key?3:1}"><title>${n}</title></rect>`).join('')}
+      <g transform="translate(91 -231)">${deckSVG({land:true})}</g>
+      <path d="M91 -285 V-322" stroke="#af6121" stroke-dasharray="4 2" stroke-width="2.4"/>
+      <path d="M243 -189L263 -211H301 M307 -437V-487L295 -462M307 -487L319 -462" fill="none" stroke="#243e56" stroke-width="1.7"/>
+      ${[[307,-495,'N'],[62,-366,'Rover course'],[91,-74,'Solar field'],[241,-74,'PV reserve'],[199,-192,'Yard'],[291,-218,'Control'],[91,-132,'Habitat']].map(([x,y,v])=>`<text x="${x}" y="${y}" text-anchor="middle" style="font:700 10px Inter;fill:#183750">${v}</text>`).join('')}
+      <path d="M10 11H60M10 7V15M60 7V15" stroke="#30475a" stroke-width="2"/><text x="68" y="14" style="font:10px Mono">50 m</text>
+   </svg>`;
+ }
+ function plan(mode,first='',z='all'){
+    const ins=mode==='map';let mark=by[first]?first:'',zone=mark?by[mark].z:z,other=(!mark&&STATIONS12.centers[first])?first:'';
+    frame(ins?'Instrument map':'Habitat floor plan',mode,`<div class="zgrid"><section class="zstage light"><div class="zcaption"><span id="deckname"></span><span>↑ N &nbsp; / &nbsp; Meters</span></div><div class="zflat" id="zflat"></div><div class="zfoot">Select a bay · orange tunnels · green exits · red route from hub</div></section>
+    <aside class="zpanel">${buttons()}${picker(mark)}
+    ${ins?`<label class="zselect">Station or water branch<select id="zpoint"><option value="">Other stations</option>${Object.keys(STATIONS12.centers).filter(k=>!by[k]&&tagsFor(k).length).map(k=>`<option>${k}</option>`).join('')}</select></label>`:''}
+    <div id="zinfo"></div></aside></div><section class="paper zafter" id="zbelow"></section>
+    <div class="zbottom"><p>Exit distances follow passage centerlines to landing thresholds. The analysis excludes smoke, stair access and evacuation time.</p>${file(ins?'P07-instruments.csv':'P07-routes.csv',ins?'Station schedule':'Route checks')}</div>`);
+    function update(){
+       const b=by[mark],k=zone==='all'?'Full plan':names[zone];
+       el('deckname').textContent=L.zones[other]?'Zucrow · '+other:k;
+       el('zroom').value=mark;
+       if(ins)el('zpoint').value=other;
+       el('zflat').innerHTML=L.zones[other]?siteMap(other):deckSVG({active:mark||other,zone,route:b?.walk||[]});
+       for(const item of $$('[data-bay]',main)){
+         item.onclick=()=>{mark=item.dataset.bay;other='';zone=by[mark].z;update()};
+         item.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();item.onclick()}};
+       }
+       for(const bt of $$('[data-zone]',main))bt.setAttribute('aria-pressed',String(bt.dataset.zone===zone));
+       el('zinfo').innerHTML=other?`<h2>${other}</h2><p>Station reference · (${STATIONS12.centers[other].join(', ')}) m</p>${tagList(other)}<div class="zlinks">${a(pad,'Site plan')}</div>`:info(zone,mark,ins);
+       const list=R.bays.filter(t=>t.z===zone||zone==='all');
+       el('zbelow').innerHTML=ins?`<h2>Controls and water interfaces</h2><p>Use the map for P07 room references and proposed tags. Final sensor mounts, wiring lengths, coverage and costs need a new field survey. The 15 virtual channels start inhibited. Private rooms have no camera assignment.</p><div class="zlinks">${a('#control','Operator console')}${file('P07-cameras.csv','Virtual channels')}${file('Water-devices.csv','Water interfaces')}${a('#control/instruments/budget','Pricing archive')}</div>`:
+       `<h2>${k} · ${list.length?list.length+' bays':'transfer hardware'}</h2>
+        ${list.length?`<div class="zrooms">${list.map(b=>`<button data-room="${b.tag}"><i style="--col:${colors[b.z]}"></i><b>${b.tag}</b> ${b.name}</button>`).join('')}</div>`:'<p>Northbound crew transfer only. The rover parks outside the sleeve.</p>'}
+        <div class="zlinks">${file('P07-rooms.csv','Room coordinates')}${file('P07-crossings.csv','Tunnel spans')}${a('#habitat/mockup/route','Test exit paths') }${a('#mission/layout/archive','Earlier alternatives')}</div>`;
+       for(const n of $$('[data-room]',main))n.onclick=()=>{mark=n.dataset.room;zone=by[mark].z;update();el('zflat').scrollIntoView({block:'center'})};
+    }
+    el('zroom').onchange=e=>{mark=e.target.value;zone=by[mark]?.z||'all';other='';update()};
+    if(ins)el('zpoint').onchange=e=>{other=e.target.value;zone='all';mark='';update()};
+    for(const b of $$('[data-zone]',main))b.onclick=()=>{other=mark='';zone=b.dataset.zone;update()};
+    update();
+ }
+ function site(){
+   frame('Zucrow site plan','site',`<div class="zgrid"><section class="zstage light"><div class="zcaption"><span>ZC01 P03 · 28.27 acres</span><span>Study north ↑</span></div><div id="zlot" class="zflat"></div><div class="zfoot">Local study grid · approximate boundary</div></section>
+   <aside class="zpanel"><div class="zey">Purdue   /   Earth analog</div><h2>From the airlock to the course</h2><p>The rover leaves from the north apron. Its course stays separate from the Moon and Mars crew yard and the detached Mission Control building.</p>
+   <label class="zselect">Inspect a site area<select id="zarea">${L.records.map(([k,n])=>`<option value="${k}">${k} · ${n}</option>`).join('')}</select></label>
+   <div id="zdata"></div><div class="zlinks">${a(standard+'/zucrow','Open 3D site →')}${file('ZC01-P03-use.csv','Land schedule')}</div></aside></div>
+   <section class="paper zafter"><h2>Site clearances</h2><p>The 148 × 132 m pad leaves 9 m on either side, 6 m south and 4.76 m north of the assembly. The rover course shifts 9 m west and 29 m north. The primary solar field moves 8 m south. Its eastern neighbor stays in reserve. The smallest gap to the traced boundary is 4.54 m at the course. Survey, access, grading, drainage and land approval remain open.</p>
+   <div class="zlinks">${[['pilot','ADM pilot'],['expanded','ADM expanded'],['discovery','Discovery Park'],['moon','Moon'],['mars','Mars'],['drawings','Drawings']].map(([k,n])=>a('#site/'+k,n)).join('')}</div></section>`,a(standard+'/zucrow','3D site','outline')+file('ASTRO-USA_ZC01_P03.zip','Site STEP'));
+   const sel=el('zarea');sel.value='H';
+   sel.onchange=()=>{const [k,n,x,y,w,d,area,gap]=L.records.find(r=>r[0]===sel.value);el('zlot').innerHTML=siteMap(k);el('zdata').innerHTML=metrics([['Size',w+' × '+d+' m'],['Area',fmt(area,0)+' m²'],['Site X, Y',x+', '+y+' m'],['Gap to outline',fmt(gap,2)+' m']])};sel.onchange();
+ }
+ function tour(start,view){
+    const positions={HUB:[0,0,0],AL:[0,41.495,0],...Object.fromEntries(R.bays.map(b=>[b.tag,[...b.mid,b.yaw]]))};
+    const move=[['left','Turn left'],['up','Forward'],['right','Turn right'],['down','Back'],['flip','Turn around']];
+    frame(view?'Room previews':'Habitat walkthrough','walk',`<div class="zgrid"><section class="zstage"><div class="zcaption"><span id="zwhere"></span><span>Deck 01</span></div>
+    <div class="zviewport"><canvas id="zeye" tabindex="0" aria-label="Habitat interior. Use WASD or arrows"></canvas></div>
+    <div class="ztools">${move.map(([k,n])=>`<button data-step="${k}">${n}</button>`).join('')}</div>
+    <div class="zfoot">Click the scene · WASD or arrows to move · drag to look</div></section>
+    <aside class="zpanel"><label class="zselect">Jump to a location<select id="zjump">${Object.keys(positions).map(k=>`<option value="${k}">${k} · ${by[k]?.name||(k==='AL'?'Airlock':'Central hub')}</option>`).join('')}</select></label>
+    <div id="zwmap">${deckSVG({ghost:true,small:true})}</div><div class="zey" id="zpose"></div><p>Virtual view. Movement follows passage centerlines with doors shown open. No live cameras.</p><div class="zlinks">${a('#mission/layout','Room list') }${a('#control','Control desk')}</div></aside></div>`);
+    const c=el('zeye'),draw=HabitatCAD.renderer(),mesh=multi(false,'all','',true);
+    let x,y,yaw,tilt,busy=0,drag;
+    function paint(){
+      let w=c.width=Math.max(1,Math.round(c.clientWidth*1.2)),h=c.height=Math.max(1,Math.round(c.clientHeight*1.2));
+      const picture=draw(mesh,{walk:true,target:[x,y,3.18],yaw,pitch:tilt,scale:w*.62},w,h);
+      c.getContext('2d').putImageData(new ImageData(picture.image,w,h),0,0);
+      el('zghost').setAttribute('transform',`translate(${x} ${-y}) rotate(${-yaw*180/Math.PI})`);
+      el('zpose').textContent=`X ${x.toFixed(1)}   Y ${y.toFixed(1)} m   /   ${Math.round((3600-yaw*180/Math.PI)%360)}°`;
+      const near=R.bays.find(b=>Math.hypot(x-b.mid[0],y-b.mid[1])<4.25);
+      el('zwhere').textContent=near?near.tag+' · '+near.name:y>38?'Airlock':Math.hypot(x,y)<2.2?'Hub':'Transfer passage';
+    }
+    function jump(id){
+       const [u,v,a]=positions[id]||positions.HUB;
+       yaw=a*Math.PI/180;tilt=.06;
+       const d=by[id]?3.25:id==='HUB'?1.35:0;
+       x=u+d*Math.sin(yaw);y=v-d*Math.cos(yaw);el('zjump').value=id;paint();
+    }
+    function tick(){if(!busy)busy=requestAnimationFrame(()=>{busy=0;paint()})}
+    function ok(u,v){return v<=43.45&&R.links.some(([a,b,c,d])=>Math.hypot(u-Math.max(Math.min(a,c),Math.min(Math.max(a,c),u)),v-Math.max(Math.min(b,d),Math.min(Math.max(b,d),v)))<.42)}
+    function step(k){
+      if(k==='left'||k==='right')yaw+=(k==='left'?1:-1)*Math.PI/12;
+      if(k==='flip')yaw+=Math.PI;
+      if(k==='up'||k==='down')for(let j=0;j<6;j++){
+        let d=k==='up'?.16:-.16;
+        const u=x-d*Math.sin(yaw),v=y+d*Math.cos(yaw);
+        if(ok(u,v)){x=u;y=v}else if(ok(u,y))x=u;else if(ok(x,v))y=v;
+      }tick();
+    }
+    c.onkeydown=e=>{const k=({KeyW:'up',ArrowUp:'up',KeyS:'down',ArrowDown:'down',KeyA:'left',ArrowLeft:'left',KeyD:'right',ArrowRight:'right'})[e.code];if(k){e.preventDefault();step(k)}};
+    c.onpointerdown=e=>{drag=[e.clientX,e.clientY,yaw,tilt];c.setPointerCapture(e.pointerId)};
+    c.onpointermove=e=>{if(!drag)return;yaw=drag[2]+(e.clientX-drag[0])*.008;tilt=Math.max(-1.1,Math.min(1.1,drag[3]+(e.clientY-drag[1])*.008));tick()};
+    c.onpointercancel=c.onpointerup=()=>drag=null;
+    el('zjump').onchange=e=>jump(e.target.value);
+    for(const b of $$('[data-step]',main))b.onclick=()=>step(b.dataset.step);
+    jump(positions[start]?start:'HUB');const ro=new ResizeObserver(tick);ro.observe(c);clean=()=>{ro.disconnect();cancelAnimationFrame(busy)};
+ }
+ function balance(off='',cap=.98,rec=.98,lab=0,days=30){
+    const live=H.groups.filter(t=>t[0]!==off&&off!=='all'),sum=j=>live.reduce((s,t)=>s+t[j],0);
+    const potential=sum(6),exported=sum(8),captured=potential*cap,back=captured*rec;
+    const gas=H.cases.find(t=>t.case===(off?'Isolate '+off:'Design'));
+    const farm=potential-back+exported,feed=(off==='all'?5.658:gas.trimO2)*W.stoich/.9,total=17.4+farm+feed+lab;
+    return {potential,exported,captured,back,farm,feed,total,mission:days*total,gas};
+ }
+ function water(){
+    frame('Water services','water',`<div class="zgrid zwater">
+     <section class="zblue" aria-live="polite" id="zbalance"></section>
+     <aside class="zpanel"><h2>Test the water balance</h2>
+     <label class="zselect">Wing offline<select id="woff"><option value="">None</option><option value="W">West</option><option value="E">East</option><option value="S">South</option><option value="all">All crops shut down</option></select></label>
+     <label class="zselect">Mission length<select id="wdays">${[14,30,90].map(n=>`<option value="${n}" ${n===30?'selected':''}>${n} days</option>`).join('')}</select></label>
+     ${[['cap','Condensate captured',98,100,.5],['rec','Captured volume cleared for farm use',98,100,.5],['lab','Additional uses in L/day',0,150,1]].map(([k,l,v,m,step])=>`<label class="zrange">${l} <output id="w${k}o"></output><input id="w${k}" type="range" min="0" max="${m}" step="${step}" value="${v}"></label>`).join('')}
+     <div class="zbuttons"><button id="wbase">Reset</button><button id="wfail">Hold all returns</button></div>
+     <p>Both 98% settings are assumptions. Untested water receives no potable credit. No crew wastewater return is assumed.</p></aside></div>
+     <section class="paper zafter"><h2>Dedicated water paths</h2><p>Condensate from each wing goes to its own receiver in WT-01. Only released technical water goes back to the same wing. Crew water and the oxygen generator have separate supplies in PW-01.</p>
+     <div class="zgrid"><div class="zpipe" id="wpmap"></div><div>
+      <label class="zselect">Trace a line<select id="wroute">${W.lines.map((r,i)=>`<option value="${i}">${r.id} · ${r.use}</option>`).join('')}</select></label><div id="wtrace"></div><p>Lengths follow passage centerlines and proposed risers. The drawings include service elevations and the water schematic. Installed pipework needs a separate clearance and hydraulic review.</p></div></div></section>
+     <section class="paper zafter"><h2>Independent 72-hour reserve</h2>${metrics([['Crew drinking and hygiene · 15% margin','60.03 L'],['Separate medical provision · one event','5.00 L'],['Electrolysis feed · isolated from crew supply','21.24 L'],['Full oxygen supply target','5.658 kg/day'],['Carbon dioxide removal target','7.176 kg/day']])}<p>The daily estimate excludes startup fill, reserves and additional cooking, laundry, EVA, lab, cleaning and leakage loads. Add unallocated uses above.</p>
+     <div class="zlinks">${file('Water-cases.csv','24 scenarios') }${file('Water-storage.csv','Tank allowances') }${file('Service-runs.csv','Line schedule') }${file('Water-devices.csv','Instruments') }${file('Water-references.csv','Sources')}</div></section>`);
+    function update(){
+      const v=k=>+el('w'+k).value,off=el('woff').value;
+      const r=balance(off,v('cap')/100,v('rec')/100,v('lab'),v('days'));
+      for(const k of ['cap','rec','lab'])el('w'+k+'o').value=v(k)+(k==='lab'?' L':'%');
+      el('zbalance').innerHTML=`<div class="zey">Daily makeup   /   six crew</div><div class="znum">${fmt(r.total,1)} <span>L/day</span></div>
+       <p>${fmt(r.mission,0)} L over ${v('days')} days at this setting. ${off?'The lower farm demand comes with lost food and oxygen production.':'Crop water is the largest flow in the habitat.'}</p>
+       <div class="zsplit"><div style="width:${r.potential?100*r.back/r.potential:0}%"></div></div>
+       ${metrics([['Potential vapor',fmt(r.potential)+' L'],['Condensate captured',fmt(r.captured)+' L'],['Technical return to farms',fmt(r.back)+' L'],['Held or rejected',fmt(r.captured-r.back)+' L'],['Water in harvested food',fmt(r.exported,2)+' L'],['Farm makeup',fmt(r.farm,2)+' L'],['Drinking and minimum hygiene','17.4 L'],['Oxygen feed',fmt(r.feed,3)+' L'],['Additional',fmt(v('lab'))+' L']])}
+       <p>${fmt(r.gas.kcal,0)} kcal/day · ${fmt(r.gas.chamberPct)}% net crew oxygen. Assumes the required carbon is supplied. A full crop shutdown uses the margin-adjusted backup oxygen case.</p>`;
+    }
+    for(const k of ['off','days','cap','rec','lab'])el('w'+k).oninput=update;
+    el('wbase').onclick=()=>{for(const [k,v]of Object.entries({off:'',days:30,cap:98,rec:98,lab:0}))el('w'+k).value=v;update()};
+    el('wfail').onclick=()=>{el('wrec').value=0;update()};
+    el('wroute').onchange=()=>{
+      const i=+el('wroute').value,r=W.runs[i];
+      el('wpmap').innerHTML=deckSVG({route:W.lines[i].points,small:true});
+      el('wtrace').innerHTML=metrics([['From → to',r[1]+' → '+r[2]],['Design case',r[4]?fmt(r[4],3)+' L/day':'TBD'],['Horizontal',fmt(r[5],2)+' m'],['With risers + 15%',fmt(r[7],2)+' m']])+`<p>${r[8]}</p>`;
+    };update();el('wroute').onchange();
+ }
+ function files(){
+    frame('Drawings and CAD','files',`<section class="paper zafter"><h2>ZR7 P07 and ZC01 P03</h2><p>Open both STEP files at their original millimeter coordinates. The site and habitat share the hub origin. All DXFs use meters. The drawing set includes room and tunnel dimensions, the Zucrow plan, farm schedules and water routes.</p>
+    <div class="zlinks">${outside(D+'ASTRO-USA_ZR7.pdf','Eight review sheets')}${file('ASTRO-USA_ZR7_P07.zip','Habitat STEP')}${file('ASTRO-USA_ZC01_P03.zip','Site STEP')}${file('ASTRO-USA_BAY_P03.zip','Cabin detail')}${file('Stage12-Review.zip','Drawings and calculations')}</div></section>
+    <div class="zfilegrid">${[['Editable drawings',/\.dxf$/],['Farm and placement schedules',/\/(Full-|Wing-|Harvest|Farm-|Bay-|P07-|ZR7|ZC01|Cabin-|Quarters)/],['Water and isolation',/\/(Water-|Pipe-|Service-)/]].map(([title,test])=>`<section class="paper"><h2>${title}</h2>${WATER_FILES.filter(([p])=>test.test(p)).map(([p])=>download(p,p.split('/').pop(),'textlink')).join('')}</section>`).join('')}</div>
+    <section class="paper zafter"><h2>Earlier studies</h2><div class="zlinks">${a('#habitat/archive','Original concept') }${a('#mission/layout/archive','Layout options') }${a(standard+'/stacked','Stacked assembly') }${a('#habitat/food/P06','P06 farm') }${a('#habitat/mockup','Fit lab') }${a('#site/drawings/archive','Site archive') }${a('#library','All project files')}</div></section>`);
+ }
+ function handle(){
+    const [top='',part='',detail='',sub='']=location.hash.slice(1).split('/');
+    if(!top||top==='habitat'&&!part)model('model');
+    else if(top==='site'&&(!part||part==='zucrow'))site();
+    else if(top==='site'&&part==='drawings'&&detail!=='archive'||top==='habitat'&&part==='files')files();
+    else if(top==='habitat'&&part==='areas')plan('plan','',names[detail]?detail:'all');
+    else if(top==='mission'&&part==='layout'&&detail!=='archive')plan('plan');
+    else if(top==='habitat'&&part==='food'&&detail==='campus')model('farm');
+    else if(top==='habitat'&&part==='food'&&detail==='plan')plan('plan','','C');
+    else if(top==='habitat'&&part==='food'&&detail==='P06'){foodPage('campus');context(true)}
+    else if((top==='habitat'||top==='systems')&&part==='water')water();
+    else if(top==='control'&&part==='instruments'&&['','map'].includes(detail)){
+       const station=STATIONS12.tags.find(r=>r[0]===sub)?.[2]||sub;
+       plan('map',station==='F-A1'?'F-W01':station);
+    }
+    else if(top==='control'&&['views','walk','cad'].includes(part)||top==='habitat'&&part==='assembly'&&detail==='walk')
+      tour((part==='assembly'?sub:detail)==='F-A1'?'F-W01':part==='assembly'?sub:detail,part==='views');
+    else if(top==='mission'&&part==='assembly'||top==='habitat'&&part==='assembly'&&detail!=='stacked'){
+       if(detail==='zucrow')model('site');
+       else {
+         const focus=detail==='quarters'?(by[sub]?sub:'CQ-03'):detail==='backup'?'ECL-01':detail==='bay'?(sub==='F-A1'?'F-W01':sub):detail==='flex'?'PK-01':detail==='food'?'F-W01':'';
+         model('model',focus,detail==='rover'?'N':'all',detail==='cover');
+       }
+    }
+    else if(top==='habitat'&&part==='mockup'&&detail==='cover')model('model','','all',true);
+    else return false;
+    return true;
+ }
+ function context(old=false){
+    const hash=location.hash;
+    if(!/^#(habitat|mission|control|site)/.test(hash))return;
+    old=old||!hash.endsWith('/route')&&/archive|stacked|mockup|^#habitat\/farm|^#control\/instruments\/|^#habitat\/food\/(air|food|power)/.test(hash);
+    const nav=document.createElement('div');nav.className='zcontext';
+    nav.innerHTML=`<b>${old?'Earlier design study':'ZR7 P07 · 3 × 22 bays'}</b>${a('#habitat','Current model')}${a('#mission/layout','Floor plan')}${a(pad,'Zucrow')}${a('#habitat/water','Water')}${a('#habitat/files','Drawings')}`;
+    main.prepend(nav);
+    if(hash.startsWith('#mission/land'))el('mbody')?.insertAdjacentHTML('afterbegin','<section class="paper zafter"><h2>P07 land allocation</h2><p>Use the 19,536 m² pad and 17,956 m² primary solar allocation for Zucrow. The second plot is a reserve. P07 has 1,077.12 m² of active canopy in three wings. The older area calculator below is a separate sizing exercise.</p></section>');
+ }
+ return {handle,context,preview,balance,multi,deckSVG};
+})();

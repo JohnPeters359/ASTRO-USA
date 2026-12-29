@@ -1,0 +1,11 @@
+﻿Zone,Use,Site X m,Site Y m,Width m,Depth m,Area m2,Trace gap m,Hub-relative X m,Hub-relative Y m
+PV1,Primary solar field,24,16,134,134,17956,12.57079665,-67,-215
+T,Transfer corridor,24,150,134,8,1072,22.10723883,-67,-81
+H,Habitat pad,17,158,148,132,19536,15.15405001,-74,-73
+PV2,Solar expansion reserve,174.0,18.0,134.0,134.0,17956.0,12.4128816,83.0,-213.0
+MC,Mission Control,238.0,185.0,8.0,6.0,48.0,43.75021046,147.0,-46.0
+RV,Rover driving course,7,292,110,120,13200,4.54404751,-84,61
+Y,Crew Moon / Mars yard,174.0,164.0,50.0,60.0,3000.0,36.80106351,83.0,-67.0
+L,Response link,166.0,232.0,80.0,6.0,480.0,11.23064929,75.0,1.0
+N,Rover link outside pad,88,290,6,2,12,86.60263109,-3,59
+MA,Control apron,235.5,178,13,7,91,46.09667376,144.5,-53

@@ -13,9 +13,21 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The explorer is public. The source repository is private. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
-## Stage 11 · Food and oxygen for six
+## Stage 12 · Connected Zucrow habitat and water services
 
-**11 of 30 stages released.** [Test the harvest and air balance](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/food) · [Inspect the farm CAD](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/food/campus) · [Check the diet](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/food/diet) · [Estimate resupply](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/food/cargo)
+**12 of 30 stages released.** [Open the 3D model](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat) · [Floor plan](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#mission/layout) · [Zucrow site](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/zucrow) · [Walkthrough](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/walk) · [Water balance](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/water)
+
+ZR7 P07 places all 66 food bays in three wings with 22 bays each. Each wing has its own tunnel to a central habitat with 16 rooms and three two-person cabins. The fourth tunnel leads north through a dedicated airlock and docking sleeve to a parked rover. The 130 × 121.24 m assembly fits the 148 × 132 m ZC01 P03 study pad. The site still needs a survey and approval.
+
+Each wing grows all seven foods. At the reference yield and supplied carbon, 1,360 trays model 20,552 kcal/day and 99.53% of net crew oxygen. All single-bay losses retain the ingredient targets. A whole wing loss requires stored food and air backup. The water study estimates 173.77 L/day of partial makeup at assumed 98% collection and 98% technical release. It gives zero potable credit for farm returns.
+
+[Habitat STEP](primary-habitat/water/ASTRO-USA_ZR7_P07.zip) · [Site STEP](primary-habitat/water/ASTRO-USA_ZC01_P03.zip) · [Review drawings](primary-habitat/water/ASTRO-USA_ZR7.pdf) · [Editable drawings and calculations](primary-habitat/water/Stage12-Review.zip) · [Reproduction and limits](tools/water/README.md)
+
+Next is Stage 13, waste and resource recovery. [Stage 30](REVIEW_QUEUE.md) includes the full website audit and guided tour. The private [Old](Old/) folder holds previous website files under their original relative paths. The public build excludes that folder.
+
+## Stage 11 · Food and oxygen for six, earlier layout
+
+[Test the harvest and air balance](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/food) · [Inspect the P06 farm study](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/food/P06) · [Check the diet](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/food/diet) · [Estimate resupply](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/food/cargo)
 
 The ZR6 P06 study retains the single-story ZR1 P05 core with three two-person cabins. Two 20-bay farm wings bring the total to 66 crop bays. PK-01 is now food inspection. Research in U-A5 and culinary mycoponics in M-B8 are separate from the crops that supply the menu. The site plan needs more room at the edges and protected transfers between buildings.
 
@@ -28,7 +40,7 @@ The ZR6 P06 study retains the single-story ZR1 P05 core with three two-person ca
 
 [Ten review sheets](primary-habitat/food/ASTRO-USA_Food.pdf) · [Calculations, reference tables and DXFs](primary-habitat/food/Stage11-Review.zip) · [Full campus STEP](primary-habitat/food/ASTRO-USA_ZR6_P06.zip) · [Core STEP](primary-habitat/food/ASTRO-USA_ZR1_P05.zip) · [Rack STEP](primary-habitat/food/ASTRO-USA_T11.zip) · [Reproduce the analysis](tools/food/README.md)
 
-The next review covers water services. Keep condensate recovery separate from potable water production in that balance.
+Stage 12 separates crop condensate recovery from potable supply.
 
 ## Stage 10 · Hydroponics and crew air
 
@@ -67,8 +79,8 @@ The cabin detail remains at BAY P03. The P04 station register below supersedes t
 
 Each cabin includes two opposed berths with privacy tracks, two personal lockers, a worktop and a recessed display. All three cabins are camera-free. Both ends lead to galleries. Test real clearances, lighting, ventilation, privacy and evacuation before any occupancy decision.
 
-- Use the [current habitat and farms STEP](primary-habitat/food/ASTRO-USA_ZR6_P06.zip) with the [site STEP](primary-habitat/mockup/ASTRO-USA_ZC01_P02.zip). For the cabin interior, use the [two-person detail STEP](primary-habitat/food/ASTRO-USA_BAY_P03.zip) and [placement table](primary-habitat/food/Quarters.csv).
-- The [archived operator guide](primary-habitat/controls/ASTRO-USA_Controls.pdf) and [archived DXFs](primary-habitat/controls/Stage09-Review.zip) preserve the old station labels. Refer to P05 for the current core assignments and P06 for the farm expansion.
+- Use the [current habitat and farms STEP](primary-habitat/water/ASTRO-USA_ZR7_P07.zip) with the [site STEP](primary-habitat/water/ASTRO-USA_ZC01_P03.zip). For the cabin interior, use the [two-person detail STEP](primary-habitat/food/ASTRO-USA_BAY_P03.zip) and [placement table](primary-habitat/water/Quarters.csv).
+- The [archived operator guide](primary-habitat/controls/ASTRO-USA_Controls.pdf) and [archived DXFs](primary-habitat/controls/Stage09-Review.zip) preserve the old station labels. Refer to P07 for the current core assignments and three wings.
 - Request a change from Mission Control, switch to the crew terminal, and test local control, privacy and link loss. The 15 camera channels are simulated. Views in the six interior channels now use the CAD model.
 
 ## Stage 08 · Archived Zucrow P02 and instrument baseline
@@ -171,7 +183,7 @@ Use the T-102 alternatives to resolve the A-102 clearance conflict before lockin
 
 The 3,000 ft² baseline is the original space program. The expanded crop case adds whole segments and uses one acre as an unverified usable-land assumption. The rough Google Earth grass trace is about 1.31 acres gross. Neither establishes property rights or buildable area. All displays and telemetry are illustrative. No working hardware, CAD release, occupied test or flight certification is implied.
 
-The current illustration uses a vertical cylindrical hub, five windowless cylindrical wings and an opaque entry hatch. The room targets come from the existing work plan. Hardware proportions, launch fit and environmental performance remain unverified. The 28-stage review queue separates planned design deliverables from the 35 team actions.
+The archived illustration uses a vertical cylindrical hub, five windowless cylindrical wings and an opaque entry hatch. The room targets come from the existing work plan. Hardware proportions, launch fit and environmental performance remain unverified. The 30-stage review queue separates planned design deliverables from the 35 team actions.
 
 | If you want to… | Start here |
 | --- | --- |
