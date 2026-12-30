@@ -1,0 +1,4 @@
+﻿Part,Elements,DOF,Max residual SI,Max vertical residual kN per basis,Gas resultant per kPa,Area m2,Patch tonnes,Patch wind kN
+Room,13200,66660,0.0,0.0,0.0,36.55,0.7177534,21.3137377
+Lock,7462,38110,0.0,0.0,-0.0,21.96,-0.0,-0.0
+Hub,8116,41600,0.0,0.0,-0.0,14.522012,-0.0,-0.0

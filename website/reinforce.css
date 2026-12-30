@@ -1,0 +1,14 @@
+.r11 .r11controls{grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr))}
+.r11presets{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px;align-items:center}
+.r11presets button{font:600 .82rem Inter,sans-serif;cursor:pointer;border:1px solid #c2d1dc;color:#14364d;background:white;padding:9px 12px;border-radius:7px}
+.r11presets button:hover,.r11presets button:focus-visible{background:#deefe9;border-color:#277373}
+.r11presets span{font-size:.84rem;color:#526b7c;margin-right:7px}
+.r11 .s19plot svg{width:100%;background:#f1f6f8;border-radius:10px;font:600 16px Inter,sans-serif}
+.r11list>div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 10px;align-items:center;padding:12px 0;border-bottom:1px solid #dae2e7;font-size:.94rem}
+.r11list>div b{font-variant-numeric:tabular-nums}
+.r11 .zpanel h3,.r11 .s19plot h3{margin:20px 0 10px}
+.r11 #r11mapbox[hidden]{display:none}
+.r11 .zpanel p.s19alert{color:#80351f;margin-top:16px}
+
+.r11 .r11presets{margin-top:13px}
+#r11issue[hidden]{display:none}

@@ -13,17 +13,19 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The explorer is public. The source repository is private. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
-## Stage 19 · Structural study and lunar night
+## Stage 19 · Reinforced habitat, cover loads and solar cleaning
 
-**19 of 30 stages released.** [Structural explorer](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/structure) · [Lunar battery history](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/battery/moon) · [Review](primary-habitat/structure/ASTRO-USA_Structure19.pdf) · [P10 assembly](primary-habitat/structure/ASTRO-USA_ZR7_P10.zip) · [Airlock and air volumes](primary-habitat/structure/Airlock-P10.zip) · [Methods](tools/structure/README.md) · [Queue](REVIEW_QUEUE.md)
+**19 of 30 stages released.** [Pressure explorer](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/structure) · [Automatic brush](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/brush) · [Review](primary-habitat/reinforce/ASTRO-USA_P11.pdf) · [P11 assembly](primary-habitat/reinforce/ASTRO-USA_ZR7_P11.zip) · [Cleaning overlays](primary-habitat/reinforce/P11-Brush.zip) · [Methods](tools/reinforce/README.md) · [Queue](REVIEW_QUEUE.md)
 
-ZR7 P10 retains three wings of 22 farm bays. The north port has one outer chamber serving the rover and east EVA ramp. The divider now extends through the full barrel. P09 room locations and ZC01 P05 field positions stay fixed. Zucrow is a preferred hypothetical site. The team has no confirmed or secured plot.
+The P11 trial adds 751 complete rings to 80 mm aluminum walls with 170 mm ends and divider. Three 22-bay farms connect to the core. The north lock serves the rover and separate EVA ramp. P09 room positions and P05 sites remain fixed. Zucrow is a preferred hypothetical plot. The team has no confirmed or secured site.
 
-The 0.5–2 atm absolute pressure range remains a requirement. A 20 mm aluminum room trial has an ideal ring estimate of 18.51 kPa against 50.66 kPa inward at the lower limit on Earth. The side opening needs a detailed frame model. No pressure rating or personnel approval is implied. Keep the independent soil deck and upper PV supports under review.
+Of 1,452 pressure and gravity combinations, 78 produce uplift under fixed restraint. Compatible tilt restores positive reactions in that idealization. Actual joints, door corners, soil transfer and pressure qualification remain unresolved. The 0.5–2 atm absolute range is a requirement. The cylindrical sections and plates alone weigh about 3,106 tonnes. No pressure test or occupancy approval follows from this study.
+
+Each solar table has a single-axis brush covering its full slope. The upper 108 cleaners add 8.03 tonnes to the overhead loads. The 304 ground tables have their own cleaners. Budget 7.79 kWh per site cycle before losses and check coating wear. The [P10 comparison](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/structure/p10) and [lunar night study](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/battery/moon) remain available.
 
 The 12-inch lunar case uses 112.71 MWh in the most demanding reference night. The working battery reaches its minimum for 272 of 8,505 modeled hours. The site now plots its charge through daylight and darkness. A separate explanation considers future dedicated surface fission. No NASA power is allocated and the solar balance is unchanged.
 
-**Next up is Stage 20, airflow CFD.** Start from [Design-changes.csv](primary-habitat/structure/Design-changes.csv) and [CFD-inputs.csv](primary-habitat/structure/CFD-inputs.csv). Return any changed openings, loads or support details to structural review.
+**Next up is Stage 20, airflow CFD.** Use [P11-changes.csv](primary-habitat/reinforce/P11-changes.csv), [P11-CFD.csv](primary-habitat/reinforce/P11-CFD.csv) and [Airlock-P11.zip](primary-habitat/reinforce/Airlock-P11.zip). Return changes to openings, pressure or supports for structural review.
 
 ## Stage 18 · Batteries and backup
 

@@ -860,7 +860,7 @@ const MISSION = {
    "lot",
    "Build",
    "Yard",
-   "Illustrative 15 × 10 m reserved plot for terrain, prop handling, barriers and service route. No powered driving under the rig.",
+   "Proposed 50 × 60 m terrain yard including a 15 × 10 m test cell, barriers and service route. The 110 × 120 m rover area is separate.",
    "Obtain civil, drainage, dust and accessibility approvals. Keep a separate rescue route.",
    "",
    ""
@@ -1070,7 +1070,7 @@ const MISSION = {
    "Structural limits",
    "All",
    "04",
-   "Design the entire connected pressure boundary for 0.5–2.0 atm absolute inside. No rated capacity yet.",
+   "The 0.5–2.0 atm absolute range remains a design requirement. Stage 19 found that a 20 mm aluminum ring trial falls below the inward pressure from 0.5 atm inside and 1 atm outside. No rated shell.",
    "Include zero outside at 0.5, 1 and 2 atm inside. Check inward Earth pressure, isolation in both directions, buckling, fatigue, joints, foundations, transport, deployment, wind, snow and the two level cover depths by gravity case. Require independent analysis and qualification.",
    "Structures",
    "T13 T14 T18",
@@ -1103,7 +1103,7 @@ const MISSION = {
    "Responder access and fire",
    "All",
    "04 06 13",
-   "P09 retains 14 perimeter landings and removes both interior pockets. The longest remaining core path with a blocked segment is 64.5 m to a threshold. The EVA ramp has no independent emergency exit credit. Discharge to grade requires review.",
+   "P10 retains 14 perimeter landings and removes both interior pockets. The longest remaining core path with a blocked segment is 64.5 m to a threshold. The EVA ramp has no independent emergency exit credit. Discharge to grade requires review.",
    "Provide independent escape and assisted rescue with a primary route obstructed. Get hazard-specific prevention, detection, suppression, egress and emergency lighting approved. Witness a power-loss drill.",
    "Safety",
    "T22 T24 T34",
@@ -1125,11 +1125,11 @@ const MISSION = {
    "Airlock and atmosphere retention",
    "All",
    "04 05 12",
-   "P09 keeps the inner compartment and one shared outer lock. The north door serves the rover sleeve and the separate east door serves the EVA deck and ramp. The Stage 14 proxy is 20.09 m³ with up to two gas cycles per day. Pressure, isolation, pump-back and leak ratings are unverified. Ambient mock-up only.",
+   "P10 isolates both compartments at the center divider. The north rover and east EVA doors share the outer lock. Its 25.78 m³ starting geometry exceeds the Stage 14 gas exchange proxy of 20.09 m³. Reconcile equipment before updating gas budgets.",
    "Test pressure isolation, transfer and dust boundaries. Account separately for O2, N2 and other gas losses to leakage, cycling, purges and sampling with measured pump-back and makeup.",
    "Air and HVAC",
    "T22 T23",
-   "14"
+   "14 19 20"
   ],
   [
    "R13",
@@ -1356,7 +1356,7 @@ const MISSION = {
    "Crew lock and transfer",
    "All",
    "04 14",
-   "P09 shares the outer chamber between two mutually exclusive routes. A separate EVA door leads past the apron and down three 7.2 m ramp runs with 2 m landings. Confirm rover clearance, two-way personnel access, dust separation and assisted recovery.",
+   "P10 shares the outer chamber between two mutually exclusive routes. A separate EVA door leads past the apron and down three 7.2 m ramp runs with 2 m landings. Confirm rover clearance, two-way personnel access, dust separation and assisted recovery.",
    "Test a mock return with the rover immobilized, blocked link and power lost. Preserve independent escape. Flight pressure qualification is separate.",
    "Operations",
    "T22 T34",
@@ -1378,7 +1378,7 @@ const MISSION = {
    "Reduced gravity yard",
    "Earth",
    "07 08",
-   "Two-axis tracking with independent vertical offload is an unverified extension.",
+   "P05 reserves 50 × 60 m for a separate terrain yard. Stage 19 screens one 15 × 10 m inert test cell. No design or operation with people has been approved.",
    "Require site and structural review, professional design, surrogate testing, independent protection, rescue, human research and operating approvals before occupancy.",
    "Safety",
    "T11 T24 T34",
@@ -1817,11 +1817,11 @@ const MISSION = {
   ],
   [
    "primary-habitat/mission/Field_equipment.csv",
-   6231
+   6239
   ],
   [
    "primary-habitat/mission/Mission_requirements.csv",
-   13297
+   13409
   ],
   [
    "primary-habitat/mission/Site_scenarios.csv",

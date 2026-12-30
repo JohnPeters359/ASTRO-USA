@@ -1,0 +1,13 @@
+﻿Part,Mesh m,Case,Linear multiplier
+Room,0.24,Wet combined,46.6873701
+Room,0.24,Pressure loss,45.4565559
+Room,0.16,Wet combined,45.6307739
+Room,0.16,Pressure loss,44.4326782
+Lock,0.24,Wet combined,155.032923
+Lock,0.24,Pressure loss,107.09376
+Lock,0.16,Wet combined,153.1222017
+Lock,0.16,Pressure loss,105.6808908
+Hub,0.24,Wet combined,115.2404798
+Hub,0.24,Pressure loss,79.8856055
+Hub,0.16,Wet combined,113.8326499
+Hub,0.16,Pressure loss,78.8901074

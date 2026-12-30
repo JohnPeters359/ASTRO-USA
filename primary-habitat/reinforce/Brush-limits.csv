@@ -1,0 +1,10 @@
+﻿Area,Cover in,Plan gap,Distance m
+PV1,0,Between cleaner envelopes,1.78
+PV1,0,Inside pad boundary,2.806
+PV2,0,Between cleaner envelopes,1.78
+PV2,0,Inside pad boundary,2.806
+Upper,0,Between cleaner envelopes,1.78
+Upper,12,Inside level rim,2.0074818
+Upper,12,Outside vent cap radius,2.4489182
+Upper,36,Inside level rim,2.0074818
+Upper,36,Outside vent cap radius,2.4489182

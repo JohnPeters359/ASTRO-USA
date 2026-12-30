@@ -1,0 +1,10 @@
+﻿ID,Revision,Action before downstream use
+S01,All 82 rooms carry 9 complete rings each. The hub has 6 and the airlock has 7. Skin is 80 mm and radial build is 40 mm.,"Check plate transitions, pressure welds, fatigue, material condition and imperfections. Use P11 CAD only."
+S02,170 mm end closures and full divider. Rectangular cutouts and door leaves remain separate.,"Resolve corner radii, welds, pressure thrust, hatches and seals. The intact plate calculation excludes penetrations."
+S03,Chamber volumes before occupancy are 23.99836 and 24.83534 m3.,Use Airlock-P11.zip instead of either P10 air solid. No credit for sealed penetrations without detailed hardware.
+S04,End faces intrude 50 mm farther per end of a room. Room length inside plates is 8.16 m. Hub loses 60 mm at each end.,"Rebuild each CFD void from the changed interior faces. Deduct structure, ducts, occupants and equipment."
+S05,"Shell and ring mass 2298844.4 kg. End plate and divider stock 807554.7 kg, apertures deducted.","Rework foundation, launch, deployment and assembly budgets. No door, sleeve, outfit or site equipment included in these figures."
+S06,In 78 restrained settlement cases a support would lift. Compatible tilt gives positive net reactions.,"Demonstrate actual travel, axial slip, hold-down, leakage and thermal flexibility. A guide is only a boundary condition, not a released bearing."
+S07,"Direct cover and independent deck are alternative load paths. Keep P08 cover, P05 racks and P09 centerlines as location references.",Preserve entrances and vents. Do not install solar posts on loose cover. A higher deck needs structural and layout work.
+S08,"Pressure, gravity and wind are sensitivity cases. P11 does not resize telescoping galleries, rover docking seals or the site.","Complete independent structural, ground pressure and human occupancy reviews. No pressure or manned test authorization."
+S09,One single-axis brush per table. The 108 upper cleaners add 8034.66 kg to the panel loads.,"Check drive and wind reactions, rim tolerance, rack anchorage and actual cleaning demand. Preserve the vent exclusions."

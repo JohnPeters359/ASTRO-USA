@@ -49,7 +49,7 @@ const Terrain13=(()=>{
    return `<g fill-rule="evenodd" stroke-linejoin="round" pointer-events="none"><title>${p.name} · one level top at ${s.z} m</title>
      <path d="${outline(s.foot)}" fill="#${p.bank1}" stroke="#${p.face}" stroke-width="0.7"/>
      <path d="${outline(s.rim)}" fill="#${p.top}" stroke="#ffffff" stroke-opacity=".57" stroke-width=".55"/>
-     ${solar?PV17.racks.filter(([k])=>!k.startsWith('PV')).map(([k,x,y,w,h,n])=>`<rect data-roof="${k}" x="${x}" y="${-y-h}" width="${w}" height="${h}" fill="#102f57" stroke="#102f57" stroke-width=".44"><title>${k} · ${n} panels on cover</title></rect>`).join(''):''}</g>`;
+     ${solar?PV17.racks.filter(([k])=>!k.startsWith('PV')).map(([k,x,y,w,h,n])=>`<rect data-roof="${k}" x="${x}" y="${-y-h}" width="${w}" height="${h}" fill="#102f57" stroke="#102f57" stroke-width=".44"><title>${k} · ${n} panels on cover</title></rect><rect data-brush="${k}" x="${x-.40}" y="${0-y-h-.12}" width=".56" height="${h+.30}" fill="#e59729"><title>${k} · parked full-height brush</title></rect>`).join(''):''}</g>`;
  }
  function section(){
    const p=palettes[world],s=skin(depth),z=s?s.z:6.09,top=91-9*z,roof=91-9*4.9;

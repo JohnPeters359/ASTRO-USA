@@ -21,7 +21,8 @@ const Walk17=(()=>{
  function free(x,y,s=Terrain13.skin(Terrain13.depth),solar=Terrain13.solar,world=Terrain13.world){
    if(!s||!inside(s.rim[0],x,y))return false;
    if(world==='Earth'&&AIR14.stacks.some(([,u,v])=>Math.max(Math.abs(x-u),Math.abs(y-v))<.9))return false;
-   return !solar||!racks.some(([,a,b,w,d])=>x>a-.42&&x<a+w+.42&&y>b-.42&&y<b+d+.42);
+   // Apply the existing visitor margin to the full cleaner sweep, including the drive housing.
+   return !solar||!racks.some(([,a,b,w,d])=>x>a-.42-BRUSH11.extra&&x<a+w+.42+BRUSH11.extra&&y>b-.42-.198&&y<b+d+.42+.021);
  }
  function minimap(){
    return `<svg viewBox="-78 -55 156 133" class="zdeck" role="img" aria-label="Walking position on the level cover. North up.">${Terrain13.bermSVG()}
