@@ -2,11 +2,11 @@
 
 The site runs from the repository root. It uses plain HTML, CSS and JavaScript, with local fonts and assets. There is no compilation step. The navigation tabs use URL fragments, so they also work when the project sits below a path prefix.
 
-[Stage 16](../power/README.md) revises the Stage 12 geometry to ZR7 P08 and ZC01 P04. Run Stage 16 generators last to retain the closed core ends, continuous cover, updated stations and two solar fields. The plan, room selector, walkthrough, exit study, site view, farm and water calculators share the original identifiers and revised data. See `website/zr7.js` for routing. Earlier reviewed designs are retained as reference studies.
+[Stage 16](../power/README.md) revises the Stage 12 geometry to ZR7 P08 and ZC01 P04. Run Stage 16 generators before Stage 17 to retain the closed core ends, continuous cover, updated stations and two solar fields. The plan, room selector, walkthrough, exit study, site view, farm and water calculators share the original identifiers and revised data. See `website/zr7.js` for routing. Earlier reviewed designs are retained as reference studies.
 
 [Stage 13](../waste/README.md) adds the shared material and level cover controls, the pressure load comparison and the recovery study. Check #site/zucrow/cover, #habitat/assembly/zucrow/cover, #habitat/pressure and #habitat/waste. Run node tools/waste/check.cjs after updating the manifest.
 
-[Stage 16](../power/README.md) adds `#habitat/electrical` with hourly charts, three modes, discharge windows, feeder and isolation checks. Run `python -B tools/power/geometry_check.py`, `node tools/power/check.cjs` and `python -B tools/power/check.py` after regeneration. Hourly ZIPs are linked individually in the explorer and Library. Keep `Old/` private.
+[Stage 16](../power/README.md) adds `#habitat/electrical` with hourly charts, three modes, discharge windows, feeder and isolation checks. For the historical P08 layout use `python -B tools/power/geometry_check.py` before Stage 17. Run `node tools/power/check.cjs` and `python -B tools/power/check.py` after regeneration. Hourly ZIPs are linked individually in the explorer and Library. Keep `Old/` private.
 
 [Stage 15](../thermal/README.md) adds `#habitat/cookbook` with day, meal and cooked yield controls, and `#habitat/thermal` with two layouts, three worlds, three cover selections and four chart windows. Run `node tools/thermal/check.cjs` and `python -B tools/thermal/check.py` after rebuilding. Generated public files sit under `primary-habitat/galley` and `primary-habitat/thermal`. Preserve previous website bytes in `Old/` at their original relative paths in GitHub only.
 
@@ -89,3 +89,8 @@ done
 For the published WebP encoding, run FFmpeg on each rendered source in a separate working directory. Use the video filter `format=yuv420p,median=radius=1:radiusV=1,hqdn3d=15:12:0:0` with WebP quality 84. Recheck all room routes and the three camera and close-up conditions. The images use original procedural terrain. They do not document the Purdue site or the final CAD geometry.
 
 The demo runs in one browser tab. Navigation within the app retains the exercise clock, privacy controls, TV scene and entered unit prices. Reloading clears them. The two views share synthetic local values and no actual network or hardware. Check failure, ground recovery, crew access, inventory counts, lab interface filters, TV blackout, field choices and the land calculator before publication.
+
+[Stage 17](../solar/README.md) publishes the P09 rover port, ramp, P05 fields and compatible cover overlays. Run the solar generators last. Use `#habitat/solar` to compare supply and storage, `#site/zucrow/cover` for the full plan, `#habitat/assembly/rover` for north access and `#habitat/assembly/walk/EVA` for the ramp. Check the solar toggle in both 2D and 3D. The terrain palette does not change the Purdue layout. The offworld power models use independent arrays. Keep superseded site files private under `Old/` with their former paths.
+
+
+Use `#habitat/assembly/walk/ROOF12` and `#habitat/assembly/walk/ROOF36` for the two walking surfaces. The map, rim constraint, collision envelopes, ground selector and perimeter reference are in `website/walk17.js`, `website/zr7.js` and `website/terrain13.js`. The preferred Zucrow plot remains hypothetical and unsecured. Keep the full site walking and rover-driving scope in Stage 29.

@@ -179,7 +179,7 @@ const HabitatCAD=(()=>{
        const l=idx[j],m=idx[j+1],n=idx[j+2],d=p[l+2],e=p[m+2],f=p[n+2];
        if(!eye)fill(p[l],p[l+1],d,p[m],p[m+1],e,p[n],p[n+1],f,sh[i],ids[i]);
        else if(d>=near&&e>=near&&f>=near){
-          if(d>48&&e>48&&f>48)continue;
+          if(d>(cam.far||48)&&e>(cam.far||48)&&f>(cam.far||48))continue;
           fill(X+p[l]*scale/d,Y+p[l+1]*scale/d,1/d,X+p[m]*scale/e,Y+p[m+1]*scale/e,1/e,X+p[n]*scale/f,Y+p[n+1]*scale/f,1/f,sh[i],ids[i]);
        }else if(d>=near||e>=near||f>=near)clip(l,m,n,sh[i],ids[i]);
     }

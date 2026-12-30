@@ -15,7 +15,7 @@ const Review13=(()=>{
    const places=['Vacuum','Zucrow estimate','Standard Earth','Mars · low','Mars · high'];
    frame('Habitat pressure loads','pressure',`<div class="zgrid">
     <section class="zblue" aria-live="polite" id="dload"></section>
-    <aside class="zpanel"><div class="zey">R07 / Structural design</div><h2>Compare pressure cases</h2>
+    <aside class="zpanel"><div class="zey">ZR7 / Pressure screen</div><h2>Compare pressure cases</h2>
     <p>Design range of <strong>0.5–2.0 atm absolute</strong> inside the habitat. Select the air pressure on each side of the boundary.</p>
     ${select('pin13','Interior pressure',labels,3)}
     ${select('pout13','Exterior pressure',places.map((v,i)=>v+' · '+env[i][1]+' kPa'))}
@@ -27,6 +27,8 @@ const Review13=(()=>{
     <p>Use interior minus exterior pressure. A positive result pushes out. A negative result loads the shell inward and requires a buckling analysis. At 1 atm outdoors, a 2 atm interior reproduces the pressure difference of 1 atm against vacuum. The two environments have different internal gas conditions.</p>
     <p>Check the hub, all 82 bays, galleries, four tunnels, sleeve locks, airlock and seals. Two isolated rooms at opposite ends of the range impose 151.9875 kPa across a closed boundary. A failed compartment can increase this to 202.65 kPa. Include both directions.</p>
     <div class="zlinks">${csv('Pressure-cases','75 pressure and cover cases') }${csv('Hatch-loads','Partition loads') }${csv('Load-checks','Numerical checks') }${csv('Structural-basis','Design requirements')}</div></section>
+    <section class="paper zafter"><h2>New opening at the rover port</h2><p>The P09 EVA hatch uses the 2.52 m² gross opening above. The selected inner pressure represents the outer chamber while isolated. Check each door against the pressure on its far side. A docked rover can differ from the exterior. Verify the new penetration, divider, interlocks and seals separately. The panel supports, snow and wind loads need a structural review of the covered habitat.</p>
+    <div class="zlinks">${a('#habitat/assembly/rover','See both doors')}${a('#habitat/areas/N','Port and ramp plan')}${download('primary-habitat/solar/EVA-door-loads.csv','Door load cases')}</div></section>
     <section class="paper zafter"><h2>Lunar operating conditions</h2>
     <p>NASA’s reference surface habitat includes 8.2 and 10.2 psia. Both fall inside the design range. The team still needs to select a crew atmosphere and evaluate oxygen partial pressure, fire risk, decompression, isolation and rescue. Physical mock-ups remain at ordinary room pressure.</p>
     <p>These estimates use a 2.03 m reference radius. For a closed cylinder, hoop force per unit length equals the pressure difference times the radius. Axial force per unit length is half that value. End and hatch loads use projected area. The full end and closed hatch are separate comparisons. A hatch between equal-pressure rooms sees zero differential.</p>
@@ -44,7 +46,7 @@ const Review13=(()=>{
       <g fill="white" text-anchor="middle" font-family="Inter" font-size="16"><text x="270" y="81">${+pin.toFixed(4)} kPa inside</text><text x="270" y="106" fill="#bcdbec">${pout} kPa outside</text></g>
       ${d?[[101,87,180],[439,87,0],...[196,270,344].flatMap(x=>[[x,39,-90],[x,135,90]])].map(([x,y,r])=>`<path transform="translate(${x} ${y}) rotate(${r})" fill="${c}" d="${d>0?'M4 -2H19V-8L31 0L19 8V2H4Z':'M31 -2H16V-8L4 0L16 8V2H31Z'}"/>`).join(''):''}
      </svg>
-     ${metrics([['Hoop force per unit length',fmt(hoop,2)+' kN/m'],['Axial force per unit length',fmt(axial,2)+' kN/m'],['Circular end · 4.06 m diameter',fmt(end,2)+' kN'],['Closed hatch · 1.20 × 2.10 m',fmt(hatch,2)+' kN']])}
+     ${metrics([['Hoop force per unit length',fmt(hoop,2)+' kN/m'],['Axial force per unit length',fmt(axial,2)+' kN/m'],['Circular end · 4.06 m diameter',fmt(end,2)+' kN'],['EVA hatch · 1.20 × 2.10 m',fmt(hatch,2)+' kN']])}
      <p>${d<0?'External air pressure can buckle the shell. Check stability separately.':d>0?'The shell carries tension. Check end restraints, penetrations and sealed interfaces.':'No net gas load. Gravity, cover and other external loads still apply.'}</p>`;
      for(const b of $$('[data-vac]',main))b.setAttribute('aria-pressed',String(j===0&&i===+b.dataset.vac));
    }

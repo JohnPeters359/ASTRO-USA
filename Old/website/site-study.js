@@ -31,7 +31,7 @@ function siteStudy(route){
  const keys=d.blocks.map(b=>`<option value="${b.id}">${b.id} · ${esc(b.name)}</option>`).join('');
 
  const limit=outer?30:12;
- const opts=outer?`<label><input id="sOptional" type="checkbox" checked> Reserve PV2</label>`:`<label><input type="checkbox" id="sBays" checked> Cylinder bays</label>`;
+ const opts=outer?`<label><input id="sOptional" type="checkbox" checked> Include PV2 in this earlier study</label>`:`<label><input type="checkbox" id="sBays" checked> Cylinder bays</label>`;
  main.innerHTML=head+`<div class="sgrid">
  <div class="splot">
  <div class="sbar"><b>${sheet} &nbsp; / &nbsp; ${options[key]}</b><a class="textlink" href="${pdf}#page=${page}" target="_blank" rel="noreferrer">View sheet</a></div>
@@ -49,7 +49,7 @@ function siteStudy(route){
  <p id="sTest" aria-live="polite"></p><small>Distance from the image trace. No legal setback is assumed.</small></div>
  </aside></div>
  <div class="scols"><div class="paper"><h2>Land allocation</h2><div id="sTable">${rows(tally)}</div><p>${cpy}</p>
- <div class="actions">${zc?'<a class="primary" href="#habitat/assembly/zucrow">Open the P07 campus and 148 × 132 m pad</a>':''}${download(files+(outer?dp?'Discovery-zones':'Zucrow-zones':'Site-allowances')+'.csv','Area schedule')}${download(files+sheet+'.dxf','CAD drawing')}</div></div>
+ <div class="actions">${zc?'<a class="primary" href="#habitat/assembly/zucrow">Open the P04 site and 148 × 132 m pad</a>':''}${download(files+(outer?dp?'Discovery-zones':'Zucrow-zones':'Site-allowances')+'.csv','Area schedule')}${download(files+sheet+'.dxf','CAD drawing')}</div></div>
  <div class="paper"><h2>${outer?'Primary solar field':'Crop lighting and solar'}</h2>
  ${rows([['Daily lamp load',num(peak.lights)+' kWh'],['December power estimate',num(peak.target)+' kWp'],['Ground test strip','9.58 kWp'],['20 × 20 m field blocks',peak.pads]])}
  <p>The ${peak.field.join(' × ')} m field covers a crop-lighting estimate only. Heating, pumps, batteries and winter reliability still need analysis. No rooftop or optional field output is counted.</p>

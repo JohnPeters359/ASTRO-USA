@@ -17,7 +17,7 @@ function consolePage(){
  const title=i=>['Hub pressure','Hub oxygen','Commons CO₂','Commons RH','Crew corridor','Dry lab','Crop rack','Crop humidity','Utilities','Service tank','Food pilot','Entry'][i];
  const mainArea=crew?'Crew terminal':'Mission Control';
  main.innerHTML=`<div class="sheet mission o9">
- ${toolbar(mainArea,'',`<div class="o9roles">${go(roles('ground',mode),'Ground desk',!crew)}${go(roles('crew',mode),'Crew terminal',crew)}</div>`,'Stage 16   /   ZR7 P08   ·   Simulation only')}
+ ${toolbar(mainArea,'',`<div class="o9roles">${go(roles('ground',mode),'Ground desk',!crew)}${go(roles('crew',mode),'Crew terminal',crew)}</div>`,'Stage 17   /   ZR7 P09   ·   Simulation only')}
  <nav class="mnav">${Object.entries(modes).map(([id,label])=>go(roles(by.toLowerCase(),id),label,id===mode)).join('')}${go('#control/instruments','Instruments ↗')}${go('#habitat/assembly/quarters','Crew quarters ↗')}</nav>
  <div class="o9bar"><b>${crew?'U-A6 · Onboard':'MC · Detached building'}</b><strong id="o9link"></strong><span id="o9age"></span><div id="o9clock"></div></div>
  <div id="o9notice" role="status"></div>
@@ -28,7 +28,7 @@ function consolePage(){
  <div class="o9box"><h2>Last events</h2><div id="o9recent"></div><a class="o9link" href="${roles(by.toLowerCase(),'log')}">Full event log →</a></div>
  </aside></div>
  <div class="o9box o9footer"><h2>Review materials</h2><p>Simulation runs in this browser tab. All measurements and camera images are synthetic. Fire detection, gas alarms, emergency lighting, pressure controls and door releases remain independent. No commands reach equipment.</p><div class="subnav">
- ${outside(path+'ASTRO-USA_Controls.pdf','Archive · P03 operator guide','outline')}${download('primary-habitat/power/Stage16-Review.zip','Current DXF & records')}${go('#control/instruments/budget','Parts & cost')}${go('#control/walk/H','P08 walkthrough')}${go('#control/windows','Window study')}${go('#control/links','Original data model')}${go('#control/kit','Early budget')}</div></div></div>`;
+ ${outside(path+'ASTRO-USA_Controls.pdf','Archive · P03 operator guide','outline')}${download('primary-habitat/solar/Stage17-Review.zip','Current DXF & records')}${go('#control/instruments/budget','Parts & cost')}${go('#control/walk/H','P09 walkthrough')}${go('#control/windows','Window study')}${go('#control/links','Original data model')}${go('#control/kit','Early budget')}</div></div></div>`;
  const put=(k,v)=>{const el0=el('o9'+k);if(el0._last9!==v){el0.innerHTML=v;el0._last9=v}};
  function overview(){
     const i=ui.metric,[demo,,u,,tag,bound]=d.channel[i],zone=unitTags[tag][2];
@@ -58,9 +58,9 @@ function consolePage(){
     const status=op.viewCam(s,id,by),active=status==='Preview';
     const pic=null;
     put('camview',`<div class="o9feed">${active?(pic?`<img alt="${lab} · CAD location" src="${pic}">`:`<canvas id="fCam" aria-label="${lab} CAD preview"></canvas>`):`<div class="o9blocked">${ico('EyeOff',29)}<b>${status}</b><span>${held?'Ground video is blank.':status==='Signal lost'?'Restore signal, then re-enable locally.':crew?'Choose Allow preview to show this synthetic view.':'Only crew can allow a preview.'}</span></div>`}
-       <div class="o9feedhead">${id}  /  ${zone}</div><div class="o9feedfoot">${active?kind==='Inside'?'CAD P08':'CAD LOCATION':'VIDEO OFF'} · SIM</div></div>
+       <div class="o9feedhead">${id}  /  ${zone}</div><div class="o9feedfoot">${active?kind==='Inside'?'CAD P09':'CAD LOCATION':'VIDEO OFF'} · SIM</div></div>
        <div class="o9box"><div class="o9row"><h2>${lab} · ${kind}</h2>${equipment(zone)}</div>
-       <p>${frame} · ${data[7]}. Station reference ${data.slice(3,6).map(x=>x.toFixed(2)).join(' / ')} m.${zone==='PV2'?' Proposed second field of 3,120 panels.':''}</p>
+       <p>${frame} · ${data[7]}. Station reference ${data.slice(3,6).map(x=>x.toFixed(2)).join(' / ')} m.${zone==='PV2'?' Proposed second field of 4,256 panels.':''}</p>
        <div class="o9actions">${crew?control('permit',active?'Inhibit preview':'Allow preview',false,status==='Signal lost')+control('hideAll','Inhibit all'):go(nextDesk,'Manage from crew terminal →')}</div></div>`);
     if(active&&!pic)ZR7.preview(el('fCam'),zone,kind);
     for(const [j,[ref]] of d.cameras.entries()){
@@ -95,7 +95,7 @@ function consolePage(){
  const display={
  overview:()=>`<section id="o9hero" class="o9dark"></section><div class="o9row"><h2>Habitat sensors</h2><span class="o9small">12 CHANNELS · 2 s</span></div><div class="o9tiles">${d.channel.map((r,i)=>`<button id="ch9${i}" data-op="metric/${i}"></button>`).join('')}</div><p>Pick a channel to inspect its trend and station. Relative humidity is shown as RH. Readings use the earlier six-person demonstration model.</p>`,
  cameras:()=>`<div class="o9actions"><a href="#control/views" class="o9link">Explore 42 CAD interiors and 130 passages →</a></div><section id="o9camview"></section><div class="o9row"><h2>Camera directory</h2><span class="o9small">6 INSIDE · 9 OUTSIDE</span></div><div class="o9cams">${cards()}</div>
- <p>All previews start inhibited. The crew grants each separately. No audio, capture or recording. Previews use the P08 assembly and P04 site. Exterior frames are location diagrams. Commissioning requires an independent sightline and privacy check with doors open.</p>`,
+ <p>All previews start inhibited. The crew grants each separately. No audio, capture or recording. Previews use the P09 assembly and P05 site. Exterior frames are location diagrams. Commissioning requires an independent sightline and privacy check with doors open.</p>`,
  lights:()=>`<div class="o9actions" id="o9zone"></div><section id="o9lamp" class="o9dark"></section><section class="o9box"><div class="o9row"><h2>Room lighting</h2><strong id="o9desired">${ui.level}%</strong></div>
  <input type="range" aria-label="Proposed light level" min="10" max="100" step="5" id="o9level" value="${ui.level}"><div class="o9actions"><button id="o9apply" data-op="apply"></button>${crew?control('auto','Resume auto'):go(nextDesk,'Review as crew →')}</div>
  <div id="o9request"></div><p>${crew?'Manual changes replace any pending request. Auto resumes after 15 simulated minutes.':'Only the crew can approve. Unanswered requests expire in two simulated minutes.'} Values are illustrative dimmer settings. Emergency lights remain separate.</p>

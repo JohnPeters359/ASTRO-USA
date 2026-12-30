@@ -1103,7 +1103,7 @@ const MISSION = {
    "Responder access and fire",
    "All",
    "04 06 13",
-   "A single drawn entrance and sprinkler symbol do not demonstrate safety.",
+   "P08 has 14 perimeter landings. The two former core openings ended within the mound. The longest remaining core path with a blocked segment is 64.5 m to a threshold. Discharge to grade is open.",
    "Provide independent escape and assisted rescue with a primary route obstructed. Get hazard-specific prevention, detection, suppression, egress and emergency lighting approved. Witness a power-loss drill.",
    "Safety",
    "T22 T24 T34",
@@ -1158,8 +1158,8 @@ const MISSION = {
    "Power and solar",
    "All",
    "01 03",
-   "The original 4.4 kWp design serves only the Mini-Hab food module.",
-   "Meter lighting, heating, process, controls, displays, network and ground room by bus. Test hourly generation, row shading, worst season and full versus essential demand.",
+   "Stage 16 reconciles 5,183.54 kWh/day of P07 farm loads with 27 electrical cases. At Purdue under a 12 in level cap, full demand peaks at 358 kW and the stress schedule at 438 kW. PV1 and PV2 each allow 3,120 × 440 W. Keep the mound clear for future study. December supply is short even with both fields. The 4.4 kWp pilot is separate.",
+   "Meter each path, lamps, pumps, plant, controllers, ground room and rover. Verify concurrent starts, heating ramps and service capacity. Stage 17 must match hourly generation to signed loads and weather.",
    "Power",
    "T21",
    "16 17"
@@ -1169,11 +1169,11 @@ const MISSION = {
    "Backup and distribution",
    "All",
    "02 07",
-   "No guaranteed ride-through or validated circuit schedule.",
-   "Show startup surge, usable storage after aging, conversion losses, failure isolation, alternate supply and recharging after a design outage. Test transfer under supervision.",
+   "Stage 16 defines separate protected A and B paths. A 72 h isolated core at Purdue under a 12 in cap needs up to 2.56 MWh. Six wet hours then 66 isolated hours need 4.31 MWh and an alternate source for N. Ride-through remains unproven.",
+   "Verify independence through power, sensing, coolant and thermal rejection. Check fault duty, coordination, starts, transfer, isolation and staged shutdown. Stage 18 must include usable storage after aging, recharge and reserves.",
    "Power",
    "T21 T24",
-   "18"
+   "16 18"
   ],
   [
    "R17",
@@ -1821,7 +1821,7 @@ const MISSION = {
   ],
   [
    "primary-habitat/mission/Mission_requirements.csv",
-   11666
+   12327
   ],
   [
    "primary-habitat/mission/Site_scenarios.csv",

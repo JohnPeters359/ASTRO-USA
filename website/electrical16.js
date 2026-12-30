@@ -28,19 +28,7 @@ const Electrical16=(()=>{
     </svg>`
  }
  function ground(d,fmt,a){
-    const s=SOLAR16.summary[d],ac=s.one*1.406,dec=s.one*2.27,pair=s.per*2;
-    const row=(n)=>[n===1?'PV1':'PV1 + PV2',fmt(n*s.per,0),fmt(n*s.one,1),fmt(n*ac,0),fmt(n*dec,0),fmt(s.day-n*dec,0)];
-    const pct=(x,y)=>fmt(x/y*100,1)+'%';
-    return `<section class="paper zafter"><div class="zey">West Lafayette   /   Full service   /   ${cover(d)}</div>
-     <h2>PV2 closes the annual energy gap</h2>
-     <p>PV1 alone would provide ${pct(ac,s.year)} of the year's electricity. Another <b>${fmt(s.minAnnual-s.per,0)} panels at PV2</b> would balance the annual estimate before storage losses. The site plan shows the full proposed field of 3,120 to help in winter.</p>
-     ${table(['Ground fields','440 W panels','kWp DC','MWh/year','Dec kWh/day','Dec gap kWh/day¹'],[row(1),row(2),['Site demand','—','—',fmt(s.year,0),fmt(s.day,0),'—']])}
-     <p>¹ Daily December shortfall in kWh at the site inputs. Both fields cover ${pct(2*dec,s.day)} of that month. The average gap is <b>${fmt((s.day-2*dec)/1000,2)} MWh/day</b>, equivalent to ${fmt(s.minDec-pair,0)} more modules at the same yield. A yearly surplus cannot run the site through a winter night.</p>
-     <p><b>Keep the mound clear.</b> Three areas above the farms reserve 4,320 m² for future study with zero generation assigned. Compare backup supply, winter tilt, additional ground space and storage before committing that area.</p>
-     <details><summary>How the December estimates differ</summary>
-     <p>The unshaded south-facing estimate at 34° uses 1,406 kWh per kWp each year and 2.27 kWh per kWp each December day. The site input already includes distribution losses. An independent off-grid estimate uses 520 Wp per daily kWh at the outlets. Against ${fmt(s.socket,0)} kWh/day of end use, the two fields would deliver about 5,280 kWh/day, leaving ${fmt((s.socket-5280)/1000,2)} MWh/day. These are alternative estimates.</p>
-     <p>They use monthly climate averages and the full-service load for the selected cover. Hourly weather, snow, inter-row shade, inverter sizing, usable storage and input availability require further study. No electrical source has been qualified.</p></details>
-     <div class="zlinks">${a('#site/zucrow/cover','See the two fields and reserve')}${outside(P+'ASTRO-USA_Site16.pdf','Site review','outline')}${file('PV-demand','Panel counts')}${file('PV-months','Monthly balance')}${file('PV-tables','Row coordinates')}${a('https://solarposition.org/solar/west-lafayette-us/','Solar reference')}</div></section>`;
+   return `<section class="paper zafter"><h2>Solar supply for this demand</h2><p>P05 uses 8,512 panels on the ground${+d?' and 1,530 on the level cover':' with no rooftop panels'}. Compare winter generation and usable storage in the Stage 17 hourly model. The P04 comparisons in the Stage 16 records use the previous site layout.</p><div class="zlinks">${a('#habitat/solar','Open solar and storage') }${a('#site/zucrow/cover','See the panels')}</div></section>`;
  }
  function page({frame,fmt,metrics,a}){
    const kW=x=>fmt(x)+' kW',MWh=x=>fmt(x/1000,2)+' MWh',energy=x=>fmt(x,0)+' kWh';
@@ -60,7 +48,7 @@ const Electrical16=(()=>{
     </div>`,docs());
    function paint(){
      const w=el('e16world').value,d=+el('e16cap').value,mode=el('e16mode').value,v=el('e16view').value;
-     el('e16pv').innerHTML=w==='Earth'&&mode==='Full'?ground(d,fmt,a):'<section class="paper zafter"><h2>Generation comparison</h2><p>Select Earth and Full service to compare PV1 and PV2. Purdue yields only apply to that site. The power model assigns no solar credit to the core survival case.</p></section>';
+     el('e16pv').innerHTML=w==='Earth'&&mode==='Full'?ground(d,fmt,a):'<section class="paper zafter"><h2>Generation comparison</h2><p>Compare full-service solar supply for Purdue, the Moon or Mars in the <a href="#habitat/solar">hourly solar model</a>. The isolated core survival case gets no solar credit.</p></section>';
      const set=V.runs.filter(x=>x.w===w&&x.d===d),r=set.find(x=>x.mode===mode);
      const arr=r[v],days=arr[4].length,initial=v==='day'?r.hour-arr[0]:arr[4].indexOf(Math.max(...arr[4])),tr=r.transition;
      const desc={Full:'Scheduled farm lighting, cooking and crew activity with local heat recovery and cooling COP 3.',Peak:'Severe weather, higher equipment duty, both life-support trains at full power, cooling COP 2 and no heat recovery. This is a stress test.',Critical:'One surviving protected input serves a sealed core at 22 °C with no crop, kitchen, rover or ground loads. The wings are assumed isolated.'}[mode];

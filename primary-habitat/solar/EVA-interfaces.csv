@@ -1,0 +1,8 @@
+﻿Element,Hub X m,Hub Y m,Elevation m,Nominal width m,Function
+South boundary,0,38.75,1.5308,1.2,From north tunnel
+Inner divider,0,41.495,1.5308,1.2,Isolate outer chamber
+Rover port,0,44.24,1.5308,1.2,Telescoping sleeve
+East EVA port,2.14,42.86,1.5308,1.2,Separate outer chamber exit
+Turn to north,4.05,42.86,1.5308,2,Raised deck
+Turn to east,4.05,52.5,1.5308,2,Start landing
+Grade landing center,31.65,52.5,0,2,End of exterior path

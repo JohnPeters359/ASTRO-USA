@@ -39,15 +39,15 @@ console.log('Verified '+files.length+' downloads, all 54 power views and '+hours
 const [site,rad,info]=vm.runInContext('[ZR7,RADIAL12,SOLAR16]',helpers);
 assert.equal(Object.keys(rad.exits).length,14);
 let plan=site.siteMap('H');
-assert.equal((plan.match(/data-field="PV1"/g)||[]).length,120);
-assert.equal((plan.match(/data-field="PV2"/g)||[]).length,120);
+assert.equal((plan.match(/data-field="PV1"/g)||[]).length,152);
+assert.equal((plan.match(/data-field="PV2"/g)||[]).length,152);
 assert(!plan.includes('C-X2A')&&!plan.includes('C-X2B')&&!plan.includes('PV reserve'));
 for(let d of [0,12,36]){
   el('e16world').value='Earth';el('e16cap').value=d;el('e16mode').value='Full';el('e16view').value='day';el('e16cursor').value=0;
   r.page({frame,fmt,metrics,a});
   const block=el('e16pv').innerHTML;
   assert(!/NaN|undefined/.test(block));
-  assert(block.includes(String(info.summary[d].minAnnual-3120)));
-  assert(block.includes(String(info.summary[d].minDec-6240)));
+  assert(block.includes('#habitat/solar'));
+  assert(block.includes('8,512'));
 }
-console.log('Verified 240 ground tables, 14 active landings and three demand comparisons.');
+console.log('Verified 304 ground tables, 14 active landings and three demand comparisons.');

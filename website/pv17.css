@@ -1,0 +1,29 @@
+.pv17range{grid-column:span 2;display:flex;align-content:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:6px 16px;background:#edf3f6;border-radius:10px}
+.pv17range input{width:100%;height:25px;accent-color:#0d6762;cursor:pointer}
+.pv17range output{color:#00605f;font-size:1rem;font-weight:700}
+.pv17plot{padding:clamp(15px,2.2vw,32px);min-width:0}
+.pv17plot svg{width:100%;height:auto;display:block;margin:4px auto 8px;color:#1c3950}
+.pv17plot text{font:16px Inter,sans-serif;fill:currentColor}
+.pv17-key{display:flex;gap:7px 14px;align-items:center;flex-wrap:wrap;margin:20px 0 0;font:500 .9rem/1.5 Inter,sans-serif}
+.pv17-key b{margin-right:auto}
+.pv17-key span:before{display:inline-block;width:12px;height:12px;content:"";margin-right:5px;background:#167c73;border-radius:2px}
+.pv17-key span:nth-child(3):before{background:#162f4a;height:3px;vertical-align:middle}
+.pv17-key span:last-child:before{background:#b64b28}
+.pv17 .e16cards strong{font-size:clamp(1.14rem,1.6vw,1.62rem);overflow-wrap:anywhere}
+.pv17 .zpanel{align-self:start}
+.pv17 .zgrid{align-items:start}
+@media(max-width:580px){.pv17range{grid-column:1/-1}.pv17plot text{font-size:21px}.pv17-key b{width:100%}}
+.z12 .z17notice{padding:10px 14px;margin:14px 0 0;border-left:3px solid #b78033;color:#4a402b;font-size:13.5px;line-height:1.5;background:#faf4e6}
+.z17notice strong{margin-right:8px;color:#654717}
+.zwalk17 .zpanel{padding:17px}
+.zwalk17 .zviewport{min-height:clamp(380px,48vh,620px)}
+.zwalk17 .ztravel{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.zwalk17 .ztravel button{justify-content:center;min-height:42px;padding:8px 5px;font-size:.86rem}
+.zwalk17 #zwmap .zdeck{max-height:214px;margin:6px auto}
+.zwalk17 #zpose{font-size:10.6px;line-height:1.5;margin-top:5px;letter-spacing:0}
+.zwalk17 .zc13{padding:12px;margin:8px 0}
+.zwalk17 .zc13 .future16{margin:10px 0}
+.zwalk17 .ztools{flex-wrap:wrap}
+.zwalk17 canvas:focus-visible{outline:3px solid #edc66a;outline-offset:-4px}
+@media(max-width:950px){.zwalk17 .zstage{order:1}.zwalk17 .zpanel{display:grid;grid-template-columns:1fr 1fr;gap:0 14px;align-items:center}.zwalk17 .ztravel,.zwalk17 .zselect{grid-column:1}.zwalk17 .zc13{grid-column:1}.zwalk17 #zwmap{grid-column:2;grid-row:1/4}.zwalk17 #zpose{grid-column:2;grid-row:4}}
+@media(max-width:610px){.zwalk17 .zstage{order:0}.zwalk17 .zpanel{display:block}.zwalk17 .zviewport{min-height:300px}.zwalk17 .ztools{gap:5px}}

@@ -1,0 +1,11 @@
+﻿Basis,URL
+SolarPosition   /   West Lafayette monthly yields,https://solarposition.org/solar/west-lafayette-us/
+SolarPosition   /   Irradiance and losses,https://solarposition.org/methodology/
+Trina Solar   /   Vertex S+ module envelope,https://static.trinasolar.com/sites/default/files/Datasheet%20NEG9R.28.pdf
+PVWatts V8   /   Inverter reference values,https://developer.nlr.gov/docs/solar/pvwatts/v8/
+pvlib   /   Infinite row shading concepts,https://pvlib-python.readthedocs.io/en/stable/_modules/pvlib/bifacial/infinite_sheds.html
+NASA   /   Lunar surface power,https://ntrs.nasa.gov/citations/20180004489
+NASA   /   Mars solar resource,https://ntrs.nasa.gov/citations/19910057365
+NASA   /   InSight dust and power history,https://science.nasa.gov/resource/insights-power-generation-after-landing-and-spring-2022/
+NASA   /   Quest airlock compartments,https://www.nasa.gov/international-space-station/quest-airlock/
+U.S. Access Board   /   Ramp screening guidance,https://www.access-board.gov/ada/guides/chapter-4-ramps-and-curb-ramps/
