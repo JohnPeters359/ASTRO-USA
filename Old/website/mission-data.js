@@ -1074,7 +1074,7 @@ const MISSION = {
    "Include zero outside at 0.5, 1 and 2 atm inside. Check inward Earth pressure, isolation in both directions, buckling, fatigue, joints, foundations, transport, deployment, wind, snow and the two level cover depths by gravity case. Require independent analysis and qualification.",
    "Structures",
    "T13 T14 T18",
-   "20"
+   "19"
   ],
   [
    "R08",
@@ -1137,10 +1137,10 @@ const MISSION = {
    "All",
    "05 08 12",
    "The 90-day P07 estimate averages 99.55% O2 before transfer losses. Compare 8.2 and 10.2 psia within the 0.5–2.0 atm absolute structural envelope. Medical, fire and decompression reviews remain open.",
-   "Measure plant and process gas exchange, working buffers and losses. Demonstrate clean gas transfer, two independent air trains, local alarms and 72-hour reserves under failed power, cooling and research conditions.",
+   "Measure plant and process gas exchange, working buffers and losses. Demonstrate clean gas transfer, two independent air trains, local alarms and 72-hour reserves under failed power, cooling and research conditions. Use the Stage 19 geometry revision for the Stage 20 airflow model.",
    "Air and HVAC",
    "T23",
-   "14"
+   "14 20"
   ],
   [
    "R14",
@@ -1148,10 +1148,10 @@ const MISSION = {
    "All",
    "03 05 08",
    "Stage 15 compares the opaque ZR7 and ZR1 at 22 °C in three environments and three cover states. It includes farm loads, the seven-day galley schedule, vapor, air exchange, recovery, outages and cold start.",
-   "Verify local weather, soil contact, thermal bridges, moisture, equipment COP and recovery, door cycling, cold starts, protected rejection surfaces and full loss of power with measured data. Reconcile the hourly loads with Stage 16.",
+   "Verify local weather, soil contact, thermal bridges, moisture, equipment COP and recovery, door cycling, cold starts, protected rejection surfaces and full loss of power with measured data. Reconcile the hourly loads with Stage 16. Use the Stage 19 geometry revision for the Stage 20 airflow model.",
    "Thermal",
    "T18 T23",
-   "15"
+   "15 20"
   ],
   [
    "R15",
@@ -1169,8 +1169,8 @@ const MISSION = {
    "Backup and distribution",
    "All",
    "02 07",
-   "Stage 16 defines separate protected A and B paths. A 72 h isolated core at Purdue under a 12 in cap needs up to 2.56 MWh. Six wet hours then 66 isolated hours need 4.31 MWh and an alternate source for N. Ride-through remains unproven. At Purdue the full 12-inch case requires at least 12.05 usable MWh to repeat the synthetic year without a shortfall. A dim December adds a 62.54 MWh energy deficit before usable-capacity limits.",
-   "Verify independence through power, sensing, coolant and thermal rejection. Check fault duty, coordination, starts, transfer, isolation and staged shutdown. Stage 18 must include usable storage after aging, recharge and reserves.",
+   "Under 12 inches of cover the proposed Purdue design uses a 28 MWh working bank with 16.128 MWh accessible at the assumed aged, cold condition. Add two 5.75 MWh protected banks and 3.75 MWh for the wet transition. At 85% efficiency the dim December case needs 55.17 MWh from another source during the month.",
+   "Demonstrate independent A and B paths, six-hour farm shutdown on N and 72-hour core support. Verify temperature performance, alternate power availability, protection, fault duty, transfer, black start, recharge and heat rejection.",
    "Power",
    "T21 T24",
    "16 18"
@@ -1272,7 +1272,7 @@ const MISSION = {
    "Close the site illumination profile, dust and radiation protection, thermal rejection and low-gravity fluid tests. Verify shelter and return plans before selection.",
    "Structures",
    "T19 T23",
-   "20"
+   "19"
   ],
   [
    "R26",
@@ -1283,7 +1283,7 @@ const MISSION = {
    "Close seasonal dust and solar inputs, exterior loads, thermal rejection, protective shelter, reduced-gravity equipment tests and long resupply gaps independently.",
    "Structures",
    "T19 T23",
-   "20"
+   "19"
   ],
   [
    "R27",
@@ -1382,7 +1382,7 @@ const MISSION = {
    "Require site and structural review, professional design, surrogate testing, independent protection, rescue, human research and operating approvals before occupancy.",
    "Safety",
    "T11 T24 T34",
-   "3 20 22"
+   "3 19 22"
   ]
  ],
  "Mission_requirements_columns": [
@@ -1821,7 +1821,7 @@ const MISSION = {
   ],
   [
    "primary-habitat/mission/Mission_requirements.csv",
-   13276
+   13297
   ],
   [
    "primary-habitat/mission/Site_scenarios.csv",

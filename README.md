@@ -13,15 +13,25 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The explorer is public. The source repository is private. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
+## Stage 19 · Structural study and lunar night
+
+**19 of 30 stages released.** [Structural explorer](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/structure) · [Lunar battery history](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/battery/moon) · [Review](primary-habitat/structure/ASTRO-USA_Structure19.pdf) · [P10 assembly](primary-habitat/structure/ASTRO-USA_ZR7_P10.zip) · [Airlock and air volumes](primary-habitat/structure/Airlock-P10.zip) · [Methods](tools/structure/README.md) · [Queue](REVIEW_QUEUE.md)
+
+ZR7 P10 retains three wings of 22 farm bays. The north port has one outer chamber serving the rover and east EVA ramp. The divider now extends through the full barrel. P09 room locations and ZC01 P05 field positions stay fixed. Zucrow is a preferred hypothetical site. The team has no confirmed or secured plot.
+
+The 0.5–2 atm absolute pressure range remains a requirement. A 20 mm aluminum room trial has an ideal ring estimate of 18.51 kPa against 50.66 kPa inward at the lower limit on Earth. The side opening needs a detailed frame model. No pressure rating or personnel approval is implied. Keep the independent soil deck and upper PV supports under review.
+
+The 12-inch lunar case uses 112.71 MWh in the most demanding reference night. The working battery reaches its minimum for 272 of 8,505 modeled hours. The site now plots its charge through daylight and darkness. A separate explanation considers future dedicated surface fission. No NASA power is allocated and the solar balance is unchanged.
+
+**Next up is Stage 20, airflow CFD.** Start from [Design-changes.csv](primary-habitat/structure/Design-changes.csv) and [CFD-inputs.csv](primary-habitat/structure/CFD-inputs.csv). Return any changed openings, loads or support details to structural review.
+
 ## Stage 18 · Batteries and backup
 
-**18 of 30 stages released.** [Compare storage and alternate power](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/battery) · [Study](primary-habitat/battery/ASTRO-USA_Battery18.pdf) · [Review package](primary-habitat/battery/Stage18-Review.zip) · [Calculation methods](tools/battery/README.md) · [Review queue](REVIEW_QUEUE.md)
+[Compare storage and alternate power](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/battery) · [Study](primary-habitat/battery/ASTRO-USA_Battery18.pdf) · [Review package](primary-habitat/battery/Stage18-Review.zip) · [Calculation methods](tools/battery/README.md) · [Review queue](REVIEW_QUEUE.md)
 
 The 12-inch Purdue case uses a 28 MWh working battery with a 1.5 MW converter. With aging, temperature and charge limits, 16.128 MWh remains accessible before discharge losses. At 85% round-trip efficiency, the base December needs energy carried in from November. The dim case requires 55.17 MWh of outside supply in December. Test a 500 kW alternate source. No connection or independent supply is secured.
 
 Two protected banks of 5.75 MWh and a 3.75 MWh wet shutdown bank raise installed capacity to 43.25 MWh. These reserves support a modeled emergency transfer and stay out of routine dispatch. The physical transfer, thermal, fire and electrical designs still require review. The lunar option adds 104 panels for either covered layout. This study leaves the issued site and CAD unchanged.
-
-**Next up is Stage 19, structural FEA.** Resolve design changes and identify the geometry revision before Stage 20 airflow CFD. Recheck structural effects if airflow work changes any openings.
 
 ## Stage 17 · Solar generation, rover port and the walkable cover
 

@@ -39,12 +39,12 @@ const Battery18=(()=>{
  }
  function page({frame,fmt,metrics,a}){
    frame('Batteries and backup','battery',`<div class="e16 pv17 b18">
-   <div class="e16options">${menu('world','Study',[['Earth','Purdue · Earth'],['Moon','Moon'],['Mars','Mars']],'Earth')}${menu('depth','Habitat cover',[[0,'Exposed'],[12,'12 inches'],[36,'36 inches']],12)}${menu('weather','Operating case')}${menu('alt','Alternate supply')}</div>
+   <div class="e16options">${menu('world','Study',[['Earth','Purdue · Earth'],['Moon','Moon'],['Mars','Mars']],location.hash.endsWith('/moon')?'Moon':'Earth')}${menu('depth','Habitat cover',[[0,'Exposed'],[12,'12 inches'],[36,'36 inches']],12)}${menu('weather','Operating case')}${menu('alt','Alternate supply')}</div>
    <div class="e16cards" id="b18summary" aria-live="polite"></div>
-   <div class="zgrid"><section class="paper pv17plot"><div class="b18head"><div><div class="zey" id="b18context"></div><h2>Working battery</h2></div>${menu('period','Time window')}</div>
-   <div id="b18plot"></div><div id="b18caption"></div><div class="zlinks">${a('#habitat/solar','Check solar inputs')}${a('#habitat/electrical','Check demand')}${file('Periods','Download period data')}</div></section>
+   <div class="zgrid"><section class="paper pv17plot"><div class="b18head"><div><div class="zey" id="b18context"></div><h2>Working battery</h2></div>${menu('period','Chart window')}</div>
+   <div id="b18plot"></div><div id="n19extra"></div><div id="b18caption"></div><div class="zlinks">${a('#habitat/solar','Check solar inputs')}${a('#habitat/electrical','Check demand')}${file('Periods','Download period data')}</div></section>
    <aside class="zpanel"><div class="zey">Energy balance</div><h2 id="b18verdict"></h2><div id="b18result"></div><p id="b18note"></p></aside></div>
-   <section class="paper zafter"><div class="zey">Independent reserves   /   72 hours without solar</div><h2>What stays on during an outage</h2><div id="b18reserve"></div></section>
+   <div id="n19why"></div><section class="paper zafter"><div class="zey">Independent reserves   /   72 hours without solar</div><h2>What stays on during an outage</h2><div id="b18reserve"></div></section>
    <section class="paper zafter"><div class="zey">Sizing basis   /   full record</div><h2>How much storage is accessible?</h2><div id="b18sizing"></div>
    <p>The base case uses a 10–90% charge window, 80% retained capacity and a 90% temperature factor. Together these leave 57.6% of the nameplate energy accessible before discharge. Charging and discharging each use the square root of 85% efficiency. The design adds 15% to the largest modeled draw and rounds up. Covered layouts share the larger working bank.</p>
    <p>Measured weather, battery performance, backup duration, cooling, fire separation, isolation and restart testing are still open. No grid connection or independent power source is secured. The model does not establish safe occupancy.</p>
@@ -61,13 +61,18 @@ const Battery18=(()=>{
      'Extra rows':'The trial adds '+fmt(b.k-b.n,0)+' fixed panels to the original lunar array.','Extra + adverse':'The expanded lunar array faces dust and a 10° local horizon.',
      'Stress':'Severe demand with reference sunlight.','Stress + adverse':'Severe demand and the adverse solar case occur together.','Stage 17 severe':w==='Earth'?'Severe demand with 18% of solar output during hours 312–383.':w==='Moon'?'Severe demand with no solar for the entire record.':'Severe demand during the storm scenario.',
      'No PV':'All generation is unavailable for the entire record.','Core only':'Only the isolated core is powered. This extended case excludes solar and keeps emergency banks separate.'};
-     put('summary',[['Installed for daily use',m(b.name,0),kw(b.pc)+' converter'],['Accessible energy',m(b.use,3),'Before discharge losses'],['Backup used',m(z.draw),alt?kw(alt)+' available':'Supply off'],['Unserved demand',m(z.gap),dec?'December':'Complete record']].map(([s,x,k])=>`<div><span>${s}</span><strong>${x}</strong><small>${k}</small></div>`).join(''));
+     put('summary',[['Working bank installed',m(b.name,0),kw(b.pc)+' converter'],['Accessible energy',m(b.use,3),'Before discharge losses'],['Backup used',m(z.draw),alt?kw(alt)+' available':'Supply off'],['Unserved demand',m(z.gap),dec?'December':'Complete record']].map(([s,x,k])=>`<div><span>${s}</span><strong>${x}</strong><small>${k}</small></div>`).join(''));
      get('context').textContent=(dec?'December · daily':earth?'Monthly':w==='Moon'?'12 periods · 8,505 h':'12 periods · 16,488 h')+' / '+(z.pv===0?'No solar':fmt(n,0)+' × 440 W');
-     put('plot',plot(z,b.use,dec,earth,fmt));
+     const moon=w==='Moon';
+     const cycle=moon&&span.startsWith('cycle')?Number(span.slice(5)):0;
+     put('plot',moon?Night19.draw(d,label,cycle,b.use,fmt):plot(z,b.use,dec,earth,fmt));
+     document.getElementById('n19extra').innerHTML=moon?`<details><summary>Period minima and backup · all 12 cycles</summary>${plot(z,b.use,false,false,fmt)}</details>`:'';
+     document.getElementById('n19why').innerHTML=moon?Night19.describe(d,fmt):'';
+     if(cycle)get('context').textContent='Cycle '+cycle+' of 12 · summary totals use the full record';
      put('caption',`<p>${info[label]} ${dec?'The battery carries November’s closing charge into December.':'Start and end charge match over a repeating record.'} The chart shows the working bank only.</p>
      <p>Over the complete record, an empty start leaves ${m(v.empty)} to supply before backup. ${Math.abs(v.empty-v.gap)<.1?'The repeating case needs the same amount.':'With the previous cycle’s closing charge, that falls to '+m(v.gap)+'.'}${v.recharge!==null?' After the first minimum, the battery takes '+fmt(v.recharge,0)+' hours to reach full accessible charge.':' The battery never returns to full charge.'}</p>`);
      get('verdict').textContent=z.gap>.01?'Demand exceeds supply':z.draw>.01?'Backup fills the gap':'Every hour covered';
-     put('result',metrics([['Load',m(z.q)],['Solar AC',m(z.pv)],['Start → end',fmt(z.start/1000,2)+' → '+m(z.end)],['Minimum charge',m(z.min)],['Peak backup need',fmt(z.peak,1)+' kW'],['Before backup',m(z.need)],['After backup',m(z.gap)]]));
+     put('result',metrics([['Load',m(z.q)],['Solar AC',m(z.pv)],['Start → end',fmt(z.start/1000,2)+' → '+m(z.end)],['Minimum charge',m(z.min)],['Peak backup need',fmt(z.peak,1)+' kW'],['Need before backup',m(z.need)],['Left unserved',m(z.gap)]]));
      get('note').textContent=(v.low===null?'With this supply and converter, a larger battery alone cannot close the recurring gap. ':'')+(alt?'The alternate source serves the remaining load directly. Its availability is hypothetical.':'Select an alternate source to see the remaining shortfall.');
      const A=e['Each protected installed kWh'],N=e['Transition installed kWh'];
      put('reserve',`<p>Immediate isolation uses up to <b>${m(e['Core kWh'])}</b>. Keeping humidity control on for six hours before 66 hours of isolation raises that 72-hour requirement to <b>${m(e['Mixed kWh'])}</b>. Each bank below is sized independently of the working battery.</p>
@@ -80,7 +85,7 @@ const Battery18=(()=>{
       const w=val('world'),b=B18[w][val('depth')],labels=names(w),c=val('weather'),a=val('alt'),p=val('period');
       put('weather',choices(Object.keys(b.cases).map(k=>[k,labels[k]]),c in b.cases?c:'Base'));
       put('alt',choices([[0,'None'],[150,'150 kW'],[b.rated,kw(b.rated)+' · trial rating']],a>150?b.rated:+a));
-      put('period',choices(w==='Earth'?[['dec','December'],['all','Full year']]:[['all','Full record']],w==='Earth'&&p!=='all'?'dec':'all'));
+      put('period',choices(w==='Earth'?[['dec','December'],['all','Full year']]:w==='Moon'?[['all','All 12 cycles'],...Array.from({length:12},(_,i)=>['cycle'+(i+1),'Cycle '+(i+1)])]:[['all','Full record']],w==='Earth'&&p!=='all'?'dec':w==='Moon'&&p.startsWith('cycle')?p:'all'));
       render();
    }
    for(const k of ['world','depth','weather','alt','period'])get(k).onchange=['world','depth'].includes(k)?reset:render;

@@ -29,10 +29,10 @@ near(app.summary(data.Moon[12],'Base','all',0).gap,28166.314);
 near(app.summary(data.Moon[12],'Extra rows','all',0).gap,0);
 near(app.summary(data.Mars[12],'Adverse','all',0).gap,227794.587);
 const s=read('website/main.js'),q=read('REVIEW_QUEUE.md').trim().split('\n').slice(6);
-assert.ok(s.includes('const reviewed=18;')&&s.indexOf('Structural study (FEA)')<s.indexOf('Airflow study (CFD)'));
-assert.equal(q.length,12);
-for(let i=0;i<12;i++)assert.ok(q[i].startsWith('| '+(i+1)+' | '+(i+19)+' | '));
-assert.ok(q[0].includes('(FEA)')&&q[1].includes('(CFD)'));
+assert.ok(/const reviewed=(19|2[0-9]|30);/.test(s)&&s.indexOf('Structural study (FEA)')<s.indexOf('Airflow study (CFD)'));
+const count=+s.match(/const reviewed=(\d+);/)[1];assert.equal(q.length,30-count);
+for(let i=0;i<q.length;i++)assert.ok(q[i].startsWith('| '+(i+1)+' | '+(i+count+1)+' | '));
+if(count===19)assert.ok(q[0].includes('(CFD)'));
 for(const [id,...r]of M.Mission_requirements){
  if(['R07','R25','R26','R35'].includes(id))assert.ok(r.at(-1).split(' ').includes('19'));
  if(['R13','R14'].includes(id))assert.ok(r.at(-1).split(' ').includes('20'));

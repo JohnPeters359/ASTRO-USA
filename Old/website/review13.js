@@ -32,7 +32,7 @@ const Review13=(()=>{
     <section class="paper zafter"><h2>Lunar operating conditions</h2>
     <p>NASA’s reference surface habitat includes 8.2 and 10.2 psia. Both fall inside the design range. The team still needs to select a crew atmosphere and evaluate oxygen partial pressure, fire risk, decompression, isolation and rescue. Physical mock-ups remain at ordinary room pressure.</p>
     <p>These estimates use a 2.03 m reference radius. For a closed cylinder, hoop force per unit length equals the pressure difference times the radius. Axial force per unit length is half that value. End and hatch loads use projected area. The full end and closed hatch are separate comparisons. A hatch between equal-pressure rooms sees zero differential.</p>
-    <p>Stage 20 must combine pressure, thermal cycles, support reactions, local imperfections and cover loads. Soil weight cannot be subtracted uniformly from gas pressure. No material strength has been assumed.</p>
+    <p>Stage 19 must combine pressure, thermal cycles, support reactions, local imperfections and cover loads. Soil weight cannot be subtracted uniformly from gas pressure. No material strength has been assumed.</p>
     <div class="zlinks">${outside(sources[1][3],'NASA lunar reference') }${outside(sources[5][3],'ASME PVHO-1') }${csv('Pressure-sources','Sources') }${a('#habitat/air/inventory','Compare breathing atmospheres') }${a('#site/zucrow/cover','Inspect the mound')}</div></section>`,actions());
    function update(){
      const i=+el('pin13').value,j=+el('pout13').value,pin=points[i][1],pout=env[j][1];
