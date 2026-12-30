@@ -6,6 +6,8 @@ The site runs from the repository root. It uses plain HTML, CSS and JavaScript, 
 
 [Stage 13](../waste/README.md) adds the shared material and level cover controls, the pressure load comparison and the recovery study. Check #site/zucrow/cover, #habitat/assembly/zucrow/cover, #habitat/pressure and #habitat/waste. Run node tools/waste/check.cjs after updating the manifest.
 
+[Stage 15](../thermal/README.md) adds `#habitat/cookbook` with day, meal and cooked yield controls, and `#habitat/thermal` with two layouts, three worlds, three cover selections and four chart windows. Run `node tools/thermal/check.cjs` and `python -B tools/thermal/check.py` after rebuilding. Generated public files sit under `primary-habitat/galley` and `primary-habitat/thermal`. Preserve previous website bytes in `Old/` at their original relative paths in GitHub only.
+
 [Stage 14](../air/README.md) adds the air model, Earth service risers and failure review. Check #habitat/air, #habitat/air/inventory, #habitat/air/routes and #habitat/air/backup. Run `node tools/air/check.cjs` after regenerating the air package.
 
 ## Publication and archive

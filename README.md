@@ -13,15 +13,23 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The explorer is public. The source repository is private. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
+## Stage 15 · Heating, cooling and crew meals
+
+**15 of 30 stages released.** [Thermal explorer](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/thermal) · [Interactive cookbook](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/cookbook) · [Stage 16 electrical review next](REVIEW_QUEUE.md)
+
+The [36-page crew cookbook](primary-habitat/galley/ASTRO-USA_Crew_Cookbook.pdf) divides the P07 basket into 28 recipes for six. The seven daily menus use the same raw weights, with 3,035 kcal per person before processing losses. Use the [pull list](primary-habitat/galley/Weekly-pull.csv) and check actual stock between harvests. Test at normal Earth pressure with approved ingredients and equipment. Dietitian review, iron reduction and additional nutrient supplies remain open.
+
+The [thermal report](primary-habitat/thermal/ASTRO-USA_Thermal15.pdf) compares exposed and level-covered P07 and P05 across three destinations. In the synthetic Purdue year the first 12 inches above the hub cut peak heating from 120 to 27 kW but increased annual conditioning electricity from 513 to 563 MWh. The comparison assumes a 22 °C setpoint, simultaneous recovery and a running farm. See [methods and limitations](tools/thermal/README.md), [summary package](primary-habitat/thermal/Stage15-Review.zip), [hourly files](primary-habitat/thermal) and [electrical inputs](primary-habitat/thermal/Stage16-handoff.csv).
+
 ## Stage 14 · Ventilation and air management
 
-**14 of 30 stages released.** [Crop cycle](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/air) · [Atmosphere and losses](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/air/inventory) · [Air routes](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/air/routes) · [Failure review](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/air/backup)
+[Crop cycle](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/air) · [Atmosphere and losses](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/air/inventory) · [Air routes](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/air/routes) · [Failure review](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/air/backup)
 
 The six-person P07 model averages 99.55% of crew oxygen demand over 90 days with ideal transfer and the assumed crop response. Only 78.91% overlaps within the same 15 minutes. The mission needs 2.01 kg additional O₂ and 71.51 kg additional CO₂ before leakage, plus 1.77 kg O₂ and 2.36 kg CO₂ of working storage at constant makeup. A 1% gross oxygen transfer loss cuts modeled supply to 95.98%. Chamber measurements and a qualified atmosphere system are still needed.
 
 The proposed A and B paths use different gallery junctions for 82 bays and the hub. Core fallback adds a fourth CO₂ unit to support two independently powered pairs. Neither loop has passed installed flow, containment, cooling or power tests. Pressure extremes remain structural cases. Neither proposed lunar atmosphere has approval for crew use.
 
-[Seven sheets](primary-habitat/air/ASTRO-USA_Air14.pdf) · [Drawings and calculations](primary-habitat/air/Stage14-Review.zip) · [Methods and tests](tools/air/README.md) · [Next up, Stage 15 thermal model](REVIEW_QUEUE.md)
+[Seven sheets](primary-habitat/air/ASTRO-USA_Air14.pdf) · [Drawings and calculations](primary-habitat/air/Stage14-Review.zip) · [Methods and tests](tools/air/README.md)
 
 ## Stage 13 · Level cover, pressure loads and waste recovery
 

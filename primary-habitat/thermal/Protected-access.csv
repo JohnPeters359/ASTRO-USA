@@ -1,0 +1,23 @@
+﻿Tag,X m,Y m,Cut width m,Cut depth m,Requirement
+C-X2A,-15.0,-16.75,12.0,4.6,Keep entire cut open. No thermal hardware allocated here.
+C-X2B,15.0,-16.75,12.0,4.6,Keep entire cut open. No thermal hardware allocated here.
+C-X5A,-15.0,16.75,12.0,4.6,Keep entire cut open. No thermal hardware allocated here.
+C-X5B,15.0,16.75,12.0,4.6,Keep entire cut open. No thermal hardware allocated here.
+W-X1A,-38.0,-34.25,4.6,16.0,Keep entire cut open. No thermal hardware allocated here.
+W-X1B,-38.0,34.25,4.6,16.0,Keep entire cut open. No thermal hardware allocated here.
+W-X3A,-63.0,-34.25,4.6,16.0,Keep entire cut open. No thermal hardware allocated here.
+W-X3B,-63.0,34.25,4.6,16.0,Keep entire cut open. No thermal hardware allocated here.
+E-X1A,38.0,34.25,4.6,16.0,Keep entire cut open. No thermal hardware allocated here.
+E-X1B,38.0,-34.25,4.6,16.0,Keep entire cut open. No thermal hardware allocated here.
+E-X3A,63.0,34.25,4.6,16.0,Keep entire cut open. No thermal hardware allocated here.
+E-X3B,63.0,-34.25,4.6,16.0,Keep entire cut open. No thermal hardware allocated here.
+S-X1A,34.25,-40.0,12.0,4.6,Keep entire cut open. No thermal hardware allocated here.
+S-X1B,-34.25,-40.0,12.0,4.6,Keep entire cut open. No thermal hardware allocated here.
+S-X3A,34.25,-65.0,12.0,4.6,Keep entire cut open. No thermal hardware allocated here.
+S-X3B,-34.25,-65.0,12.0,4.6,Keep entire cut open. No thermal hardware allocated here.
+DOCK,0.0,44.24,11.0,15.0,Keep entire cut open. No thermal hardware allocated here.
+IA,-8.25,16.75,,,Earth only. 1.996 m above deep cover. Preserve service strip.
+IB,8.25,29.25,,,Earth only. 1.996 m above deep cover. Preserve service strip.
+EA,-8.25,-29.25,,,Earth only. 3.496 m above deep cover. Preserve service strip.
+EB,8.25,-16.75,,,Earth only. 3.496 m above deep cover. Preserve service strip.
+SG,0,-23,,,Earth only. 3.496 m above deep cover. Preserve service strip.

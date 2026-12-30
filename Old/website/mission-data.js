@@ -1125,7 +1125,7 @@ const MISSION = {
    "Airlock and atmosphere retention",
    "All",
    "04 05 12",
-   "Design airlock, docking sleeve and isolation barriers for signed differential loads, including one side depressurized. The mock-up remains at room pressure.",
+   "Stage 14 uses a 20.09 m³ outer lock proxy and 0, 1 or 2 cycles per day. Signed differential, pump-back and leak ratings remain unverified. Mock-up at room pressure only.",
    "Test pressure isolation, transfer and dust boundaries. Account separately for O2, N2 and other gas losses to leakage, cycling, purges and sampling with measured pump-back and makeup.",
    "Air and HVAC",
    "T22 T23",
@@ -1136,8 +1136,8 @@ const MISSION = {
    "Atmosphere and fallback",
    "All",
    "05 08 12",
-   "Compare lunar 8.2 and 10.2 psia references within the 0.5–2.0 atm absolute structural range. Crew atmosphere, fire safety and decompression remain open.",
-   "Balance crew, plants, fungi, reactor gas loads and buffer storage at peaks and lights-off. Demonstrate independent ventilation, contaminant control and local alarms with research offline.",
+   "The 90-day P07 estimate averages 99.55% O2 before transfer losses. Compare 8.2 and 10.2 psia within the 0.5–2.0 atm absolute structural envelope. Medical, fire and decompression reviews remain open.",
+   "Measure plant and process gas exchange, working buffers and losses. Demonstrate clean gas transfer, two independent air trains, local alarms and 72-hour reserves under failed power, cooling and research conditions.",
    "Air and HVAC",
    "T23",
    "14"
@@ -1821,7 +1821,7 @@ const MISSION = {
   ],
   [
    "primary-habitat/mission/Mission_requirements.csv",
-   11397
+   11484
   ],
   [
    "primary-habitat/mission/Site_scenarios.csv",

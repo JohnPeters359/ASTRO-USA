@@ -1147,8 +1147,8 @@ const MISSION = {
    "Thermal control",
    "All",
    "03 05 08",
-   "The exterior is opaque. Crop and equipment heat vary with the schedule.",
-   "Check cold-start and peak cooling including dehumidification, lighting, door cycles, outages and condensate. Use Indiana cold snaps, lunar shadow and Mars seasonal conditions separately.",
+   "Stage 15 compares the opaque ZR7 and ZR1 at 22 °C in three environments and three cover states. It includes farm loads, the seven-day galley schedule, vapor, air exchange, recovery, outages and cold start.",
+   "Verify local weather, soil contact, thermal bridges, moisture, equipment COP and recovery, door cycling, cold starts, protected rejection surfaces and full loss of power with measured data. Reconcile the hourly loads with Stage 16.",
    "Thermal",
    "T18 T23",
    "15"
@@ -1821,7 +1821,7 @@ const MISSION = {
   ],
   [
    "primary-habitat/mission/Mission_requirements.csv",
-   11484
+   11666
   ],
   [
    "primary-habitat/mission/Site_scenarios.csv",

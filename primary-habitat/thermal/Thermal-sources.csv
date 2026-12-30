@@ -1,0 +1,12 @@
+﻿Source,Use,Link
+NOAA NCEI,"1991–2020 monthly normals, Purdue University Airport USW00014835",https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&endDate=9996-12-31&format=pdf&startDate=0001-01-01&stations=USW00014835
+EnergyPlus 24.1,Exterior surface heat balance and longwave exchange,https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.1.0/EngineeringReference.pdf#page=93
+NASA Science,"Lunar day and night temperatures, shadow",https://science.nasa.gov/moon/weather-on-the-moon/
+NASA NTRS 20230015518,"Apollo conductivity by depth, lunar soil",https://ntrs.nasa.gov/citations/20230015518
+NASA Science,"Mars day, year, atmosphere and seasons",https://science.nasa.gov/mars/facts/
+"Grott et al., 2021","InSight local Martian soil conductivity, DOI 10.1029/2021JE006861",https://doi.org/10.1029/2021JE006861
+NASA NTRS 19910057365,Mars solar input and dust,https://ntrs.nasa.gov/citations/19910057365
+NASA thermal systems,"Radiation, optical properties and view factors",https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/
+"Graamans et al., 2017",Crop transpiration and energy balance in a plant factory,https://doi.org/10.1016/j.agsy.2017.01.003
+NASA NTRS 20230007338,Dust and thermal-control surfaces,https://ntrs.nasa.gov/citations/20230007338
+NASA GSFC,29.53-day lunar cycle,https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question3.html
