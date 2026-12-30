@@ -144,7 +144,7 @@ function layoutStudy(host){
     <div class="subnav">${outside(docs+'.pdf#page=13','Door detail · A-212')}${download(prefix+'End-doors.csv','Door schedule')}${download(prefix+'Exit-transitions.csv','Exit changes')}</div>
    </section>
    <section class="paper"><h2>What fits in this footprint?</h2><div id="lmSpace"></div>
-    <p>These plans compare all options on a common 90 × 70 m pad. The <a href="#habitat/assembly/zucrow">Zucrow assembly</a> reserves 90 × 76 m for additional access. Neither arrangement fits the current ADM reservation. Keep Mission Control in ADM or in a separate building on the larger plots.</p>
+    <p>These plans compare all options on a common 90 × 70 m pad. The <a href="#habitat/assembly/zucrow">Zucrow assembly</a> now reserves 148 × 132 m for the P07 habitat and rover apron. Neither arrangement fits the current ADM reservation. Keep Mission Control in ADM or in a separate building on the larger plots.</p>
     <div class="subnav"><a class="textlink" href="#site">Compare sites</a><a class="textlink" href="#mission/launch">Check transport</a>${download(prefix+'Wall-farms.csv','Wall farms')}</div>
    </section>
   </div>

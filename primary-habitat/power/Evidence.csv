@@ -1,0 +1,12 @@
+﻿Review,Open issue,Required evidence
+Utility,Service capacity at Zucrow unknown,"Utility and campus approval, point of connection, available fault current, phase and grounding basis."
+Protection,No voltage class or cable schedule released,"Responsible electrical engineer to select system voltages, conductor ampacity and routing, physical separation, wet protection, ground fault and arc hazard controls."
+Selectivity,Branch names designate load groups,"Fault, coordination, interrupting duty, voltage drop, touch safety and protection study for each supply state. Include inverter-limited faults."
+Common causes,Two labels do not prove independence,"Trace physically independent energy sources, breakers, transfer controls, distribution, sensing, cooling and rejection. Verify fire and flooding separation."
+Air,Loss of either bus and delayed response,"Demonstrate either train with people excluded, independent gas assessment and logged loss of the other train. Check peak CO2 and byproducts, standby storage and purity."
+Isolation,No verified 6 h transition,"Show pressure isolation, water shutoff, crop decay response, heating loss, condensation, freeze damage, cleanup and recovery. No crew drill on this basis."
+Starts,Hourly power masks peaks,"Meter driver inrush, power factor, phase imbalance, harmonics, UPS bypass, motor start and hot restart. Replay a blinded schedule restoration."
+Heating,Cold-start screen exceeds operating peak,"Determine thermal startup strategy, actual mass, allowed ramp, other simultaneous loads and preconditioning supply before specifying capacity."
+Solar and batteries,"No solar, utility or stored-energy performance credited","Use Stage 17 irradiance and Stage 18 temperature, usable energy, aging, reserve and recharge data. Include auxiliary and standby draw."
+Facilities,48 m² ground control allowance and rover loads provisional,"Obtain metered duty and charger, facility HVAC and enclosure information. Maintain access to cutouts, escape lanes and protected equipment."
+Test authority,"No energized work, occupancy or flight release","Professional review and approval of safety controls, campus procedures, equipment listings, isolation, clearances, transfer tests and emergency response."

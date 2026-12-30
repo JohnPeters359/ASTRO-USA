@@ -1,0 +1,199 @@
+﻿Panel,Branch,Bay,Crop,Function,kW on,Hours daily,Local start,Daily kWh,Disposition
+FW,01L,F-W01,White flour,LED bank,6.633,20.0,15.0,132.66,Shed after wing isolation
+FW,01P,F-W01,White flour,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,01C,F-W01,White flour,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FW,02L,F-W02,White rice,LED bank,5.742,12.0,10.0,68.904,Shed after wing isolation
+FW,02P,F-W02,White rice,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,02C,F-W02,White rice,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FW,03L,F-W03,Peanuts,LED bank,3.762,12.0,7.0,45.144,Shed after wing isolation
+FW,03P,F-W03,Peanuts,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,03C,F-W03,Peanuts,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FW,04L,F-W04,Peanuts,LED bank,3.96,12.0,8.0,47.52,Shed after wing isolation
+FW,04P,F-W04,Peanuts,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,04C,F-W04,Peanuts,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FW,05L,F-W05,Turnip greens,LED bank,2.8875,16.0,1.0,46.2,Shed after wing isolation
+FW,05P,F-W05,Turnip greens,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,05C,F-W05,Turnip greens,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FW,06L,F-W06,Dry soybeans,LED bank,6.0225,12.0,19.0,72.27,Shed after wing isolation
+FW,06P,F-W06,Dry soybeans,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,06C,F-W06,Dry soybeans,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FW,07L,F-W07,Dry soybeans,LED bank,6.357083,12.0,20.0,76.285,Shed after wing isolation
+FW,07P,F-W07,Dry soybeans,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,07C,F-W07,Dry soybeans,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FW,08L,F-W08,White flour,LED bank,6.2645,20.0,18.0,125.29,Shed after wing isolation
+FW,08P,F-W08,White flour,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,08C,F-W08,White flour,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FW,09L,F-W09,White rice,LED bank,5.742,12.0,12.0,68.904,Shed after wing isolation
+FW,09P,F-W09,White rice,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,09C,F-W09,White rice,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FW,10L,F-W10,Peanuts,LED bank,3.762,12.0,9.0,45.144,Shed after wing isolation
+FW,10P,F-W10,Peanuts,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,10C,F-W10,Peanuts,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FW,11L,F-W11,Peanuts,LED bank,3.96,12.0,11.0,47.52,Shed after wing isolation
+FW,11P,F-W11,Peanuts,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,11C,F-W11,Peanuts,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FW,12L,F-W12,Tomatoes,LED bank,3.1845,12.0,4.0,38.214,Shed after wing isolation
+FW,12P,F-W12,Tomatoes,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,12C,F-W12,Tomatoes,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FW,13L,F-W13,Potatoes,LED bank,4.932125,16.0,20.0,78.914,Shed after wing isolation
+FW,13P,F-W13,Potatoes,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,13C,F-W13,Potatoes,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FW,14L,F-W14,Dry soybeans,LED bank,6.357083,12.0,22.0,76.285,Shed after wing isolation
+FW,14P,F-W14,Dry soybeans,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,14C,F-W14,Dry soybeans,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FW,15L,F-W15,White flour,LED bank,6.2645,20.0,21.0,125.29,Shed after wing isolation
+FW,15P,F-W15,White flour,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,15C,F-W15,White flour,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FW,16L,F-W16,White rice,LED bank,5.742,12.0,14.0,68.904,Shed after wing isolation
+FW,16P,F-W16,White rice,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,16C,F-W16,White rice,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FW,17L,F-W17,White rice,LED bank,5.742,12.0,16.0,68.904,Shed after wing isolation
+FW,17P,F-W17,White rice,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,17C,F-W17,White rice,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FW,18L,F-W18,Peanuts,LED bank,3.96,12.0,12.0,47.52,Shed after wing isolation
+FW,18P,F-W18,Peanuts,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,18C,F-W18,Peanuts,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FW,19L,F-W19,Peanuts,LED bank,3.96,12.0,13.0,47.52,Shed after wing isolation
+FW,19P,F-W19,Peanuts,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,19C,F-W19,Peanuts,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FW,20L,F-W20,Potatoes,LED bank,4.932125,16.0,1.0,78.914,Shed after wing isolation
+FW,20P,F-W20,Potatoes,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,20C,F-W20,Potatoes,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FW,21L,F-W21,Dry soybeans,LED bank,6.357083,12.0,23.0,76.285,Shed after wing isolation
+FW,21P,F-W21,Dry soybeans,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,21C,F-W21,Dry soybeans,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FW,22L,F-W22,Dry soybeans,LED bank,6.357083,12.0,1.0,76.285,Shed after wing isolation
+FW,22P,F-W22,Dry soybeans,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FW,22C,F-W22,Dry soybeans,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,01L,F-E01,Turnip greens,LED bank,2.8875,16.0,9.0,46.2,Shed after wing isolation
+FE,01P,F-E01,Turnip greens,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,01C,F-E01,Turnip greens,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,02L,F-E02,Dry soybeans,LED bank,6.357083,12.0,3.0,76.285,Shed after wing isolation
+FE,02P,F-E02,Dry soybeans,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,02C,F-E02,Dry soybeans,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,03L,F-E03,Dry soybeans,LED bank,6.357083,12.0,4.0,76.285,Shed after wing isolation
+FE,03P,F-E03,Dry soybeans,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,03C,F-E03,Dry soybeans,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,04L,F-E04,White flour,LED bank,6.633,20.0,0.0,132.66,Shed after wing isolation
+FE,04P,F-E04,White flour,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,04C,F-E04,White flour,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,05L,F-E05,White rice,LED bank,5.742,12.0,18.0,68.904,Shed after wing isolation
+FE,05P,F-E05,White rice,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,05C,F-E05,White rice,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,06L,F-E06,Peanuts,LED bank,3.762,12.0,15.0,45.144,Shed after wing isolation
+FE,06P,F-E06,Peanuts,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,06C,F-E06,Peanuts,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,07L,F-E07,Peanuts,LED bank,3.96,12.0,16.0,47.52,Shed after wing isolation
+FE,07P,F-E07,Peanuts,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,07C,F-E07,Peanuts,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,08L,F-E08,Tomatoes,LED bank,3.1845,12.0,12.0,38.214,Shed after wing isolation
+FE,08P,F-E08,Tomatoes,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,08C,F-E08,Tomatoes,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,09L,F-E09,Potatoes,LED bank,4.932125,16.0,6.0,78.914,Shed after wing isolation
+FE,09P,F-E09,Potatoes,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,09C,F-E09,Potatoes,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,10L,F-E10,Dry soybeans,LED bank,6.357083,12.0,6.0,76.285,Shed after wing isolation
+FE,10P,F-E10,Dry soybeans,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,10C,F-E10,Dry soybeans,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,11L,F-E11,White flour,LED bank,6.633,20.0,3.0,132.66,Shed after wing isolation
+FE,11P,F-E11,White flour,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,11C,F-E11,White flour,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,12L,F-E12,White rice,LED bank,5.742,12.0,19.0,68.904,Shed after wing isolation
+FE,12P,F-E12,White rice,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,12C,F-E12,White rice,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,13L,F-E13,White rice,LED bank,5.742,12.0,21.0,68.904,Shed after wing isolation
+FE,13P,F-E13,White rice,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,13C,F-E13,White rice,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,14L,F-E14,Peanuts,LED bank,3.96,12.0,17.0,47.52,Shed after wing isolation
+FE,14P,F-E14,Peanuts,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,14C,F-E14,Peanuts,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,15L,F-E15,Peanuts,LED bank,3.96,12.0,18.0,47.52,Shed after wing isolation
+FE,15P,F-E15,Peanuts,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,15C,F-E15,Peanuts,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,16L,F-E16,Potatoes,LED bank,4.642,16.0,10.0,74.272,Shed after wing isolation
+FE,16P,F-E16,Potatoes,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,16C,F-E16,Potatoes,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,17L,F-E17,Dry soybeans,LED bank,6.357083,12.0,7.0,76.285,Shed after wing isolation
+FE,17P,F-E17,Dry soybeans,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,17C,F-E17,Dry soybeans,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,18L,F-E18,Dry soybeans,LED bank,6.357083,12.0,9.0,76.285,Shed after wing isolation
+FE,18P,F-E18,Dry soybeans,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,18C,F-E18,Dry soybeans,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,19L,F-E19,White rice,LED bank,5.544,12.0,23.0,66.528,Shed after wing isolation
+FE,19P,F-E19,White rice,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,19C,F-E19,White rice,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,20L,F-E20,White rice,LED bank,5.742,12.0,1.0,68.904,Shed after wing isolation
+FE,20P,F-E20,White rice,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,20C,F-E20,White rice,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,21L,F-E21,Peanuts,LED bank,3.762,12.0,20.0,45.144,Shed after wing isolation
+FE,21P,F-E21,Peanuts,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,21C,F-E21,Peanuts,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FE,22L,F-E22,Peanuts,LED bank,3.96,12.0,21.0,47.52,Shed after wing isolation
+FE,22P,F-E22,Peanuts,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FE,22C,F-E22,Peanuts,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,01L,F-S01,White rice,LED bank,5.742,12.0,3.0,68.904,Shed after wing isolation
+FS,01P,F-S01,White rice,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,01C,F-S01,White rice,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,02L,F-S02,Peanuts,LED bank,3.96,12.0,22.0,47.52,Shed after wing isolation
+FS,02P,F-S02,Peanuts,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,02C,F-S02,Peanuts,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,03L,F-S03,Peanuts,LED bank,3.96,12.0,23.0,47.52,Shed after wing isolation
+FS,03P,F-S03,Peanuts,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,03C,F-S03,Peanuts,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,04L,F-S04,Turnip greens,LED bank,2.8875,16.0,17.0,46.2,Shed after wing isolation
+FS,04P,F-S04,Turnip greens,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,04C,F-S04,Turnip greens,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,05L,F-S05,Dry soybeans,LED bank,6.357083,12.0,11.0,76.285,Shed after wing isolation
+FS,05P,F-S05,Dry soybeans,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,05C,F-S05,Dry soybeans,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,06L,F-S06,Dry soybeans,LED bank,6.357083,12.0,12.0,76.285,Shed after wing isolation
+FS,06P,F-S06,Dry soybeans,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,06C,F-S06,Dry soybeans,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,07L,F-S07,White flour,LED bank,6.633,20.0,6.0,132.66,Shed after wing isolation
+FS,07P,F-S07,White flour,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,07C,F-S07,White flour,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,08L,F-S08,White rice,LED bank,5.742,12.0,5.0,68.904,Shed after wing isolation
+FS,08P,F-S08,White rice,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,08C,F-S08,White rice,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,09L,F-S09,Peanuts,LED bank,3.762,12.0,1.0,45.144,Shed after wing isolation
+FS,09P,F-S09,Peanuts,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,09C,F-S09,Peanuts,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,10L,F-S10,Peanuts,LED bank,3.96,12.0,2.0,47.52,Shed after wing isolation
+FS,10P,F-S10,Peanuts,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,10C,F-S10,Peanuts,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,11L,F-S11,Tomatoes,LED bank,3.538333,12.0,20.0,42.46,Shed after wing isolation
+FS,11P,F-S11,Tomatoes,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,11C,F-S11,Tomatoes,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,12L,F-S12,Dry soybeans,LED bank,6.0225,12.0,14.0,72.27,Shed after wing isolation
+FS,12P,F-S12,Dry soybeans,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,12C,F-S12,Dry soybeans,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,13L,F-S13,Dry soybeans,LED bank,6.357083,12.0,15.0,76.285,Shed after wing isolation
+FS,13P,F-S13,Dry soybeans,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,13C,F-S13,Dry soybeans,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,14L,F-S14,White flour,LED bank,6.2645,20.0,9.0,125.29,Shed after wing isolation
+FS,14P,F-S14,White flour,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,14C,F-S14,White flour,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,15L,F-S15,White rice,LED bank,5.742,12.0,6.0,68.904,Shed after wing isolation
+FS,15P,F-S15,White rice,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,15C,F-S15,White rice,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,16L,F-S16,Peanuts,LED bank,3.762,12.0,3.0,45.144,Shed after wing isolation
+FS,16P,F-S16,Peanuts,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,16C,F-S16,Peanuts,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,17L,F-S17,Peanuts,LED bank,3.96,12.0,4.0,47.52,Shed after wing isolation
+FS,17P,F-S17,Peanuts,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,17C,F-S17,Peanuts,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,18L,F-S18,Peanuts,LED bank,3.96,12.0,6.0,47.52,Shed after wing isolation
+FS,18P,F-S18,Peanuts,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,18C,F-S18,Peanuts,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,19L,F-S19,Potatoes,LED bank,4.932125,16.0,15.0,78.914,Shed after wing isolation
+FS,19P,F-S19,Potatoes,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,19C,F-S19,Potatoes,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,20L,F-S20,Dry soybeans,LED bank,6.357083,12.0,17.0,76.285,Shed after wing isolation
+FS,20P,F-S20,Dry soybeans,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,20C,F-S20,Dry soybeans,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,21L,F-S21,White flour,LED bank,6.2645,20.0,12.0,125.29,Shed after wing isolation
+FS,21P,F-S21,White flour,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,21C,F-S21,White flour,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation
+FS,22L,F-S22,White rice,LED bank,5.742,12.0,8.0,68.904,Shed after wing isolation
+FS,22P,F-S22,White rice,Ten tower pumps,0.33,24,0,7.92,Shed after wing isolation
+FS,22C,F-S22,White rice,Bay control allowance,0.04,24,0,0.96,Shed after wing isolation

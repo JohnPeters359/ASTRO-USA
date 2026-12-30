@@ -1,0 +1,83 @@
+﻿Tag,Zone,Function,X m,Y m,Shell yaw deg,Deck m,Levels,Trays
+C-A3,C,Hygiene and laundry,-8.25,23,0,1.5308,0,0
+C-A4,C,Wastewater collection,-8.25,-23,0,1.5308,0,0
+C-A5,C,Medical and exercise,-8.25,10.5,0,1.5308,0,0
+C-A6,C,"Power, air and controls",-2.75,-10.5,0,1.5308,0,0
+CQ-03,C,Crew quarters 5–6,8.25,23,0,1.5308,0,0
+ECL-01,C,Independent ECLSS,-8.25,-10.5,0,1.5308,0,0
+F-E01,E,Turnip greens,44.25,27.5,-90,1.5308,3,25
+F-E02,E,Dry soybeans,44.25,22.0,-90,1.5308,2,19
+F-E03,E,Dry soybeans,44.25,16.5,-90,1.5308,2,19
+F-E04,E,White flour,44.25,11.0,-90,1.5308,2,18
+F-E05,E,White rice,44.25,5.5,-90,1.5308,3,29
+F-E06,E,Peanuts,44.25,0.0,-90,1.5308,2,19
+F-E07,E,Peanuts,44.25,-5.5,-90,1.5308,2,20
+F-E08,E,Tomatoes,44.25,-11.0,-90,1.5308,2,9
+F-E09,E,Potatoes,44.25,-16.5,-90,1.5308,2,17
+F-E10,E,Dry soybeans,44.25,-22.0,-90,1.5308,2,19
+F-E11,E,White flour,44.25,-27.5,-90,1.5308,2,18
+F-E12,E,White rice,56.75,27.5,-90,1.5308,3,29
+F-E13,E,White rice,56.75,22.0,-90,1.5308,3,29
+F-E14,E,Peanuts,56.75,16.5,-90,1.5308,2,20
+F-E15,E,Peanuts,56.75,11.0,-90,1.5308,2,20
+F-E16,E,Potatoes,56.75,5.5,-90,1.5308,2,16
+F-E17,E,Dry soybeans,56.75,0.0,-90,1.5308,2,19
+F-E18,E,Dry soybeans,56.75,-5.5,-90,1.5308,2,19
+F-E19,E,White rice,56.75,-11.0,-90,1.5308,3,28
+F-E20,E,White rice,56.75,-16.5,-90,1.5308,3,29
+F-E21,E,Peanuts,56.75,-22.0,-90,1.5308,2,19
+F-E22,E,Peanuts,56.75,-27.5,-90,1.5308,2,20
+F-S01,S,White rice,27.5,-46.25,180,1.5308,3,29
+F-S02,S,Peanuts,22.0,-46.25,180,1.5308,2,20
+F-S03,S,Peanuts,16.5,-46.25,180,1.5308,2,20
+F-S04,S,Turnip greens,11.0,-46.25,180,1.5308,3,25
+F-S05,S,Dry soybeans,5.5,-46.25,180,1.5308,2,19
+F-S06,S,Dry soybeans,0.0,-46.25,180,1.5308,2,19
+F-S07,S,White flour,-5.5,-46.25,180,1.5308,2,18
+F-S08,S,White rice,-11.0,-46.25,180,1.5308,3,29
+F-S09,S,Peanuts,-16.5,-46.25,180,1.5308,2,19
+F-S10,S,Peanuts,-22.0,-46.25,180,1.5308,2,20
+F-S11,S,Tomatoes,-27.5,-46.25,180,1.5308,2,10
+F-S12,S,Dry soybeans,27.5,-58.75,180,1.5308,2,18
+F-S13,S,Dry soybeans,22.0,-58.75,180,1.5308,2,19
+F-S14,S,White flour,16.5,-58.75,180,1.5308,2,17
+F-S15,S,White rice,11.0,-58.75,180,1.5308,3,29
+F-S16,S,Peanuts,5.5,-58.75,180,1.5308,2,19
+F-S17,S,Peanuts,0.0,-58.75,180,1.5308,2,20
+F-S18,S,Peanuts,-5.5,-58.75,180,1.5308,2,20
+F-S19,S,Potatoes,-11.0,-58.75,180,1.5308,2,17
+F-S20,S,Dry soybeans,-16.5,-58.75,180,1.5308,2,19
+F-S21,S,White flour,-22.0,-58.75,180,1.5308,2,17
+F-S22,S,White rice,-27.5,-58.75,180,1.5308,3,29
+F-W01,W,White flour,-44.25,-27.5,90,1.5308,2,18
+F-W02,W,White rice,-44.25,-22.0,90,1.5308,3,29
+F-W03,W,Peanuts,-44.25,-16.5,90,1.5308,2,19
+F-W04,W,Peanuts,-44.25,-11.0,90,1.5308,2,20
+F-W05,W,Turnip greens,-44.25,-5.5,90,1.5308,3,25
+F-W06,W,Dry soybeans,-44.25,0.0,90,1.5308,2,18
+F-W07,W,Dry soybeans,-44.25,5.5,90,1.5308,2,19
+F-W08,W,White flour,-44.25,11.0,90,1.5308,2,17
+F-W09,W,White rice,-44.25,16.5,90,1.5308,3,29
+F-W10,W,Peanuts,-44.25,22.0,90,1.5308,2,19
+F-W11,W,Peanuts,-44.25,27.5,90,1.5308,2,20
+F-W12,W,Tomatoes,-56.75,-27.5,90,1.5308,2,9
+F-W13,W,Potatoes,-56.75,-22.0,90,1.5308,2,17
+F-W14,W,Dry soybeans,-56.75,-16.5,90,1.5308,2,19
+F-W15,W,White flour,-56.75,-11.0,90,1.5308,2,17
+F-W16,W,White rice,-56.75,-5.5,90,1.5308,3,29
+F-W17,W,White rice,-56.75,0.0,90,1.5308,3,29
+F-W18,W,Peanuts,-56.75,5.5,90,1.5308,2,20
+F-W19,W,Peanuts,-56.75,11.0,90,1.5308,2,20
+F-W20,W,Potatoes,-56.75,16.5,90,1.5308,2,17
+F-W21,W,Dry soybeans,-56.75,22.0,90,1.5308,2,19
+F-W22,W,Dry soybeans,-56.75,27.5,90,1.5308,2,19
+M-B8,C,Culinary mycoponics,8.25,-23,0,1.5308,0,0
+PK-01,C,Food inspection,8.25,10.5,0,1.5308,0,0
+PW-01,C,Clean water and reserves,2.75,-23,0,1.5308,0,0
+U-A3,C,Crew quarters 1–2,-2.75,23,0,1.5308,0,0
+U-A4,C,Crew quarters 3–4,2.75,23,0,1.5308,0,0
+U-A5,C,Research lab and repair,8.25,-10.5,0,1.5308,0,0
+U-A6,C,Crew terminal and supplies,2.75,-10.5,0,1.5308,0,0
+U-B4,C,Galley and dining,2.75,10.5,0,1.5308,0,0
+U-B5,C,Lounge and dry storage,-2.75,10.5,0,1.5308,0,0
+WT-01,C,Water recovery and isolation,-2.75,-23,0,1.5308,0,0

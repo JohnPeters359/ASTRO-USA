@@ -35,7 +35,7 @@ const Review15=(()=>{
     <div class="zgrid"><section class="zpanel"><div class="zey">P07   /   66 bays</div><h2>Pull list for six</h2>
       ${tbl(['Edible crop','Daily g','Week kg','Yield kg','Spare kg'],G.stock.map(v=>[v[0],fmt(v[1],0),...v.slice(2,5).map(n=>fmt(n,3))]))}
       <p>Each day uses all seven crops. Quantities vary by meal. The weekly yield is a farm average. Keep starter and outage stock available between harvests. The smallest weekly surplus is about 260 g of peanuts.</p>
-      <div class="zlinks">${a('#habitat/food','Crop plan')}${a('#habitat/water','Water budget')}${a('#habitat/thermal','Galley heat')}${download(K+'Weekly-pull.csv','Pantry CSV')}</div></section>
+      <div class="zlinks">${a('#habitat/food','Crop plan')}${a('#habitat/water','Water budget')}${a('#habitat/thermal','Galley heat')}${a('#habitat/electrical','Electrical demand')}${download(K+'Weekly-pull.csv','Pantry CSV')}</div></section>
      <section class="zpanel"><div id="g15dayinfo"></div><p>Includes soaking and cooking. Add drinking water, washing, extra simmer water and other losses separately. Cooking times and electricity are planning estimates that need kitchen trials.</p></section>
     </div>
     <section class="paper zafter"><h2>Print and plan</h2><p>The 36-page PDF includes the full rotation, one recipe per page, a preparation guide, nutrition estimates and a blank galley log.</p><div class="zlinks">${book()}${download(K+'Per-serving.csv','Nutrition CSV')}</div>${refList(G.refs)}</section>
@@ -84,7 +84,7 @@ const Review15=(()=>{
  function thermal({frame,metrics,fmt,a}){
     frame('Heating and cooling','thermal',`<div class="r15">
      <div class="r15controls">
-     ${menu('t15design','Habitat',[['ZR7','ZR7 P07 · 66 farm bays'],['ZR1','ZR1 P05 · 26 farm bays']],'ZR7')}
+     ${menu('t15design','Habitat',[['ZR7','ZR7 P07 · thermal reference'],['ZR1','ZR1 P05 · 26 farm bays']],'ZR7')}
      ${menu('t15world','Environment',[['Earth','Earth · Purdue'],['Moon','Moon'],['Mars','Mars']],'Earth')}
      ${menu('t15cover','Depth over hub',[[0,'Exposed'],[12,'12 in · 0.3048 m'],[36,'3 ft · 0.9144 m']],12)}
      ${menu('t15view','Time window',[['all','Seasonal means'],[0,'Peak heating'],[1,'Peak cooling'],[2,'Peak electricity']],'all')}
@@ -93,7 +93,7 @@ const Review15=(()=>{
      <section class="paper zafter"><h2>How the model works</h2>
      <p>Every hour, a windowless envelope exchanges heat with the sky, ground and surrounding air. The estimate holds rooms at 22 °C. Lighting, fans, crew, equipment and cooking add heat. Evaporation cools the rooms and shifts demand to the moisture coils. Recovered heat is limited to 75% of cooling and the simultaneous heating need. Electric trim supplies the rest. Cooling COP is 3.</p>
      <p>Earth uses synthetic days based on Purdue airport normals. The lunar case models 12 day and night cycles and Mars covers 687 Earth days. Annual comparisons scale mean power to 8,760 hours. Each peak is an hourly maximum. Fans are counted separately in total power. All cases need measured weather, materials, crop loads and equipment performance before design use.</p>
-     <div class="zlinks">${report()}${download(H+'Stage16-handoff.csv','Electrical inputs')}${a('#habitat/air','Air and humidity')}${a('#habitat/cookbook','Crew cookbook')}${a('#site/zucrow/cover','Covered site')}</div>
+     <div class="zlinks">${report()}${download(H+'Stage16-handoff.csv','Original thermal inputs')}${a('#habitat/electrical','Stage 16 electrical demand')}${a('#habitat/air','Air and humidity')}${a('#habitat/cookbook','Crew cookbook')}${a('#site/zucrow/cover','Covered site')}</div>
      <p>The package includes both reports and the summary CSVs. Use the case links above for hourly data.</p>${refList(T.refs)}</section>
     </div>`,report());
     function paint(){
@@ -117,7 +117,7 @@ const Review15=(()=>{
       <div class="zgrid"><section class="zpanel"><div class="zey">Side by side   /   ${w}</div><h2>Does cover help?</h2>
        ${tbl(['Hub cover','Heat kW','Cool kW','ZR7 MWh','ZR1 MWh'],group.map(t=>[t.level,fmt(t.m.heat),fmt(t.m.cool),...['ZR7','ZR1'].map(design=>fmt(T.runs.find(u=>u.id===design&&u.w===w&&t.d===u.d).m.annual))]))}
        <p>Thermal peaks are for ${id}. Both electricity columns compare annualized conditioning demand. ZR1 has a smaller farm and the same modeled galley. The cookbook assumes the ZR7 harvest.</p>
-       <p>${depth?`The level mound reaches ${fmt(6.09+r.d,3)} m above datum, leaving ${fmt(1.19+r.d,3)} m over a typical bay. Keep the rover approach, egress cuts and Earth risers clear.`:'The exposed case has no soil or regolith over the shell.'} The model uses ${fmt(T.areas[id==='ZR7'?0:1],0)} m² of envelope.</p>
+       <p>${depth?`The level mound reaches ${fmt(6.09+r.d,3)} m above datum, leaving ${fmt(1.19+r.d,3)} m over a typical bay. Keep the rover approach, egress cuts and Earth risers clear.`:'The exposed case has no soil or regolith over the shell.'} Stage 15 retains the original openings. The Stage 16 electrical cases use the P08 closure adjustment. The model uses ${fmt(T.areas[id==='ZR7'?0:1],0)} m² of envelope.</p>
        </section><aside class="zpanel"><div class="zey">Stress test</div><h2>${weather}</h2>
        ${earth?metrics(T.weather.filter(t=>t[0]===id&&+t[1]===r.d).flatMap(t=>[[t[2]+' heat',small(t[3])],[t[2]+' cooling',small(t[5])]])):metrics([['Weather peak heat',small(r.tests[1][1])],['Weather peak cooling',small(r.tests[1][2])],['Clean radiator',fmt(r.rad[0],0)+' m²'],['Dusty radiator',fmt(r.rad[1],0)+' m²']])}
        <p>${earth?'Separate 72-hour events reach −20 °F and 120 °F.':'The radiator estimates use the normal trace and separate clean and dusty surfaces. They assume a shaded 315 K panel and 85% sky view.'}</p>

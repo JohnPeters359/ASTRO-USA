@@ -19,21 +19,27 @@ const Terrain13=(()=>{
    if([0,.3048,.9144].includes(+d))depth=+d;
    try{sessionStorage.setItem('zr7.surface',JSON.stringify([world,depth]))}catch{}
  }
- function controls(force=false){
+ let reserve=false;
+ function controls(force=false,plan=false){
    if(force)set(world,.9144);
    return `<section class="zc13" aria-label="Surface and cover">
     <div class="zey">Rover course · Crew yard · Cover</div>
     <div class="zworld" role="group" aria-label="Surface material">${keys.map(k=>`<button type="button" data-world="${k}" aria-pressed="${k===world}"><i style="background:#${palettes[k].top}"></i>${k}</button>`).join('')}</div>
     <label class="zselect">Habitat cover<select id="zcoat">${[[0,'Exposed'],[.3048,'12 in · 0.3048 m'],[.9144,'3 ft · 0.9144 m']].map(([v,n])=>`<option value="${v}" ${depth===v?'selected':''}>${n}</option>`).join('')}</select></label>
+    ${plan?`<label class="future16" id="crestLabel" ${!depth?'hidden':''}><input type="checkbox" id="crest16" ${reserve?'checked':''}> Show future solar space on the mound</label>`:''}
     <div id="zcoatnote" aria-live="polite"></div></section>`;
  }
  function bind(change){
    for(const btn of document.querySelectorAll('[data-world]'))btn.onclick=()=>{set(btn.dataset.world,depth);change(false)};
+   const toggle=document.getElementById('crest16');
+   if(toggle)toggle.onchange=e=>{reserve=e.target.checked;change(false)};
    document.getElementById('zcoat').onchange=e=>{set(world,e.target.value);change(true)};
  }
  function note(hidden=false){
    const p=palettes[world],s=skin(depth);
    for(const btn of document.querySelectorAll('[data-world]'))btn.setAttribute('aria-pressed',String(btn.dataset.world===world));
+   const label=document.getElementById('crestLabel');
+   if(label)label.hidden=!depth;
    document.getElementById('zcoatnote').innerHTML=`<b>${p.name}</b> · ${s?(hidden?'Hidden for interior inspection. Return to the exterior for the full mound.':`One level top at ${s.z.toFixed(4)} m above grade. Cover measures ${s.depth.toFixed(4)} m at the hub and ${(s.z-4.9).toFixed(4)} m above the bay roofs.`):'The habitat is exposed.'}`;
  }
  function bermSVG(){
@@ -42,7 +48,8 @@ const Terrain13=(()=>{
    const outline=polys=>polys.map(q=>'M'+q.map(([x,y])=>x+','+(-y)).join('L')+'Z').join(' ');
    return `<g fill-rule="evenodd" stroke-linejoin="round" pointer-events="none"><title>${p.name} · one level top at ${s.z} m</title>
      <path d="${outline(s.foot)}" fill="#${p.bank1}" stroke="#${p.face}" stroke-width="0.7"/>
-     <path d="${outline(s.rim)}" fill="#${p.top}" stroke="#ffffff" stroke-opacity=".57" stroke-width=".55"/></g>`;
+     <path d="${outline(s.rim)}" fill="#${p.top}" stroke="#ffffff" stroke-opacity=".57" stroke-width=".55"/>
+     ${reserve?SOLAR16.areas.map(([zone,x,y,w,h])=>`<rect x="${x}" y="${-y-h}" width="${w}" height="${h}" fill="none" stroke="#fcf5d3" stroke-width="1.15" stroke-dasharray="3 2"><title>${zone} · future space only · zero panels</title></rect>`).join(''):''}</g>`;
  }
  function section(){
    const p=palettes[world],s=skin(depth),z=s?s.z:6.09,top=91-9*z,roof=91-9*4.9;
@@ -59,7 +66,7 @@ const Terrain13=(()=>{
     <text x="116" y="71">West farm</text><text x="554" y="71">East farm</text>
     <text x="335" y="112">Central hub · +6.09 m</text><text x="116" y="112">+4.90 m</text><text x="554" y="112">+4.90 m</text>
     </svg>
-    <p>${s?'The same surface covers all 82 rooms, the galleries, four tunnels and the north airlock. Openings reserve the dock and 16 exit landings.':'Select 12 inches or 3 feet for a single mound over the whole habitat.'} Material changes the appearance of the course, yard and mound. Support, drainage, ventilation and evacuation to grade still need engineering review.</p></div>`;
+    <p>${s?'The same surface covers all 82 rooms, the galleries, four tunnels and the north airlock. Openings reserve the dock and 14 perimeter landings. The top stays clear for future use.':'Select 12 inches or 3 feet for a single mound over the whole habitat.'} Material changes the appearance of the course, yard and mound. Support, drainage, ventilation and evacuation to grade still need engineering review.</p></div>`;
  }
  return {get world(){return world},get depth(){return depth},get colors(){return palettes[world]},controls,bind,skin,palettes,note,bermSVG,section};
 })();

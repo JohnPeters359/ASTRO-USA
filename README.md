@@ -13,9 +13,23 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The explorer is public. The source repository is private. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
+## Stage 16 · Electrical demand and distribution
+
+**16 of 30 stages released.** [Interactive power review](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/electrical) · [Electrical sheets](primary-habitat/power/ASTRO-USA_Power16.pdf) · [Review package](primary-habitat/power/Stage16-Review.zip) · [Methods](tools/power/README.md) · [Next up, Stage 17 solar design](REVIEW_QUEUE.md)
+
+[Current layout](primary-habitat/power/ASTRO-USA_Site16.pdf) · [P08 habitat STEP](primary-habitat/power/ASTRO-USA_ZR7_P08.zip) · [P04 site STEP](primary-habitat/power/ASTRO-USA_ZC01_P04.zip) · [P08 cover surfaces](primary-habitat/power/ZR7-P08-Level-Cover.zip) · [Site and deck DXF](primary-habitat/power/C-1601.dxf)
+
+P08 removes two enclosed pockets and the associated core doors. Path checks cover 82 bays and 14 perimeter landings. The maximum core route with one blocked segment rises to 64.5 m before travel to grade. Independent fire and access review remains open.
+
+P04 shows 3,120 proposed 440 W modules on each of PV1 and PV2. The combined 2.7456 MWp yields an estimated 3.86 GWh per year against 2.84 GWh of demand. The 12 in Purdue model is short by about 1.41 MWh per December day before storage losses. The level mound stays clear with 4,320 m² reserved for future study and no generation assigned. See [monthly comparison](primary-habitat/power/PV-months.csv).
+
+ZR7 P08 uses 5,183.54 kWh/day for the three farms before ventilation and thermal service. With a level 12 in cap above the hub at Purdue, the whole site averages 7,779 kWh/day at the supply inputs. It peaks at 358 kW in ordinary service and 438 kW under the scheduled stress case. Separate tests address all lamps starting together and cold heating. The original 4.4 kWp Mini-Hab system is a separate project.
+
+A single surviving core path needs 35.9 kW and up to 2.56 MWh over 72 hours after successful isolation. A six-hour wet farm shutdown followed by 66 hours of isolation raises that window to 4.31 MWh. The early transition depends on an alternate supply for wing HVAC. No service, storage, pressure or crew-safety claim follows from this screen. Use [hourly ZIPs](primary-habitat/power/) with the [solar and storage inputs](primary-habitat/power/Stage17-18-inputs.csv). Superseded site files are in `Old/` with their prior paths.
+
 ## Stage 15 · Heating, cooling and crew meals
 
-**15 of 30 stages released.** [Thermal explorer](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/thermal) · [Interactive cookbook](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/cookbook) · [Stage 16 electrical review next](REVIEW_QUEUE.md)
+[Thermal explorer](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/thermal) · [Interactive cookbook](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/cookbook)
 
 The [36-page crew cookbook](primary-habitat/galley/ASTRO-USA_Crew_Cookbook.pdf) divides the P07 basket into 28 recipes for six. The seven daily menus use the same raw weights, with 3,035 kcal per person before processing losses. Use the [pull list](primary-habitat/galley/Weekly-pull.csv) and check actual stock between harvests. Test at normal Earth pressure with approved ingredients and equipment. Dietitian review, iron reduction and additional nutrient supplies remain open.
 
@@ -35,23 +49,23 @@ The proposed A and B paths use different gallery junctions for 82 bays and the h
 
 [Covered Zucrow site](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/zucrow/cover) · [3D site](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/zucrow/cover) · [Pressure cases](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/pressure) · [Resource recovery](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/waste)
 
-The P07 site and habitat share Earth, Moon and Mars surface controls. The 12 in and 3 ft options create a single flat-topped mound across all 82 rooms and four tunnels. Depth is measured over the central hub. The north dock and 16 exit thresholds have access reservations. The toe reaches within 0.5 m of three pad edges. Grading, access from the two enclosed wells, supports and ventilation remain open.
+The P08 habitat and P04 site share Earth, Moon and Mars surface controls. The 12 in and 3 ft options create a single flat-topped mound across all 82 rooms and four tunnels. Depth is measured over the central hub. The north dock and 14 perimeter thresholds have access reservations. The toe reaches within 0.5 m of three pad edges. Grading, travel from landings to grade, supports and ventilation remain open.
 
 **R07 requires 0.5–2.0 atm absolute inside the connected habitat.** Exterior vacuum at 0.5 and 1.0 atm inside gives 50.6625 and 101.325 kPa outward. At 2 atm inside against vacuum the load is 202.65 kPa outward. Compare inward loading under Earth ambient and review both lunar candidate pressures. The calculated loads do not qualify the shell, authorize occupied testing or establish a safe atmosphere.
 
 The reference farm requires an additional 0.793 kg CO₂/day at assumed 96% crop and 90% separate solids carbon return. Holding all surplus increases that to 1.682 kg/day. One unavailable receiver per stream still leaves the proposed capacities above three days of design inputs when empty. Full condensate rejection exceeds the proposed storage in about two hours. Physical measurements and approved disposal paths remain open.
 
-[Review sheets](primary-habitat/waste/ASTRO-USA_Review13.pdf) · [STEP surfaces](primary-habitat/waste/ZR7-Level-Cover.zip) · [Stage 13 package](primary-habitat/waste/Stage13-Review.zip) · [Methods and checks](tools/waste/README.md)
+[Review sheets](primary-habitat/waste/ASTRO-USA_Review13.pdf) · [STEP surfaces](primary-habitat/power/ZR7-P08-Level-Cover.zip) · [Stage 13 package](primary-habitat/waste/Stage13-Review.zip) · [Methods and checks](tools/waste/README.md)
 
 ## Stage 12 · Connected Zucrow habitat and water services
 
 [Open the 3D model](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat) · [Floor plan](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#mission/layout) · [Zucrow site](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/zucrow) · [Walkthrough](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/walk) · [Water balance](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/water)
 
-ZR7 P07 places all 66 food bays in three wings with 22 bays each. Each wing has its own tunnel to a central habitat with 16 rooms and three two-person cabins. The fourth tunnel leads north through a dedicated airlock and docking sleeve to a parked rover. The 130 × 121.24 m assembly fits the 148 × 132 m ZC01 P03 study pad. The site still needs a survey and approval.
+ZR7 P08 places all 66 food bays in three wings with 22 bays each. Each wing has its own tunnel to a central habitat with 16 rooms and three two-person cabins. The fourth tunnel leads north through a dedicated airlock and docking sleeve to a parked rover. The 130 × 121.24 m assembly fits the 148 × 132 m ZC01 P04 study pad. The site still needs a survey and approval.
 
 Each wing grows all seven foods. At the reference yield and supplied carbon, 1,360 trays model 20,552 kcal/day and 99.53% of net crew oxygen. All single-bay losses retain the ingredient targets. A whole wing loss requires stored food and air backup. The water study estimates 173.77 L/day of partial makeup at assumed 98% collection and 98% technical release. It gives zero potable credit for farm returns.
 
-[Habitat STEP](primary-habitat/water/ASTRO-USA_ZR7_P07.zip) · [Site STEP](primary-habitat/water/ASTRO-USA_ZC01_P03.zip) · [Review drawings](primary-habitat/water/ASTRO-USA_ZR7.pdf) · [Editable drawings and calculations](primary-habitat/water/Stage12-Review.zip) · [Reproduction and limits](tools/water/README.md)
+[Habitat STEP](primary-habitat/power/ASTRO-USA_ZR7_P08.zip) · [Site STEP](primary-habitat/power/ASTRO-USA_ZC01_P04.zip) · [Current drawings](primary-habitat/power/ASTRO-USA_Site16.pdf) · [P07 drawings and water calculations](primary-habitat/water/Stage12-Review.zip) · [Reproduction and limits](tools/water/README.md)
 
 [Stage 30](REVIEW_QUEUE.md) includes the full website audit and guided tour. The private [Old](Old/) folder holds previous website files under their original relative paths. The public build excludes that folder.
 
@@ -109,8 +123,8 @@ The cabin detail remains at BAY P03. The P04 station register below supersedes t
 
 Each cabin includes two opposed berths with privacy tracks, two personal lockers, a worktop and a recessed display. All three cabins are camera-free. Both ends lead to galleries. Test real clearances, lighting, ventilation, privacy and evacuation before any occupancy decision.
 
-- Use the [current habitat and farms STEP](primary-habitat/water/ASTRO-USA_ZR7_P07.zip) with the [site STEP](primary-habitat/water/ASTRO-USA_ZC01_P03.zip). For the cabin interior, use the [two-person detail STEP](primary-habitat/food/ASTRO-USA_BAY_P03.zip) and [placement table](primary-habitat/water/Quarters.csv).
-- The [archived operator guide](primary-habitat/controls/ASTRO-USA_Controls.pdf) and [archived DXFs](primary-habitat/controls/Stage09-Review.zip) preserve the old station labels. Refer to P07 for the current core assignments and three wings.
+- Use the [current habitat and farms STEP](primary-habitat/power/ASTRO-USA_ZR7_P08.zip) with the [site STEP](primary-habitat/power/ASTRO-USA_ZC01_P04.zip). For the cabin interior, use the [two-person detail STEP](primary-habitat/food/ASTRO-USA_BAY_P03.zip) and [placement table](primary-habitat/water/Quarters.csv).
+- The [archived operator guide](primary-habitat/controls/ASTRO-USA_Controls.pdf) and [archived DXFs](primary-habitat/controls/Stage09-Review.zip) preserve the old station labels. Refer to P08 for the current core assignments and three wings.
 - Request a change from Mission Control, switch to the crew terminal, and test local control, privacy and link loss. The 15 camera channels are simulated. Views in the six interior channels now use the CAD model.
 
 ## Stage 08 · Archived Zucrow P02 and instrument baseline

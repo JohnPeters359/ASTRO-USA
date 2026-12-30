@@ -1,0 +1,47 @@
+.e16{color:var(--navy);margin:23px 0}
+.e16 .zpanel p,.e16 .paper p,.e16 summary{font-size:1rem;line-height:1.55}
+.e16 .zey{margin-top:0;font-size:.82rem}
+.e16 h3{font:700 1.3rem/1.2 Space,Inter,sans-serif;letter-spacing:-.02em;margin:22px 0 10px}
+.e16options,.e16cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.e16 label,.e16 .zlinks a{font:700 .9rem/1.4 Inter,sans-serif;color:var(--navy)}
+.e16 .zlinks a{color:var(--sea)}
+.e16options select{font:400 .94rem/1.4 Inter,sans-serif;display:block;margin-top:7px;width:100%;min-width:0;appearance:none;border-radius:9px;border:1px solid #bfd1dc;padding:12px 31px 12px 12px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='15' height='9' viewBox='0 0 15 9'%3E%3Cpath d='M1 1l6.5 6L14 1' stroke='%23223c53' stroke-width='1.7' fill='none'/%3E%3C/svg%3E") no-repeat right 12px center;color:var(--navy);cursor:pointer}
+.e16 :focus-visible{outline:3px solid #b57820;outline-offset:2px}
+.e16cards{margin:19px 0;background:#102f47;color:white;border-radius:15px;padding:22px 12px}
+.e16cards>div{display:grid;gap:5px;padding:0 14px;border-left:1px solid #ffffff36}
+.e16cards>div:first-child{border:none}
+.e16cards small,.e16bus span{font:500 .83rem/1.3 Mono,monospace;letter-spacing:.05em;text-transform:uppercase;color:#9fe2d0}
+.e16cards strong{font:700 clamp(1.45rem,2.1vw,2rem)/1.1 Space,Inter,sans-serif;letter-spacing:-.03em}
+.e16cards span{color:#d2deea;font-size:.9rem}
+.e16chart,.e16table{overflow:auto;margin:20px 0 8px}
+.e16chart svg{display:block;min-width:492px;width:100%;height:auto}
+.e16chart text{font:15px Mono,monospace;fill:#4a6475}
+.e16key{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;font:700 .9rem Inter,sans-serif}
+.e16key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+.e16scrub{display:block;margin:19px 0 9px;padding:13px 16px;background:#eef4f7;border-radius:9px}
+.e16scrub output{float:right;font-variant-numeric:tabular-nums}
+.e16scrub input{display:block;width:100%;margin:10px 0 0;accent-color:var(--sea);cursor:pointer}
+.e16bus,.e16path{display:grid;grid-template-columns:1fr auto;gap:4px 8px;border-radius:9px;padding:13px 16px;align-items:center;font-variant-numeric:tabular-nums}
+.e16bus{background:var(--navy);color:white}
+.e16path{background:#f1f5f7;position:relative;border-left:4px solid var(--path);margin:12px 0 12px 20px}
+.e16path:before{content:'';position:absolute;bottom:50%;height:calc(100% + 14px);width:15px;left:-19px;border-bottom:1.5px solid #88a5b9;border-left:1.5px solid #88a5b9}
+.e16bus+.e16path:before{height:calc(50% + 12px)}
+.e16path small{grid-column:1/-1;font-size:.87rem;color:#516578}
+.e16notice{padding:17px;border-radius:10px;background:#fff1d7;color:#65450d;margin:18px 0}
+.e16notice p{margin-bottom:0;color:#634819}
+.e16table table{width:100%;border-collapse:collapse;min-width:0;white-space:nowrap;font:400 .9rem/1.4 Inter,sans-serif;font-variant-numeric:tabular-nums}
+.e16table th,.e16table td{padding:11px 12px;border-bottom:1px solid #d8e1e7;color:#19374a;font-size:.9rem;text-align:right}
+.e16table th:first-child{text-align:left}
+.e16table thead th{color:#fff;background:#17374f;letter-spacing:0;text-transform:none}
+.e16table tr:nth-child(even){background:#edf4f7}
+.e16 details{margin:18px 0 0;border-top:1px solid #d3e0e5;padding-top:14px}
+.e16 summary{cursor:pointer;color:var(--sea);font-weight:700}
+.e16 .zread div{font-size:.91rem}
+@media(max-width:960px){.e16options,.e16cards{grid-template-columns:repeat(2,minmax(0,1fr))}.e16cards>div:nth-child(odd){border:none}.e16cards{row-gap:20px}}
+@media(max-width:560px){.e16options{gap:10px}.e16options select{font-size:.85rem;padding:11px 20px 11px 6px;background-position:right 6px center;background-size:11px}.e16cards{padding:17px 4px;gap:14px 4px}.e16cards>div{padding:0 9px}.e16cards span,.e16cards small{font-size:.79rem}.e16cards strong{font-size:1.19rem}.e16scrub output{float:none;display:block}.e16key{justify-content:start;gap:8px}.e16table td,.e16table th{padding:10px}}
+
+@media(min-width:1050px){.z12 .ztabs a{padding-inline:9px}}
+.zc13 .future16{display:flex;align-items:center;gap:9px;margin:14px 0;font:600 .93rem/1.45 Inter,sans-serif;color:var(--navy);cursor:pointer}
+.zc13 .future16 input{width:18px;height:18px;accent-color:var(--sea);flex:0 0 auto}
+.zc13 .future16[hidden]{display:none}
+.e16 details p{max-width:92ch}

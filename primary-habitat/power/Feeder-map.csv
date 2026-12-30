@@ -1,0 +1,24 @@
+﻿ID,From,Function,Meter,Downstream,Action to verify
+N,Normal source,N conversion and main isolation,M-N,Normal panels,Grid proposal on Earth. Separate future generation and storage interfaces. No source credit.
+A,Protected source A,A conversion and independent input isolation,M-A,EA,Independent ride-through A. No normally closed bus tie. Prove black start.
+B,Protected source B,B conversion and independent input isolation,M-B,EB,Independent ride-through B. Exclude shared transfer logic and common coolant.
+FW,N,Wing feeder protection and isolation,M-FW,L P C groups,"22 bay sections, LED restart inhibit and wet equipment isolation."
+HW,N,Wing thermal feeder,M-HW,TH TC TT,Preserve rejection during shutdown. Full wet transition needs an alternate N supply.
+FE,N,Wing feeder protection and isolation,M-FE,L P C groups,"22 bay sections, LED restart inhibit and wet equipment isolation."
+HE,N,Wing thermal feeder,M-HE,TH TC TT,Preserve rejection during shutdown. Full wet transition needs an alternate N supply.
+FS,N,Wing feeder protection and isolation,M-FS,L P C groups,"22 bay sections, LED restart inhibit and wet equipment isolation."
+HS,N,Wing thermal feeder,M-HS,TH TC TT,Preserve rejection during shutdown. Full wet transition needs an alternate N supply.
+HC,N,Core services isolation,M-HC,01 to 08,Shed on core fallback. Prove isolation and controlled restart.
+WT,N,Water and research isolation,M-WT,01 to 03 plus W5 W6,Shed on core fallback. Prove isolation and controlled restart.
+MC,N,Detached ground room isolation,M-MC,01 to 04,Separate service and return paths. Confirm facility interface.
+YD,N,Yard and charger isolation,M-YD,01 to 02,Shed on core fallback. Prove isolation and controlled restart.
+EA,A,Protected panel and local disconnects,M-EA,"ECLSS, local protection, core heat, wing fans",Each protected train must sustain the isolated core after losing the opposite input.
+LS-A,EA,Core atmosphere group,M-LSA,01 02 03 07 09,One oxygen generator and two independent CO2 devices per leg. Verify rejection and product handling.
+SAFE-A,EA,"Communications, water and waste",M-SA,04 05 06 08 W1 W2 W3 W4,Separate alarms and voice. Independent essential delivery and storage.
+TC-A,EA,Core thermal group,M-TA,TH TC TT,"Independent heat sink, cooling and control. Shared heat recovery disabled for single-feed tests."
+WF-A,EA,Interruptible fan branch,M-WA,10,Wing fans must be separable without opening core protection. No wing priority over core.
+EB,B,Protected panel and local disconnects,M-EB,"ECLSS, local protection, core heat, wing fans",Each protected train must sustain the isolated core after losing the opposite input.
+LS-B,EB,Core atmosphere group,M-LSB,01 02 03 07 09,One oxygen generator and two independent CO2 devices per leg. Verify rejection and product handling.
+SAFE-B,EB,"Communications, water and waste",M-SB,04 05 06 08 W1 W2 W3 W4,Separate alarms and voice. Independent essential delivery and storage.
+TC-B,EB,Core thermal group,M-TB,TH TC TT,"Independent heat sink, cooling and control. Shared heat recovery disabled for single-feed tests."
+WF-B,EB,Interruptible fan branch,M-WB,10,Wing fans must be separable without opening core protection. No wing priority over core.

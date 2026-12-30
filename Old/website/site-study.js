@@ -49,7 +49,7 @@ function siteStudy(route){
  <p id="sTest" aria-live="polite"></p><small>Distance from the image trace. No legal setback is assumed.</small></div>
  </aside></div>
  <div class="scols"><div class="paper"><h2>Land allocation</h2><div id="sTable">${rows(tally)}</div><p>${cpy}</p>
- <div class="actions">${zc?'<a class="primary" href="#habitat/assembly/zucrow">View one-story Zucrow and 90 × 76 m pad</a>':''}${download(files+(outer?dp?'Discovery-zones':'Zucrow-zones':'Site-allowances')+'.csv','Area schedule')}${download(files+sheet+'.dxf','CAD drawing')}</div></div>
+ <div class="actions">${zc?'<a class="primary" href="#habitat/assembly/zucrow">Open the P07 campus and 148 × 132 m pad</a>':''}${download(files+(outer?dp?'Discovery-zones':'Zucrow-zones':'Site-allowances')+'.csv','Area schedule')}${download(files+sheet+'.dxf','CAD drawing')}</div></div>
  <div class="paper"><h2>${outer?'Primary solar field':'Crop lighting and solar'}</h2>
  ${rows([['Daily lamp load',num(peak.lights)+' kWh'],['December power estimate',num(peak.target)+' kWp'],['Ground test strip','9.58 kWp'],['20 × 20 m field blocks',peak.pads]])}
  <p>The ${peak.field.join(' × ')} m field covers a crop-lighting estimate only. Heating, pumps, batteries and winter reliability still need analysis. No rooftop or optional field output is counted.</p>

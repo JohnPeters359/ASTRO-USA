@@ -1,0 +1,1918 @@
+﻿World,Cover in,Mode,Panel,Group,Function,Peak load kW,Load kW at site peak,Mean load kWh per day,First peak hour
+Earth,0,Full,HC,01,Ambient lighting in core,1.28,1.28,21.76,6
+Earth,0,Full,HC,02,Terminals and crew displays,0.46,0.46,8.0,6
+Earth,0,Full,HC,03,Research and service outlets,1.8,1.8,18.0,8
+Earth,0,Full,HC,04,Kitchen appliances incl. soybean batch,2.12,0.0,7.35611,161
+Earth,0,Full,HC,05,Laundry and hygiene water heat,2.5,0.0,7.5,6
+Earth,0,Full,HC,06,Research network and wall clock,0.32,0.32,7.68,0
+Earth,0,Full,HC,07,15 camera power budgets only,0.225,0.225,5.4,0
+Earth,0,Full,HC,08,Lock service and pump-back allowance,0.35,0.35,0.35,12
+Earth,0,Full,WT,01,Raw water lift and treatment,1.25,1.25,20.4,7
+Earth,0,Full,WT,02,Nutrient transfer and collection,0.48,0.48,11.52,0
+Earth,0,Full,WT,03,Crop gas transfer and analyzers,1.0,1.0,24.0,0
+Earth,0,Full,YD,01,Rover charge at charger input,3.6,0.0,14.4,17
+Earth,0,Full,YD,02,Yard lights and telemetry,0.6,0.18,6.0,17
+Earth,0,Full,MC,01,Two desks and four screens,0.58,0.58,9.28,6
+Earth,0,Full,MC,02,"Radio, network and video wall",0.52,0.52,10.72,6
+Earth,0,Full,MC,03,"Room lighting, fixtures and outlets",0.75,0.75,12.8,6
+Earth,0,Full,WT,W5,Analysis and recording,0.15,0.15,3.6,0
+Earth,0,Full,WT,W6,Stock handling,0.1,0.0,0.4,13
+Earth,0,Full,FW,L,22 staggered LED groups,74.848583,60.778208,1558.876,1
+Earth,0,Full,FW,P,220 pumps,7.26,7.26,174.24,0
+Earth,0,Full,FW,C,22 control groups,0.88,0.88,21.12,0
+Earth,0,Full,FE,L,22 staggered LED groups,70.134167,66.439542,1506.857,4
+Earth,0,Full,FE,P,220 pumps,7.26,7.26,174.24,0
+Earth,0,Full,FE,C,22 control groups,0.88,0.88,21.12,0
+Earth,0,Full,FS,L,22 staggered LED groups,74.333875,74.248167,1531.728,15
+Earth,0,Full,FS,P,220 pumps,7.26,7.26,174.24,0
+Earth,0,Full,FS,C,22 control groups,0.88,0.88,21.12,0
+Earth,0,Full,MC,04,Ground building thermal allowance,2.483552,0.740635,24.124512,363
+Earth,0,Full,EA,01,Oxygen generation,0.0,0.0,0.0,0
+Earth,0,Full,EA,02,CO2 removal pair,0.06,0.06,1.44,0
+Earth,0,Full,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Earth,0,Full,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Earth,0,Full,EA,05,Local controller and network,0.18,0.18,4.32,0
+Earth,0,Full,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Earth,0,Full,EA,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Earth,0,Full,EA,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Earth,0,Full,EA,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Earth,0,Full,EA,10,Wing fans on interruptible branch,5.325887,5.315128,124.2681,23
+Earth,0,Full,EA,W1,Metering and alarms,0.036,0.036,0.864,0
+Earth,0,Full,EA,W2,Local collection support,0.045,0.0,0.18,7
+Earth,0,Full,EA,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Earth,0,Full,EA,W4,Technical reject transfer,0.06,0.06,0.18,10
+Earth,0,Full,EB,01,Oxygen generation,0.0,0.0,0.0,0
+Earth,0,Full,EB,02,CO2 removal pair,0.06,0.06,1.44,0
+Earth,0,Full,EB,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Earth,0,Full,EB,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Earth,0,Full,EB,05,Local controller and network,0.18,0.18,4.32,0
+Earth,0,Full,EB,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Earth,0,Full,EB,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Earth,0,Full,EB,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Earth,0,Full,EB,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Earth,0,Full,EB,10,Wing fans on interruptible branch,5.325887,5.315128,124.2681,23
+Earth,0,Full,EB,W1,Metering and alarms,0.036,0.036,0.864,0
+Earth,0,Full,EB,W2,Local collection support,0.045,0.0,0.18,7
+Earth,0,Full,EB,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Earth,0,Full,EB,W4,Technical reject transfer,0.06,0.06,0.18,10
+Earth,0,Full,EA,TH,Trim heating,25.399462,0.0,184.636403,387
+Earth,0,Full,EA,TC,Cooling and drying,5.298896,4.981282,19.041617,4717
+Earth,0,Full,EA,TT,Heat transport and rejection pumps,0.694987,0.558128,7.94939,387
+Earth,0,Full,EB,TH,Trim heating,25.399462,0.0,184.636403,387
+Earth,0,Full,EB,TC,Cooling and drying,5.298896,4.981282,19.041617,4717
+Earth,0,Full,EB,TT,Heat transport and rejection pumps,0.694987,0.558128,7.94939,387
+Earth,0,Full,HW,TH,Trim heating,0.0,0.0,0.0,0
+Earth,0,Full,HW,TC,Cooling and drying,30.774201,28.57528,427.871583,4720
+Earth,0,Full,HW,TT,Heat transport and rejection pumps,3.19742,2.977528,44.121993,4720
+Earth,0,Full,HE,TH,Trim heating,4.831395,0.0,0.51001,386
+Earth,0,Full,HE,TC,Cooling and drying,30.462391,30.462391,427.664198,4716
+Earth,0,Full,HE,TT,Heat transport and rejection pumps,3.166239,3.166239,42.841834,4716
+Earth,0,Full,HS,TH,Trim heating,6.587795,0.0,1.54203,365
+Earth,0,Full,HS,TC,Cooling and drying,33.568104,32.908751,427.973838,4719
+Earth,0,Full,HS,TT,Heat transport and rejection pumps,3.47681,3.410875,43.894889,4719
+Earth,0,Peak,HC,01,Ambient lighting in core,1.28,1.28,30.72,0
+Earth,0,Peak,HC,02,Terminals and crew displays,0.56,0.56,13.44,0
+Earth,0,Peak,HC,03,Research and service outlets,3.6,3.6,86.4,0
+Earth,0,Peak,HC,04,Kitchen appliances incl. soybean batch,4.0,0.0,17.44926,16
+Earth,0,Peak,HC,05,Laundry and hygiene water heat,3.5,0.0,21.0,6
+Earth,0,Peak,HC,06,Research network and wall clock,0.45,0.45,10.8,0
+Earth,0,Peak,HC,07,15 camera power budgets only,0.3,0.3,7.2,0
+Earth,0,Peak,HC,08,Lock service and pump-back allowance,4.0,0.0,8.0,12
+Earth,0,Peak,WT,01,Raw water lift and treatment,1.8,1.8,43.2,0
+Earth,0,Peak,WT,02,Nutrient transfer and collection,0.96,0.96,23.04,0
+Earth,0,Peak,WT,03,Crop gas transfer and analyzers,1.6,1.6,38.4,0
+Earth,0,Peak,YD,01,Rover charge at charger input,7.2,0.0,36.0,16
+Earth,0,Peak,YD,02,Yard lights and telemetry,0.8,0.8,19.2,0
+Earth,0,Peak,MC,01,Two desks and four screens,0.75,0.75,18.0,0
+Earth,0,Peak,MC,02,"Radio, network and video wall",0.65,0.65,15.6,0
+Earth,0,Peak,MC,03,"Room lighting, fixtures and outlets",1.4,1.4,33.6,0
+Earth,0,Peak,WT,W5,Analysis and recording,0.15,0.15,3.6,0
+Earth,0,Peak,WT,W6,Stock handling,0.1,0.1,2.4,0
+Earth,0,Peak,FW,L,22 staggered LED groups,74.848583,69.106583,1558.876,1
+Earth,0,Peak,FW,P,220 pumps,7.26,7.26,174.24,0
+Earth,0,Peak,FW,C,22 control groups,0.88,0.88,21.12,0
+Earth,0,Peak,FE,L,22 staggered LED groups,70.134167,67.737083,1506.857,4
+Earth,0,Peak,FE,P,220 pumps,7.26,7.26,174.24,0
+Earth,0,Peak,FE,C,22 control groups,0.88,0.88,21.12,0
+Earth,0,Peak,FS,L,22 staggered LED groups,74.333875,55.390042,1531.728,15
+Earth,0,Peak,FS,P,220 pumps,7.26,7.26,174.24,0
+Earth,0,Peak,FS,C,22 control groups,0.88,0.88,21.12,0
+Earth,0,Peak,MC,04,Ground building thermal allowance,5.496163,5.496163,31.043157,314
+Earth,0,Peak,EA,01,Oxygen generation,2.875,2.875,69.0,0
+Earth,0,Peak,EA,02,CO2 removal pair,2.4,2.4,57.6,0
+Earth,0,Peak,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Earth,0,Peak,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Earth,0,Peak,EA,05,Local controller and network,0.18,0.18,4.32,0
+Earth,0,Peak,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Earth,0,Peak,EA,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Earth,0,Peak,EA,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Earth,0,Peak,EA,09,Core air and moisture fans,0.410039,0.389948,9.489583,10
+Earth,0,Peak,EA,10,Wing fans on interruptible branch,5.325887,5.200342,124.2681,23
+Earth,0,Peak,EA,W1,Metering and alarms,0.036,0.036,0.864,0
+Earth,0,Peak,EA,W2,Local collection support,0.045,0.0,0.18,7
+Earth,0,Peak,EA,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Earth,0,Peak,EA,W4,Technical reject transfer,0.06,0.0,0.18,10
+Earth,0,Peak,EB,01,Oxygen generation,2.875,2.875,69.0,0
+Earth,0,Peak,EB,02,CO2 removal pair,2.4,2.4,57.6,0
+Earth,0,Peak,EB,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Earth,0,Peak,EB,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Earth,0,Peak,EB,05,Local controller and network,0.18,0.18,4.32,0
+Earth,0,Peak,EB,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Earth,0,Peak,EB,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Earth,0,Peak,EB,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Earth,0,Peak,EB,09,Core air and moisture fans,0.410039,0.389948,9.489583,10
+Earth,0,Peak,EB,10,Wing fans on interruptible branch,5.325887,5.200342,124.2681,23
+Earth,0,Peak,EB,W1,Metering and alarms,0.036,0.036,0.864,0
+Earth,0,Peak,EB,W2,Local collection support,0.045,0.0,0.18,7
+Earth,0,Peak,EB,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Earth,0,Peak,EB,W4,Technical reject transfer,0.06,0.0,0.18,10
+Earth,0,Peak,EA,TH,Trim heating,38.015418,38.015418,93.909464,339
+Earth,0,Peak,EA,TC,Cooling and drying,22.359515,0.0,67.026863,4812
+Earth,0,Peak,EA,TT,Heat transport and rejection pumps,1.736964,1.010385,8.814751,4812
+Earth,0,Peak,EB,TH,Trim heating,38.015418,38.015418,93.909464,339
+Earth,0,Peak,EB,TC,Cooling and drying,22.359515,0.0,67.026863,4812
+Earth,0,Peak,EB,TT,Heat transport and rejection pumps,1.736964,1.010385,8.814751,4812
+Earth,0,Peak,HW,TH,Trim heating,67.538497,59.147571,70.49035,329
+Earth,0,Peak,HW,TC,Cooling and drying,66.609584,16.459912,645.414151,4816
+Earth,0,Peak,HW,TT,Heat transport and rejection pumps,5.115719,2.833183,53.04832,4816
+Earth,0,Peak,HE,TH,Trim heating,79.498286,71.217996,121.887193,338
+Earth,0,Peak,HE,TC,Cooling and drying,65.719369,21.810374,645.103073,4812
+Earth,0,Peak,HE,TT,Heat transport and rejection pumps,5.048953,3.536228,54.30991,4812
+Earth,0,Peak,HS,TH,Trim heating,73.313288,67.668222,82.788301,341
+Earth,0,Peak,HS,TC,Cooling and drying,70.380874,15.30751,645.44842,4815
+Earth,0,Peak,HS,TT,Heat transport and rejection pumps,5.398566,2.959769,53.358339,4815
+Earth,0,Critical,HC,01,Ambient lighting in core,0.0,0.0,0.0,0
+Earth,0,Critical,HC,02,Terminals and crew displays,0.0,0.0,0.0,0
+Earth,0,Critical,HC,03,Research and service outlets,0.0,0.0,0.0,0
+Earth,0,Critical,HC,04,Kitchen appliances incl. soybean batch,0.0,0.0,0.0,0
+Earth,0,Critical,HC,05,Laundry and hygiene water heat,0.0,0.0,0.0,0
+Earth,0,Critical,HC,06,Research network and wall clock,0.0,0.0,0.0,0
+Earth,0,Critical,HC,07,15 camera power budgets only,0.0,0.0,0.0,0
+Earth,0,Critical,HC,08,Lock service and pump-back allowance,0.0,0.0,0.0,0
+Earth,0,Critical,WT,01,Raw water lift and treatment,0.0,0.0,0.0,0
+Earth,0,Critical,WT,02,Nutrient transfer and collection,0.0,0.0,0.0,0
+Earth,0,Critical,WT,03,Crop gas transfer and analyzers,0.0,0.0,0.0,0
+Earth,0,Critical,YD,01,Rover charge at charger input,0.0,0.0,0.0,0
+Earth,0,Critical,YD,02,Yard lights and telemetry,0.0,0.0,0.0,0
+Earth,0,Critical,MC,01,Two desks and four screens,0.0,0.0,0.0,0
+Earth,0,Critical,MC,02,"Radio, network and video wall",0.0,0.0,0.0,0
+Earth,0,Critical,MC,03,"Room lighting, fixtures and outlets",0.0,0.0,0.0,0
+Earth,0,Critical,WT,W5,Analysis and recording,0.0,0.0,0.0,0
+Earth,0,Critical,WT,W6,Stock handling,0.0,0.0,0.0,0
+Earth,0,Critical,FW,L,22 staggered LED groups,0.0,0.0,0.0,0
+Earth,0,Critical,FW,P,220 pumps,0.0,0.0,0.0,0
+Earth,0,Critical,FW,C,22 control groups,0.0,0.0,0.0,0
+Earth,0,Critical,FE,L,22 staggered LED groups,0.0,0.0,0.0,0
+Earth,0,Critical,FE,P,220 pumps,0.0,0.0,0.0,0
+Earth,0,Critical,FE,C,22 control groups,0.0,0.0,0.0,0
+Earth,0,Critical,FS,L,22 staggered LED groups,0.0,0.0,0.0,0
+Earth,0,Critical,FS,P,220 pumps,0.0,0.0,0.0,0
+Earth,0,Critical,FS,C,22 control groups,0.0,0.0,0.0,0
+Earth,0,Critical,MC,04,Ground building thermal allowance,0.0,0.0,0.0,0
+Earth,0,Critical,EA,01,Oxygen generation,2.047985,2.047985,49.15165,0
+Earth,0,Critical,EA,02,CO2 removal pair,2.4,2.4,57.6,0
+Earth,0,Critical,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Earth,0,Critical,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Earth,0,Critical,EA,05,Local controller and network,0.18,0.18,4.32,0
+Earth,0,Critical,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Earth,0,Critical,EA,07,Potable and electrolyzer feed,0.18,0.18,4.32,0
+Earth,0,Critical,EA,08,Cold storage and medical loads,0.65,0.65,15.6,0
+Earth,0,Critical,EA,09,Core air and moisture fans,0.828922,0.782715,19.086042,10
+Earth,0,Critical,EA,10,Wing fans on interruptible branch,0.0,0.0,0.0,0
+Earth,0,Critical,EA,W1,Metering and alarms,0.072,0.072,1.728,0
+Earth,0,Critical,EA,W2,Local collection support,0.09,0.0,0.36,7
+Earth,0,Critical,EA,W3,Isolated capture ventilation,0.18,0.18,4.32,0
+Earth,0,Critical,EA,W4,Technical reject transfer,0.12,0.0,0.36,10
+Earth,0,Critical,EB,01,Oxygen generation,0.0,0.0,0.0,0
+Earth,0,Critical,EB,02,CO2 removal pair,0.0,0.0,0.0,0
+Earth,0,Critical,EB,03,Trace control and gas regulation,0.0,0.0,0.0,0
+Earth,0,Critical,EB,04,"Protected sensing, alarms and voice",0.0,0.0,0.0,0
+Earth,0,Critical,EB,05,Local controller and network,0.0,0.0,0.0,0
+Earth,0,Critical,EB,06,Egress and emergency lighting,0.0,0.0,0.0,0
+Earth,0,Critical,EB,07,Potable and electrolyzer feed,0.0,0.0,0.0,0
+Earth,0,Critical,EB,08,Cold storage and medical loads,0.0,0.0,0.0,0
+Earth,0,Critical,EB,09,Core air and moisture fans,0.0,0.0,0.0,0
+Earth,0,Critical,EB,10,Wing fans on interruptible branch,0.0,0.0,0.0,0
+Earth,0,Critical,EB,W1,Metering and alarms,0.0,0.0,0.0,0
+Earth,0,Critical,EB,W2,Local collection support,0.0,0.0,0.0,0
+Earth,0,Critical,EB,W3,Isolated capture ventilation,0.0,0.0,0.0,0
+Earth,0,Critical,EB,W4,Technical reject transfer,0.0,0.0,0.0,0
+Earth,0,Critical,EA,TH,Trim heating,89.236794,89.236794,413.941072,339
+Earth,0,Critical,EA,TC,Cooling and drying,31.698612,0.141143,45.10835,4815
+Earth,0,Critical,EA,TT,Heat transport and rejection pumps,2.497396,2.361506,16.611653,4815
+Earth,0,Critical,EB,TH,Trim heating,0.0,0.0,0.0,0
+Earth,0,Critical,EB,TC,Cooling and drying,0.0,0.0,0.0,0
+Earth,0,Critical,EB,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Earth,0,Critical,HW,TH,Trim heating,0.0,0.0,0.0,0
+Earth,0,Critical,HW,TC,Cooling and drying,0.0,0.0,0.0,0
+Earth,0,Critical,HW,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Earth,0,Critical,HE,TH,Trim heating,0.0,0.0,0.0,0
+Earth,0,Critical,HE,TC,Cooling and drying,0.0,0.0,0.0,0
+Earth,0,Critical,HE,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Earth,0,Critical,HS,TH,Trim heating,0.0,0.0,0.0,0
+Earth,0,Critical,HS,TC,Cooling and drying,0.0,0.0,0.0,0
+Earth,0,Critical,HS,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Earth,12,Full,HC,01,Ambient lighting in core,1.28,1.28,21.76,6
+Earth,12,Full,HC,02,Terminals and crew displays,0.46,0.46,8.0,6
+Earth,12,Full,HC,03,Research and service outlets,1.8,0.0,18.0,8
+Earth,12,Full,HC,04,Kitchen appliances incl. soybean batch,2.12,1.55,7.35611,161
+Earth,12,Full,HC,05,Laundry and hygiene water heat,2.5,2.5,7.5,6
+Earth,12,Full,HC,06,Research network and wall clock,0.32,0.32,7.68,0
+Earth,12,Full,HC,07,15 camera power budgets only,0.225,0.225,5.4,0
+Earth,12,Full,HC,08,Lock service and pump-back allowance,0.35,0.0,0.35,12
+Earth,12,Full,WT,01,Raw water lift and treatment,1.25,0.65,20.4,7
+Earth,12,Full,WT,02,Nutrient transfer and collection,0.48,0.48,11.52,0
+Earth,12,Full,WT,03,Crop gas transfer and analyzers,1.0,1.0,24.0,0
+Earth,12,Full,YD,01,Rover charge at charger input,3.6,0.0,14.4,17
+Earth,12,Full,YD,02,Yard lights and telemetry,0.6,0.18,6.0,17
+Earth,12,Full,MC,01,Two desks and four screens,0.58,0.58,9.28,6
+Earth,12,Full,MC,02,"Radio, network and video wall",0.52,0.52,10.72,6
+Earth,12,Full,MC,03,"Room lighting, fixtures and outlets",0.75,0.75,12.8,6
+Earth,12,Full,WT,W5,Analysis and recording,0.15,0.15,3.6,0
+Earth,12,Full,WT,W6,Stock handling,0.1,0.0,0.4,13
+Earth,12,Full,FW,L,22 staggered LED groups,74.848583,66.549083,1558.876,1
+Earth,12,Full,FW,P,220 pumps,7.26,7.26,174.24,0
+Earth,12,Full,FW,C,22 control groups,0.88,0.88,21.12,0
+Earth,12,Full,FE,L,22 staggered LED groups,70.134167,67.761375,1506.857,4
+Earth,12,Full,FE,P,220 pumps,7.26,7.26,174.24,0
+Earth,12,Full,FE,C,22 control groups,0.88,0.88,21.12,0
+Earth,12,Full,FS,L,22 staggered LED groups,74.333875,68.805458,1531.728,15
+Earth,12,Full,FS,P,220 pumps,7.26,7.26,174.24,0
+Earth,12,Full,FS,C,22 control groups,0.88,0.88,21.12,0
+Earth,12,Full,MC,04,Ground building thermal allowance,2.483552,0.18,24.124512,363
+Earth,12,Full,EA,01,Oxygen generation,0.0,0.0,0.0,0
+Earth,12,Full,EA,02,CO2 removal pair,0.06,0.06,1.44,0
+Earth,12,Full,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Earth,12,Full,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Earth,12,Full,EA,05,Local controller and network,0.18,0.18,4.32,0
+Earth,12,Full,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Earth,12,Full,EA,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Earth,12,Full,EA,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Earth,12,Full,EA,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Earth,12,Full,EA,10,Wing fans on interruptible branch,5.325887,5.310715,124.2681,23
+Earth,12,Full,EA,W1,Metering and alarms,0.036,0.036,0.864,0
+Earth,12,Full,EA,W2,Local collection support,0.045,0.0,0.18,7
+Earth,12,Full,EA,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Earth,12,Full,EA,W4,Technical reject transfer,0.06,0.0,0.18,10
+Earth,12,Full,EB,01,Oxygen generation,0.0,0.0,0.0,0
+Earth,12,Full,EB,02,CO2 removal pair,0.06,0.06,1.44,0
+Earth,12,Full,EB,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Earth,12,Full,EB,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Earth,12,Full,EB,05,Local controller and network,0.18,0.18,4.32,0
+Earth,12,Full,EB,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Earth,12,Full,EB,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Earth,12,Full,EB,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Earth,12,Full,EB,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Earth,12,Full,EB,10,Wing fans on interruptible branch,5.325887,5.310715,124.2681,23
+Earth,12,Full,EB,W1,Metering and alarms,0.036,0.036,0.864,0
+Earth,12,Full,EB,W2,Local collection support,0.045,0.0,0.18,7
+Earth,12,Full,EB,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Earth,12,Full,EB,W4,Technical reject transfer,0.06,0.0,0.18,10
+Earth,12,Full,EA,TH,Trim heating,11.617747,0.0,79.025342,723
+Earth,12,Full,EA,TC,Cooling and drying,3.376418,2.807567,18.113331,5201
+Earth,12,Full,EA,TT,Heat transport and rejection pumps,0.397642,0.340757,5.223092,5201
+Earth,12,Full,EB,TH,Trim heating,11.617747,0.0,79.025342,723
+Earth,12,Full,EB,TC,Cooling and drying,3.376418,2.807567,18.113331,5201
+Earth,12,Full,EB,TT,Heat transport and rejection pumps,0.397642,0.340757,5.223092,5201
+Earth,12,Full,HW,TH,Trim heating,0.0,0.0,0.0,0
+Earth,12,Full,HW,TC,Cooling and drying,28.856543,26.092693,484.173972,5161
+Earth,12,Full,HW,TT,Heat transport and rejection pumps,3.005654,2.729269,51.232368,5161
+Earth,12,Full,HE,TH,Trim heating,0.0,0.0,0.0,0
+Earth,12,Full,HE,TC,Cooling and drying,27.281918,26.49679,467.195139,5164
+Earth,12,Full,HE,TT,Heat transport and rejection pumps,2.848192,2.769679,49.507422,5164
+Earth,12,Full,HS,TH,Trim heating,0.0,0.0,0.0,0
+Earth,12,Full,HS,TC,Cooling and drying,28.705808,26.812063,477.32042,5151
+Earth,12,Full,HS,TT,Heat transport and rejection pumps,2.990581,2.801206,50.592425,5151
+Earth,12,Peak,HC,01,Ambient lighting in core,1.28,1.28,30.72,0
+Earth,12,Peak,HC,02,Terminals and crew displays,0.56,0.56,13.44,0
+Earth,12,Peak,HC,03,Research and service outlets,3.6,3.6,86.4,0
+Earth,12,Peak,HC,04,Kitchen appliances incl. soybean batch,4.0,0.0,17.44926,16
+Earth,12,Peak,HC,05,Laundry and hygiene water heat,3.5,0.0,21.0,6
+Earth,12,Peak,HC,06,Research network and wall clock,0.45,0.45,10.8,0
+Earth,12,Peak,HC,07,15 camera power budgets only,0.3,0.3,7.2,0
+Earth,12,Peak,HC,08,Lock service and pump-back allowance,4.0,4.0,8.0,12
+Earth,12,Peak,WT,01,Raw water lift and treatment,1.8,1.8,43.2,0
+Earth,12,Peak,WT,02,Nutrient transfer and collection,0.96,0.96,23.04,0
+Earth,12,Peak,WT,03,Crop gas transfer and analyzers,1.6,1.6,38.4,0
+Earth,12,Peak,YD,01,Rover charge at charger input,7.2,0.0,36.0,16
+Earth,12,Peak,YD,02,Yard lights and telemetry,0.8,0.8,19.2,0
+Earth,12,Peak,MC,01,Two desks and four screens,0.75,0.75,18.0,0
+Earth,12,Peak,MC,02,"Radio, network and video wall",0.65,0.65,15.6,0
+Earth,12,Peak,MC,03,"Room lighting, fixtures and outlets",1.4,1.4,33.6,0
+Earth,12,Peak,WT,W5,Analysis and recording,0.15,0.15,3.6,0
+Earth,12,Peak,WT,W6,Stock handling,0.1,0.1,2.4,0
+Earth,12,Peak,FW,L,22 staggered LED groups,74.848583,60.778208,1558.876,1
+Earth,12,Peak,FW,P,220 pumps,7.26,7.26,174.24,0
+Earth,12,Peak,FW,C,22 control groups,0.88,0.88,21.12,0
+Earth,12,Peak,FE,L,22 staggered LED groups,70.134167,66.439542,1506.857,4
+Earth,12,Peak,FE,P,220 pumps,7.26,7.26,174.24,0
+Earth,12,Peak,FE,C,22 control groups,0.88,0.88,21.12,0
+Earth,12,Peak,FS,L,22 staggered LED groups,74.333875,74.248167,1531.728,15
+Earth,12,Peak,FS,P,220 pumps,7.26,7.26,174.24,0
+Earth,12,Peak,FS,C,22 control groups,0.88,0.88,21.12,0
+Earth,12,Peak,MC,04,Ground building thermal allowance,5.496163,3.382445,31.043157,314
+Earth,12,Peak,EA,01,Oxygen generation,2.875,2.875,69.0,0
+Earth,12,Peak,EA,02,CO2 removal pair,2.4,2.4,57.6,0
+Earth,12,Peak,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Earth,12,Peak,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Earth,12,Peak,EA,05,Local controller and network,0.18,0.18,4.32,0
+Earth,12,Peak,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Earth,12,Peak,EA,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Earth,12,Peak,EA,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Earth,12,Peak,EA,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Earth,12,Peak,EA,10,Wing fans on interruptible branch,5.325887,5.315128,124.2681,23
+Earth,12,Peak,EA,W1,Metering and alarms,0.036,0.036,0.864,0
+Earth,12,Peak,EA,W2,Local collection support,0.045,0.0,0.18,7
+Earth,12,Peak,EA,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Earth,12,Peak,EA,W4,Technical reject transfer,0.06,0.06,0.18,10
+Earth,12,Peak,EB,01,Oxygen generation,2.875,2.875,69.0,0
+Earth,12,Peak,EB,02,CO2 removal pair,2.4,2.4,57.6,0
+Earth,12,Peak,EB,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Earth,12,Peak,EB,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Earth,12,Peak,EB,05,Local controller and network,0.18,0.18,4.32,0
+Earth,12,Peak,EB,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Earth,12,Peak,EB,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Earth,12,Peak,EB,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Earth,12,Peak,EB,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Earth,12,Peak,EB,10,Wing fans on interruptible branch,5.325887,5.315128,124.2681,23
+Earth,12,Peak,EB,W1,Metering and alarms,0.036,0.036,0.864,0
+Earth,12,Peak,EB,W2,Local collection support,0.045,0.0,0.18,7
+Earth,12,Peak,EB,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Earth,12,Peak,EB,W4,Technical reject transfer,0.06,0.06,0.18,10
+Earth,12,Peak,EA,TH,Trim heating,5.754958,0.0,16.746843,555
+Earth,12,Peak,EA,TC,Cooling and drying,10.412231,10.412231,80.03237,4860
+Earth,12,Peak,EA,TT,Heat transport and rejection pumps,0.840917,0.840917,7.861099,4860
+Earth,12,Peak,EB,TH,Trim heating,5.754958,0.0,16.746843,555
+Earth,12,Peak,EB,TC,Cooling and drying,10.412231,10.412231,80.03237,4860
+Earth,12,Peak,EB,TT,Heat transport and rejection pumps,0.840917,0.840917,7.861099,4860
+Earth,12,Peak,HW,TH,Trim heating,12.666459,0.0,3.482478,545
+Earth,12,Peak,HW,TC,Cooling and drying,44.626805,36.35033,726.050105,5017
+Earth,12,Peak,HW,TT,Heat transport and rejection pumps,3.46701,2.846275,57.42082,5017
+Earth,12,Peak,HE,TH,Trim heating,11.196721,0.0,5.069516,551
+Earth,12,Peak,HE,TC,Cooling and drying,42.266128,39.180997,700.834124,5020
+Earth,12,Peak,HE,TT,Heat transport and rejection pumps,3.28996,3.058575,55.569297,5020
+Earth,12,Peak,HS,TH,Trim heating,6.646732,0.0,1.568252,557
+Earth,12,Peak,HS,TC,Cooling and drying,44.367396,43.040811,715.738872,5031
+Earth,12,Peak,HS,TT,Heat transport and rejection pumps,3.447555,3.348061,56.599622,5031
+Earth,12,Critical,HC,01,Ambient lighting in core,0.0,0.0,0.0,0
+Earth,12,Critical,HC,02,Terminals and crew displays,0.0,0.0,0.0,0
+Earth,12,Critical,HC,03,Research and service outlets,0.0,0.0,0.0,0
+Earth,12,Critical,HC,04,Kitchen appliances incl. soybean batch,0.0,0.0,0.0,0
+Earth,12,Critical,HC,05,Laundry and hygiene water heat,0.0,0.0,0.0,0
+Earth,12,Critical,HC,06,Research network and wall clock,0.0,0.0,0.0,0
+Earth,12,Critical,HC,07,15 camera power budgets only,0.0,0.0,0.0,0
+Earth,12,Critical,HC,08,Lock service and pump-back allowance,0.0,0.0,0.0,0
+Earth,12,Critical,WT,01,Raw water lift and treatment,0.0,0.0,0.0,0
+Earth,12,Critical,WT,02,Nutrient transfer and collection,0.0,0.0,0.0,0
+Earth,12,Critical,WT,03,Crop gas transfer and analyzers,0.0,0.0,0.0,0
+Earth,12,Critical,YD,01,Rover charge at charger input,0.0,0.0,0.0,0
+Earth,12,Critical,YD,02,Yard lights and telemetry,0.0,0.0,0.0,0
+Earth,12,Critical,MC,01,Two desks and four screens,0.0,0.0,0.0,0
+Earth,12,Critical,MC,02,"Radio, network and video wall",0.0,0.0,0.0,0
+Earth,12,Critical,MC,03,"Room lighting, fixtures and outlets",0.0,0.0,0.0,0
+Earth,12,Critical,WT,W5,Analysis and recording,0.0,0.0,0.0,0
+Earth,12,Critical,WT,W6,Stock handling,0.0,0.0,0.0,0
+Earth,12,Critical,FW,L,22 staggered LED groups,0.0,0.0,0.0,0
+Earth,12,Critical,FW,P,220 pumps,0.0,0.0,0.0,0
+Earth,12,Critical,FW,C,22 control groups,0.0,0.0,0.0,0
+Earth,12,Critical,FE,L,22 staggered LED groups,0.0,0.0,0.0,0
+Earth,12,Critical,FE,P,220 pumps,0.0,0.0,0.0,0
+Earth,12,Critical,FE,C,22 control groups,0.0,0.0,0.0,0
+Earth,12,Critical,FS,L,22 staggered LED groups,0.0,0.0,0.0,0
+Earth,12,Critical,FS,P,220 pumps,0.0,0.0,0.0,0
+Earth,12,Critical,FS,C,22 control groups,0.0,0.0,0.0,0
+Earth,12,Critical,MC,04,Ground building thermal allowance,0.0,0.0,0.0,0
+Earth,12,Critical,EA,01,Oxygen generation,2.047985,2.047985,49.15165,0
+Earth,12,Critical,EA,02,CO2 removal pair,2.4,2.4,57.6,0
+Earth,12,Critical,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Earth,12,Critical,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Earth,12,Critical,EA,05,Local controller and network,0.18,0.18,4.32,0
+Earth,12,Critical,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Earth,12,Critical,EA,07,Potable and electrolyzer feed,0.18,0.18,4.32,0
+Earth,12,Critical,EA,08,Cold storage and medical loads,0.65,0.65,15.6,0
+Earth,12,Critical,EA,09,Core air and moisture fans,0.828922,0.782715,19.086042,10
+Earth,12,Critical,EA,10,Wing fans on interruptible branch,0.0,0.0,0.0,0
+Earth,12,Critical,EA,W1,Metering and alarms,0.072,0.072,1.728,0
+Earth,12,Critical,EA,W2,Local collection support,0.09,0.0,0.36,7
+Earth,12,Critical,EA,W3,Isolated capture ventilation,0.18,0.18,4.32,0
+Earth,12,Critical,EA,W4,Technical reject transfer,0.12,0.0,0.36,10
+Earth,12,Critical,EB,01,Oxygen generation,0.0,0.0,0.0,0
+Earth,12,Critical,EB,02,CO2 removal pair,0.0,0.0,0.0,0
+Earth,12,Critical,EB,03,Trace control and gas regulation,0.0,0.0,0.0,0
+Earth,12,Critical,EB,04,"Protected sensing, alarms and voice",0.0,0.0,0.0,0
+Earth,12,Critical,EB,05,Local controller and network,0.0,0.0,0.0,0
+Earth,12,Critical,EB,06,Egress and emergency lighting,0.0,0.0,0.0,0
+Earth,12,Critical,EB,07,Potable and electrolyzer feed,0.0,0.0,0.0,0
+Earth,12,Critical,EB,08,Cold storage and medical loads,0.0,0.0,0.0,0
+Earth,12,Critical,EB,09,Core air and moisture fans,0.0,0.0,0.0,0
+Earth,12,Critical,EB,10,Wing fans on interruptible branch,0.0,0.0,0.0,0
+Earth,12,Critical,EB,W1,Metering and alarms,0.0,0.0,0.0,0
+Earth,12,Critical,EB,W2,Local collection support,0.0,0.0,0.0,0
+Earth,12,Critical,EB,W3,Isolated capture ventilation,0.0,0.0,0.0,0
+Earth,12,Critical,EB,W4,Technical reject transfer,0.0,0.0,0.0,0
+Earth,12,Critical,EA,TH,Trim heating,25.529679,25.529679,195.360761,556
+Earth,12,Critical,EA,TC,Cooling and drying,7.014318,0.141143,38.991829,5031
+Earth,12,Critical,EA,TT,Heat transport and rejection pumps,0.769457,0.768828,10.688406,558
+Earth,12,Critical,EB,TH,Trim heating,0.0,0.0,0.0,0
+Earth,12,Critical,EB,TC,Cooling and drying,0.0,0.0,0.0,0
+Earth,12,Critical,EB,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Earth,12,Critical,HW,TH,Trim heating,0.0,0.0,0.0,0
+Earth,12,Critical,HW,TC,Cooling and drying,0.0,0.0,0.0,0
+Earth,12,Critical,HW,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Earth,12,Critical,HE,TH,Trim heating,0.0,0.0,0.0,0
+Earth,12,Critical,HE,TC,Cooling and drying,0.0,0.0,0.0,0
+Earth,12,Critical,HE,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Earth,12,Critical,HS,TH,Trim heating,0.0,0.0,0.0,0
+Earth,12,Critical,HS,TC,Cooling and drying,0.0,0.0,0.0,0
+Earth,12,Critical,HS,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Earth,36,Full,HC,01,Ambient lighting in core,1.28,1.28,21.76,6
+Earth,36,Full,HC,02,Terminals and crew displays,0.46,0.46,8.0,6
+Earth,36,Full,HC,03,Research and service outlets,1.8,0.0,18.0,8
+Earth,36,Full,HC,04,Kitchen appliances incl. soybean batch,2.12,1.55,7.35611,161
+Earth,36,Full,HC,05,Laundry and hygiene water heat,2.5,2.5,7.5,6
+Earth,36,Full,HC,06,Research network and wall clock,0.32,0.32,7.68,0
+Earth,36,Full,HC,07,15 camera power budgets only,0.225,0.225,5.4,0
+Earth,36,Full,HC,08,Lock service and pump-back allowance,0.35,0.0,0.35,12
+Earth,36,Full,WT,01,Raw water lift and treatment,1.25,0.65,20.4,7
+Earth,36,Full,WT,02,Nutrient transfer and collection,0.48,0.48,11.52,0
+Earth,36,Full,WT,03,Crop gas transfer and analyzers,1.0,1.0,24.0,0
+Earth,36,Full,YD,01,Rover charge at charger input,3.6,0.0,14.4,17
+Earth,36,Full,YD,02,Yard lights and telemetry,0.6,0.18,6.0,17
+Earth,36,Full,MC,01,Two desks and four screens,0.58,0.58,9.28,6
+Earth,36,Full,MC,02,"Radio, network and video wall",0.52,0.52,10.72,6
+Earth,36,Full,MC,03,"Room lighting, fixtures and outlets",0.75,0.75,12.8,6
+Earth,36,Full,WT,W5,Analysis and recording,0.15,0.15,3.6,0
+Earth,36,Full,WT,W6,Stock handling,0.1,0.0,0.4,13
+Earth,36,Full,FW,L,22 staggered LED groups,74.848583,66.549083,1558.876,1
+Earth,36,Full,FW,P,220 pumps,7.26,7.26,174.24,0
+Earth,36,Full,FW,C,22 control groups,0.88,0.88,21.12,0
+Earth,36,Full,FE,L,22 staggered LED groups,70.134167,67.761375,1506.857,4
+Earth,36,Full,FE,P,220 pumps,7.26,7.26,174.24,0
+Earth,36,Full,FE,C,22 control groups,0.88,0.88,21.12,0
+Earth,36,Full,FS,L,22 staggered LED groups,74.333875,68.805458,1531.728,15
+Earth,36,Full,FS,P,220 pumps,7.26,7.26,174.24,0
+Earth,36,Full,FS,C,22 control groups,0.88,0.88,21.12,0
+Earth,36,Full,MC,04,Ground building thermal allowance,2.483552,0.18,24.124512,363
+Earth,36,Full,EA,01,Oxygen generation,0.0,0.0,0.0,0
+Earth,36,Full,EA,02,CO2 removal pair,0.06,0.06,1.44,0
+Earth,36,Full,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Earth,36,Full,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Earth,36,Full,EA,05,Local controller and network,0.18,0.18,4.32,0
+Earth,36,Full,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Earth,36,Full,EA,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Earth,36,Full,EA,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Earth,36,Full,EA,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Earth,36,Full,EA,10,Wing fans on interruptible branch,5.325887,5.310715,124.2681,23
+Earth,36,Full,EA,W1,Metering and alarms,0.036,0.036,0.864,0
+Earth,36,Full,EA,W2,Local collection support,0.045,0.0,0.18,7
+Earth,36,Full,EA,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Earth,36,Full,EA,W4,Technical reject transfer,0.06,0.0,0.18,10
+Earth,36,Full,EB,01,Oxygen generation,0.0,0.0,0.0,0
+Earth,36,Full,EB,02,CO2 removal pair,0.06,0.06,1.44,0
+Earth,36,Full,EB,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Earth,36,Full,EB,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Earth,36,Full,EB,05,Local controller and network,0.18,0.18,4.32,0
+Earth,36,Full,EB,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Earth,36,Full,EB,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Earth,36,Full,EB,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Earth,36,Full,EB,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Earth,36,Full,EB,10,Wing fans on interruptible branch,5.325887,5.310715,124.2681,23
+Earth,36,Full,EB,W1,Metering and alarms,0.036,0.036,0.864,0
+Earth,36,Full,EB,W2,Local collection support,0.045,0.0,0.18,7
+Earth,36,Full,EB,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Earth,36,Full,EB,W4,Technical reject transfer,0.06,0.0,0.18,10
+Earth,36,Full,EA,TH,Trim heating,10.099542,0.0,66.89277,1035
+Earth,36,Full,EA,TC,Cooling and drying,3.153378,2.578608,16.694484,5369
+Earth,36,Full,EA,TT,Heat transport and rejection pumps,0.375338,0.317861,4.773365,5369
+Earth,36,Full,EB,TH,Trim heating,10.099542,0.0,66.89277,1035
+Earth,36,Full,EB,TC,Cooling and drying,3.153378,2.578608,16.694484,5369
+Earth,36,Full,EB,TT,Heat transport and rejection pumps,0.375338,0.317861,4.773365,5369
+Earth,36,Full,HW,TH,Trim heating,0.0,0.0,0.0,0
+Earth,36,Full,HW,TC,Cooling and drying,28.402004,25.639856,489.294473,5521
+Earth,36,Full,HW,TT,Heat transport and rejection pumps,2.9602,2.683986,51.782591,5521
+Earth,36,Full,HE,TH,Trim heating,0.0,0.0,0.0,0
+Earth,36,Full,HE,TC,Cooling and drying,26.827365,26.043954,472.018569,5524
+Earth,36,Full,HE,TT,Heat transport and rejection pumps,2.802736,2.724395,50.050219,5524
+Earth,36,Full,HS,TH,Trim heating,0.0,0.0,0.0,0
+Earth,36,Full,HS,TC,Cooling and drying,28.26426,26.372173,482.536049,5535
+Earth,36,Full,HS,TT,Heat transport and rejection pumps,2.946426,2.757217,51.133443,5535
+Earth,36,Peak,HC,01,Ambient lighting in core,1.28,1.28,30.72,0
+Earth,36,Peak,HC,02,Terminals and crew displays,0.56,0.56,13.44,0
+Earth,36,Peak,HC,03,Research and service outlets,3.6,3.6,86.4,0
+Earth,36,Peak,HC,04,Kitchen appliances incl. soybean batch,4.0,0.0,17.44926,16
+Earth,36,Peak,HC,05,Laundry and hygiene water heat,3.5,0.0,21.0,6
+Earth,36,Peak,HC,06,Research network and wall clock,0.45,0.45,10.8,0
+Earth,36,Peak,HC,07,15 camera power budgets only,0.3,0.3,7.2,0
+Earth,36,Peak,HC,08,Lock service and pump-back allowance,4.0,4.0,8.0,12
+Earth,36,Peak,WT,01,Raw water lift and treatment,1.8,1.8,43.2,0
+Earth,36,Peak,WT,02,Nutrient transfer and collection,0.96,0.96,23.04,0
+Earth,36,Peak,WT,03,Crop gas transfer and analyzers,1.6,1.6,38.4,0
+Earth,36,Peak,YD,01,Rover charge at charger input,7.2,0.0,36.0,16
+Earth,36,Peak,YD,02,Yard lights and telemetry,0.8,0.8,19.2,0
+Earth,36,Peak,MC,01,Two desks and four screens,0.75,0.75,18.0,0
+Earth,36,Peak,MC,02,"Radio, network and video wall",0.65,0.65,15.6,0
+Earth,36,Peak,MC,03,"Room lighting, fixtures and outlets",1.4,1.4,33.6,0
+Earth,36,Peak,WT,W5,Analysis and recording,0.15,0.15,3.6,0
+Earth,36,Peak,WT,W6,Stock handling,0.1,0.1,2.4,0
+Earth,36,Peak,FW,L,22 staggered LED groups,74.848583,60.778208,1558.876,1
+Earth,36,Peak,FW,P,220 pumps,7.26,7.26,174.24,0
+Earth,36,Peak,FW,C,22 control groups,0.88,0.88,21.12,0
+Earth,36,Peak,FE,L,22 staggered LED groups,70.134167,66.439542,1506.857,4
+Earth,36,Peak,FE,P,220 pumps,7.26,7.26,174.24,0
+Earth,36,Peak,FE,C,22 control groups,0.88,0.88,21.12,0
+Earth,36,Peak,FS,L,22 staggered LED groups,74.333875,74.248167,1531.728,15
+Earth,36,Peak,FS,P,220 pumps,7.26,7.26,174.24,0
+Earth,36,Peak,FS,C,22 control groups,0.88,0.88,21.12,0
+Earth,36,Peak,MC,04,Ground building thermal allowance,5.496163,3.382445,31.043157,314
+Earth,36,Peak,EA,01,Oxygen generation,2.875,2.875,69.0,0
+Earth,36,Peak,EA,02,CO2 removal pair,2.4,2.4,57.6,0
+Earth,36,Peak,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Earth,36,Peak,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Earth,36,Peak,EA,05,Local controller and network,0.18,0.18,4.32,0
+Earth,36,Peak,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Earth,36,Peak,EA,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Earth,36,Peak,EA,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Earth,36,Peak,EA,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Earth,36,Peak,EA,10,Wing fans on interruptible branch,5.325887,5.315128,124.2681,23
+Earth,36,Peak,EA,W1,Metering and alarms,0.036,0.036,0.864,0
+Earth,36,Peak,EA,W2,Local collection support,0.045,0.0,0.18,7
+Earth,36,Peak,EA,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Earth,36,Peak,EA,W4,Technical reject transfer,0.06,0.06,0.18,10
+Earth,36,Peak,EB,01,Oxygen generation,2.875,2.875,69.0,0
+Earth,36,Peak,EB,02,CO2 removal pair,2.4,2.4,57.6,0
+Earth,36,Peak,EB,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Earth,36,Peak,EB,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Earth,36,Peak,EB,05,Local controller and network,0.18,0.18,4.32,0
+Earth,36,Peak,EB,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Earth,36,Peak,EB,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Earth,36,Peak,EB,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Earth,36,Peak,EB,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Earth,36,Peak,EB,10,Wing fans on interruptible branch,5.325887,5.315128,124.2681,23
+Earth,36,Peak,EB,W1,Metering and alarms,0.036,0.036,0.864,0
+Earth,36,Peak,EB,W2,Local collection support,0.045,0.0,0.18,7
+Earth,36,Peak,EB,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Earth,36,Peak,EB,W4,Technical reject transfer,0.06,0.06,0.18,10
+Earth,36,Peak,EA,TH,Trim heating,3.411937,0.0,9.781565,819
+Earth,36,Peak,EA,TC,Cooling and drying,9.784778,9.784778,80.424277,4860
+Earth,36,Peak,EA,TT,Heat transport and rejection pumps,0.793858,0.793858,7.71636,4860
+Earth,36,Peak,EB,TH,Trim heating,3.411937,0.0,9.781565,819
+Earth,36,Peak,EB,TC,Cooling and drying,9.784778,9.784778,80.424277,4860
+Earth,36,Peak,EB,TT,Heat transport and rejection pumps,0.793858,0.793858,7.71636,4860
+Earth,36,Peak,HW,TH,Trim heating,7.468597,0.0,1.386582,833
+Earth,36,Peak,HW,TC,Cooling and drying,43.17755,35.10187,733.506601,5281
+Earth,36,Peak,HW,TT,Heat transport and rejection pumps,3.358316,2.75264,57.92766,5281
+Earth,36,Peak,HE,TH,Trim heating,6.002439,0.0,1.833815,839
+Earth,36,Peak,HE,TC,Cooling and drying,40.815519,37.932537,707.720717,5284
+Earth,36,Peak,HE,TT,Heat transport and rejection pumps,3.181164,2.96494,56.004899,5284
+Earth,36,Peak,HS,TH,Trim heating,1.597151,0.0,0.176157,821
+Earth,36,Peak,HS,TC,Cooling and drying,42.956483,41.827928,723.313942,5271
+Earth,36,Peak,HS,TT,Heat transport and rejection pumps,3.341736,3.257095,57.13295,5271
+Earth,36,Critical,HC,01,Ambient lighting in core,0.0,0.0,0.0,0
+Earth,36,Critical,HC,02,Terminals and crew displays,0.0,0.0,0.0,0
+Earth,36,Critical,HC,03,Research and service outlets,0.0,0.0,0.0,0
+Earth,36,Critical,HC,04,Kitchen appliances incl. soybean batch,0.0,0.0,0.0,0
+Earth,36,Critical,HC,05,Laundry and hygiene water heat,0.0,0.0,0.0,0
+Earth,36,Critical,HC,06,Research network and wall clock,0.0,0.0,0.0,0
+Earth,36,Critical,HC,07,15 camera power budgets only,0.0,0.0,0.0,0
+Earth,36,Critical,HC,08,Lock service and pump-back allowance,0.0,0.0,0.0,0
+Earth,36,Critical,WT,01,Raw water lift and treatment,0.0,0.0,0.0,0
+Earth,36,Critical,WT,02,Nutrient transfer and collection,0.0,0.0,0.0,0
+Earth,36,Critical,WT,03,Crop gas transfer and analyzers,0.0,0.0,0.0,0
+Earth,36,Critical,YD,01,Rover charge at charger input,0.0,0.0,0.0,0
+Earth,36,Critical,YD,02,Yard lights and telemetry,0.0,0.0,0.0,0
+Earth,36,Critical,MC,01,Two desks and four screens,0.0,0.0,0.0,0
+Earth,36,Critical,MC,02,"Radio, network and video wall",0.0,0.0,0.0,0
+Earth,36,Critical,MC,03,"Room lighting, fixtures and outlets",0.0,0.0,0.0,0
+Earth,36,Critical,WT,W5,Analysis and recording,0.0,0.0,0.0,0
+Earth,36,Critical,WT,W6,Stock handling,0.0,0.0,0.0,0
+Earth,36,Critical,FW,L,22 staggered LED groups,0.0,0.0,0.0,0
+Earth,36,Critical,FW,P,220 pumps,0.0,0.0,0.0,0
+Earth,36,Critical,FW,C,22 control groups,0.0,0.0,0.0,0
+Earth,36,Critical,FE,L,22 staggered LED groups,0.0,0.0,0.0,0
+Earth,36,Critical,FE,P,220 pumps,0.0,0.0,0.0,0
+Earth,36,Critical,FE,C,22 control groups,0.0,0.0,0.0,0
+Earth,36,Critical,FS,L,22 staggered LED groups,0.0,0.0,0.0,0
+Earth,36,Critical,FS,P,220 pumps,0.0,0.0,0.0,0
+Earth,36,Critical,FS,C,22 control groups,0.0,0.0,0.0,0
+Earth,36,Critical,MC,04,Ground building thermal allowance,0.0,0.0,0.0,0
+Earth,36,Critical,EA,01,Oxygen generation,2.047985,2.047985,49.15165,0
+Earth,36,Critical,EA,02,CO2 removal pair,2.4,2.4,57.6,0
+Earth,36,Critical,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Earth,36,Critical,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Earth,36,Critical,EA,05,Local controller and network,0.18,0.18,4.32,0
+Earth,36,Critical,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Earth,36,Critical,EA,07,Potable and electrolyzer feed,0.18,0.18,4.32,0
+Earth,36,Critical,EA,08,Cold storage and medical loads,0.65,0.65,15.6,0
+Earth,36,Critical,EA,09,Core air and moisture fans,0.828922,0.782715,19.086042,10
+Earth,36,Critical,EA,10,Wing fans on interruptible branch,0.0,0.0,0.0,0
+Earth,36,Critical,EA,W1,Metering and alarms,0.072,0.072,1.728,0
+Earth,36,Critical,EA,W2,Local collection support,0.09,0.0,0.36,7
+Earth,36,Critical,EA,W3,Isolated capture ventilation,0.18,0.18,4.32,0
+Earth,36,Critical,EA,W4,Technical reject transfer,0.12,0.0,0.36,10
+Earth,36,Critical,EB,01,Oxygen generation,0.0,0.0,0.0,0
+Earth,36,Critical,EB,02,CO2 removal pair,0.0,0.0,0.0,0
+Earth,36,Critical,EB,03,Trace control and gas regulation,0.0,0.0,0.0,0
+Earth,36,Critical,EB,04,"Protected sensing, alarms and voice",0.0,0.0,0.0,0
+Earth,36,Critical,EB,05,Local controller and network,0.0,0.0,0.0,0
+Earth,36,Critical,EB,06,Egress and emergency lighting,0.0,0.0,0.0,0
+Earth,36,Critical,EB,07,Potable and electrolyzer feed,0.0,0.0,0.0,0
+Earth,36,Critical,EB,08,Cold storage and medical loads,0.0,0.0,0.0,0
+Earth,36,Critical,EB,09,Core air and moisture fans,0.0,0.0,0.0,0
+Earth,36,Critical,EB,10,Wing fans on interruptible branch,0.0,0.0,0.0,0
+Earth,36,Critical,EB,W1,Metering and alarms,0.0,0.0,0.0,0
+Earth,36,Critical,EB,W2,Local collection support,0.0,0.0,0.0,0
+Earth,36,Critical,EB,W3,Isolated capture ventilation,0.0,0.0,0.0,0
+Earth,36,Critical,EB,W4,Technical reject transfer,0.0,0.0,0.0,0
+Earth,36,Critical,EA,TH,Trim heating,20.876094,20.876094,170.692898,819
+Earth,36,Critical,EA,TC,Cooling and drying,5.741383,0.141143,34.406989,5266
+Earth,36,Critical,EA,TT,Heat transport and rejection pumps,0.652789,0.652488,9.727847,822
+Earth,36,Critical,EB,TH,Trim heating,0.0,0.0,0.0,0
+Earth,36,Critical,EB,TC,Cooling and drying,0.0,0.0,0.0,0
+Earth,36,Critical,EB,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Earth,36,Critical,HW,TH,Trim heating,0.0,0.0,0.0,0
+Earth,36,Critical,HW,TC,Cooling and drying,0.0,0.0,0.0,0
+Earth,36,Critical,HW,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Earth,36,Critical,HE,TH,Trim heating,0.0,0.0,0.0,0
+Earth,36,Critical,HE,TC,Cooling and drying,0.0,0.0,0.0,0
+Earth,36,Critical,HE,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Earth,36,Critical,HS,TH,Trim heating,0.0,0.0,0.0,0
+Earth,36,Critical,HS,TC,Cooling and drying,0.0,0.0,0.0,0
+Earth,36,Critical,HS,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Moon,0,Full,HC,01,Ambient lighting in core,1.28,1.28,21.750519,6
+Moon,0,Full,HC,02,Terminals and crew displays,0.46,0.46,7.996783,6
+Moon,0,Full,HC,03,Research and service outlets,1.8,0.0,17.986032,8
+Moon,0,Full,HC,04,Kitchen appliances incl. soybean batch,2.12,0.0,7.352522,161
+Moon,0,Full,HC,05,Laundry and hygiene water heat,2.5,0.0,7.499118,6
+Moon,0,Full,HC,06,Research network and wall clock,0.32,0.32,7.68,0
+Moon,0,Full,HC,07,15 camera power budgets only,0.225,0.225,5.4,0
+Moon,0,Full,HC,08,Lock service and pump-back allowance,2.5,0.0,2.497354,12
+Moon,0,Full,WT,01,Raw water lift and treatment,1.25,0.65,20.398307,7
+Moon,0,Full,WT,02,Nutrient transfer and collection,0.48,0.48,11.52,0
+Moon,0,Full,WT,03,Crop gas transfer and analyzers,1.0,1.0,24.0,0
+Moon,0,Full,YD,01,Rover charge at charger input,3.6,3.6,14.384762,17
+Moon,0,Full,YD,02,Yard lights and telemetry,0.6,0.6,5.998222,17
+Moon,0,Full,MC,01,Two desks and four screens,0.0,0.0,0.0,0
+Moon,0,Full,MC,02,"Radio, network and video wall",0.0,0.0,0.0,0
+Moon,0,Full,MC,03,"Room lighting, fixtures and outlets",0.0,0.0,0.0,0
+Moon,0,Full,WT,W5,Analysis and recording,0.15,0.15,3.6,0
+Moon,0,Full,WT,W6,Stock handling,0.1,0.0,0.399577,13
+Moon,0,Full,FW,L,22 staggered LED groups,74.848583,68.819208,1558.929453,1
+Moon,0,Full,FW,P,220 pumps,7.26,7.26,174.24,0
+Moon,0,Full,FW,C,22 control groups,0.88,0.88,21.12,0
+Moon,0,Full,FE,L,22 staggered LED groups,70.134167,59.524208,1506.918186,4
+Moon,0,Full,FE,P,220 pumps,7.26,7.26,174.24,0
+Moon,0,Full,FE,C,22 control groups,0.88,0.88,21.12,0
+Moon,0,Full,FS,L,22 staggered LED groups,74.333875,61.970792,1531.602884,15
+Moon,0,Full,FS,P,220 pumps,7.26,7.26,174.24,0
+Moon,0,Full,FS,C,22 control groups,0.88,0.88,21.12,0
+Moon,0,Full,MC,04,Ground building thermal allowance,0.0,0.0,0.0,0
+Moon,0,Full,EA,01,Oxygen generation,0.581813,0.581813,13.963514,0
+Moon,0,Full,EA,02,CO2 removal pair,0.275,0.275,6.6,0
+Moon,0,Full,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Moon,0,Full,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Moon,0,Full,EA,05,Local controller and network,0.18,0.18,4.32,0
+Moon,0,Full,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Moon,0,Full,EA,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Moon,0,Full,EA,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Moon,0,Full,EA,09,Core air and moisture fans,0.410039,0.395375,9.489491,10
+Moon,0,Full,EA,10,Wing fans on interruptible branch,5.325887,5.173564,124.268115,23
+Moon,0,Full,EA,W1,Metering and alarms,0.036,0.036,0.864,0
+Moon,0,Full,EA,W2,Local collection support,0.045,0.0,0.180063,7
+Moon,0,Full,EA,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Moon,0,Full,EA,W4,Technical reject transfer,0.06,0.0,0.17981,10
+Moon,0,Full,EB,01,Oxygen generation,0.581813,0.581813,13.963514,0
+Moon,0,Full,EB,02,CO2 removal pair,0.275,0.275,6.6,0
+Moon,0,Full,EB,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Moon,0,Full,EB,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Moon,0,Full,EB,05,Local controller and network,0.18,0.18,4.32,0
+Moon,0,Full,EB,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Moon,0,Full,EB,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Moon,0,Full,EB,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Moon,0,Full,EB,09,Core air and moisture fans,0.410039,0.395375,9.489491,10
+Moon,0,Full,EB,10,Wing fans on interruptible branch,5.325887,5.173564,124.268115,23
+Moon,0,Full,EB,W1,Metering and alarms,0.036,0.036,0.864,0
+Moon,0,Full,EB,W2,Local collection support,0.045,0.0,0.180063,7
+Moon,0,Full,EB,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Moon,0,Full,EB,W4,Technical reject transfer,0.06,0.0,0.17981,10
+Moon,0,Full,EA,TH,Trim heating,117.917736,117.033795,1568.338756,0
+Moon,0,Full,EA,TC,Cooling and drying,17.264087,0.064549,91.246592,3185
+Moon,0,Full,EA,TT,Heat transport and rejection pumps,3.009733,2.988669,49.708153,0
+Moon,0,Full,EB,TH,Trim heating,117.917736,117.033795,1568.338756,0
+Moon,0,Full,EB,TC,Cooling and drying,17.264087,0.064549,91.246592,3185
+Moon,0,Full,EB,TT,Heat transport and rejection pumps,3.009733,2.988669,49.708153,0
+Moon,0,Full,HW,TH,Trim heating,214.83794,199.541374,2623.703812,17
+Moon,0,Full,HW,TC,Cooling and drying,59.11873,13.985373,547.948945,6025
+Moon,0,Full,HW,TT,Heat transport and rejection pumps,6.070279,5.720394,113.450338,17
+Moon,0,Full,HE,TH,Trim heating,211.541824,207.262812,2661.559224,23
+Moon,0,Full,HE,TC,Cooling and drying,57.539036,11.88729,550.572452,7444
+Moon,0,Full,HE,TT,Heat transport and rejection pumps,6.022111,5.821639,114.108414,23
+Moon,0,Full,HS,TH,Trim heating,206.469094,195.663595,2538.629827,5
+Moon,0,Full,HS,TC,Cooling and drying,58.067929,9.612607,537.488728,8151
+Moon,0,Full,HS,TT,Heat transport and rejection pumps,5.926793,5.432141,110.440369,8151
+Moon,0,Peak,HC,01,Ambient lighting in core,1.28,1.28,30.72,0
+Moon,0,Peak,HC,02,Terminals and crew displays,0.56,0.56,13.44,0
+Moon,0,Peak,HC,03,Research and service outlets,3.6,3.6,86.4,0
+Moon,0,Peak,HC,04,Kitchen appliances incl. soybean batch,4.0,4.0,17.434215,16
+Moon,0,Peak,HC,05,Laundry and hygiene water heat,3.5,3.5,20.997531,6
+Moon,0,Peak,HC,06,Research network and wall clock,0.45,0.45,10.8,0
+Moon,0,Peak,HC,07,15 camera power budgets only,0.3,0.3,7.2,0
+Moon,0,Peak,HC,08,Lock service and pump-back allowance,4.0,0.0,7.991534,12
+Moon,0,Peak,WT,01,Raw water lift and treatment,1.8,1.8,43.2,0
+Moon,0,Peak,WT,02,Nutrient transfer and collection,0.96,0.96,23.04,0
+Moon,0,Peak,WT,03,Crop gas transfer and analyzers,1.6,1.6,38.4,0
+Moon,0,Peak,YD,01,Rover charge at charger input,7.2,7.2,35.961905,16
+Moon,0,Peak,YD,02,Yard lights and telemetry,0.8,0.8,19.2,0
+Moon,0,Peak,MC,01,Two desks and four screens,0.0,0.0,0.0,0
+Moon,0,Peak,MC,02,"Radio, network and video wall",0.0,0.0,0.0,0
+Moon,0,Peak,MC,03,"Room lighting, fixtures and outlets",0.0,0.0,0.0,0
+Moon,0,Peak,WT,W5,Analysis and recording,0.15,0.15,3.6,0
+Moon,0,Peak,WT,W6,Stock handling,0.1,0.1,2.4,0
+Moon,0,Peak,FW,L,22 staggered LED groups,74.848583,67.049125,1558.929453,1
+Moon,0,Peak,FW,P,220 pumps,7.26,7.26,174.24,0
+Moon,0,Peak,FW,C,22 control groups,0.88,0.88,21.12,0
+Moon,0,Peak,FE,L,22 staggered LED groups,70.134167,55.705375,1506.918186,4
+Moon,0,Peak,FE,P,220 pumps,7.26,7.26,174.24,0
+Moon,0,Peak,FE,C,22 control groups,0.88,0.88,21.12,0
+Moon,0,Peak,FS,L,22 staggered LED groups,74.333875,70.373875,1531.602884,15
+Moon,0,Peak,FS,P,220 pumps,7.26,7.26,174.24,0
+Moon,0,Peak,FS,C,22 control groups,0.88,0.88,21.12,0
+Moon,0,Peak,MC,04,Ground building thermal allowance,0.0,0.0,0.0,0
+Moon,0,Peak,EA,01,Oxygen generation,2.875,2.875,69.0,0
+Moon,0,Peak,EA,02,CO2 removal pair,2.4,2.4,57.6,0
+Moon,0,Peak,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Moon,0,Peak,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Moon,0,Peak,EA,05,Local controller and network,0.18,0.18,4.32,0
+Moon,0,Peak,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Moon,0,Peak,EA,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Moon,0,Peak,EA,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Moon,0,Peak,EA,09,Core air and moisture fans,0.410039,0.395375,9.489491,10
+Moon,0,Peak,EA,10,Wing fans on interruptible branch,5.325887,5.194583,124.268115,23
+Moon,0,Peak,EA,W1,Metering and alarms,0.036,0.036,0.864,0
+Moon,0,Peak,EA,W2,Local collection support,0.045,0.0,0.180063,7
+Moon,0,Peak,EA,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Moon,0,Peak,EA,W4,Technical reject transfer,0.06,0.0,0.17981,10
+Moon,0,Peak,EB,01,Oxygen generation,2.875,2.875,69.0,0
+Moon,0,Peak,EB,02,CO2 removal pair,2.4,2.4,57.6,0
+Moon,0,Peak,EB,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Moon,0,Peak,EB,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Moon,0,Peak,EB,05,Local controller and network,0.18,0.18,4.32,0
+Moon,0,Peak,EB,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Moon,0,Peak,EB,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Moon,0,Peak,EB,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Moon,0,Peak,EB,09,Core air and moisture fans,0.410039,0.395375,9.489491,10
+Moon,0,Peak,EB,10,Wing fans on interruptible branch,5.325887,5.194583,124.268115,23
+Moon,0,Peak,EB,W1,Metering and alarms,0.036,0.036,0.864,0
+Moon,0,Peak,EB,W2,Local collection support,0.045,0.0,0.180063,7
+Moon,0,Peak,EB,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Moon,0,Peak,EB,W4,Technical reject transfer,0.06,0.0,0.17981,10
+Moon,0,Peak,EA,TH,Trim heating,111.100012,107.355504,2641.457061,0
+Moon,0,Peak,EA,TC,Cooling and drying,0.244373,0.139948,2.602615,135
+Moon,0,Peak,EA,TT,Heat transport and rejection pumps,2.842743,2.754384,67.671623,20
+Moon,0,Peak,EB,TH,Trim heating,111.100012,107.355504,2641.457061,0
+Moon,0,Peak,EB,TC,Cooling and drying,0.244373,0.139948,2.602615,135
+Moon,0,Peak,EB,TT,Heat transport and rejection pumps,2.842743,2.754384,67.671623,20
+Moon,0,Peak,HW,TH,Trim heating,244.6321,231.656778,5472.935387,17
+Moon,0,Peak,HW,TC,Cooling and drying,20.978059,20.417175,421.473787,20
+Moon,0,Peak,HW,TT,Heat transport and rejection pumps,7.725511,7.442708,171.313919,17
+Moon,0,Peak,HE,TH,Trim heating,243.096637,230.370296,5566.962144,23
+Moon,0,Peak,HE,TC,Cooling and drying,22.252614,14.102059,442.481532,4
+Moon,0,Peak,HE,TT,Heat transport and rejection pumps,7.79637,6.936912,175.240169,2
+Moon,0,Peak,HS,TH,Trim heating,232.012955,218.017681,5308.304925,5
+Moon,0,Peak,HS,TC,Cooling and drying,20.605342,18.983312,414.854721,12
+Moon,0,Peak,HS,TT,Heat transport and rejection pumps,7.433707,6.99419,166.701727,8
+Moon,0,Critical,HC,01,Ambient lighting in core,0.0,0.0,0.0,0
+Moon,0,Critical,HC,02,Terminals and crew displays,0.0,0.0,0.0,0
+Moon,0,Critical,HC,03,Research and service outlets,0.0,0.0,0.0,0
+Moon,0,Critical,HC,04,Kitchen appliances incl. soybean batch,0.0,0.0,0.0,0
+Moon,0,Critical,HC,05,Laundry and hygiene water heat,0.0,0.0,0.0,0
+Moon,0,Critical,HC,06,Research network and wall clock,0.0,0.0,0.0,0
+Moon,0,Critical,HC,07,15 camera power budgets only,0.0,0.0,0.0,0
+Moon,0,Critical,HC,08,Lock service and pump-back allowance,0.0,0.0,0.0,0
+Moon,0,Critical,WT,01,Raw water lift and treatment,0.0,0.0,0.0,0
+Moon,0,Critical,WT,02,Nutrient transfer and collection,0.0,0.0,0.0,0
+Moon,0,Critical,WT,03,Crop gas transfer and analyzers,0.0,0.0,0.0,0
+Moon,0,Critical,YD,01,Rover charge at charger input,0.0,0.0,0.0,0
+Moon,0,Critical,YD,02,Yard lights and telemetry,0.0,0.0,0.0,0
+Moon,0,Critical,MC,01,Two desks and four screens,0.0,0.0,0.0,0
+Moon,0,Critical,MC,02,"Radio, network and video wall",0.0,0.0,0.0,0
+Moon,0,Critical,MC,03,"Room lighting, fixtures and outlets",0.0,0.0,0.0,0
+Moon,0,Critical,WT,W5,Analysis and recording,0.0,0.0,0.0,0
+Moon,0,Critical,WT,W6,Stock handling,0.0,0.0,0.0,0
+Moon,0,Critical,FW,L,22 staggered LED groups,0.0,0.0,0.0,0
+Moon,0,Critical,FW,P,220 pumps,0.0,0.0,0.0,0
+Moon,0,Critical,FW,C,22 control groups,0.0,0.0,0.0,0
+Moon,0,Critical,FE,L,22 staggered LED groups,0.0,0.0,0.0,0
+Moon,0,Critical,FE,P,220 pumps,0.0,0.0,0.0,0
+Moon,0,Critical,FE,C,22 control groups,0.0,0.0,0.0,0
+Moon,0,Critical,FS,L,22 staggered LED groups,0.0,0.0,0.0,0
+Moon,0,Critical,FS,P,220 pumps,0.0,0.0,0.0,0
+Moon,0,Critical,FS,C,22 control groups,0.0,0.0,0.0,0
+Moon,0,Critical,MC,04,Ground building thermal allowance,0.0,0.0,0.0,0
+Moon,0,Critical,EA,01,Oxygen generation,2.024344,2.024344,48.584251,0
+Moon,0,Critical,EA,02,CO2 removal pair,2.4,2.4,57.6,0
+Moon,0,Critical,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Moon,0,Critical,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Moon,0,Critical,EA,05,Local controller and network,0.18,0.18,4.32,0
+Moon,0,Critical,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Moon,0,Critical,EA,07,Potable and electrolyzer feed,0.18,0.18,4.32,0
+Moon,0,Critical,EA,08,Cold storage and medical loads,0.65,0.65,15.6,0
+Moon,0,Critical,EA,09,Core air and moisture fans,0.828922,0.782715,19.085829,10
+Moon,0,Critical,EA,10,Wing fans on interruptible branch,0.0,0.0,0.0,0
+Moon,0,Critical,EA,W1,Metering and alarms,0.072,0.072,1.728,0
+Moon,0,Critical,EA,W2,Local collection support,0.09,0.0,0.360127,7
+Moon,0,Critical,EA,W3,Isolated capture ventilation,0.18,0.18,4.32,0
+Moon,0,Critical,EA,W4,Technical reject transfer,0.12,0.0,0.359619,10
+Moon,0,Critical,EB,01,Oxygen generation,0.0,0.0,0.0,0
+Moon,0,Critical,EB,02,CO2 removal pair,0.0,0.0,0.0,0
+Moon,0,Critical,EB,03,Trace control and gas regulation,0.0,0.0,0.0,0
+Moon,0,Critical,EB,04,"Protected sensing, alarms and voice",0.0,0.0,0.0,0
+Moon,0,Critical,EB,05,Local controller and network,0.0,0.0,0.0,0
+Moon,0,Critical,EB,06,Egress and emergency lighting,0.0,0.0,0.0,0
+Moon,0,Critical,EB,07,Potable and electrolyzer feed,0.0,0.0,0.0,0
+Moon,0,Critical,EB,08,Cold storage and medical loads,0.0,0.0,0.0,0
+Moon,0,Critical,EB,09,Core air and moisture fans,0.0,0.0,0.0,0
+Moon,0,Critical,EB,10,Wing fans on interruptible branch,0.0,0.0,0.0,0
+Moon,0,Critical,EB,W1,Metering and alarms,0.0,0.0,0.0,0
+Moon,0,Critical,EB,W2,Local collection support,0.0,0.0,0.0,0
+Moon,0,Critical,EB,W3,Isolated capture ventilation,0.0,0.0,0.0,0
+Moon,0,Critical,EB,W4,Technical reject transfer,0.0,0.0,0.0,0
+Moon,0,Critical,EA,TH,Trim heating,237.868354,237.868354,5703.646471,0
+Moon,0,Critical,EA,TC,Cooling and drying,0.443033,0.141143,5.35186,10
+Moon,0,Critical,EA,TT,Heat transport and rejection pumps,6.082746,6.077295,145.872551,13
+Moon,0,Critical,EB,TH,Trim heating,0.0,0.0,0.0,0
+Moon,0,Critical,EB,TC,Cooling and drying,0.0,0.0,0.0,0
+Moon,0,Critical,EB,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Moon,0,Critical,HW,TH,Trim heating,0.0,0.0,0.0,0
+Moon,0,Critical,HW,TC,Cooling and drying,0.0,0.0,0.0,0
+Moon,0,Critical,HW,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Moon,0,Critical,HE,TH,Trim heating,0.0,0.0,0.0,0
+Moon,0,Critical,HE,TC,Cooling and drying,0.0,0.0,0.0,0
+Moon,0,Critical,HE,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Moon,0,Critical,HS,TH,Trim heating,0.0,0.0,0.0,0
+Moon,0,Critical,HS,TC,Cooling and drying,0.0,0.0,0.0,0
+Moon,0,Critical,HS,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Moon,12,Full,HC,01,Ambient lighting in core,1.28,1.28,21.750519,6
+Moon,12,Full,HC,02,Terminals and crew displays,0.46,0.46,7.996783,6
+Moon,12,Full,HC,03,Research and service outlets,1.8,0.0,17.986032,8
+Moon,12,Full,HC,04,Kitchen appliances incl. soybean batch,2.12,1.55,7.352522,161
+Moon,12,Full,HC,05,Laundry and hygiene water heat,2.5,2.5,7.499118,6
+Moon,12,Full,HC,06,Research network and wall clock,0.32,0.32,7.68,0
+Moon,12,Full,HC,07,15 camera power budgets only,0.225,0.225,5.4,0
+Moon,12,Full,HC,08,Lock service and pump-back allowance,2.5,0.0,2.497354,12
+Moon,12,Full,WT,01,Raw water lift and treatment,1.25,0.65,20.398307,7
+Moon,12,Full,WT,02,Nutrient transfer and collection,0.48,0.48,11.52,0
+Moon,12,Full,WT,03,Crop gas transfer and analyzers,1.0,1.0,24.0,0
+Moon,12,Full,YD,01,Rover charge at charger input,3.6,0.0,14.384762,17
+Moon,12,Full,YD,02,Yard lights and telemetry,0.6,0.18,5.998222,17
+Moon,12,Full,MC,01,Two desks and four screens,0.0,0.0,0.0,0
+Moon,12,Full,MC,02,"Radio, network and video wall",0.0,0.0,0.0,0
+Moon,12,Full,MC,03,"Room lighting, fixtures and outlets",0.0,0.0,0.0,0
+Moon,12,Full,WT,W5,Analysis and recording,0.15,0.15,3.6,0
+Moon,12,Full,WT,W6,Stock handling,0.1,0.0,0.399577,13
+Moon,12,Full,FW,L,22 staggered LED groups,74.848583,66.549083,1558.929453,1
+Moon,12,Full,FW,P,220 pumps,7.26,7.26,174.24,0
+Moon,12,Full,FW,C,22 control groups,0.88,0.88,21.12,0
+Moon,12,Full,FE,L,22 staggered LED groups,70.134167,67.761375,1506.918186,4
+Moon,12,Full,FE,P,220 pumps,7.26,7.26,174.24,0
+Moon,12,Full,FE,C,22 control groups,0.88,0.88,21.12,0
+Moon,12,Full,FS,L,22 staggered LED groups,74.333875,68.805458,1531.602884,15
+Moon,12,Full,FS,P,220 pumps,7.26,7.26,174.24,0
+Moon,12,Full,FS,C,22 control groups,0.88,0.88,21.12,0
+Moon,12,Full,MC,04,Ground building thermal allowance,0.0,0.0,0.0,0
+Moon,12,Full,EA,01,Oxygen generation,0.581813,0.581813,13.963514,0
+Moon,12,Full,EA,02,CO2 removal pair,0.275,0.275,6.6,0
+Moon,12,Full,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Moon,12,Full,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Moon,12,Full,EA,05,Local controller and network,0.18,0.18,4.32,0
+Moon,12,Full,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Moon,12,Full,EA,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Moon,12,Full,EA,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Moon,12,Full,EA,09,Core air and moisture fans,0.410039,0.395375,9.489491,10
+Moon,12,Full,EA,10,Wing fans on interruptible branch,5.325887,5.310715,124.268115,23
+Moon,12,Full,EA,W1,Metering and alarms,0.036,0.036,0.864,0
+Moon,12,Full,EA,W2,Local collection support,0.045,0.0,0.180063,7
+Moon,12,Full,EA,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Moon,12,Full,EA,W4,Technical reject transfer,0.06,0.0,0.17981,10
+Moon,12,Full,EB,01,Oxygen generation,0.581813,0.581813,13.963514,0
+Moon,12,Full,EB,02,CO2 removal pair,0.275,0.275,6.6,0
+Moon,12,Full,EB,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Moon,12,Full,EB,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Moon,12,Full,EB,05,Local controller and network,0.18,0.18,4.32,0
+Moon,12,Full,EB,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Moon,12,Full,EB,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Moon,12,Full,EB,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Moon,12,Full,EB,09,Core air and moisture fans,0.410039,0.395375,9.489491,10
+Moon,12,Full,EB,10,Wing fans on interruptible branch,5.325887,5.310715,124.268115,23
+Moon,12,Full,EB,W1,Metering and alarms,0.036,0.036,0.864,0
+Moon,12,Full,EB,W2,Local collection support,0.045,0.0,0.180063,7
+Moon,12,Full,EB,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Moon,12,Full,EB,W4,Technical reject transfer,0.06,0.0,0.17981,10
+Moon,12,Full,EA,TH,Trim heating,3.23661,0.0,25.503716,6555
+Moon,12,Full,EA,TC,Cooling and drying,1.292383,0.899417,4.729608,6041
+Moon,12,Full,EA,TT,Heat transport and rejection pumps,0.189238,0.149942,2.491062,6041
+Moon,12,Full,EB,TH,Trim heating,3.23661,0.0,25.503716,6555
+Moon,12,Full,EB,TC,Cooling and drying,1.292383,0.899417,4.729608,6041
+Moon,12,Full,EB,TT,Heat transport and rejection pumps,0.189238,0.149942,2.491062,6041
+Moon,12,Full,HW,TH,Trim heating,0.0,0.0,0.0,0
+Moon,12,Full,HW,TC,Cooling and drying,23.962886,21.195571,488.451529,6025
+Moon,12,Full,HW,TT,Heat transport and rejection pumps,2.516289,2.239557,51.725153,6025
+Moon,12,Full,HE,TH,Trim heating,0.0,0.0,0.0,0
+Moon,12,Full,HE,TC,Cooling and drying,22.391423,21.599668,471.11444,1060
+Moon,12,Full,HE,TT,Heat transport and rejection pumps,2.359142,2.279967,49.991444,1060
+Moon,12,Full,HS,TH,Trim heating,0.0,0.0,0.0,0
+Moon,12,Full,HS,TC,Cooling and drying,23.897996,22.054359,481.902564,351
+Moon,12,Full,HS,TT,Heat transport and rejection pumps,2.5098,2.325436,51.070256,351
+Moon,12,Peak,HC,01,Ambient lighting in core,1.28,1.28,30.72,0
+Moon,12,Peak,HC,02,Terminals and crew displays,0.56,0.56,13.44,0
+Moon,12,Peak,HC,03,Research and service outlets,3.6,3.6,86.4,0
+Moon,12,Peak,HC,04,Kitchen appliances incl. soybean batch,4.0,4.0,17.434215,16
+Moon,12,Peak,HC,05,Laundry and hygiene water heat,3.5,3.5,20.997531,6
+Moon,12,Peak,HC,06,Research network and wall clock,0.45,0.45,10.8,0
+Moon,12,Peak,HC,07,15 camera power budgets only,0.3,0.3,7.2,0
+Moon,12,Peak,HC,08,Lock service and pump-back allowance,4.0,0.0,7.991534,12
+Moon,12,Peak,WT,01,Raw water lift and treatment,1.8,1.8,43.2,0
+Moon,12,Peak,WT,02,Nutrient transfer and collection,0.96,0.96,23.04,0
+Moon,12,Peak,WT,03,Crop gas transfer and analyzers,1.6,1.6,38.4,0
+Moon,12,Peak,YD,01,Rover charge at charger input,7.2,7.2,35.961905,16
+Moon,12,Peak,YD,02,Yard lights and telemetry,0.8,0.8,19.2,0
+Moon,12,Peak,MC,01,Two desks and four screens,0.0,0.0,0.0,0
+Moon,12,Peak,MC,02,"Radio, network and video wall",0.0,0.0,0.0,0
+Moon,12,Peak,MC,03,"Room lighting, fixtures and outlets",0.0,0.0,0.0,0
+Moon,12,Peak,WT,W5,Analysis and recording,0.15,0.15,3.6,0
+Moon,12,Peak,WT,W6,Stock handling,0.1,0.1,2.4,0
+Moon,12,Peak,FW,L,22 staggered LED groups,74.848583,67.049125,1558.929453,1
+Moon,12,Peak,FW,P,220 pumps,7.26,7.26,174.24,0
+Moon,12,Peak,FW,C,22 control groups,0.88,0.88,21.12,0
+Moon,12,Peak,FE,L,22 staggered LED groups,70.134167,55.705375,1506.918186,4
+Moon,12,Peak,FE,P,220 pumps,7.26,7.26,174.24,0
+Moon,12,Peak,FE,C,22 control groups,0.88,0.88,21.12,0
+Moon,12,Peak,FS,L,22 staggered LED groups,74.333875,70.373875,1531.602884,15
+Moon,12,Peak,FS,P,220 pumps,7.26,7.26,174.24,0
+Moon,12,Peak,FS,C,22 control groups,0.88,0.88,21.12,0
+Moon,12,Peak,MC,04,Ground building thermal allowance,0.0,0.0,0.0,0
+Moon,12,Peak,EA,01,Oxygen generation,2.875,2.875,69.0,0
+Moon,12,Peak,EA,02,CO2 removal pair,2.4,2.4,57.6,0
+Moon,12,Peak,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Moon,12,Peak,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Moon,12,Peak,EA,05,Local controller and network,0.18,0.18,4.32,0
+Moon,12,Peak,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Moon,12,Peak,EA,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Moon,12,Peak,EA,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Moon,12,Peak,EA,09,Core air and moisture fans,0.410039,0.395375,9.489491,10
+Moon,12,Peak,EA,10,Wing fans on interruptible branch,5.325887,5.194583,124.268115,23
+Moon,12,Peak,EA,W1,Metering and alarms,0.036,0.036,0.864,0
+Moon,12,Peak,EA,W2,Local collection support,0.045,0.0,0.180063,7
+Moon,12,Peak,EA,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Moon,12,Peak,EA,W4,Technical reject transfer,0.06,0.0,0.17981,10
+Moon,12,Peak,EB,01,Oxygen generation,2.875,2.875,69.0,0
+Moon,12,Peak,EB,02,CO2 removal pair,2.4,2.4,57.6,0
+Moon,12,Peak,EB,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Moon,12,Peak,EB,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Moon,12,Peak,EB,05,Local controller and network,0.18,0.18,4.32,0
+Moon,12,Peak,EB,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Moon,12,Peak,EB,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Moon,12,Peak,EB,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Moon,12,Peak,EB,09,Core air and moisture fans,0.410039,0.395375,9.489491,10
+Moon,12,Peak,EB,10,Wing fans on interruptible branch,5.325887,5.194583,124.268115,23
+Moon,12,Peak,EB,W1,Metering and alarms,0.036,0.036,0.864,0
+Moon,12,Peak,EB,W2,Local collection support,0.045,0.0,0.180063,7
+Moon,12,Peak,EB,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Moon,12,Peak,EB,W4,Technical reject transfer,0.06,0.0,0.17981,10
+Moon,12,Peak,EA,TH,Trim heating,11.542539,7.798032,252.077722,0
+Moon,12,Peak,EA,TC,Cooling and drying,0.244373,0.139948,2.602615,135
+Moon,12,Peak,EA,TT,Heat transport and rejection pumps,0.353806,0.265447,7.937139,21
+Moon,12,Peak,EB,TH,Trim heating,11.542539,7.798032,252.077722,0
+Moon,12,Peak,EB,TC,Cooling and drying,0.244373,0.139948,2.602615,135
+Moon,12,Peak,EB,TT,Heat transport and rejection pumps,0.353806,0.265447,7.937139,21
+Moon,12,Peak,HW,TH,Trim heating,24.312554,11.337232,185.683071,17
+Moon,12,Peak,HW,TC,Cooling and drying,20.978059,20.417175,421.682189,20
+Moon,12,Peak,HW,TT,Heat transport and rejection pumps,2.217522,1.934719,39.148241,17
+Moon,12,Peak,HE,TH,Trim heating,22.777091,10.050749,279.293025,23
+Moon,12,Peak,HE,TC,Cooling and drying,22.252614,14.102059,442.481532,4
+Moon,12,Peak,HE,TT,Heat transport and rejection pumps,2.288381,1.428923,43.048441,2
+Moon,12,Peak,HS,TH,Trim heating,17.89885,3.903576,170.677633,5
+Moon,12,Peak,HS,TC,Cooling and drying,20.605342,18.983312,415.410328,12
+Moon,12,Peak,HS,TT,Heat transport and rejection pumps,2.080854,1.641338,38.302715,8
+Moon,12,Critical,HC,01,Ambient lighting in core,0.0,0.0,0.0,0
+Moon,12,Critical,HC,02,Terminals and crew displays,0.0,0.0,0.0,0
+Moon,12,Critical,HC,03,Research and service outlets,0.0,0.0,0.0,0
+Moon,12,Critical,HC,04,Kitchen appliances incl. soybean batch,0.0,0.0,0.0,0
+Moon,12,Critical,HC,05,Laundry and hygiene water heat,0.0,0.0,0.0,0
+Moon,12,Critical,HC,06,Research network and wall clock,0.0,0.0,0.0,0
+Moon,12,Critical,HC,07,15 camera power budgets only,0.0,0.0,0.0,0
+Moon,12,Critical,HC,08,Lock service and pump-back allowance,0.0,0.0,0.0,0
+Moon,12,Critical,WT,01,Raw water lift and treatment,0.0,0.0,0.0,0
+Moon,12,Critical,WT,02,Nutrient transfer and collection,0.0,0.0,0.0,0
+Moon,12,Critical,WT,03,Crop gas transfer and analyzers,0.0,0.0,0.0,0
+Moon,12,Critical,YD,01,Rover charge at charger input,0.0,0.0,0.0,0
+Moon,12,Critical,YD,02,Yard lights and telemetry,0.0,0.0,0.0,0
+Moon,12,Critical,MC,01,Two desks and four screens,0.0,0.0,0.0,0
+Moon,12,Critical,MC,02,"Radio, network and video wall",0.0,0.0,0.0,0
+Moon,12,Critical,MC,03,"Room lighting, fixtures and outlets",0.0,0.0,0.0,0
+Moon,12,Critical,WT,W5,Analysis and recording,0.0,0.0,0.0,0
+Moon,12,Critical,WT,W6,Stock handling,0.0,0.0,0.0,0
+Moon,12,Critical,FW,L,22 staggered LED groups,0.0,0.0,0.0,0
+Moon,12,Critical,FW,P,220 pumps,0.0,0.0,0.0,0
+Moon,12,Critical,FW,C,22 control groups,0.0,0.0,0.0,0
+Moon,12,Critical,FE,L,22 staggered LED groups,0.0,0.0,0.0,0
+Moon,12,Critical,FE,P,220 pumps,0.0,0.0,0.0,0
+Moon,12,Critical,FE,C,22 control groups,0.0,0.0,0.0,0
+Moon,12,Critical,FS,L,22 staggered LED groups,0.0,0.0,0.0,0
+Moon,12,Critical,FS,P,220 pumps,0.0,0.0,0.0,0
+Moon,12,Critical,FS,C,22 control groups,0.0,0.0,0.0,0
+Moon,12,Critical,MC,04,Ground building thermal allowance,0.0,0.0,0.0,0
+Moon,12,Critical,EA,01,Oxygen generation,2.024344,2.024344,48.584251,0
+Moon,12,Critical,EA,02,CO2 removal pair,2.4,2.4,57.6,0
+Moon,12,Critical,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Moon,12,Critical,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Moon,12,Critical,EA,05,Local controller and network,0.18,0.18,4.32,0
+Moon,12,Critical,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Moon,12,Critical,EA,07,Potable and electrolyzer feed,0.18,0.18,4.32,0
+Moon,12,Critical,EA,08,Cold storage and medical loads,0.65,0.65,15.6,0
+Moon,12,Critical,EA,09,Core air and moisture fans,0.828922,0.782715,19.085829,10
+Moon,12,Critical,EA,10,Wing fans on interruptible branch,0.0,0.0,0.0,0
+Moon,12,Critical,EA,W1,Metering and alarms,0.072,0.072,1.728,0
+Moon,12,Critical,EA,W2,Local collection support,0.09,0.0,0.360127,7
+Moon,12,Critical,EA,W3,Isolated capture ventilation,0.18,0.18,4.32,0
+Moon,12,Critical,EA,W4,Technical reject transfer,0.12,0.0,0.359619,10
+Moon,12,Critical,EB,01,Oxygen generation,0.0,0.0,0.0,0
+Moon,12,Critical,EB,02,CO2 removal pair,0.0,0.0,0.0,0
+Moon,12,Critical,EB,03,Trace control and gas regulation,0.0,0.0,0.0,0
+Moon,12,Critical,EB,04,"Protected sensing, alarms and voice",0.0,0.0,0.0,0
+Moon,12,Critical,EB,05,Local controller and network,0.0,0.0,0.0,0
+Moon,12,Critical,EB,06,Egress and emergency lighting,0.0,0.0,0.0,0
+Moon,12,Critical,EB,07,Potable and electrolyzer feed,0.0,0.0,0.0,0
+Moon,12,Critical,EB,08,Cold storage and medical loads,0.0,0.0,0.0,0
+Moon,12,Critical,EB,09,Core air and moisture fans,0.0,0.0,0.0,0
+Moon,12,Critical,EB,10,Wing fans on interruptible branch,0.0,0.0,0.0,0
+Moon,12,Critical,EB,W1,Metering and alarms,0.0,0.0,0.0,0
+Moon,12,Critical,EB,W2,Local collection support,0.0,0.0,0.0,0
+Moon,12,Critical,EB,W3,Isolated capture ventilation,0.0,0.0,0.0,0
+Moon,12,Critical,EB,W4,Technical reject transfer,0.0,0.0,0.0,0
+Moon,12,Critical,EA,TH,Trim heating,38.753409,38.753409,924.887793,0
+Moon,12,Critical,EA,TC,Cooling and drying,0.443033,0.141143,5.35186,10
+Moon,12,Critical,EA,TT,Heat transport and rejection pumps,1.104873,1.099421,26.403584,13
+Moon,12,Critical,EB,TH,Trim heating,0.0,0.0,0.0,0
+Moon,12,Critical,EB,TC,Cooling and drying,0.0,0.0,0.0,0
+Moon,12,Critical,EB,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Moon,12,Critical,HW,TH,Trim heating,0.0,0.0,0.0,0
+Moon,12,Critical,HW,TC,Cooling and drying,0.0,0.0,0.0,0
+Moon,12,Critical,HW,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Moon,12,Critical,HE,TH,Trim heating,0.0,0.0,0.0,0
+Moon,12,Critical,HE,TC,Cooling and drying,0.0,0.0,0.0,0
+Moon,12,Critical,HE,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Moon,12,Critical,HS,TH,Trim heating,0.0,0.0,0.0,0
+Moon,12,Critical,HS,TC,Cooling and drying,0.0,0.0,0.0,0
+Moon,12,Critical,HS,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Moon,36,Full,HC,01,Ambient lighting in core,1.28,1.28,21.750519,6
+Moon,36,Full,HC,02,Terminals and crew displays,0.46,0.46,7.996783,6
+Moon,36,Full,HC,03,Research and service outlets,1.8,0.0,17.986032,8
+Moon,36,Full,HC,04,Kitchen appliances incl. soybean batch,2.12,1.55,7.352522,161
+Moon,36,Full,HC,05,Laundry and hygiene water heat,2.5,2.5,7.499118,6
+Moon,36,Full,HC,06,Research network and wall clock,0.32,0.32,7.68,0
+Moon,36,Full,HC,07,15 camera power budgets only,0.225,0.225,5.4,0
+Moon,36,Full,HC,08,Lock service and pump-back allowance,2.5,0.0,2.497354,12
+Moon,36,Full,WT,01,Raw water lift and treatment,1.25,0.65,20.398307,7
+Moon,36,Full,WT,02,Nutrient transfer and collection,0.48,0.48,11.52,0
+Moon,36,Full,WT,03,Crop gas transfer and analyzers,1.0,1.0,24.0,0
+Moon,36,Full,YD,01,Rover charge at charger input,3.6,0.0,14.384762,17
+Moon,36,Full,YD,02,Yard lights and telemetry,0.6,0.18,5.998222,17
+Moon,36,Full,MC,01,Two desks and four screens,0.0,0.0,0.0,0
+Moon,36,Full,MC,02,"Radio, network and video wall",0.0,0.0,0.0,0
+Moon,36,Full,MC,03,"Room lighting, fixtures and outlets",0.0,0.0,0.0,0
+Moon,36,Full,WT,W5,Analysis and recording,0.15,0.15,3.6,0
+Moon,36,Full,WT,W6,Stock handling,0.1,0.0,0.399577,13
+Moon,36,Full,FW,L,22 staggered LED groups,74.848583,66.549083,1558.929453,1
+Moon,36,Full,FW,P,220 pumps,7.26,7.26,174.24,0
+Moon,36,Full,FW,C,22 control groups,0.88,0.88,21.12,0
+Moon,36,Full,FE,L,22 staggered LED groups,70.134167,67.761375,1506.918186,4
+Moon,36,Full,FE,P,220 pumps,7.26,7.26,174.24,0
+Moon,36,Full,FE,C,22 control groups,0.88,0.88,21.12,0
+Moon,36,Full,FS,L,22 staggered LED groups,74.333875,68.805458,1531.602884,15
+Moon,36,Full,FS,P,220 pumps,7.26,7.26,174.24,0
+Moon,36,Full,FS,C,22 control groups,0.88,0.88,21.12,0
+Moon,36,Full,MC,04,Ground building thermal allowance,0.0,0.0,0.0,0
+Moon,36,Full,EA,01,Oxygen generation,0.581813,0.581813,13.963514,0
+Moon,36,Full,EA,02,CO2 removal pair,0.275,0.275,6.6,0
+Moon,36,Full,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Moon,36,Full,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Moon,36,Full,EA,05,Local controller and network,0.18,0.18,4.32,0
+Moon,36,Full,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Moon,36,Full,EA,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Moon,36,Full,EA,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Moon,36,Full,EA,09,Core air and moisture fans,0.410039,0.395375,9.489491,10
+Moon,36,Full,EA,10,Wing fans on interruptible branch,5.325887,5.310715,124.268115,23
+Moon,36,Full,EA,W1,Metering and alarms,0.036,0.036,0.864,0
+Moon,36,Full,EA,W2,Local collection support,0.045,0.0,0.180063,7
+Moon,36,Full,EA,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Moon,36,Full,EA,W4,Technical reject transfer,0.06,0.0,0.17981,10
+Moon,36,Full,EB,01,Oxygen generation,0.581813,0.581813,13.963514,0
+Moon,36,Full,EB,02,CO2 removal pair,0.275,0.275,6.6,0
+Moon,36,Full,EB,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Moon,36,Full,EB,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Moon,36,Full,EB,05,Local controller and network,0.18,0.18,4.32,0
+Moon,36,Full,EB,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Moon,36,Full,EB,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Moon,36,Full,EB,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Moon,36,Full,EB,09,Core air and moisture fans,0.410039,0.395375,9.489491,10
+Moon,36,Full,EB,10,Wing fans on interruptible branch,5.325887,5.310715,124.268115,23
+Moon,36,Full,EB,W1,Metering and alarms,0.036,0.036,0.864,0
+Moon,36,Full,EB,W2,Local collection support,0.045,0.0,0.180063,7
+Moon,36,Full,EB,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Moon,36,Full,EB,W4,Technical reject transfer,0.06,0.0,0.17981,10
+Moon,36,Full,EA,TH,Trim heating,2.659876,0.0,18.498912,7850
+Moon,36,Full,EA,TC,Cooling and drying,1.480082,1.084277,6.136103,3185
+Moon,36,Full,EA,TT,Heat transport and rejection pumps,0.208008,0.168428,2.471134,3185
+Moon,36,Full,EB,TH,Trim heating,2.659876,0.0,18.498912,7850
+Moon,36,Full,EB,TC,Cooling and drying,1.480082,1.084277,6.136103,3185
+Moon,36,Full,EB,TT,Heat transport and rejection pumps,0.208008,0.168428,2.471134,3185
+Moon,36,Full,HW,TH,Trim heating,0.0,0.0,0.0,0
+Moon,36,Full,HW,TC,Cooling and drying,24.276393,21.509249,495.974311,6025
+Moon,36,Full,HW,TT,Heat transport and rejection pumps,2.547639,2.270925,52.477431,6025
+Moon,36,Full,HE,TH,Trim heating,0.0,0.0,0.0,0
+Moon,36,Full,HE,TC,Cooling and drying,22.704867,21.913346,478.637221,7444
+Moon,36,Full,HE,TT,Heat transport and rejection pumps,2.390487,2.311335,50.743722,7444
+Moon,36,Full,HS,TH,Trim heating,0.0,0.0,0.0,0
+Moon,36,Full,HS,TC,Cooling and drying,24.203398,22.359959,489.231485,8151
+Moon,36,Full,HS,TT,Heat transport and rejection pumps,2.54034,2.355996,51.803149,8151
+Moon,36,Peak,HC,01,Ambient lighting in core,1.28,1.28,30.72,0
+Moon,36,Peak,HC,02,Terminals and crew displays,0.56,0.56,13.44,0
+Moon,36,Peak,HC,03,Research and service outlets,3.6,3.6,86.4,0
+Moon,36,Peak,HC,04,Kitchen appliances incl. soybean batch,4.0,4.0,17.434215,16
+Moon,36,Peak,HC,05,Laundry and hygiene water heat,3.5,3.5,20.997531,6
+Moon,36,Peak,HC,06,Research network and wall clock,0.45,0.45,10.8,0
+Moon,36,Peak,HC,07,15 camera power budgets only,0.3,0.3,7.2,0
+Moon,36,Peak,HC,08,Lock service and pump-back allowance,4.0,0.0,7.991534,12
+Moon,36,Peak,WT,01,Raw water lift and treatment,1.8,1.8,43.2,0
+Moon,36,Peak,WT,02,Nutrient transfer and collection,0.96,0.96,23.04,0
+Moon,36,Peak,WT,03,Crop gas transfer and analyzers,1.6,1.6,38.4,0
+Moon,36,Peak,YD,01,Rover charge at charger input,7.2,7.2,35.961905,16
+Moon,36,Peak,YD,02,Yard lights and telemetry,0.8,0.8,19.2,0
+Moon,36,Peak,MC,01,Two desks and four screens,0.0,0.0,0.0,0
+Moon,36,Peak,MC,02,"Radio, network and video wall",0.0,0.0,0.0,0
+Moon,36,Peak,MC,03,"Room lighting, fixtures and outlets",0.0,0.0,0.0,0
+Moon,36,Peak,WT,W5,Analysis and recording,0.15,0.15,3.6,0
+Moon,36,Peak,WT,W6,Stock handling,0.1,0.1,2.4,0
+Moon,36,Peak,FW,L,22 staggered LED groups,74.848583,52.965,1558.929453,1
+Moon,36,Peak,FW,P,220 pumps,7.26,7.26,174.24,0
+Moon,36,Peak,FW,C,22 control groups,0.88,0.88,21.12,0
+Moon,36,Peak,FE,L,22 staggered LED groups,70.134167,59.665375,1506.918186,4
+Moon,36,Peak,FE,P,220 pumps,7.26,7.26,174.24,0
+Moon,36,Peak,FE,C,22 control groups,0.88,0.88,21.12,0
+Moon,36,Peak,FS,L,22 staggered LED groups,74.333875,73.876458,1531.602884,15
+Moon,36,Peak,FS,P,220 pumps,7.26,7.26,174.24,0
+Moon,36,Peak,FS,C,22 control groups,0.88,0.88,21.12,0
+Moon,36,Peak,MC,04,Ground building thermal allowance,0.0,0.0,0.0,0
+Moon,36,Peak,EA,01,Oxygen generation,2.875,2.875,69.0,0
+Moon,36,Peak,EA,02,CO2 removal pair,2.4,2.4,57.6,0
+Moon,36,Peak,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Moon,36,Peak,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Moon,36,Peak,EA,05,Local controller and network,0.18,0.18,4.32,0
+Moon,36,Peak,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Moon,36,Peak,EA,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Moon,36,Peak,EA,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Moon,36,Peak,EA,09,Core air and moisture fans,0.410039,0.395375,9.489491,10
+Moon,36,Peak,EA,10,Wing fans on interruptible branch,5.325887,5.131159,124.268115,23
+Moon,36,Peak,EA,W1,Metering and alarms,0.036,0.036,0.864,0
+Moon,36,Peak,EA,W2,Local collection support,0.045,0.0,0.180063,7
+Moon,36,Peak,EA,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Moon,36,Peak,EA,W4,Technical reject transfer,0.06,0.0,0.17981,10
+Moon,36,Peak,EB,01,Oxygen generation,2.875,2.875,69.0,0
+Moon,36,Peak,EB,02,CO2 removal pair,2.4,2.4,57.6,0
+Moon,36,Peak,EB,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Moon,36,Peak,EB,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Moon,36,Peak,EB,05,Local controller and network,0.18,0.18,4.32,0
+Moon,36,Peak,EB,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Moon,36,Peak,EB,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Moon,36,Peak,EB,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Moon,36,Peak,EB,09,Core air and moisture fans,0.410039,0.395375,9.489491,10
+Moon,36,Peak,EB,10,Wing fans on interruptible branch,5.325887,5.131159,124.268115,23
+Moon,36,Peak,EB,W1,Metering and alarms,0.036,0.036,0.864,0
+Moon,36,Peak,EB,W2,Local collection support,0.045,0.0,0.180063,7
+Moon,36,Peak,EB,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Moon,36,Peak,EB,W4,Technical reject transfer,0.06,0.0,0.17981,10
+Moon,36,Peak,EA,TH,Trim heating,10.011101,6.339343,215.3232,0
+Moon,36,Peak,EA,TC,Cooling and drying,0.244373,0.176323,2.602615,135
+Moon,36,Peak,EA,TT,Heat transport and rejection pumps,0.31552,0.231708,7.018276,21
+Moon,36,Peak,EB,TH,Trim heating,10.011101,6.339343,215.3232,0
+Moon,36,Peak,EB,TC,Cooling and drying,0.244373,0.176323,2.602615,135
+Moon,36,Peak,EB,TT,Heat transport and rejection pumps,0.31552,0.231708,7.018276,21
+Moon,36,Peak,HW,TH,Trim heating,21.300484,21.300484,128.082162,17
+Moon,36,Peak,HW,TC,Cooling and drying,20.978059,19.862774,429.026573,20
+Moon,36,Peak,HW,TT,Heat transport and rejection pumps,2.14222,2.14222,38.259047,17
+Moon,36,Peak,HE,TH,Trim heating,19.765021,4.043398,207.003348,23
+Moon,36,Peak,HE,TC,Cooling and drying,22.252614,14.584419,442.481532,4
+Moon,36,Peak,HE,TT,Heat transport and rejection pumps,2.213079,1.314916,41.241199,2
+Moon,36,Peak,HS,TH,Trim heating,14.965223,0.0,109.209573,5
+Moon,36,Peak,HS,TC,Cooling and drying,20.605342,20.249629,419.879822,12
+Moon,36,Peak,HS,TT,Heat transport and rejection pumps,2.007514,1.638722,37.101226,8
+Moon,36,Critical,HC,01,Ambient lighting in core,0.0,0.0,0.0,0
+Moon,36,Critical,HC,02,Terminals and crew displays,0.0,0.0,0.0,0
+Moon,36,Critical,HC,03,Research and service outlets,0.0,0.0,0.0,0
+Moon,36,Critical,HC,04,Kitchen appliances incl. soybean batch,0.0,0.0,0.0,0
+Moon,36,Critical,HC,05,Laundry and hygiene water heat,0.0,0.0,0.0,0
+Moon,36,Critical,HC,06,Research network and wall clock,0.0,0.0,0.0,0
+Moon,36,Critical,HC,07,15 camera power budgets only,0.0,0.0,0.0,0
+Moon,36,Critical,HC,08,Lock service and pump-back allowance,0.0,0.0,0.0,0
+Moon,36,Critical,WT,01,Raw water lift and treatment,0.0,0.0,0.0,0
+Moon,36,Critical,WT,02,Nutrient transfer and collection,0.0,0.0,0.0,0
+Moon,36,Critical,WT,03,Crop gas transfer and analyzers,0.0,0.0,0.0,0
+Moon,36,Critical,YD,01,Rover charge at charger input,0.0,0.0,0.0,0
+Moon,36,Critical,YD,02,Yard lights and telemetry,0.0,0.0,0.0,0
+Moon,36,Critical,MC,01,Two desks and four screens,0.0,0.0,0.0,0
+Moon,36,Critical,MC,02,"Radio, network and video wall",0.0,0.0,0.0,0
+Moon,36,Critical,MC,03,"Room lighting, fixtures and outlets",0.0,0.0,0.0,0
+Moon,36,Critical,WT,W5,Analysis and recording,0.0,0.0,0.0,0
+Moon,36,Critical,WT,W6,Stock handling,0.0,0.0,0.0,0
+Moon,36,Critical,FW,L,22 staggered LED groups,0.0,0.0,0.0,0
+Moon,36,Critical,FW,P,220 pumps,0.0,0.0,0.0,0
+Moon,36,Critical,FW,C,22 control groups,0.0,0.0,0.0,0
+Moon,36,Critical,FE,L,22 staggered LED groups,0.0,0.0,0.0,0
+Moon,36,Critical,FE,P,220 pumps,0.0,0.0,0.0,0
+Moon,36,Critical,FE,C,22 control groups,0.0,0.0,0.0,0
+Moon,36,Critical,FS,L,22 staggered LED groups,0.0,0.0,0.0,0
+Moon,36,Critical,FS,P,220 pumps,0.0,0.0,0.0,0
+Moon,36,Critical,FS,C,22 control groups,0.0,0.0,0.0,0
+Moon,36,Critical,MC,04,Ground building thermal allowance,0.0,0.0,0.0,0
+Moon,36,Critical,EA,01,Oxygen generation,2.024344,2.024344,48.584251,0
+Moon,36,Critical,EA,02,CO2 removal pair,2.4,2.4,57.6,0
+Moon,36,Critical,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Moon,36,Critical,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Moon,36,Critical,EA,05,Local controller and network,0.18,0.18,4.32,0
+Moon,36,Critical,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Moon,36,Critical,EA,07,Potable and electrolyzer feed,0.18,0.18,4.32,0
+Moon,36,Critical,EA,08,Cold storage and medical loads,0.65,0.65,15.6,0
+Moon,36,Critical,EA,09,Core air and moisture fans,0.828922,0.782715,19.085829,10
+Moon,36,Critical,EA,10,Wing fans on interruptible branch,0.0,0.0,0.0,0
+Moon,36,Critical,EA,W1,Metering and alarms,0.072,0.072,1.728,0
+Moon,36,Critical,EA,W2,Local collection support,0.09,0.0,0.360127,7
+Moon,36,Critical,EA,W3,Isolated capture ventilation,0.18,0.18,4.32,0
+Moon,36,Critical,EA,W4,Technical reject transfer,0.12,0.0,0.359619,10
+Moon,36,Critical,EB,01,Oxygen generation,0.0,0.0,0.0,0
+Moon,36,Critical,EB,02,CO2 removal pair,0.0,0.0,0.0,0
+Moon,36,Critical,EB,03,Trace control and gas regulation,0.0,0.0,0.0,0
+Moon,36,Critical,EB,04,"Protected sensing, alarms and voice",0.0,0.0,0.0,0
+Moon,36,Critical,EB,05,Local controller and network,0.0,0.0,0.0,0
+Moon,36,Critical,EB,06,Egress and emergency lighting,0.0,0.0,0.0,0
+Moon,36,Critical,EB,07,Potable and electrolyzer feed,0.0,0.0,0.0,0
+Moon,36,Critical,EB,08,Cold storage and medical loads,0.0,0.0,0.0,0
+Moon,36,Critical,EB,09,Core air and moisture fans,0.0,0.0,0.0,0
+Moon,36,Critical,EB,10,Wing fans on interruptible branch,0.0,0.0,0.0,0
+Moon,36,Critical,EB,W1,Metering and alarms,0.0,0.0,0.0,0
+Moon,36,Critical,EB,W2,Local collection support,0.0,0.0,0.0,0
+Moon,36,Critical,EB,W3,Isolated capture ventilation,0.0,0.0,0.0,0
+Moon,36,Critical,EB,W4,Technical reject transfer,0.0,0.0,0.0,0
+Moon,36,Critical,EA,TH,Trim heating,35.690532,35.690532,851.378749,0
+Moon,36,Critical,EA,TC,Cooling and drying,0.443033,0.141143,5.35186,10
+Moon,36,Critical,EA,TT,Heat transport and rejection pumps,1.028301,1.022849,24.565858,13
+Moon,36,Critical,EB,TH,Trim heating,0.0,0.0,0.0,0
+Moon,36,Critical,EB,TC,Cooling and drying,0.0,0.0,0.0,0
+Moon,36,Critical,EB,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Moon,36,Critical,HW,TH,Trim heating,0.0,0.0,0.0,0
+Moon,36,Critical,HW,TC,Cooling and drying,0.0,0.0,0.0,0
+Moon,36,Critical,HW,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Moon,36,Critical,HE,TH,Trim heating,0.0,0.0,0.0,0
+Moon,36,Critical,HE,TC,Cooling and drying,0.0,0.0,0.0,0
+Moon,36,Critical,HE,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Moon,36,Critical,HS,TH,Trim heating,0.0,0.0,0.0,0
+Moon,36,Critical,HS,TC,Cooling and drying,0.0,0.0,0.0,0
+Moon,36,Critical,HS,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Mars,0,Full,HC,01,Ambient lighting in core,1.28,1.28,21.76,6
+Mars,0,Full,HC,02,Terminals and crew displays,0.46,0.46,8.0,6
+Mars,0,Full,HC,03,Research and service outlets,1.8,0.0,18.0,8
+Mars,0,Full,HC,04,Kitchen appliances incl. soybean batch,2.12,0.0,7.356594,161
+Mars,0,Full,HC,05,Laundry and hygiene water heat,2.5,0.0,7.5,6
+Mars,0,Full,HC,06,Research network and wall clock,0.32,0.32,7.68,0
+Mars,0,Full,HC,07,15 camera power budgets only,0.225,0.225,5.4,0
+Mars,0,Full,HC,08,Lock service and pump-back allowance,2.5,0.0,2.5,12
+Mars,0,Full,WT,01,Raw water lift and treatment,1.25,0.65,20.4,7
+Mars,0,Full,WT,02,Nutrient transfer and collection,0.48,0.48,11.52,0
+Mars,0,Full,WT,03,Crop gas transfer and analyzers,1.0,1.0,24.0,0
+Mars,0,Full,YD,01,Rover charge at charger input,3.6,3.6,14.4,17
+Mars,0,Full,YD,02,Yard lights and telemetry,0.6,0.6,6.0,17
+Mars,0,Full,MC,01,Two desks and four screens,0.0,0.0,0.0,0
+Mars,0,Full,MC,02,"Radio, network and video wall",0.0,0.0,0.0,0
+Mars,0,Full,MC,03,"Room lighting, fixtures and outlets",0.0,0.0,0.0,0
+Mars,0,Full,WT,W5,Analysis and recording,0.15,0.15,3.6,0
+Mars,0,Full,WT,W6,Stock handling,0.1,0.0,0.4,13
+Mars,0,Full,FW,L,22 staggered LED groups,74.848583,68.819208,1558.876,1
+Mars,0,Full,FW,P,220 pumps,7.26,7.26,174.24,0
+Mars,0,Full,FW,C,22 control groups,0.88,0.88,21.12,0
+Mars,0,Full,FE,L,22 staggered LED groups,70.134167,59.524208,1506.857,4
+Mars,0,Full,FE,P,220 pumps,7.26,7.26,174.24,0
+Mars,0,Full,FE,C,22 control groups,0.88,0.88,21.12,0
+Mars,0,Full,FS,L,22 staggered LED groups,74.333875,61.970792,1531.728,15
+Mars,0,Full,FS,P,220 pumps,7.26,7.26,174.24,0
+Mars,0,Full,FS,C,22 control groups,0.88,0.88,21.12,0
+Mars,0,Full,MC,04,Ground building thermal allowance,0.0,0.0,0.0,0
+Mars,0,Full,EA,01,Oxygen generation,0.581813,0.581813,13.963514,0
+Mars,0,Full,EA,02,CO2 removal pair,0.275,0.275,6.6,0
+Mars,0,Full,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Mars,0,Full,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Mars,0,Full,EA,05,Local controller and network,0.18,0.18,4.32,0
+Mars,0,Full,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Mars,0,Full,EA,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Mars,0,Full,EA,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Mars,0,Full,EA,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Mars,0,Full,EA,10,Wing fans on interruptible branch,5.325887,5.173564,124.2681,23
+Mars,0,Full,EA,W1,Metering and alarms,0.036,0.036,0.864,0
+Mars,0,Full,EA,W2,Local collection support,0.045,0.0,0.18,7
+Mars,0,Full,EA,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Mars,0,Full,EA,W4,Technical reject transfer,0.06,0.0,0.18,10
+Mars,0,Full,EB,01,Oxygen generation,0.581813,0.581813,13.963514,0
+Mars,0,Full,EB,02,CO2 removal pair,0.275,0.275,6.6,0
+Mars,0,Full,EB,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Mars,0,Full,EB,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Mars,0,Full,EB,05,Local controller and network,0.18,0.18,4.32,0
+Mars,0,Full,EB,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Mars,0,Full,EB,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Mars,0,Full,EB,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Mars,0,Full,EB,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Mars,0,Full,EB,10,Wing fans on interruptible branch,5.325887,5.173564,124.2681,23
+Mars,0,Full,EB,W1,Metering and alarms,0.036,0.036,0.864,0
+Mars,0,Full,EB,W2,Local collection support,0.045,0.0,0.18,7
+Mars,0,Full,EB,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Mars,0,Full,EB,W4,Technical reject transfer,0.06,0.0,0.18,10
+Mars,0,Full,EA,TH,Trim heating,108.865316,107.97913,1664.339363,8782
+Mars,0,Full,EA,TC,Cooling and drying,0.162915,0.064549,1.735581,135
+Mars,0,Full,EA,TT,Heat transport and rejection pumps,2.783423,2.762302,43.124416,8782
+Mars,0,Full,EB,TH,Trim heating,108.865316,107.97913,1664.339363,8782
+Mars,0,Full,EB,TC,Cooling and drying,0.162915,0.064549,1.735581,135
+Mars,0,Full,EB,TT,Heat transport and rejection pumps,2.783423,2.762302,43.124416,8782
+Mars,0,Full,HW,TH,Trim heating,194.421766,179.185176,2366.919493,8585
+Mars,0,Full,HW,TC,Cooling and drying,13.985373,13.985373,281.011627,20
+Mars,0,Full,HW,TT,Heat transport and rejection pumps,5.559875,5.211489,74.35282,8585
+Mars,0,Full,HE,TH,Trim heating,191.124396,186.906614,2429.168833,8807
+Mars,0,Full,HE,TC,Cooling and drying,14.835076,11.88729,294.944173,4
+Mars,0,Full,HE,TT,Heat transport and rejection pumps,5.511676,5.312734,76.513126,8807
+Mars,0,Full,HS,TH,Trim heating,186.448637,175.882388,2281.676401,9029
+Mars,0,Full,HS,TC,Cooling and drying,13.736895,9.612607,276.584089,12
+Mars,0,Full,HS,TT,Heat transport and rejection pumps,5.277902,4.937611,72.035147,9029
+Mars,0,Peak,HC,01,Ambient lighting in core,1.28,1.28,30.72,0
+Mars,0,Peak,HC,02,Terminals and crew displays,0.56,0.56,13.44,0
+Mars,0,Peak,HC,03,Research and service outlets,3.6,3.6,86.4,0
+Mars,0,Peak,HC,04,Kitchen appliances incl. soybean batch,4.0,4.0,17.449607,16
+Mars,0,Peak,HC,05,Laundry and hygiene water heat,3.5,3.5,21.0,6
+Mars,0,Peak,HC,06,Research network and wall clock,0.45,0.45,10.8,0
+Mars,0,Peak,HC,07,15 camera power budgets only,0.3,0.3,7.2,0
+Mars,0,Peak,HC,08,Lock service and pump-back allowance,4.0,0.0,8.0,12
+Mars,0,Peak,WT,01,Raw water lift and treatment,1.8,1.8,43.2,0
+Mars,0,Peak,WT,02,Nutrient transfer and collection,0.96,0.96,23.04,0
+Mars,0,Peak,WT,03,Crop gas transfer and analyzers,1.6,1.6,38.4,0
+Mars,0,Peak,YD,01,Rover charge at charger input,7.2,7.2,36.0,16
+Mars,0,Peak,YD,02,Yard lights and telemetry,0.8,0.8,19.2,0
+Mars,0,Peak,MC,01,Two desks and four screens,0.0,0.0,0.0,0
+Mars,0,Peak,MC,02,"Radio, network and video wall",0.0,0.0,0.0,0
+Mars,0,Peak,MC,03,"Room lighting, fixtures and outlets",0.0,0.0,0.0,0
+Mars,0,Peak,WT,W5,Analysis and recording,0.15,0.15,3.6,0
+Mars,0,Peak,WT,W6,Stock handling,0.1,0.1,2.4,0
+Mars,0,Peak,FW,L,22 staggered LED groups,74.848583,67.049125,1558.876,1
+Mars,0,Peak,FW,P,220 pumps,7.26,7.26,174.24,0
+Mars,0,Peak,FW,C,22 control groups,0.88,0.88,21.12,0
+Mars,0,Peak,FE,L,22 staggered LED groups,70.134167,55.705375,1506.857,4
+Mars,0,Peak,FE,P,220 pumps,7.26,7.26,174.24,0
+Mars,0,Peak,FE,C,22 control groups,0.88,0.88,21.12,0
+Mars,0,Peak,FS,L,22 staggered LED groups,74.333875,70.373875,1531.728,15
+Mars,0,Peak,FS,P,220 pumps,7.26,7.26,174.24,0
+Mars,0,Peak,FS,C,22 control groups,0.88,0.88,21.12,0
+Mars,0,Peak,MC,04,Ground building thermal allowance,0.0,0.0,0.0,0
+Mars,0,Peak,EA,01,Oxygen generation,2.875,2.875,69.0,0
+Mars,0,Peak,EA,02,CO2 removal pair,2.4,2.4,57.6,0
+Mars,0,Peak,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Mars,0,Peak,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Mars,0,Peak,EA,05,Local controller and network,0.18,0.18,4.32,0
+Mars,0,Peak,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Mars,0,Peak,EA,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Mars,0,Peak,EA,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Mars,0,Peak,EA,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Mars,0,Peak,EA,10,Wing fans on interruptible branch,5.325887,5.194583,124.2681,23
+Mars,0,Peak,EA,W1,Metering and alarms,0.036,0.036,0.864,0
+Mars,0,Peak,EA,W2,Local collection support,0.045,0.0,0.18,7
+Mars,0,Peak,EA,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Mars,0,Peak,EA,W4,Technical reject transfer,0.06,0.0,0.18,10
+Mars,0,Peak,EB,01,Oxygen generation,2.875,2.875,69.0,0
+Mars,0,Peak,EB,02,CO2 removal pair,2.4,2.4,57.6,0
+Mars,0,Peak,EB,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Mars,0,Peak,EB,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Mars,0,Peak,EB,05,Local controller and network,0.18,0.18,4.32,0
+Mars,0,Peak,EB,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Mars,0,Peak,EB,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Mars,0,Peak,EB,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Mars,0,Peak,EB,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Mars,0,Peak,EB,10,Wing fans on interruptible branch,5.325887,5.194583,124.2681,23
+Mars,0,Peak,EB,W1,Metering and alarms,0.036,0.036,0.864,0
+Mars,0,Peak,EB,W2,Local collection support,0.045,0.0,0.18,7
+Mars,0,Peak,EB,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Mars,0,Peak,EB,W4,Technical reject transfer,0.06,0.0,0.18,10
+Mars,0,Peak,EA,TH,Trim heating,102.047591,98.181974,1515.546982,8782
+Mars,0,Peak,EA,TC,Cooling and drying,0.244373,0.096823,2.603372,135
+Mars,0,Peak,EA,TT,Heat transport and rejection pumps,2.616376,2.521811,39.523927,8708
+Mars,0,Peak,EB,TH,Trim heating,102.047591,98.181974,1515.546982,8782
+Mars,0,Peak,EB,TC,Cooling and drying,0.244373,0.096823,2.603372,135
+Mars,0,Peak,EB,TT,Heat transport and rejection pumps,2.616376,2.521811,39.523927,8708
+Mars,0,Peak,HW,TH,Trim heating,224.215927,211.22955,3007.743153,8585
+Mars,0,Peak,HW,TC,Cooling and drying,20.978059,20.417175,421.517441,20
+Mars,0,Peak,HW,TT,Heat transport and rejection pumps,7.215106,6.932027,109.687387,8585
+Mars,0,Peak,HE,TH,Trim heating,222.67921,209.943067,3101.559789,8807
+Mars,0,Peak,HE,TC,Cooling and drying,22.252614,14.102059,442.416259,4
+Mars,0,Peak,HE,TT,Heat transport and rejection pumps,7.2863,6.426231,113.600214,8930
+Mars,0,Peak,HS,TH,Trim heating,211.992498,198.16743,2912.009233,9029
+Mars,0,Peak,HS,TC,Cooling and drying,20.605342,18.983312,414.876134,12
+Mars,0,Peak,HS,TT,Heat transport and rejection pumps,6.932459,6.497934,106.795941,9152
+Mars,0,Critical,HC,01,Ambient lighting in core,0.0,0.0,0.0,0
+Mars,0,Critical,HC,02,Terminals and crew displays,0.0,0.0,0.0,0
+Mars,0,Critical,HC,03,Research and service outlets,0.0,0.0,0.0,0
+Mars,0,Critical,HC,04,Kitchen appliances incl. soybean batch,0.0,0.0,0.0,0
+Mars,0,Critical,HC,05,Laundry and hygiene water heat,0.0,0.0,0.0,0
+Mars,0,Critical,HC,06,Research network and wall clock,0.0,0.0,0.0,0
+Mars,0,Critical,HC,07,15 camera power budgets only,0.0,0.0,0.0,0
+Mars,0,Critical,HC,08,Lock service and pump-back allowance,0.0,0.0,0.0,0
+Mars,0,Critical,WT,01,Raw water lift and treatment,0.0,0.0,0.0,0
+Mars,0,Critical,WT,02,Nutrient transfer and collection,0.0,0.0,0.0,0
+Mars,0,Critical,WT,03,Crop gas transfer and analyzers,0.0,0.0,0.0,0
+Mars,0,Critical,YD,01,Rover charge at charger input,0.0,0.0,0.0,0
+Mars,0,Critical,YD,02,Yard lights and telemetry,0.0,0.0,0.0,0
+Mars,0,Critical,MC,01,Two desks and four screens,0.0,0.0,0.0,0
+Mars,0,Critical,MC,02,"Radio, network and video wall",0.0,0.0,0.0,0
+Mars,0,Critical,MC,03,"Room lighting, fixtures and outlets",0.0,0.0,0.0,0
+Mars,0,Critical,WT,W5,Analysis and recording,0.0,0.0,0.0,0
+Mars,0,Critical,WT,W6,Stock handling,0.0,0.0,0.0,0
+Mars,0,Critical,FW,L,22 staggered LED groups,0.0,0.0,0.0,0
+Mars,0,Critical,FW,P,220 pumps,0.0,0.0,0.0,0
+Mars,0,Critical,FW,C,22 control groups,0.0,0.0,0.0,0
+Mars,0,Critical,FE,L,22 staggered LED groups,0.0,0.0,0.0,0
+Mars,0,Critical,FE,P,220 pumps,0.0,0.0,0.0,0
+Mars,0,Critical,FE,C,22 control groups,0.0,0.0,0.0,0
+Mars,0,Critical,FS,L,22 staggered LED groups,0.0,0.0,0.0,0
+Mars,0,Critical,FS,P,220 pumps,0.0,0.0,0.0,0
+Mars,0,Critical,FS,C,22 control groups,0.0,0.0,0.0,0
+Mars,0,Critical,MC,04,Ground building thermal allowance,0.0,0.0,0.0,0
+Mars,0,Critical,EA,01,Oxygen generation,2.024344,2.024344,48.584251,0
+Mars,0,Critical,EA,02,CO2 removal pair,2.4,2.4,57.6,0
+Mars,0,Critical,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Mars,0,Critical,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Mars,0,Critical,EA,05,Local controller and network,0.18,0.18,4.32,0
+Mars,0,Critical,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Mars,0,Critical,EA,07,Potable and electrolyzer feed,0.18,0.18,4.32,0
+Mars,0,Critical,EA,08,Cold storage and medical loads,0.65,0.65,15.6,0
+Mars,0,Critical,EA,09,Core air and moisture fans,0.828922,0.782715,19.086042,10
+Mars,0,Critical,EA,10,Wing fans on interruptible branch,0.0,0.0,0.0,0
+Mars,0,Critical,EA,W1,Metering and alarms,0.072,0.072,1.728,0
+Mars,0,Critical,EA,W2,Local collection support,0.09,0.0,0.36,7
+Mars,0,Critical,EA,W3,Isolated capture ventilation,0.18,0.18,4.32,0
+Mars,0,Critical,EA,W4,Technical reject transfer,0.12,0.0,0.36,10
+Mars,0,Critical,EB,01,Oxygen generation,0.0,0.0,0.0,0
+Mars,0,Critical,EB,02,CO2 removal pair,0.0,0.0,0.0,0
+Mars,0,Critical,EB,03,Trace control and gas regulation,0.0,0.0,0.0,0
+Mars,0,Critical,EB,04,"Protected sensing, alarms and voice",0.0,0.0,0.0,0
+Mars,0,Critical,EB,05,Local controller and network,0.0,0.0,0.0,0
+Mars,0,Critical,EB,06,Egress and emergency lighting,0.0,0.0,0.0,0
+Mars,0,Critical,EB,07,Potable and electrolyzer feed,0.0,0.0,0.0,0
+Mars,0,Critical,EB,08,Cold storage and medical loads,0.0,0.0,0.0,0
+Mars,0,Critical,EB,09,Core air and moisture fans,0.0,0.0,0.0,0
+Mars,0,Critical,EB,10,Wing fans on interruptible branch,0.0,0.0,0.0,0
+Mars,0,Critical,EB,W1,Metering and alarms,0.0,0.0,0.0,0
+Mars,0,Critical,EB,W2,Local collection support,0.0,0.0,0.0,0
+Mars,0,Critical,EB,W3,Isolated capture ventilation,0.0,0.0,0.0,0
+Mars,0,Critical,EB,W4,Technical reject transfer,0.0,0.0,0.0,0
+Mars,0,Critical,EA,TH,Trim heating,219.763513,219.763513,3451.877289,8782
+Mars,0,Critical,EA,TC,Cooling and drying,0.443033,0.141143,5.35325,10
+Mars,0,Critical,EA,TT,Heat transport and rejection pumps,5.627709,5.624674,89.578426,8511
+Mars,0,Critical,EB,TH,Trim heating,0.0,0.0,0.0,0
+Mars,0,Critical,EB,TC,Cooling and drying,0.0,0.0,0.0,0
+Mars,0,Critical,EB,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Mars,0,Critical,HW,TH,Trim heating,0.0,0.0,0.0,0
+Mars,0,Critical,HW,TC,Cooling and drying,0.0,0.0,0.0,0
+Mars,0,Critical,HW,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Mars,0,Critical,HE,TH,Trim heating,0.0,0.0,0.0,0
+Mars,0,Critical,HE,TC,Cooling and drying,0.0,0.0,0.0,0
+Mars,0,Critical,HE,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Mars,0,Critical,HS,TH,Trim heating,0.0,0.0,0.0,0
+Mars,0,Critical,HS,TC,Cooling and drying,0.0,0.0,0.0,0
+Mars,0,Critical,HS,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Mars,12,Full,HC,01,Ambient lighting in core,1.28,1.28,21.76,6
+Mars,12,Full,HC,02,Terminals and crew displays,0.46,0.46,8.0,6
+Mars,12,Full,HC,03,Research and service outlets,1.8,0.0,18.0,8
+Mars,12,Full,HC,04,Kitchen appliances incl. soybean batch,2.12,1.55,7.356594,161
+Mars,12,Full,HC,05,Laundry and hygiene water heat,2.5,2.5,7.5,6
+Mars,12,Full,HC,06,Research network and wall clock,0.32,0.32,7.68,0
+Mars,12,Full,HC,07,15 camera power budgets only,0.225,0.225,5.4,0
+Mars,12,Full,HC,08,Lock service and pump-back allowance,2.5,0.0,2.5,12
+Mars,12,Full,WT,01,Raw water lift and treatment,1.25,0.65,20.4,7
+Mars,12,Full,WT,02,Nutrient transfer and collection,0.48,0.48,11.52,0
+Mars,12,Full,WT,03,Crop gas transfer and analyzers,1.0,1.0,24.0,0
+Mars,12,Full,YD,01,Rover charge at charger input,3.6,0.0,14.4,17
+Mars,12,Full,YD,02,Yard lights and telemetry,0.6,0.18,6.0,17
+Mars,12,Full,MC,01,Two desks and four screens,0.0,0.0,0.0,0
+Mars,12,Full,MC,02,"Radio, network and video wall",0.0,0.0,0.0,0
+Mars,12,Full,MC,03,"Room lighting, fixtures and outlets",0.0,0.0,0.0,0
+Mars,12,Full,WT,W5,Analysis and recording,0.15,0.15,3.6,0
+Mars,12,Full,WT,W6,Stock handling,0.1,0.0,0.4,13
+Mars,12,Full,FW,L,22 staggered LED groups,74.848583,66.549083,1558.876,1
+Mars,12,Full,FW,P,220 pumps,7.26,7.26,174.24,0
+Mars,12,Full,FW,C,22 control groups,0.88,0.88,21.12,0
+Mars,12,Full,FE,L,22 staggered LED groups,70.134167,67.761375,1506.857,4
+Mars,12,Full,FE,P,220 pumps,7.26,7.26,174.24,0
+Mars,12,Full,FE,C,22 control groups,0.88,0.88,21.12,0
+Mars,12,Full,FS,L,22 staggered LED groups,74.333875,68.805458,1531.728,15
+Mars,12,Full,FS,P,220 pumps,7.26,7.26,174.24,0
+Mars,12,Full,FS,C,22 control groups,0.88,0.88,21.12,0
+Mars,12,Full,MC,04,Ground building thermal allowance,0.0,0.0,0.0,0
+Mars,12,Full,EA,01,Oxygen generation,0.581813,0.581813,13.963514,0
+Mars,12,Full,EA,02,CO2 removal pair,0.275,0.275,6.6,0
+Mars,12,Full,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Mars,12,Full,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Mars,12,Full,EA,05,Local controller and network,0.18,0.18,4.32,0
+Mars,12,Full,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Mars,12,Full,EA,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Mars,12,Full,EA,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Mars,12,Full,EA,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Mars,12,Full,EA,10,Wing fans on interruptible branch,5.325887,5.310715,124.2681,23
+Mars,12,Full,EA,W1,Metering and alarms,0.036,0.036,0.864,0
+Mars,12,Full,EA,W2,Local collection support,0.045,0.0,0.18,7
+Mars,12,Full,EA,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Mars,12,Full,EA,W4,Technical reject transfer,0.06,0.0,0.18,10
+Mars,12,Full,EB,01,Oxygen generation,0.581813,0.581813,13.963514,0
+Mars,12,Full,EB,02,CO2 removal pair,0.275,0.275,6.6,0
+Mars,12,Full,EB,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Mars,12,Full,EB,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Mars,12,Full,EB,05,Local controller and network,0.18,0.18,4.32,0
+Mars,12,Full,EB,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Mars,12,Full,EB,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Mars,12,Full,EB,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Mars,12,Full,EB,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Mars,12,Full,EB,10,Wing fans on interruptible branch,5.325887,5.310715,124.2681,23
+Mars,12,Full,EB,W1,Metering and alarms,0.036,0.036,0.864,0
+Mars,12,Full,EB,W2,Local collection support,0.045,0.0,0.18,7
+Mars,12,Full,EB,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Mars,12,Full,EB,W4,Technical reject transfer,0.06,0.0,0.18,10
+Mars,12,Full,EA,TH,Trim heating,10.40138,6.145006,175.969096,11470
+Mars,12,Full,EA,TC,Cooling and drying,0.162915,0.103299,1.735581,135
+Mars,12,Full,EA,TT,Heat transport and rejection pumps,0.321824,0.218144,5.915159,11470
+Mars,12,Full,EB,TH,Trim heating,10.40138,6.145006,175.969096,11470
+Mars,12,Full,EB,TC,Cooling and drying,0.162915,0.103299,1.735581,135
+Mars,12,Full,EB,TT,Heat transport and rejection pumps,0.321824,0.218144,5.915159,11470
+Mars,12,Full,HW,TH,Trim heating,0.0,0.0,0.0,0
+Mars,12,Full,HW,TC,Cooling and drying,19.949077,16.577974,381.09571,3121
+Mars,12,Full,HW,TT,Heat transport and rejection pumps,2.114908,1.777797,40.882475,3121
+Mars,12,Full,HE,TH,Trim heating,0.0,0.0,0.0,0
+Mars,12,Full,HE,TC,Cooling and drying,18.379827,16.982072,363.952344,3220
+Mars,12,Full,HE,TT,Heat transport and rejection pumps,1.957983,1.818207,39.153416,3220
+Mars,12,Full,HS,TH,Trim heating,0.0,0.0,0.0,0
+Mars,12,Full,HS,TC,Cooling and drying,19.986217,17.549916,376.152542,3639
+Mars,12,Full,HS,TT,Heat transport and rejection pumps,2.118622,1.874992,40.492951,3639
+Mars,12,Peak,HC,01,Ambient lighting in core,1.28,1.28,30.72,0
+Mars,12,Peak,HC,02,Terminals and crew displays,0.56,0.56,13.44,0
+Mars,12,Peak,HC,03,Research and service outlets,3.6,3.6,86.4,0
+Mars,12,Peak,HC,04,Kitchen appliances incl. soybean batch,4.0,1.55,17.449607,16
+Mars,12,Peak,HC,05,Laundry and hygiene water heat,3.5,3.5,21.0,6
+Mars,12,Peak,HC,06,Research network and wall clock,0.45,0.45,10.8,0
+Mars,12,Peak,HC,07,15 camera power budgets only,0.3,0.3,7.2,0
+Mars,12,Peak,HC,08,Lock service and pump-back allowance,4.0,0.0,8.0,12
+Mars,12,Peak,WT,01,Raw water lift and treatment,1.8,1.8,43.2,0
+Mars,12,Peak,WT,02,Nutrient transfer and collection,0.96,0.96,23.04,0
+Mars,12,Peak,WT,03,Crop gas transfer and analyzers,1.6,1.6,38.4,0
+Mars,12,Peak,YD,01,Rover charge at charger input,7.2,0.0,36.0,16
+Mars,12,Peak,YD,02,Yard lights and telemetry,0.8,0.8,19.2,0
+Mars,12,Peak,MC,01,Two desks and four screens,0.0,0.0,0.0,0
+Mars,12,Peak,MC,02,"Radio, network and video wall",0.0,0.0,0.0,0
+Mars,12,Peak,MC,03,"Room lighting, fixtures and outlets",0.0,0.0,0.0,0
+Mars,12,Peak,WT,W5,Analysis and recording,0.15,0.15,3.6,0
+Mars,12,Peak,WT,W6,Stock handling,0.1,0.1,2.4,0
+Mars,12,Peak,FW,L,22 staggered LED groups,74.848583,66.549083,1558.876,1
+Mars,12,Peak,FW,P,220 pumps,7.26,7.26,174.24,0
+Mars,12,Peak,FW,C,22 control groups,0.88,0.88,21.12,0
+Mars,12,Peak,FE,L,22 staggered LED groups,70.134167,67.761375,1506.857,4
+Mars,12,Peak,FE,P,220 pumps,7.26,7.26,174.24,0
+Mars,12,Peak,FE,C,22 control groups,0.88,0.88,21.12,0
+Mars,12,Peak,FS,L,22 staggered LED groups,74.333875,68.805458,1531.728,15
+Mars,12,Peak,FS,P,220 pumps,7.26,7.26,174.24,0
+Mars,12,Peak,FS,C,22 control groups,0.88,0.88,21.12,0
+Mars,12,Peak,MC,04,Ground building thermal allowance,0.0,0.0,0.0,0
+Mars,12,Peak,EA,01,Oxygen generation,2.875,2.875,69.0,0
+Mars,12,Peak,EA,02,CO2 removal pair,2.4,2.4,57.6,0
+Mars,12,Peak,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Mars,12,Peak,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Mars,12,Peak,EA,05,Local controller and network,0.18,0.18,4.32,0
+Mars,12,Peak,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Mars,12,Peak,EA,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Mars,12,Peak,EA,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Mars,12,Peak,EA,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Mars,12,Peak,EA,10,Wing fans on interruptible branch,5.325887,5.310715,124.2681,23
+Mars,12,Peak,EA,W1,Metering and alarms,0.036,0.036,0.864,0
+Mars,12,Peak,EA,W2,Local collection support,0.045,0.0,0.18,7
+Mars,12,Peak,EA,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Mars,12,Peak,EA,W4,Technical reject transfer,0.06,0.0,0.18,10
+Mars,12,Peak,EB,01,Oxygen generation,2.875,2.875,69.0,0
+Mars,12,Peak,EB,02,CO2 removal pair,2.4,2.4,57.6,0
+Mars,12,Peak,EB,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Mars,12,Peak,EB,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Mars,12,Peak,EB,05,Local controller and network,0.18,0.18,4.32,0
+Mars,12,Peak,EB,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Mars,12,Peak,EB,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Mars,12,Peak,EB,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Mars,12,Peak,EB,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Mars,12,Peak,EB,10,Wing fans on interruptible branch,5.325887,5.310715,124.2681,23
+Mars,12,Peak,EB,W1,Metering and alarms,0.036,0.036,0.864,0
+Mars,12,Peak,EB,W2,Local collection support,0.045,0.0,0.18,7
+Mars,12,Peak,EB,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Mars,12,Peak,EB,W4,Technical reject transfer,0.06,0.0,0.18,10
+Mars,12,Peak,EA,TH,Trim heating,3.65964,0.0,31.616441,10829
+Mars,12,Peak,EA,TC,Cooling and drying,1.874397,1.203594,6.450939,2776
+Mars,12,Peak,EA,TT,Heat transport and rejection pumps,0.20058,0.15027,2.714231,2776
+Mars,12,Peak,EB,TH,Trim heating,3.65964,0.0,31.616441,10829
+Mars,12,Peak,EB,TC,Cooling and drying,1.874397,1.203594,6.450939,2776
+Mars,12,Peak,EB,TT,Heat transport and rejection pumps,0.20058,0.15027,2.714231,2776
+Mars,12,Peak,HW,TH,Trim heating,6.842632,0.0,4.37775,11297
+Mars,12,Peak,HW,TC,Cooling and drying,29.921179,25.75426,570.931495,3121
+Mars,12,Peak,HW,TT,Heat transport and rejection pumps,2.364088,2.051569,45.809306,3121
+Mars,12,Peak,HE,TH,Trim heating,5.311708,0.0,5.044382,11495
+Mars,12,Peak,HE,TC,Cooling and drying,27.567404,26.360406,545.25531,3220
+Mars,12,Peak,HE,TT,Heat transport and rejection pumps,2.187555,2.09703,43.900258,3220
+Mars,12,Peak,HS,TH,Trim heating,0.91543,0.0,0.135065,11717
+Mars,12,Peak,HS,TC,Cooling and drying,29.977438,27.197986,563.510701,3639
+Mars,12,Peak,HS,TT,Heat transport and rejection pumps,2.368308,2.159849,45.146679,3639
+Mars,12,Critical,HC,01,Ambient lighting in core,0.0,0.0,0.0,0
+Mars,12,Critical,HC,02,Terminals and crew displays,0.0,0.0,0.0,0
+Mars,12,Critical,HC,03,Research and service outlets,0.0,0.0,0.0,0
+Mars,12,Critical,HC,04,Kitchen appliances incl. soybean batch,0.0,0.0,0.0,0
+Mars,12,Critical,HC,05,Laundry and hygiene water heat,0.0,0.0,0.0,0
+Mars,12,Critical,HC,06,Research network and wall clock,0.0,0.0,0.0,0
+Mars,12,Critical,HC,07,15 camera power budgets only,0.0,0.0,0.0,0
+Mars,12,Critical,HC,08,Lock service and pump-back allowance,0.0,0.0,0.0,0
+Mars,12,Critical,WT,01,Raw water lift and treatment,0.0,0.0,0.0,0
+Mars,12,Critical,WT,02,Nutrient transfer and collection,0.0,0.0,0.0,0
+Mars,12,Critical,WT,03,Crop gas transfer and analyzers,0.0,0.0,0.0,0
+Mars,12,Critical,YD,01,Rover charge at charger input,0.0,0.0,0.0,0
+Mars,12,Critical,YD,02,Yard lights and telemetry,0.0,0.0,0.0,0
+Mars,12,Critical,MC,01,Two desks and four screens,0.0,0.0,0.0,0
+Mars,12,Critical,MC,02,"Radio, network and video wall",0.0,0.0,0.0,0
+Mars,12,Critical,MC,03,"Room lighting, fixtures and outlets",0.0,0.0,0.0,0
+Mars,12,Critical,WT,W5,Analysis and recording,0.0,0.0,0.0,0
+Mars,12,Critical,WT,W6,Stock handling,0.0,0.0,0.0,0
+Mars,12,Critical,FW,L,22 staggered LED groups,0.0,0.0,0.0,0
+Mars,12,Critical,FW,P,220 pumps,0.0,0.0,0.0,0
+Mars,12,Critical,FW,C,22 control groups,0.0,0.0,0.0,0
+Mars,12,Critical,FE,L,22 staggered LED groups,0.0,0.0,0.0,0
+Mars,12,Critical,FE,P,220 pumps,0.0,0.0,0.0,0
+Mars,12,Critical,FE,C,22 control groups,0.0,0.0,0.0,0
+Mars,12,Critical,FS,L,22 staggered LED groups,0.0,0.0,0.0,0
+Mars,12,Critical,FS,P,220 pumps,0.0,0.0,0.0,0
+Mars,12,Critical,FS,C,22 control groups,0.0,0.0,0.0,0
+Mars,12,Critical,MC,04,Ground building thermal allowance,0.0,0.0,0.0,0
+Mars,12,Critical,EA,01,Oxygen generation,2.024344,2.024344,48.584251,0
+Mars,12,Critical,EA,02,CO2 removal pair,2.4,2.4,57.6,0
+Mars,12,Critical,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Mars,12,Critical,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Mars,12,Critical,EA,05,Local controller and network,0.18,0.18,4.32,0
+Mars,12,Critical,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Mars,12,Critical,EA,07,Potable and electrolyzer feed,0.18,0.18,4.32,0
+Mars,12,Critical,EA,08,Cold storage and medical loads,0.65,0.65,15.6,0
+Mars,12,Critical,EA,09,Core air and moisture fans,0.828922,0.782715,19.086042,10
+Mars,12,Critical,EA,10,Wing fans on interruptible branch,0.0,0.0,0.0,0
+Mars,12,Critical,EA,W1,Metering and alarms,0.072,0.072,1.728,0
+Mars,12,Critical,EA,W2,Local collection support,0.09,0.0,0.36,7
+Mars,12,Critical,EA,W3,Isolated capture ventilation,0.18,0.18,4.32,0
+Mars,12,Critical,EA,W4,Technical reject transfer,0.12,0.0,0.36,10
+Mars,12,Critical,EB,01,Oxygen generation,0.0,0.0,0.0,0
+Mars,12,Critical,EB,02,CO2 removal pair,0.0,0.0,0.0,0
+Mars,12,Critical,EB,03,Trace control and gas regulation,0.0,0.0,0.0,0
+Mars,12,Critical,EB,04,"Protected sensing, alarms and voice",0.0,0.0,0.0,0
+Mars,12,Critical,EB,05,Local controller and network,0.0,0.0,0.0,0
+Mars,12,Critical,EB,06,Egress and emergency lighting,0.0,0.0,0.0,0
+Mars,12,Critical,EB,07,Potable and electrolyzer feed,0.0,0.0,0.0,0
+Mars,12,Critical,EB,08,Cold storage and medical loads,0.0,0.0,0.0,0
+Mars,12,Critical,EB,09,Core air and moisture fans,0.0,0.0,0.0,0
+Mars,12,Critical,EB,10,Wing fans on interruptible branch,0.0,0.0,0.0,0
+Mars,12,Critical,EB,W1,Metering and alarms,0.0,0.0,0.0,0
+Mars,12,Critical,EB,W2,Local collection support,0.0,0.0,0.0,0
+Mars,12,Critical,EB,W3,Isolated capture ventilation,0.0,0.0,0.0,0
+Mars,12,Critical,EB,W4,Technical reject transfer,0.0,0.0,0.0,0
+Mars,12,Critical,EA,TH,Trim heating,22.98761,22.98761,468.625941,10829
+Mars,12,Critical,EA,TC,Cooling and drying,0.443033,0.141143,5.35325,10
+Mars,12,Critical,EA,TT,Heat transport and rejection pumps,0.710898,0.705276,14.997142,11125
+Mars,12,Critical,EB,TH,Trim heating,0.0,0.0,0.0,0
+Mars,12,Critical,EB,TC,Cooling and drying,0.0,0.0,0.0,0
+Mars,12,Critical,EB,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Mars,12,Critical,HW,TH,Trim heating,0.0,0.0,0.0,0
+Mars,12,Critical,HW,TC,Cooling and drying,0.0,0.0,0.0,0
+Mars,12,Critical,HW,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Mars,12,Critical,HE,TH,Trim heating,0.0,0.0,0.0,0
+Mars,12,Critical,HE,TC,Cooling and drying,0.0,0.0,0.0,0
+Mars,12,Critical,HE,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Mars,12,Critical,HS,TH,Trim heating,0.0,0.0,0.0,0
+Mars,12,Critical,HS,TC,Cooling and drying,0.0,0.0,0.0,0
+Mars,12,Critical,HS,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Mars,36,Full,HC,01,Ambient lighting in core,1.28,1.28,21.76,6
+Mars,36,Full,HC,02,Terminals and crew displays,0.46,0.46,8.0,6
+Mars,36,Full,HC,03,Research and service outlets,1.8,0.0,18.0,8
+Mars,36,Full,HC,04,Kitchen appliances incl. soybean batch,2.12,1.45,7.356594,161
+Mars,36,Full,HC,05,Laundry and hygiene water heat,2.5,2.5,7.5,6
+Mars,36,Full,HC,06,Research network and wall clock,0.32,0.32,7.68,0
+Mars,36,Full,HC,07,15 camera power budgets only,0.225,0.225,5.4,0
+Mars,36,Full,HC,08,Lock service and pump-back allowance,2.5,0.0,2.5,12
+Mars,36,Full,WT,01,Raw water lift and treatment,1.25,0.65,20.4,7
+Mars,36,Full,WT,02,Nutrient transfer and collection,0.48,0.48,11.52,0
+Mars,36,Full,WT,03,Crop gas transfer and analyzers,1.0,1.0,24.0,0
+Mars,36,Full,YD,01,Rover charge at charger input,3.6,0.0,14.4,17
+Mars,36,Full,YD,02,Yard lights and telemetry,0.6,0.18,6.0,17
+Mars,36,Full,MC,01,Two desks and four screens,0.0,0.0,0.0,0
+Mars,36,Full,MC,02,"Radio, network and video wall",0.0,0.0,0.0,0
+Mars,36,Full,MC,03,"Room lighting, fixtures and outlets",0.0,0.0,0.0,0
+Mars,36,Full,WT,W5,Analysis and recording,0.15,0.15,3.6,0
+Mars,36,Full,WT,W6,Stock handling,0.1,0.0,0.4,13
+Mars,36,Full,FW,L,22 staggered LED groups,74.848583,66.549083,1558.876,1
+Mars,36,Full,FW,P,220 pumps,7.26,7.26,174.24,0
+Mars,36,Full,FW,C,22 control groups,0.88,0.88,21.12,0
+Mars,36,Full,FE,L,22 staggered LED groups,70.134167,67.761375,1506.857,4
+Mars,36,Full,FE,P,220 pumps,7.26,7.26,174.24,0
+Mars,36,Full,FE,C,22 control groups,0.88,0.88,21.12,0
+Mars,36,Full,FS,L,22 staggered LED groups,74.333875,68.805458,1531.728,15
+Mars,36,Full,FS,P,220 pumps,7.26,7.26,174.24,0
+Mars,36,Full,FS,C,22 control groups,0.88,0.88,21.12,0
+Mars,36,Full,MC,04,Ground building thermal allowance,0.0,0.0,0.0,0
+Mars,36,Full,EA,01,Oxygen generation,0.581813,0.581813,13.963514,0
+Mars,36,Full,EA,02,CO2 removal pair,0.275,0.275,6.6,0
+Mars,36,Full,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Mars,36,Full,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Mars,36,Full,EA,05,Local controller and network,0.18,0.18,4.32,0
+Mars,36,Full,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Mars,36,Full,EA,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Mars,36,Full,EA,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Mars,36,Full,EA,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Mars,36,Full,EA,10,Wing fans on interruptible branch,5.325887,5.310715,124.2681,23
+Mars,36,Full,EA,W1,Metering and alarms,0.036,0.036,0.864,0
+Mars,36,Full,EA,W2,Local collection support,0.045,0.0,0.18,7
+Mars,36,Full,EA,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Mars,36,Full,EA,W4,Technical reject transfer,0.06,0.0,0.18,10
+Mars,36,Full,EB,01,Oxygen generation,0.581813,0.581813,13.963514,0
+Mars,36,Full,EB,02,CO2 removal pair,0.275,0.275,6.6,0
+Mars,36,Full,EB,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Mars,36,Full,EB,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Mars,36,Full,EB,05,Local controller and network,0.18,0.18,4.32,0
+Mars,36,Full,EB,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Mars,36,Full,EB,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Mars,36,Full,EB,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Mars,36,Full,EB,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Mars,36,Full,EB,10,Wing fans on interruptible branch,5.325887,5.310715,124.2681,23
+Mars,36,Full,EB,W1,Metering and alarms,0.036,0.036,0.864,0
+Mars,36,Full,EB,W2,Local collection support,0.045,0.0,0.18,7
+Mars,36,Full,EB,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Mars,36,Full,EB,W4,Technical reject transfer,0.06,0.0,0.18,10
+Mars,36,Full,EA,TH,Trim heating,8.880949,5.317721,148.810381,11544
+Mars,36,Full,EA,TC,Cooling and drying,0.162915,0.100799,1.735581,135
+Mars,36,Full,EA,TT,Heat transport and rejection pumps,0.283814,0.197353,5.236191,11544
+Mars,36,Full,EB,TH,Trim heating,8.880949,5.317721,148.810381,11544
+Mars,36,Full,EB,TC,Cooling and drying,0.162915,0.100799,1.735581,135
+Mars,36,Full,EB,TT,Heat transport and rejection pumps,0.283814,0.197353,5.236191,11544
+Mars,36,Full,HW,TH,Trim heating,0.0,0.0,0.0,0
+Mars,36,Full,HW,TC,Cooling and drying,20.424536,17.148189,398.248736,4009
+Mars,36,Full,HW,TT,Heat transport and rejection pumps,2.162454,1.834819,42.654568,4009
+Mars,36,Full,HE,TH,Trim heating,0.0,0.0,0.0,0
+Mars,36,Full,HE,TC,Cooling and drying,18.851141,17.552286,380.596423,4108
+Mars,36,Full,HE,TT,Heat transport and rejection pumps,2.005114,1.875229,40.912785,4108
+Mars,36,Full,HS,TH,Trim heating,0.0,0.0,0.0,0
+Mars,36,Full,HS,TC,Cooling and drying,20.450905,18.105899,393.56567,3639
+Mars,36,Full,HS,TT,Heat transport and rejection pumps,2.16509,1.93059,42.236567,3639
+Mars,36,Peak,HC,01,Ambient lighting in core,1.28,1.28,30.72,0
+Mars,36,Peak,HC,02,Terminals and crew displays,0.56,0.56,13.44,0
+Mars,36,Peak,HC,03,Research and service outlets,3.6,3.6,86.4,0
+Mars,36,Peak,HC,04,Kitchen appliances incl. soybean batch,4.0,1.55,17.449607,16
+Mars,36,Peak,HC,05,Laundry and hygiene water heat,3.5,3.5,21.0,6
+Mars,36,Peak,HC,06,Research network and wall clock,0.45,0.45,10.8,0
+Mars,36,Peak,HC,07,15 camera power budgets only,0.3,0.3,7.2,0
+Mars,36,Peak,HC,08,Lock service and pump-back allowance,4.0,0.0,8.0,12
+Mars,36,Peak,WT,01,Raw water lift and treatment,1.8,1.8,43.2,0
+Mars,36,Peak,WT,02,Nutrient transfer and collection,0.96,0.96,23.04,0
+Mars,36,Peak,WT,03,Crop gas transfer and analyzers,1.6,1.6,38.4,0
+Mars,36,Peak,YD,01,Rover charge at charger input,7.2,0.0,36.0,16
+Mars,36,Peak,YD,02,Yard lights and telemetry,0.8,0.8,19.2,0
+Mars,36,Peak,MC,01,Two desks and four screens,0.0,0.0,0.0,0
+Mars,36,Peak,MC,02,"Radio, network and video wall",0.0,0.0,0.0,0
+Mars,36,Peak,MC,03,"Room lighting, fixtures and outlets",0.0,0.0,0.0,0
+Mars,36,Peak,WT,W5,Analysis and recording,0.15,0.15,3.6,0
+Mars,36,Peak,WT,W6,Stock handling,0.1,0.1,2.4,0
+Mars,36,Peak,FW,L,22 staggered LED groups,74.848583,66.549083,1558.876,1
+Mars,36,Peak,FW,P,220 pumps,7.26,7.26,174.24,0
+Mars,36,Peak,FW,C,22 control groups,0.88,0.88,21.12,0
+Mars,36,Peak,FE,L,22 staggered LED groups,70.134167,67.761375,1506.857,4
+Mars,36,Peak,FE,P,220 pumps,7.26,7.26,174.24,0
+Mars,36,Peak,FE,C,22 control groups,0.88,0.88,21.12,0
+Mars,36,Peak,FS,L,22 staggered LED groups,74.333875,68.805458,1531.728,15
+Mars,36,Peak,FS,P,220 pumps,7.26,7.26,174.24,0
+Mars,36,Peak,FS,C,22 control groups,0.88,0.88,21.12,0
+Mars,36,Peak,MC,04,Ground building thermal allowance,0.0,0.0,0.0,0
+Mars,36,Peak,EA,01,Oxygen generation,2.875,2.875,69.0,0
+Mars,36,Peak,EA,02,CO2 removal pair,2.4,2.4,57.6,0
+Mars,36,Peak,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Mars,36,Peak,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Mars,36,Peak,EA,05,Local controller and network,0.18,0.18,4.32,0
+Mars,36,Peak,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Mars,36,Peak,EA,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Mars,36,Peak,EA,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Mars,36,Peak,EA,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Mars,36,Peak,EA,10,Wing fans on interruptible branch,5.325887,5.310715,124.2681,23
+Mars,36,Peak,EA,W1,Metering and alarms,0.036,0.036,0.864,0
+Mars,36,Peak,EA,W2,Local collection support,0.045,0.0,0.18,7
+Mars,36,Peak,EA,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Mars,36,Peak,EA,W4,Technical reject transfer,0.06,0.0,0.18,10
+Mars,36,Peak,EB,01,Oxygen generation,2.875,2.875,69.0,0
+Mars,36,Peak,EB,02,CO2 removal pair,2.4,2.4,57.6,0
+Mars,36,Peak,EB,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Mars,36,Peak,EB,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Mars,36,Peak,EB,05,Local controller and network,0.18,0.18,4.32,0
+Mars,36,Peak,EB,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Mars,36,Peak,EB,07,Potable and electrolyzer feed,0.09,0.09,2.16,0
+Mars,36,Peak,EB,08,Cold storage and medical loads,0.325,0.325,7.8,0
+Mars,36,Peak,EB,09,Core air and moisture fans,0.410039,0.395375,9.489583,10
+Mars,36,Peak,EB,10,Wing fans on interruptible branch,5.325887,5.310715,124.2681,23
+Mars,36,Peak,EB,W1,Metering and alarms,0.036,0.036,0.864,0
+Mars,36,Peak,EB,W2,Local collection support,0.045,0.0,0.18,7
+Mars,36,Peak,EB,W3,Isolated capture ventilation,0.09,0.09,2.16,0
+Mars,36,Peak,EB,W4,Technical reject transfer,0.06,0.0,0.18,10
+Mars,36,Peak,EA,TH,Trim heating,2.107765,0.0,12.579813,11544
+Mars,36,Peak,EA,TC,Cooling and drying,2.237083,1.585265,10.615746,2850
+Mars,36,Peak,EA,TT,Heat transport and rejection pumps,0.227781,0.178895,2.550676,2850
+Mars,36,Peak,EB,TH,Trim heating,2.107765,0.0,12.579813,11544
+Mars,36,Peak,EB,TC,Cooling and drying,2.237083,1.585265,10.615746,2850
+Mars,36,Peak,EB,TT,Heat transport and rejection pumps,0.227781,0.178895,2.550676,2850
+Mars,36,Peak,HW,TH,Trim heating,3.743032,0.0,2.059113,12185
+Mars,36,Peak,HW,TC,Cooling and drying,30.628548,26.472826,596.839991,4009
+Mars,36,Peak,HW,TT,Heat transport and rejection pumps,2.417141,2.105462,47.694477,4009
+Mars,36,Peak,HE,TH,Trim heating,2.198996,0.0,1.146127,12407
+Mars,36,Peak,HE,TC,Cooling and drying,28.268643,27.078972,570.373998,4108
+Mars,36,Peak,HE,TT,Heat transport and rejection pumps,2.240148,2.150923,45.686703,4108
+Mars,36,Peak,HS,TH,Trim heating,0.0,0.0,0.0,0
+Mars,36,Peak,HS,TC,Cooling and drying,30.667638,27.897976,589.806145,3639
+Mars,36,Peak,HS,TT,Heat transport and rejection pumps,2.420073,2.212348,47.115461,3639
+Mars,36,Critical,HC,01,Ambient lighting in core,0.0,0.0,0.0,0
+Mars,36,Critical,HC,02,Terminals and crew displays,0.0,0.0,0.0,0
+Mars,36,Critical,HC,03,Research and service outlets,0.0,0.0,0.0,0
+Mars,36,Critical,HC,04,Kitchen appliances incl. soybean batch,0.0,0.0,0.0,0
+Mars,36,Critical,HC,05,Laundry and hygiene water heat,0.0,0.0,0.0,0
+Mars,36,Critical,HC,06,Research network and wall clock,0.0,0.0,0.0,0
+Mars,36,Critical,HC,07,15 camera power budgets only,0.0,0.0,0.0,0
+Mars,36,Critical,HC,08,Lock service and pump-back allowance,0.0,0.0,0.0,0
+Mars,36,Critical,WT,01,Raw water lift and treatment,0.0,0.0,0.0,0
+Mars,36,Critical,WT,02,Nutrient transfer and collection,0.0,0.0,0.0,0
+Mars,36,Critical,WT,03,Crop gas transfer and analyzers,0.0,0.0,0.0,0
+Mars,36,Critical,YD,01,Rover charge at charger input,0.0,0.0,0.0,0
+Mars,36,Critical,YD,02,Yard lights and telemetry,0.0,0.0,0.0,0
+Mars,36,Critical,MC,01,Two desks and four screens,0.0,0.0,0.0,0
+Mars,36,Critical,MC,02,"Radio, network and video wall",0.0,0.0,0.0,0
+Mars,36,Critical,MC,03,"Room lighting, fixtures and outlets",0.0,0.0,0.0,0
+Mars,36,Critical,WT,W5,Analysis and recording,0.0,0.0,0.0,0
+Mars,36,Critical,WT,W6,Stock handling,0.0,0.0,0.0,0
+Mars,36,Critical,FW,L,22 staggered LED groups,0.0,0.0,0.0,0
+Mars,36,Critical,FW,P,220 pumps,0.0,0.0,0.0,0
+Mars,36,Critical,FW,C,22 control groups,0.0,0.0,0.0,0
+Mars,36,Critical,FE,L,22 staggered LED groups,0.0,0.0,0.0,0
+Mars,36,Critical,FE,P,220 pumps,0.0,0.0,0.0,0
+Mars,36,Critical,FE,C,22 control groups,0.0,0.0,0.0,0
+Mars,36,Critical,FS,L,22 staggered LED groups,0.0,0.0,0.0,0
+Mars,36,Critical,FS,P,220 pumps,0.0,0.0,0.0,0
+Mars,36,Critical,FS,C,22 control groups,0.0,0.0,0.0,0
+Mars,36,Critical,MC,04,Ground building thermal allowance,0.0,0.0,0.0,0
+Mars,36,Critical,EA,01,Oxygen generation,2.024344,2.024344,48.584251,0
+Mars,36,Critical,EA,02,CO2 removal pair,2.4,2.4,57.6,0
+Mars,36,Critical,EA,03,Trace control and gas regulation,0.32,0.32,7.68,0
+Mars,36,Critical,EA,04,"Protected sensing, alarms and voice",0.28,0.28,6.72,0
+Mars,36,Critical,EA,05,Local controller and network,0.18,0.18,4.32,0
+Mars,36,Critical,EA,06,Egress and emergency lighting,0.24,0.24,5.76,0
+Mars,36,Critical,EA,07,Potable and electrolyzer feed,0.18,0.18,4.32,0
+Mars,36,Critical,EA,08,Cold storage and medical loads,0.65,0.65,15.6,0
+Mars,36,Critical,EA,09,Core air and moisture fans,0.828922,0.782715,19.086042,10
+Mars,36,Critical,EA,10,Wing fans on interruptible branch,0.0,0.0,0.0,0
+Mars,36,Critical,EA,W1,Metering and alarms,0.072,0.072,1.728,0
+Mars,36,Critical,EA,W2,Local collection support,0.09,0.0,0.36,7
+Mars,36,Critical,EA,W3,Isolated capture ventilation,0.18,0.18,4.32,0
+Mars,36,Critical,EA,W4,Technical reject transfer,0.12,0.0,0.36,10
+Mars,36,Critical,EB,01,Oxygen generation,0.0,0.0,0.0,0
+Mars,36,Critical,EB,02,CO2 removal pair,0.0,0.0,0.0,0
+Mars,36,Critical,EB,03,Trace control and gas regulation,0.0,0.0,0.0,0
+Mars,36,Critical,EB,04,"Protected sensing, alarms and voice",0.0,0.0,0.0,0
+Mars,36,Critical,EB,05,Local controller and network,0.0,0.0,0.0,0
+Mars,36,Critical,EB,06,Egress and emergency lighting,0.0,0.0,0.0,0
+Mars,36,Critical,EB,07,Potable and electrolyzer feed,0.0,0.0,0.0,0
+Mars,36,Critical,EB,08,Cold storage and medical loads,0.0,0.0,0.0,0
+Mars,36,Critical,EB,09,Core air and moisture fans,0.0,0.0,0.0,0
+Mars,36,Critical,EB,10,Wing fans on interruptible branch,0.0,0.0,0.0,0
+Mars,36,Critical,EB,W1,Metering and alarms,0.0,0.0,0.0,0
+Mars,36,Critical,EB,W2,Local collection support,0.0,0.0,0.0,0
+Mars,36,Critical,EB,W3,Isolated capture ventilation,0.0,0.0,0.0,0
+Mars,36,Critical,EB,W4,Technical reject transfer,0.0,0.0,0.0,0
+Mars,36,Critical,EA,TH,Trim heating,19.883861,19.883861,413.893455,11544
+Mars,36,Critical,EA,TC,Cooling and drying,0.443033,0.141143,5.35325,10
+Mars,36,Critical,EA,TT,Heat transport and rejection pumps,0.632812,0.627682,13.62883,11199
+Mars,36,Critical,EB,TH,Trim heating,0.0,0.0,0.0,0
+Mars,36,Critical,EB,TC,Cooling and drying,0.0,0.0,0.0,0
+Mars,36,Critical,EB,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Mars,36,Critical,HW,TH,Trim heating,0.0,0.0,0.0,0
+Mars,36,Critical,HW,TC,Cooling and drying,0.0,0.0,0.0,0
+Mars,36,Critical,HW,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Mars,36,Critical,HE,TH,Trim heating,0.0,0.0,0.0,0
+Mars,36,Critical,HE,TC,Cooling and drying,0.0,0.0,0.0,0
+Mars,36,Critical,HE,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0
+Mars,36,Critical,HS,TH,Trim heating,0.0,0.0,0.0,0
+Mars,36,Critical,HS,TC,Cooling and drying,0.0,0.0,0.0,0
+Mars,36,Critical,HS,TT,Heat transport and rejection pumps,0.0,0.0,0.0,0

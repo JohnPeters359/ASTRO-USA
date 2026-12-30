@@ -2,9 +2,11 @@
 
 The site runs from the repository root. It uses plain HTML, CSS and JavaScript, with local fonts and assets. There is no compilation step. The navigation tabs use URL fragments, so they also work when the project sits below a path prefix.
 
-[Stage 12](../water/README.md) defines the current ZR7 P07 habitat and ZC01 P03 site. The plan, room selector, walkthrough, exit study, site view, farm and water calculators use the generated Stage 12 data. See `website/zr7.js` for routing. Earlier reviewed designs are retained as reference studies.
+[Stage 16](../power/README.md) revises the Stage 12 geometry to ZR7 P08 and ZC01 P04. Run Stage 16 generators last to retain the closed core ends, continuous cover, updated stations and two solar fields. The plan, room selector, walkthrough, exit study, site view, farm and water calculators share the original identifiers and revised data. See `website/zr7.js` for routing. Earlier reviewed designs are retained as reference studies.
 
 [Stage 13](../waste/README.md) adds the shared material and level cover controls, the pressure load comparison and the recovery study. Check #site/zucrow/cover, #habitat/assembly/zucrow/cover, #habitat/pressure and #habitat/waste. Run node tools/waste/check.cjs after updating the manifest.
+
+[Stage 16](../power/README.md) adds `#habitat/electrical` with hourly charts, three modes, discharge windows, feeder and isolation checks. Run `python -B tools/power/geometry_check.py`, `node tools/power/check.cjs` and `python -B tools/power/check.py` after regeneration. Hourly ZIPs are linked individually in the explorer and Library. Keep `Old/` private.
 
 [Stage 15](../thermal/README.md) adds `#habitat/cookbook` with day, meal and cooked yield controls, and `#habitat/thermal` with two layouts, three worlds, three cover selections and four chart windows. Run `node tools/thermal/check.cjs` and `python -B tools/thermal/check.py` after rebuilding. Generated public files sit under `primary-habitat/galley` and `primary-habitat/thermal`. Preserve previous website bytes in `Old/` at their original relative paths in GitHub only.
 

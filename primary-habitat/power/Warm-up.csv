@@ -1,0 +1,28 @@
+﻿World,Cover in,Ramp h,Hold reference kW,Peak heat kW,Electric input peak at 97 pct kW,Electric heat kWh,Hold assumption
+Earth,0,12,398.299963,1232.148818,1270.256514,15107.152584,Stage 15 hold sequence
+Earth,0,24,398.299963,815.224391,840.437516,20170.500388,Same maximum hold throughout as a sensitivity
+Earth,0,48,398.299963,606.762177,625.528017,30025.344833,Same maximum hold throughout as a sensitivity
+Earth,12,12,128.884365,962.73322,992.508475,11889.872292,Stage 15 hold sequence
+Earth,12,24,128.884365,545.808793,562.689477,13504.547447,Same maximum hold throughout as a sensitivity
+Earth,12,48,128.884365,337.346579,347.779978,16693.438953,Same maximum hold throughout as a sensitivity
+Earth,36,12,108.635492,942.484347,971.633348,11640.63486,Stage 15 hold sequence
+Earth,36,24,108.635492,525.55992,541.81435,13003.544404,Same maximum hold throughout as a sensitivity
+Earth,36,48,108.635492,317.097706,326.904851,15691.432866,Same maximum hold throughout as a sensitivity
+Moon,0,12,1027.364426,1861.213281,1918.776579,23022.330751,Stage 15 hold sequence
+Moon,0,24,1027.364426,1444.288854,1488.957581,35734.981946,Same maximum hold throughout as a sensitivity
+Moon,0,48,1027.364426,1235.82664,1274.048082,61154.307951,Same maximum hold throughout as a sensitivity
+Moon,12,12,173.420597,1007.269452,1038.422116,12458.026611,Stage 15 hold sequence
+Moon,12,24,173.420597,590.345025,608.603118,14606.474837,Same maximum hold throughout as a sensitivity
+Moon,12,48,173.420597,381.882811,393.693619,18897.293732,Same maximum hold throughout as a sensitivity
+Moon,36,12,161.402278,995.251133,1026.032096,12309.34637,Stage 15 hold sequence
+Moon,36,24,161.402278,578.326706,596.213099,14309.114367,Same maximum hold throughout as a sensitivity
+Moon,36,48,161.402278,369.864492,381.3036,18302.572792,Same maximum hold throughout as a sensitivity
+Mars,0,12,944.442901,1778.291756,1833.29047,21223.342995,Stage 15 hold sequence
+Mars,0,24,944.442901,1361.367329,1403.471473,33683.315348,Same maximum hold throughout as a sensitivity
+Mars,0,48,944.442901,1152.905115,1188.561974,57050.974755,Same maximum hold throughout as a sensitivity
+Mars,12,12,105.728562,939.577417,968.636513,11615.935418,Stage 15 hold sequence
+Mars,12,24,105.728562,522.65299,538.817515,12931.620363,Same maximum hold throughout as a sensitivity
+Mars,12,48,105.728562,314.190776,323.908016,15547.584784,Same maximum hold throughout as a sensitivity
+Mars,36,12,93.372184,927.221039,955.897979,11462.423581,Stage 15 hold sequence
+Mars,36,24,93.372184,510.296612,526.078981,12625.895546,Same maximum hold throughout as a sensitivity
+Mars,36,48,93.372184,301.834398,311.169482,14936.135151,Same maximum hold throughout as a sensitivity

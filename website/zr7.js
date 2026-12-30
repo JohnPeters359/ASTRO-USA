@@ -1,5 +1,5 @@
 'use strict';
-// Stage 12. All views read the P07 assembly placements and share the hub datum.
+// Stage 16. All views read the P08 assembly placements and share the hub datum.
 const ZR7=(()=>{
  const R=RADIAL12,H=HARVEST12,L=LAND12,S=SOLIDS12,W=WATER12,D='primary-habitat/water/';
  const base='#habitat',standard=base+'/assembly',details=standard+'/bay/',walk=standard+'/walk',pad='#site/zucrow';
@@ -8,14 +8,15 @@ const ZR7=(()=>{
  const center={all:[0,-6,148,135],N:[0,42,24,29],C:[0,0,45,70],W:[-50.5,0,37,78],E:[50.5,0,37,78],S:[0,-52.5,78,39],land:[77,24,353,535]};
  const by=Object.fromEntries(R.bays.map(b=>[b.tag,b]));
  const fmt=(n,d=1)=>Number(n).toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:d});
- const file=(f,n)=>download(D+f,n);
+ const P='primary-habitat/power/';
+ const file=(f,n)=>download((/P08|ZC01[_-]P04/.test(f)?P:D)+f,n);
  const a=(url,txt,cl='')=>`<a class="${cl}" href="${url}">${txt}</a>`;
  const metrics=rows=>`<dl class="zread">${rows.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
  const bar=current=>`<nav class="ztabs" aria-label="Habitat views">${[
-   ['model',base,'3D model'],['plan','#mission/layout','Floor plan'],['site',pad,'Zucrow site'],['walk',walk,'Walkthrough'],['food','#habitat/food','Food & oxygen'],['water','#habitat/water','Water'],['waste','#habitat/waste','Waste'],['pressure','#habitat/pressure','Pressure'],['air','#habitat/air','Air'],['thermal','#habitat/thermal','Thermal'],['cookbook','#habitat/cookbook','Cookbook'],['map','#control/instruments','Instruments'],['files','#habitat/files','Drawings']
+   ['model',base,'3D model'],['plan','#mission/layout','Floor plan'],['site',pad,'Zucrow site'],['walk',walk,'Walkthrough'],['food','#habitat/food','Food & oxygen'],['water','#habitat/water','Water'],['waste','#habitat/waste','Waste'],['pressure','#habitat/pressure','Pressure'],['air','#habitat/air','Air'],['thermal','#habitat/thermal','Thermal'],['electrical','#habitat/electrical','Power'],['cookbook','#habitat/cookbook','Cookbook'],['map','#control/instruments','Instruments'],['files','#habitat/files','Drawings']
  ].map(([key,path,title])=>`<a href="${path}" ${current===key?'aria-current="page"':''}>${title}</a>`).join('')}</nav>`;
- const frame=(title,tab,body,actions='')=>{main.innerHTML=`<div class="sheet z12">${toolbar(title,'',actions||outside(D+'ASTRO-USA_ZR7.pdf','Review sheets','outline')+file('ASTRO-USA_ZR7_P07.zip','Habitat STEP'),'Zucrow    /    ZR7 P07     ·     Stage 15')}${bar(tab)}${body}</div>`};
- const stats=()=>`<div class="zkpis">${[['Crew','6','Three shared cabins'],['Core','16','Crew and service bays'],['Farms','3 × 22','66 food bays'],['Tunnels','4','Three farms + rover'],['Site pad','148 × 132 m','Zucrow P03']].map(([k,v,n])=>`<div><small>${k}</small><strong>${v}</strong><span>${n}</span></div>`).join('')}</div>`;
+ const frame=(title,tab,body,actions='')=>{main.innerHTML=`<div class="sheet z12">${toolbar(title,'',actions||outside(P+'ASTRO-USA_Site16.pdf','Layout review','outline')+file('ASTRO-USA_ZR7_P08.zip','Habitat STEP'),'Zucrow    /    ZR7 P08     ·     Stage 16')}${bar(tab)}${body}</div>`};
+ const stats=()=>`<div class="zkpis">${[['Crew','6','Three shared cabins'],['Core','16','Crew and service bays'],['Farms','3 × 22','66 food bays'],['Tunnels','4','Three farms + rover'],['Site pad','148 × 132 m','Zucrow P04']].map(([k,v,n])=>`<div><small>${k}</small><strong>${v}</strong><span>${n}</span></div>`).join('')}</div>`;
  const buttons=()=>`<div class="zbuttons"><button data-zone="all">All</button>${Object.entries(names).map(([id,name])=>`<button data-zone="${id}"><i style="--col:${colors[id]}"></i>${name}</button>`).join('')}</div>`;
  const picker=(current='')=>`<label class="zselect">Inspect a room or farm bay<select id="zroom"><option value="">Select a location</option>${Object.entries(names).filter(([k])=>k!=='N').map(([k,title])=>`<optgroup label="${title}">${R.bays.filter(b=>b.z===k).map(b=>`<option value="${b.tag}" ${b.tag===current?'selected':''}>${b.tag} · ${b.name}</option>`).join('')}</optgroup>`).join('')}</select></label>`;
  const tagsFor=k=>STATIONS12.tags.filter(t=>t[2]===k);
@@ -62,8 +63,8 @@ const ZR7=(()=>{
  }
  const coverPanel=()=>`<section class="paper zafter zcoverrow"><div id="zcsection"></div><div id="airLegend"></div><div class="zlinks">
    ${a(standard+'/zucrow','3D site') }${a(pad,'Whole site map') }${a(standard,'Habitat only') }${a('#habitat/pressure','Structural load cases') }${a('#habitat/air/routes','Air routes and Earth risers')}${a('#habitat/thermal','Heating and cooling')}
-   ${download('primary-habitat/waste/ZR7-Level-Cover.zip','Level cover · STEP')}
-   ${download('primary-habitat/waste/Cover-openings.csv','Access openings')}</div></section>`;
+   ${download('primary-habitat/power/ZR7-P08-Level-Cover.zip','Level cover · STEP')}
+   ${download('primary-habitat/power/P08-openings.csv','Access openings')}</div></section>`;
  function showSurface(hidden=false){
    Terrain13.note(hidden);el('zcsection').innerHTML=Terrain13.section();
    el('airLegend').innerHTML=Terrain13.world==='Earth'&&!hidden?'<p><b>Earth air services</b> · Blue intakes, red discharges and a violet soil-gas vent mark proposed positions on exterior models and the site plan.</p>':'';
@@ -76,11 +77,11 @@ const ZR7=(()=>{
       <div class="ztools">${[['left','↶','Rotate left'],['right','↷','Rotate right'],['out','−','Zoom out'],['in','+','Zoom in'],['top','Top'],['profile','Profile'],['reset','Reset'],['labels','Labels']].map(([id,n,l])=>`<button data-work="${id}" aria-label="${l||n}">${n}</button>`).join('')}</div>
       <div class="zfoot">Drag to rotate · scroll to zoom · select a location</div>
      </section>
-     <aside class="zpanel">${land?`<div class="zey">ZC01 / P03</div><h2>Site context</h2><p>The north apron lines up with the rover course. Mission Control stays outside the habitat, next to the crew yard.</p><div class="zbuttons">${[['land','Entire plot'],['H','Habitat'],['RV','Rover course'],['Y','Crew yard'],['MC','Control'],['PV1','Solar field'],['PV2','PV reserve']].map(([k,v])=>`<button data-site="${k}">${v}</button>`).join('')}</div><p id="zarea"></p>${Terrain13.controls(covered)}<div class="zlinks">${a(pad,'Site plan') }${a(standard,'Habitat only')}</div>`:
+     <aside class="zpanel">${land?`<div class="zey">ZC01 / P04</div><h2>Site context</h2><p>The north apron lines up with the rover course. Mission Control stays outside the habitat, next to the crew yard.</p><div class="zbuttons">${[['land','Entire plot'],['H','Habitat'],['RV','Rover course'],['Y','Crew yard'],['MC','Control'],['PV1','PV1 · West'],['PV2','PV2 · East']].map(([k,v])=>`<button data-site="${k}">${v}</button>`).join('')}</div><p id="zarea"></p>${Terrain13.controls(covered)}<div class="zlinks">${a(pad,'Site plan') }${a(standard,'Habitat only')}</div>`:
        `${buttons()}${picker(id)}
         <div class="zswitch"><label><input type="checkbox" id="zcut" ${detail?'checked':''}> Cutaway</label></div>
         ${Terrain13.controls(covered)}<div id="zinfo"></div>`}</aside></div>
-      ${coverPanel()}${stats()}<div class="zbottom"><p>Concept for six crew. Dimensions and transfer clearances need physical review.</p>${land?file('ASTRO-USA_ZC01_P03.zip','Site STEP'):a('#habitat/areas','Open deck plan →','textlink')}</div>`,land?file('ASTRO-USA_ZC01_P03.zip','Site STEP')+file('ASTRO-USA_ZR7_P07.zip','Habitat STEP'):'');
+      ${coverPanel()}${stats()}<div class="zbottom"><p>Concept for six crew. Dimensions and transfer clearances need physical review.</p>${land?file('ASTRO-USA_ZC01_P04.zip','Site STEP'):a('#habitat/areas','Open deck plan →','textlink')}</div>`,land?file('ASTRO-USA_ZC01_P04.zip','Site STEP')+file('ASTRO-USA_ZR7_P08.zip','Habitat STEP'):'');
     const can=el('zorbit'),draw=HabitatCAD.renderer(),box=el('zlabels');
     let scene,pic,drag,queued=0,yaw=land?.2:-.17,pitch=land?1.04:.96,zoom=1,show=true,rect;
     const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
@@ -103,7 +104,7 @@ const ZR7=(()=>{
       can.getContext('2d').putImageData(new ImageData(pic.image,w,h),0,0);
       box.innerHTML='';
       if(!show||detail||fast||!['all','land'].includes(zone))return;
-      const marks=land?[['H',Terrain13.depth?'Covered habitat':'Habitat',0,-3],['RV','Rover course',-29,122],['Y','Crew yard',107,-37],['PV1','Solar',0,-148],['PV2','PV reserve',149,-145]]:
+      const marks=land?[['H',Terrain13.depth?'Covered habitat':'Habitat',0,-3],['RV','Rover course',-29,122],['Y','Crew yard',107,-37],['PV1','PV1 · 3,120',0,-148],['PV2','PV2 · 3,120',149,-145]]:
         [['C','Habitat',0,0],['W','West · 22',-51,0],['E','East · 22',51,0],['S','South · 22',0,-52],['N','Rover',0,59]];
       for(const [k,title,u,v]of marks){
         const [x,y]=pic.xy(u,v,5.1);
@@ -133,7 +134,7 @@ const ZR7=(()=>{
       }
       showSurface(detail||cut);
       if(coat&&!land&&!cut&&!detail)rect=zone==='all'?[0,-8,159,142]:[rect[0],rect[1],rect[2]+21,rect[3]+18];
-      el('zviewname').textContent=id||(land?'ZC01 P03  /  '+zone:names[zone]||'ZR7 P07  /  full deck');
+      el('zviewname').textContent=id||(land?'ZC01 P04  /  '+zone:names[zone]||'ZR7 P08  /  full deck');
       for(const b of $$('[data-zone],[data-site]',main))b.setAttribute('aria-pressed',String((b.dataset.zone||b.dataset.site)===zone));
       scene=multi(land,zone,id,false,detail,cut,coat);queue();
     }
@@ -213,12 +214,12 @@ const ZR7=(()=>{
       </g>
       ${[[183,176,6],[199,187,5],[188,201,8],[212,211,4],[209,173,4],[182,216,3]].map(([x,y,r])=>`<circle cx="${x}" cy="${-y}" r="${r}" fill="#${p.dust}"/>`).join('')}
       <path d="M198 -195H218V-217H198Z" fill="none" stroke="#475867" stroke-width="1.6"/>
-      ${Array.from({length:19},(_,j)=>`<path d="M27 ${-21-j*6.87}h128" stroke="#36749d" stroke-width="4.45" stroke-dasharray="30.5 2"/>`).join('')}
+      ${SOLAR16.tables.map(([k,x,y,w,d])=>`<rect data-field="${k}" x="${x}" y="${-y-d}" width="${w}" height="${d}" fill="#225983"><title>${k} · 26 × 440 W proposed</title></rect>`).join('')}
       <path d="M145 -259L184 -295H240" fill="none" stroke="#243e56" stroke-width="1.5"/>
       <circle cx="145" cy="-259" r="2.4" fill="#243e56"/>
       <path d="M91 -285 V-322" stroke="#af6121" stroke-dasharray="4 2" stroke-width="2.4"/>
       <path d="M243 -189L263 -211H301 M307 -437V-487L295 -462M307 -487L319 -462" fill="none" stroke="#243e56" stroke-width="1.7"/>
-      ${[[307,-495,'N'],[62,-418,'Rover course'],[91,-74,'Solar field'],[241,-74,'PV reserve'],[199,-192,'Yard'],[291,-218,'Control'],[212,-301,'Habitat']].map(([x,y,v])=>`<text x="${x}" y="${y}" text-anchor="middle" style="font:700 10px Inter;fill:#183750;paint-order:stroke;stroke:white;stroke-width:2.5px">${v}</text>`).join('')}
+      ${[[307,-495,'N'],[62,-418,'Rover course'],[91,-74,'PV1 · 1.37 MWp'],[241,-74,'PV2 · 1.37 MWp'],[199,-192,'Yard'],[291,-218,'Control'],[212,-301,'Habitat']].map(([x,y,v])=>`<text x="${x}" y="${y}" text-anchor="middle" style="font:700 10px Inter;fill:#183750;paint-order:stroke;stroke:white;stroke-width:2.5px">${v}</text>`).join('')}
       <path d="M10 11H60M10 7V15M60 7V15" stroke="#30475a" stroke-width="2"/><text x="68" y="14" style="font:10px Mono">50 m</text>
    </svg>`;
  }
@@ -228,7 +229,7 @@ const ZR7=(()=>{
     <aside class="zpanel">${buttons()}${picker(mark)}
     ${ins?`<label class="zselect">Station or water branch<select id="zpoint"><option value="">Other stations</option>${Object.keys(STATIONS12.centers).filter(k=>!by[k]&&tagsFor(k).length).map(k=>`<option>${k}</option>`).join('')}</select></label>`:''}
     <div id="zinfo"></div></aside></div><section class="paper zafter" id="zbelow"></section>
-    <div class="zbottom"><p>Exit distances follow passage centerlines to landing thresholds. The analysis excludes smoke, stair access and evacuation time.</p>${file(ins?'P07-instruments.csv':'P07-routes.csv',ins?'Station schedule':'Route checks')}</div>`);
+    <div class="zbottom"><p>Fourteen proposed perimeter landings remain. The longest core route to a threshold is 52 m normally and 64.5 m with one segment blocked. Smoke, travel to grade and discharge still need review.</p>${file(ins?'P08-instruments.csv':'P08-routes.csv',ins?'Station schedule':'Route checks')}</div>`);
     function update(){
        const b=by[mark],k=zone==='all'?'Full plan':names[zone];
        el('deckname').textContent=L.zones[other]?'Zucrow · '+other:k;
@@ -242,10 +243,10 @@ const ZR7=(()=>{
        for(const bt of $$('[data-zone]',main))bt.setAttribute('aria-pressed',String(bt.dataset.zone===zone));
        el('zinfo').innerHTML=other?`<h2>${other}</h2><p>Station reference · (${STATIONS12.centers[other].join(', ')}) m</p>${tagList(other)}<div class="zlinks">${a(pad,'Site plan')}</div>`:info(zone,mark,ins);
        const list=R.bays.filter(t=>t.z===zone||zone==='all');
-       el('zbelow').innerHTML=ins?`<h2>Controls and water interfaces</h2><p>Use the map for P07 room references and proposed tags. Final sensor mounts, wiring lengths, coverage and costs need a new field survey. The 15 virtual channels start inhibited. Private rooms have no camera assignment.</p><div class="zlinks">${a('#control','Operator console')}${file('P07-cameras.csv','Virtual channels')}${file('Water-devices.csv','Water interfaces')}${a('#control/instruments/budget','Pricing archive')}</div>`:
+       el('zbelow').innerHTML=ins?`<h2>Controls and water interfaces</h2><p>Use the map for P08 room references and proposed tags. Final sensor mounts, wiring lengths, coverage and costs need a new field survey. The 15 virtual channels start inhibited. Private rooms have no camera assignment.</p><div class="zlinks">${a('#control','Operator console')}${file('P08-cameras.csv','Virtual channels')}${file('Water-devices.csv','Water interfaces')}${a('#control/instruments/budget','Pricing archive')}</div>`:
        `<h2>${k} · ${list.length?list.length+' bays':'transfer hardware'}</h2>
         ${list.length?`<div class="zrooms">${list.map(b=>`<button data-room="${b.tag}"><i style="--col:${colors[b.z]}"></i><b>${b.tag}</b> ${b.name}</button>`).join('')}</div>`:'<p>Northbound crew transfer only. The rover parks outside the sleeve.</p>'}
-        <div class="zlinks">${file('P07-rooms.csv','Room coordinates')}${file('P07-crossings.csv','Tunnel spans')}${a('#habitat/mockup/route','Test exit paths') }${a('#mission/layout/archive','Earlier alternatives')}</div>`;
+        <div class="zlinks">${file('P08-rooms.csv','Room coordinates')}${file('P08-crossings.csv','Tunnel spans')}${a('#habitat/mockup/route','Test exit paths') }${a('#mission/layout/archive','Earlier alternatives')}</div>`;
        for(const n of $$('[data-room]',main))n.onclick=()=>{mark=n.dataset.room;zone=by[mark].z;update();el('zflat').scrollIntoView({block:'center'})};
     }
     el('zroom').onchange=e=>{mark=e.target.value;zone=by[mark]?.z||'all';other='';update()};
@@ -254,12 +255,15 @@ const ZR7=(()=>{
     update();
  }
  function site(covered=false){
-   frame('Zucrow site plan','site',`<div class="zgrid"><section class="zstage light"><div class="zcaption"><span>ZC01 P03 · 28.27 acres</span><span>Study north ↑</span></div><div id="zlot" class="zflat"></div><div class="zfoot">Local study grid · approximate boundary</div></section>
+   frame('Zucrow site plan','site',`<div class="zgrid"><section class="zstage light"><div class="zcaption"><span>ZC01 P04 · 28.27 acres</span><span>Study north ↑</span></div><div id="zlot" class="zflat"></div><div class="zfoot">Local study grid · approximate boundary</div></section>
    <aside class="zpanel"><div class="zey">Purdue   /   Earth analog</div><h2>From the airlock to the course</h2><p>The rover leaves from the north apron. Its course stays separate from the Moon and Mars crew yard and the detached Mission Control building.</p>
-   ${Terrain13.controls(covered)}<label class="zselect">Inspect a site area<select id="zarea">${L.records.map(([k,n])=>`<option value="${k}">${k} · ${n}</option>`).join('')}</select></label>
-   <div id="zdata"></div><div class="zlinks">${a(standard+'/zucrow','Open 3D site →')}${file('ZC01-P03-use.csv','Land schedule')}</div></aside></div>
-   ${coverPanel()}<section class="paper zafter"><h2>Site clearances</h2><p>The exposed layout on the 148 × 132 m pad leaves 9 m on either side, 6 m south and 4.76 m north of the assembly. The optional mound reaches within 0.5 m of the pad edges on the west, east and south. Allow extra land for service access or revise the grading before use. The rover course shifts 9 m west and 29 m north. The primary solar field moves 8 m south. Its eastern neighbor stays in reserve. The smallest gap to the traced boundary is 4.54 m at the course. Survey, access, grading, drainage and land approval remain open.</p>
-   <div class="zlinks">${[['pilot','ADM pilot'],['expanded','ADM expanded'],['discovery','Discovery Park'],['moon','Moon'],['mars','Mars'],['drawings','Drawings']].map(([k,n])=>a('#site/'+k,n)).join('')}</div></section>`,a(standard+'/zucrow','3D site','outline')+file('ASTRO-USA_ZC01_P03.zip','Site STEP'));
+   ${Terrain13.controls(covered,true)}<label class="zselect">Inspect a site area<select id="zarea">${L.records.map(([k,n])=>`<option value="${k}">${k} · ${n}</option>`).join('')}</select></label>
+   <div id="zdata"></div><div class="zlinks">${a(standard+'/zucrow','Open 3D site →')}${file('ZC01-P04-use.csv','Land schedule')}</div></aside></div>
+   ${coverPanel()}<section class="paper zafter"><div class="zey">Ground solar   /   West Lafayette</div>
+   <h2>Two ground fields, an open mound</h2><p>PV1 and PV2 each allow 3,120 proposed 440 W panels. The two fields would total 2.746 MWp DC. We have set aside 4,320 m² across the three farm wings for future study. No panel, support or generation is assigned to the mound. Select a cover depth to see the optional dashed outlines.</p>
+   <div class="zlinks">${a('#habitat/electrical','Compare annual and winter demand')}${outside(P+'ASTRO-USA_Site16.pdf','Site and route review','outline')}${file('ZC01-P04-use.csv','Land schedule')}${download(P+'Crest-reserve.csv','Future space')}</div></section>
+   <section class="paper zafter"><h2>Site clearances</h2><p>The exposed layout on the 148 × 132 m pad leaves 9 m on either side, 6 m south and 4.76 m north of the assembly. The optional mound reaches within 0.5 m of the pad edges on the west, east and south. Allow extra land for service access or revise the grading before use. The rover course shifts 9 m west and 29 m north. The primary solar field moves 8 m south. The eastern plot now shows the PV2 proposal. The smallest gap to the traced boundary is 4.54 m at the course. Survey, access, grading, drainage and land approval remain open.</p>
+   <div class="zlinks">${[['pilot','ADM pilot'],['expanded','ADM expanded'],['discovery','Discovery Park'],['moon','Moon'],['mars','Mars'],['drawings','Drawings']].map(([k,n])=>a('#site/'+k,n)).join('')}</div></section>`,a(standard+'/zucrow','3D site','outline')+file('ASTRO-USA_ZC01_P04.zip','Site STEP'));
    const sel=el('zarea');sel.value='H';
    sel.onchange=()=>{showSurface();const [k,n,x,y,w,d,area,gap]=L.records.find(r=>r[0]===sel.value);el('zlot').innerHTML=siteMap(k);el('zdata').innerHTML=metrics([['Size',w+' × '+d+' m'],['Area',fmt(area,0)+' m²'],['Site X, Y',x+', '+y+' m'],['Gap to outline',fmt(gap,2)+' m']])};Terrain13.bind(()=>sel.onchange());sel.onchange();
  }
@@ -349,17 +353,19 @@ const ZR7=(()=>{
     };update();el('wroute').onchange();
  }
  function files(){
-    frame('Drawings and CAD','files',`<section class="paper zafter"><h2>ZR7 P07 and ZC01 P03</h2><p>Open both STEP files at their original millimeter coordinates. The site and habitat share the hub origin. All DXFs use meters. The drawing set includes room and tunnel dimensions, the Zucrow plan, farm schedules and water routes.</p>
-    <div class="zlinks">${outside(D+'ASTRO-USA_ZR7.pdf','Eight review sheets')}${file('ASTRO-USA_ZR7_P07.zip','Habitat STEP')}${file('ASTRO-USA_ZC01_P03.zip','Site STEP')}${file('ASTRO-USA_BAY_P03.zip','Cabin detail')}${file('Stage12-Review.zip','Drawings and calculations')}</div></section>
+    frame('Drawings and CAD','files',`<section class="paper zafter"><h2>ZR7 P08 and ZC01 P04</h2><p>Open both STEP files at their original millimeter coordinates. The site and habitat share the hub origin. Add one P08 level cover at the same origin if desired. P08 closes the two interior pockets. P04 shows two proposed ground arrays. The site DXF uses meters. Earlier drawings retain their issued geometry.</p>
+    <div class="zlinks">${outside(P+'ASTRO-USA_Site16.pdf','Layout and routes')}${download(P+'C-1601.dxf','Site and deck DXF')}${download(P+'ZR7-P08-Level-Cover.zip','P08 cover STEP')}${file('P08-routes.csv','Landing routes')}${file('ASTRO-USA_ZR7_P08.zip','Habitat STEP')}${file('ASTRO-USA_ZC01_P04.zip','Site STEP')}${file('ASTRO-USA_BAY_P03.zip','Cabin detail')}${file('Stage12-Review.zip','Historical P07 drawings')}</div></section>
+    <section class="paper zafter"><h2>P08 habitat and P04 site schedules</h2><p>Fourteen proposed landings remain. Recheck the core routes to grade before any occupancy decision. The two solar fields are proposals. The three dashed reserve areas have no panels.</p><div class="zfilegrid">${[['Deck and routes',/P08-(?!instruments|cameras)/],['Ground solar and site',/PV-|P04-|Crest-/],['Stations',/P08-(instruments|cameras)/]].map(([h,re])=>`<div><h3>${h}</h3>${POWER_FILES.filter(([f])=>f.endsWith('.csv')&&re.test(f)).map(([f])=>download(f,f.split('/').pop().replace('.csv','').replaceAll('-',' '))).join('')}</div>`).join('')}</div></section>
+    ${Electrical16.sheet(a)}
     ${Review15.library(a)}
     <section class="paper zafter"><h2>Stage 14 · Ventilation and air management</h2>
     <p>Open the air route plan at the hub datum and the section at its own zero elevation. The routes reserve circulation space. Equipment fit, gas handling, independent power and pressure qualification remain open.</p>
     <div class="zlinks">${Air14.actions()}${a('#habitat/air','Crop cycle')}${a('#habitat/air/inventory','Atmosphere')}${a('#habitat/air/routes','Air routes')}${a('#habitat/air/backup','Fault review')}</div>
     <div class="zfilegrid">${['Crew and crop cycles','Ventilation and humidity','Gas and backup'].map((n,i)=>`<div><h3>${n}</h3>${AIR_FILES.filter(([p])=>/\.(dxf|csv)$/.test(p)&&(/Bay-cycles|Crew-profile|Daily-cycle|Mission-balances|Peak-day|Transfer-loss/.test(p)?0:/M-14|Room-mixing|Paths|Duct-|Earth-|Humidity|Moisture|Condensate|Trace-|Service-/.test(p)?1:2)===i).map(([p])=>download(p,p.split('/').pop(),'textlink')).join('')}</div>`).join('')}</div></section>
-    <section class="paper zafter"><h2>Stage 13 · Level cover, pressure and waste</h2><p>Choose one level cover surface at the ZR7 hub origin. The STEP surfaces describe the proposed outside shape. Support design, pressure qualification and verification of physical waste collection remain open.</p>
+    <section class="paper zafter"><h2>Stage 13 · Level cover, pressure and waste</h2><p>The Stage 13 surface retains two retired openings. Use the P08 cover above for the current layout. Support design, pressure qualification and verification of physical waste collection remain open.</p>
     <div class="zlinks">${Review13.actions()}${a('#habitat/pressure','Pressure cases') }${a('#habitat/waste','Recovery study') }${a('#site/zucrow/cover','Covered site') }</div>
-    <div class="zfilegrid">${['Cover and pressure','Recovery and logistics','Instruments and checks'].map((n,i)=>`<div><h3>${n}</h3>${REVIEW_FILES.filter(([p])=>!p.endsWith('.pdf')&&!p.endsWith('Review.zip')&&( /Pressure|Hatch|Load-checks|Cover|Structural/.test(p)?0:/Gas-|Stock-log|Sources|gates|Utility/.test(p)?2:1)===i).map(([p])=>download(p,p.split('/').pop(),'textlink')).join('')}</div>`).join('')}</div></section>
-    <div class="zfilegrid">${[['Editable drawings',/\.dxf$/],['Farm and placement schedules',/\/(Full-|Wing-|Harvest|Farm-|Bay-|P07-|ZR7|ZC01|Cabin-|Quarters)/],['Water and isolation',/\/(Water-|Pipe-|Service-)/]].map(([title,test])=>`<section class="paper"><h2>${title}</h2>${WATER_FILES.filter(([p])=>test.test(p)).map(([p])=>download(p,p.split('/').pop(),'textlink')).join('')}</section>`).join('')}</div>
+    <div class="zfilegrid">${['Cover and pressure','Recovery and logistics','Instruments and checks'].map((n,i)=>`<div><h3>${n}</h3>${REVIEW_FILES.filter(([p])=>!/ZR7-Level-Cover|Cover-openings/.test(p)&&!p.endsWith('.pdf')&&!p.endsWith('Review.zip')&&( /Pressure|Hatch|Load-checks|Cover|Structural/.test(p)?0:/Gas-|Stock-log|Sources|gates|Utility/.test(p)?2:1)===i).map(([p])=>download(p,p.split('/').pop(),'textlink')).join('')}</div>`).join('')}</div></section>
+    <h2>Stage 12 reference · P07 and P03</h2><p>Historical drawings and water schedules. Use the P08 and P04 files above for current layouts, routes and stations.</p><div class="zfilegrid">${[['Editable drawings',/\.dxf$/],['Farm and placement schedules',/\/(Full-|Wing-|Harvest|Farm-|Bay-|P08-|ZR7|ZC01|Cabin-|Quarters)/],['Water and isolation',/\/(Water-|Pipe-|Service-)/]].map(([title,test])=>`<section class="paper"><h2>${title}</h2>${WATER_FILES.filter(([p])=>test.test(p)&&!/P07-(exits|routes|instruments|cameras|passages)|ZR7-(register|placements)/.test(p)).map(([p])=>download(p,p.split('/').pop(),'textlink')).join('')}</section>`).join('')}</div>
     <section class="paper zafter"><h2>Earlier studies</h2><div class="zlinks">${a('#habitat/archive','Original concept') }${a('#mission/layout/archive','Layout options') }${a(standard+'/stacked','Stacked assembly') }${a('#habitat/food/P06','P06 farm') }${a('#habitat/mockup','Fit lab') }${a('#site/drawings/archive','Site archive') }${a('#library','All project files')}</div></section>`);
  }
  function handle(){
@@ -372,6 +378,7 @@ const ZR7=(()=>{
     else if(top==='habitat'&&part==='food'&&detail==='campus')model('farm');
     else if(top==='habitat'&&part==='food'&&detail==='plan')plan('plan','','C');
     else if(top==='habitat'&&part==='food'&&detail==='P06'){foodPage('campus');context(true)}
+    else if((top==='habitat'||top==='systems')&&['power','electrical'].includes(part))Electrical16.page({frame,fmt,metrics,a});
     else if((top==='habitat'||top==='systems')&&part==='thermal')Review15.thermal({frame,metrics,fmt,a});
     else if(top==='habitat'&&(part==='cookbook'||part==='food'&&detail==='cookbook'))Review15.cookbook({frame,metrics,fmt,a},detail,sub);
     else if((top==='habitat'||top==='systems')&&part==='air')Air14.page({frame,metrics,fmt,deckSVG,a},detail);
@@ -400,9 +407,9 @@ const ZR7=(()=>{
     if(!/^#(habitat|mission|control|site)/.test(hash))return;
     old=old||!hash.endsWith('/route')&&/archive|stacked|mockup|^#habitat\/farm|^#control\/instruments\/|^#habitat\/food\/(air|food|power)/.test(hash);
     const nav=document.createElement('div');nav.className='zcontext';
-    nav.innerHTML=`<b>${old?'Earlier design study':'ZR7 P07 · 3 × 22 bays'}</b>${a('#habitat','Current model')}${a('#mission/layout','Floor plan')}${a(pad,'Zucrow')}${a('#habitat/water','Water')}${a('#habitat/waste','Waste')}${a('#habitat/pressure','Pressure')}${a('#habitat/air','Air')}${a('#habitat/thermal','Thermal')}${a('#habitat/cookbook','Cookbook')}${a('#habitat/files','Drawings')}`;
+    nav.innerHTML=`<b>${old?'Earlier design study':'ZR7 P08 · 3 × 22 bays'}</b>${a('#habitat','Current model')}${a('#mission/layout','Floor plan')}${a(pad,'Zucrow')}${a('#habitat/water','Water')}${a('#habitat/waste','Waste')}${a('#habitat/pressure','Pressure')}${a('#habitat/air','Air')}${a('#habitat/thermal','Thermal')}${a('#habitat/electrical','Power')}${a('#habitat/cookbook','Cookbook')}${a('#habitat/files','Drawings')}`;
     main.prepend(nav);
-    if(hash.startsWith('#mission/land'))el('mbody')?.insertAdjacentHTML('afterbegin','<section class="paper zafter"><h2>P07 land allocation</h2><p>Use the 19,536 m² pad and 17,956 m² primary solar allocation for Zucrow. The second plot is a reserve. P07 has 1,077.12 m² of active canopy in three wings. The older area calculator below is a separate sizing exercise.</p></section>');
+    if(hash.startsWith('#mission/land'))el('mbody')?.insertAdjacentHTML('afterbegin','<section class="paper zafter"><h2>P04 land allocation</h2><p>Use the 19,536 m² pad and two 17,956 m² solar plots for Zucrow. Keep the mound clear for future study. P08 has 1,077.12 m² of active canopy in three wings. The older area calculator below is a separate sizing exercise.</p></section>');
  }
  return {handle,context,preview,balance,multi,deckSVG,siteMap};
 })();

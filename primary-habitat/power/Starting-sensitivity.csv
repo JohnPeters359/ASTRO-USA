@@ -1,0 +1,10 @@
+﻿Group,Running pumps,Assumed motor PF,Start to running current ratio,Running kVA,Starting kVA,Increment kVA,Scope
+One bay,10,0.85,2,0.388235,0.776471,0.388235,"Scenario only. Excludes lamp drivers, VFDs, transformer magnetization and compressor starts."
+One bay,10,0.85,4,0.388235,1.552941,1.164706,"Scenario only. Excludes lamp drivers, VFDs, transformer magnetization and compressor starts."
+One bay,10,0.85,6,0.388235,2.329412,1.941176,"Scenario only. Excludes lamp drivers, VFDs, transformer magnetization and compressor starts."
+One wing,220,0.85,2,8.541176,17.082353,8.541176,"Scenario only. Excludes lamp drivers, VFDs, transformer magnetization and compressor starts."
+One wing,220,0.85,4,8.541176,34.164706,25.623529,"Scenario only. Excludes lamp drivers, VFDs, transformer magnetization and compressor starts."
+One wing,220,0.85,6,8.541176,51.247059,42.705882,"Scenario only. Excludes lamp drivers, VFDs, transformer magnetization and compressor starts."
+All wings,660,0.85,2,25.623529,51.247059,25.623529,"Scenario only. Excludes lamp drivers, VFDs, transformer magnetization and compressor starts."
+All wings,660,0.85,4,25.623529,102.494118,76.870588,"Scenario only. Excludes lamp drivers, VFDs, transformer magnetization and compressor starts."
+All wings,660,0.85,6,25.623529,153.741176,128.117647,"Scenario only. Excludes lamp drivers, VFDs, transformer magnetization and compressor starts."
