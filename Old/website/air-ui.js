@@ -61,8 +61,8 @@ const Air14=(()=>{
        ${select('airMix','Internal absolute pressure',['Zucrow · 99.2 kPa','Standard air · 1 atm','Lunar A · 8.2 psia / 34% O₂','Lunar B · 10.2 psia / 26.5% O₂','Structural only · 0.5 atm','Structural only · 2 atm'],2)}
        ${select('airLeak','Volume lost per day',['0.01%','0.1%','0.5%'],1)}
        ${select('airRecover','Airlock gas recovery',['0%','95%','99%'],1)}
-       ${select('airEvents','Outer lock cycles per day',['None','One','Two'],1)}
-       <p>Leak and lock scenarios assume a pressure sink. Zucrow normally exchanges air with the outdoors.</p></aside></div>
+       ${select('airEvents','Shared outer lock cycles per day',['None','One','Two'],1)}
+       <p>Leak and lock scenarios assume a pressure sink. Zucrow normally exchanges air with the outdoors. The P09 rover hatch and east EVA door share one outer chamber. Count complete gas exchanges across both routes. A return may need a second cycle.</p></aside></div>
        <div class="zgrid"><section class="paper"><h2>Makeup at constant pressure</h2><div id="airLost"></div>
        <p>Uniform composition at 22 °C, 50% RH and 2 mmHg CO₂. Free volume is estimated from cylinders and assumed equipment displacement. Each cycle uses a ${fmt(m.lock,2)} m³ outer chamber. No crop credit for nitrogen.</p>
        ${links(csv('Zone-inventory','Gas by zone'),csv('Volume-proxy','Volume estimates'),csv('Gas-loss','162 loss cases'),csv('Total-makeup','Combined requirements'),a('#habitat/pressure','Vacuum and shell loads'))}</section>

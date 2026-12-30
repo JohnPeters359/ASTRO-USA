@@ -55,6 +55,7 @@ const Solar17=(()=>{
  }
  function page({frame,fmt,metrics,a}){
     frame('Solar and storage','solar',`<div class="e16 pv17">
+      <div class="b18tip">Stage 17 assumes 90% round-trip efficiency and unlimited converter power. ${a("#habitat/battery","Check Stage 18 at 85% with power limits and emergency reserves →")}</div>
       <div class="e16options">${options('p17world','Study',[['Earth','Purdue · Earth'],['Moon','Moon'],['Mars','Mars']],'Earth')}
       ${options('p17cover','Cover depth',[[0,'Exposed'],[12,'12 inches'],[36,'3 feet']],12)}
       ${options('p17period','Time window',[],0)}${options('p17array','Array layout',[],'')}
@@ -67,7 +68,7 @@ const Solar17=(()=>{
       <p>Only 84.32 MWh goes straight to the load. At 90% round-trip efficiency, shifting the excess leaves a 5.53 MWh margin before storage limits. A dim December reverses that margin to a 62.54 MWh deficit. The repeating base year needs at least 12.05 MWh of usable storage in the idealized model. Keep independent backup in the design.</p>
       <div class="zlinks">${a('#site/zucrow/cover','See panel placement')}${a('#habitat/assembly/rover','Rover and EVA access')}${a('#habitat/electrical','Review demand')}${file('Purdue-layouts','Compare layouts')}${file('Yield-basis','Yield inputs')}</div></section>
       <section class="paper zafter"><h2>What this test can establish</h2><p>The model matches the Stage 16 full-service load to a synthetic solar series. It serves immediate demand first, then stores surplus subject to the selected usable capacity. Starting charge comes from outside the selected window. Both charging and discharging are 94.87% efficient. Net margin assumes unlimited storage. Unserved energy includes the selected battery limit and starting charge.</p>
-      <p>Changing the window resets the battery. The minimum start and largest draw assume unrestricted power and no aging, cold derating, standby loads or reserve. The chart groups energy by Earth days from the start. The last group can be shorter. Hourly files retain additional precision. Stage 18 covers equipment and backup sizing. Confirm weather, roof loads, docking clearance, wiring and fire access before using this layout.</p></section>
+      <p>Changing the window resets the battery. The minimum start and largest draw assume unrestricted power and no aging, cold derating, standby loads or reserve. The chart groups energy by Earth days from the start. The last group can be shorter. Hourly files retain additional precision. Stage 18 checks backup needs across the complete record without resetting the battery each month. Confirm weather, roof loads, docking clearance, wiring and fire access before using this layout.</p></section>
       ${sheet(a)}</div>`,docs());
     const get=k=>el('p17'+k),v=k=>get(k).value,energy=n=>fmt(n/1000,2)+' MWh';
     function paint(){

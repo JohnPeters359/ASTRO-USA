@@ -1,0 +1,28 @@
+.b18tip{font-size:.96rem;background:#e4f2ee;padding:12px 16px;margin:0 0 18px;border-radius:9px;line-height:1.55}
+.b18tip a{font-weight:700;color:#00685f}
+.b18 .b18head,.b18key{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.b18 .b18head h2{margin:5px 0}
+.b18key{justify-content:start;gap:6px 17px;font-size:.86rem;margin:20px 0 5px}
+.b18key span::before{display:inline-block;width:10px;height:10px;content:"";margin-right:6px;background:#067466;border-radius:2px}
+.b18key span:nth-child(2)::before{background:#173b59;border-radius:50%}
+.b18key span:nth-child(3)::before{background:#98712b}
+.b18key span:nth-child(4)::before{background:#b44127}
+.b18 .zpanel dd{text-align:right;overflow-wrap:anywhere}
+.b18banks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
+.b18banks div{background:#edf4f7;padding:18px;border-radius:10px;display:grid;gap:7px}
+.b18banks div:last-child{background:#fbf3dd}
+.b18banks strong{font:700 clamp(1.04rem,1.4vw,1.42rem)/1.2 Space,Inter,sans-serif}
+.b18banks b{color:#076c63}.b18banks span{color:#40566a;font-size:.94rem}
+.b18 .b18scroll{overflow-x:auto;max-width:100%}
+.b18 .b18scroll table{width:100%;border-collapse:collapse;font-size:.94rem;font-variant-numeric:tabular-nums}
+.b18 .b18scroll :is(th,td){padding:10px 13px;border-bottom:1px solid #dae3ea;white-space:nowrap;text-align:right}
+.b18 .b18scroll th:first-child{text-align:left}.b18 .b18scroll thead{background:#173b59;color:white}
+.b18 .b18scroll tbody tr:nth-child(3){background:#e0f3ed;color:#005f53;font-weight:bold}
+@media(max-width:780px){.b18banks{grid-template-columns:1fr}.b18 .b18head label{width:100%}.b18 .b18scroll :is(th,td){padding:9px}.b18 .b18scroll th:first-child{max-width:180px;white-space:normal}}
+/* The plot's scaling rule applies to the energy chart, never to link icons. */
+.b18 .pv17plot .zlinks svg{width:17px;height:17px;margin:0;flex:none}
+.b18 .b18head select{appearance:auto;background:white;padding-right:9px}
+.z12 .b18 .b18scroll thead th{background:#173b59;color:white}
+.z12 .b18 .b18scroll tbody tr:nth-child(3) th{background:#e0f3ed;color:#005f53}
+@media(min-width:1050px){.z12 .ztabs{gap:5px}.z12 .ztabs a{padding-inline:6px}}
+@media(min-width:1050px) and (max-width:1320px){.z12 .ztabs{display:grid;grid-template-columns:repeat(8,minmax(0,1fr))}.z12 .ztabs a{justify-content:center;text-align:center;height:100%;font-size:12px}}

@@ -1,0 +1,2593 @@
+﻿World,Cover,Binding case,Start,Elapsed,Hour,N kW,Surviving protected kW
+Earth,0,Combined,313,0,313,468.55271,106.850907
+Earth,0,Combined,313,1,314,477.715388,112.050193
+Earth,0,Combined,313,2,315,491.696866,114.97894
+Earth,0,Combined,313,3,316,493.072679,115.839455
+Earth,0,Combined,313,4,317,495.108969,115.831626
+Earth,0,Combined,313,5,318,496.183099,115.060632
+Earth,0,Combined,313,6,319,0,101.830024
+Earth,0,Combined,313,7,320,0,99.971481
+Earth,0,Combined,313,8,321,0,97.887344
+Earth,0,Combined,313,9,322,0,95.5028
+Earth,0,Combined,313,10,323,0,93.771092
+Earth,0,Combined,313,11,324,0,92.052325
+Earth,0,Combined,313,12,325,0,90.47417
+Earth,0,Combined,313,13,326,0,89.900813
+Earth,0,Combined,313,14,327,0,89.355737
+Earth,0,Combined,313,15,328,0,89.896323
+Earth,0,Combined,313,16,329,0,90.628755
+Earth,0,Combined,313,17,330,0,91.778395
+Earth,0,Combined,313,18,331,0,93.298773
+Earth,0,Combined,313,19,332,0,95.101346
+Earth,0,Combined,313,20,333,0,97.070396
+Earth,0,Combined,313,21,334,0,99.1711
+Earth,0,Combined,313,22,335,0,101.076437
+Earth,0,Combined,313,23,336,0,102.753309
+Earth,0,Combined,313,24,337,0,104.087791
+Earth,0,Combined,313,25,338,0,104.989103
+Earth,0,Combined,313,26,339,0,105.395897
+Earth,0,Combined,313,27,340,0,105.280487
+Earth,0,Combined,313,28,341,0,104.650756
+Earth,0,Combined,313,29,342,0,103.453634
+Earth,0,Combined,313,30,343,0,101.928622
+Earth,0,Combined,313,31,344,0,100.016574
+Earth,0,Combined,313,32,345,0,97.907027
+Earth,0,Combined,313,33,346,0,95.51039
+Earth,0,Combined,313,34,347,0,93.772922
+Earth,0,Combined,313,35,348,0,92.051426
+Earth,0,Combined,313,36,349,0,90.472016
+Earth,0,Combined,313,37,350,0,89.898135
+Earth,0,Combined,313,38,351,0,89.352912
+Earth,0,Combined,313,39,352,0,89.893554
+Earth,0,Combined,313,40,353,0,90.627447
+Earth,0,Combined,313,41,354,0,91.777776
+Earth,0,Combined,313,42,355,0,93.298481
+Earth,0,Combined,313,43,356,0,95.101208
+Earth,0,Combined,313,44,357,0,97.070331
+Earth,0,Combined,313,45,358,0,99.171069
+Earth,0,Combined,313,46,359,0,101.076423
+Earth,0,Combined,313,47,360,0,102.753302
+Earth,0,Combined,313,48,361,0,104.087787
+Earth,0,Combined,313,49,362,0,104.989101
+Earth,0,Combined,313,50,363,0,105.395896
+Earth,0,Combined,313,51,364,0,105.280487
+Earth,0,Combined,313,52,365,0,104.650756
+Earth,0,Combined,313,53,366,0,103.453634
+Earth,0,Combined,313,54,367,0,101.927161
+Earth,0,Combined,313,55,368,0,100.01429
+Earth,0,Combined,313,56,369,0,97.904246
+Earth,0,Combined,313,57,370,0,95.507295
+Earth,0,Combined,313,58,371,0,93.769635
+Earth,0,Combined,313,59,372,0,92.048045
+Earth,0,Combined,313,60,373,0,90.468626
+Earth,0,Combined,313,61,374,0,89.894814
+Earth,0,Combined,313,62,375,0,89.349727
+Earth,0,Combined,313,63,376,0,89.890562
+Earth,0,Combined,313,64,377,0,90.626032
+Earth,0,Combined,313,65,378,0,91.777108
+Earth,0,Combined,313,66,379,0,93.298165
+Earth,0,Combined,313,67,380,0,95.101059
+Earth,0,Combined,313,68,381,0,97.07026
+Earth,0,Combined,313,69,382,0,99.171036
+Earth,0,Combined,313,70,383,0,101.076407
+Earth,0,Combined,313,71,384,0,78.699263
+Earth,0,Normal branch,337,0,337,496.47035,115.802792
+Earth,0,Normal branch,337,1,338,490.927119,116.281941
+Earth,0,Normal branch,337,2,339,497.949295,116.979537
+Earth,0,Normal branch,337,3,340,496.031682,116.785326
+Earth,0,Normal branch,337,4,341,496.50936,116.278861
+Earth,0,Normal branch,337,5,342,496.845864,115.272112
+Earth,0,Normal branch,337,6,343,0,101.928622
+Earth,0,Normal branch,337,7,344,0,100.016574
+Earth,0,Normal branch,337,8,345,0,97.907027
+Earth,0,Normal branch,337,9,346,0,95.51039
+Earth,0,Normal branch,337,10,347,0,93.772922
+Earth,0,Normal branch,337,11,348,0,92.051426
+Earth,0,Normal branch,337,12,349,0,90.472016
+Earth,0,Normal branch,337,13,350,0,89.898135
+Earth,0,Normal branch,337,14,351,0,89.352912
+Earth,0,Normal branch,337,15,352,0,89.893554
+Earth,0,Normal branch,337,16,353,0,90.627447
+Earth,0,Normal branch,337,17,354,0,91.777776
+Earth,0,Normal branch,337,18,355,0,93.298481
+Earth,0,Normal branch,337,19,356,0,95.101208
+Earth,0,Normal branch,337,20,357,0,97.070331
+Earth,0,Normal branch,337,21,358,0,99.171069
+Earth,0,Normal branch,337,22,359,0,101.076423
+Earth,0,Normal branch,337,23,360,0,102.753302
+Earth,0,Normal branch,337,24,361,0,104.087787
+Earth,0,Normal branch,337,25,362,0,104.989101
+Earth,0,Normal branch,337,26,363,0,105.395896
+Earth,0,Normal branch,337,27,364,0,105.280487
+Earth,0,Normal branch,337,28,365,0,104.650756
+Earth,0,Normal branch,337,29,366,0,103.453634
+Earth,0,Normal branch,337,30,367,0,101.927161
+Earth,0,Normal branch,337,31,368,0,100.01429
+Earth,0,Normal branch,337,32,369,0,97.904246
+Earth,0,Normal branch,337,33,370,0,95.507295
+Earth,0,Normal branch,337,34,371,0,93.769635
+Earth,0,Normal branch,337,35,372,0,92.048045
+Earth,0,Normal branch,337,36,373,0,90.468626
+Earth,0,Normal branch,337,37,374,0,89.894814
+Earth,0,Normal branch,337,38,375,0,89.349727
+Earth,0,Normal branch,337,39,376,0,89.890562
+Earth,0,Normal branch,337,40,377,0,90.626032
+Earth,0,Normal branch,337,41,378,0,91.777108
+Earth,0,Normal branch,337,42,379,0,93.298165
+Earth,0,Normal branch,337,43,380,0,95.101059
+Earth,0,Normal branch,337,44,381,0,97.07026
+Earth,0,Normal branch,337,45,382,0,99.171036
+Earth,0,Normal branch,337,46,383,0,101.076407
+Earth,0,Normal branch,337,47,384,0,78.699263
+Earth,0,Normal branch,337,48,385,0,70.205588
+Earth,0,Normal branch,337,49,386,0,66.470865
+Earth,0,Normal branch,337,50,387,0,64.682228
+Earth,0,Normal branch,337,51,388,0,63.511437
+Earth,0,Normal branch,337,52,389,0,62.352488
+Earth,0,Normal branch,337,53,390,0,60.863849
+Earth,0,Normal branch,337,54,391,0,58.92931
+Earth,0,Normal branch,337,55,392,0,55.921808
+Earth,0,Normal branch,337,56,393,0,52.543802
+Earth,0,Normal branch,337,57,394,0,49.000391
+Earth,0,Normal branch,337,58,395,0,46.41543
+Earth,0,Normal branch,337,59,396,0,44.251059
+Earth,0,Normal branch,337,60,397,0,42.685956
+Earth,0,Normal branch,337,61,398,0,42.592359
+Earth,0,Normal branch,337,62,399,0,42.963944
+Earth,0,Normal branch,337,63,400,0,44.795469
+Earth,0,Normal branch,337,64,401,0,46.390941
+Earth,0,Normal branch,337,65,402,0,47.984978
+Earth,0,Normal branch,337,66,403,0,49.76066
+Earth,0,Normal branch,337,67,404,0,51.73466
+Earth,0,Normal branch,337,68,405,0,53.837328
+Earth,0,Normal branch,337,69,406,0,56.051819
+Earth,0,Normal branch,337,70,407,0,58.055933
+Earth,0,Normal branch,337,71,408,0,59.815553
+Earth,0,Protected path,312,0,312,422.62241,94.989229
+Earth,0,Protected path,312,1,313,468.55271,106.850907
+Earth,0,Protected path,312,2,314,477.715388,112.050193
+Earth,0,Protected path,312,3,315,491.696866,114.97894
+Earth,0,Protected path,312,4,316,493.072679,115.839455
+Earth,0,Protected path,312,5,317,495.108969,115.831626
+Earth,0,Protected path,312,6,318,0,103.242154
+Earth,0,Protected path,312,7,319,0,101.830024
+Earth,0,Protected path,312,8,320,0,99.971481
+Earth,0,Protected path,312,9,321,0,97.887344
+Earth,0,Protected path,312,10,322,0,95.5028
+Earth,0,Protected path,312,11,323,0,93.771092
+Earth,0,Protected path,312,12,324,0,92.052325
+Earth,0,Protected path,312,13,325,0,90.47417
+Earth,0,Protected path,312,14,326,0,89.900813
+Earth,0,Protected path,312,15,327,0,89.355737
+Earth,0,Protected path,312,16,328,0,89.896323
+Earth,0,Protected path,312,17,329,0,90.628755
+Earth,0,Protected path,312,18,330,0,91.778395
+Earth,0,Protected path,312,19,331,0,93.298773
+Earth,0,Protected path,312,20,332,0,95.101346
+Earth,0,Protected path,312,21,333,0,97.070396
+Earth,0,Protected path,312,22,334,0,99.1711
+Earth,0,Protected path,312,23,335,0,101.076437
+Earth,0,Protected path,312,24,336,0,102.753309
+Earth,0,Protected path,312,25,337,0,104.087791
+Earth,0,Protected path,312,26,338,0,104.989103
+Earth,0,Protected path,312,27,339,0,105.395897
+Earth,0,Protected path,312,28,340,0,105.280487
+Earth,0,Protected path,312,29,341,0,104.650756
+Earth,0,Protected path,312,30,342,0,103.453634
+Earth,0,Protected path,312,31,343,0,101.928622
+Earth,0,Protected path,312,32,344,0,100.016574
+Earth,0,Protected path,312,33,345,0,97.907027
+Earth,0,Protected path,312,34,346,0,95.51039
+Earth,0,Protected path,312,35,347,0,93.772922
+Earth,0,Protected path,312,36,348,0,92.051426
+Earth,0,Protected path,312,37,349,0,90.472016
+Earth,0,Protected path,312,38,350,0,89.898135
+Earth,0,Protected path,312,39,351,0,89.352912
+Earth,0,Protected path,312,40,352,0,89.893554
+Earth,0,Protected path,312,41,353,0,90.627447
+Earth,0,Protected path,312,42,354,0,91.777776
+Earth,0,Protected path,312,43,355,0,93.298481
+Earth,0,Protected path,312,44,356,0,95.101208
+Earth,0,Protected path,312,45,357,0,97.070331
+Earth,0,Protected path,312,46,358,0,99.171069
+Earth,0,Protected path,312,47,359,0,101.076423
+Earth,0,Protected path,312,48,360,0,102.753302
+Earth,0,Protected path,312,49,361,0,104.087787
+Earth,0,Protected path,312,50,362,0,104.989101
+Earth,0,Protected path,312,51,363,0,105.395896
+Earth,0,Protected path,312,52,364,0,105.280487
+Earth,0,Protected path,312,53,365,0,104.650756
+Earth,0,Protected path,312,54,366,0,103.453634
+Earth,0,Protected path,312,55,367,0,101.927161
+Earth,0,Protected path,312,56,368,0,100.01429
+Earth,0,Protected path,312,57,369,0,97.904246
+Earth,0,Protected path,312,58,370,0,95.507295
+Earth,0,Protected path,312,59,371,0,93.769635
+Earth,0,Protected path,312,60,372,0,92.048045
+Earth,0,Protected path,312,61,373,0,90.468626
+Earth,0,Protected path,312,62,374,0,89.894814
+Earth,0,Protected path,312,63,375,0,89.349727
+Earth,0,Protected path,312,64,376,0,89.890562
+Earth,0,Protected path,312,65,377,0,90.626032
+Earth,0,Protected path,312,66,378,0,91.777108
+Earth,0,Protected path,312,67,379,0,93.298165
+Earth,0,Protected path,312,68,380,0,95.101059
+Earth,0,Protected path,312,69,381,0,97.07026
+Earth,0,Protected path,312,70,382,0,99.171036
+Earth,0,Protected path,312,71,383,0,101.076407
+Earth,0,Immediate isolation,312,0,312,0,83.814795
+Earth,0,Immediate isolation,312,1,313,0,95.135905
+Earth,0,Immediate isolation,312,2,314,0,100.757354
+Earth,0,Immediate isolation,312,3,315,0,103.3953
+Earth,0,Immediate isolation,312,4,316,0,104.334615
+Earth,0,Immediate isolation,312,5,317,0,104.203521
+Earth,0,Immediate isolation,312,6,318,0,103.242154
+Earth,0,Immediate isolation,312,7,319,0,101.830024
+Earth,0,Immediate isolation,312,8,320,0,99.971481
+Earth,0,Immediate isolation,312,9,321,0,97.887344
+Earth,0,Immediate isolation,312,10,322,0,95.5028
+Earth,0,Immediate isolation,312,11,323,0,93.771092
+Earth,0,Immediate isolation,312,12,324,0,92.052325
+Earth,0,Immediate isolation,312,13,325,0,90.47417
+Earth,0,Immediate isolation,312,14,326,0,89.900813
+Earth,0,Immediate isolation,312,15,327,0,89.355737
+Earth,0,Immediate isolation,312,16,328,0,89.896323
+Earth,0,Immediate isolation,312,17,329,0,90.628755
+Earth,0,Immediate isolation,312,18,330,0,91.778395
+Earth,0,Immediate isolation,312,19,331,0,93.298773
+Earth,0,Immediate isolation,312,20,332,0,95.101346
+Earth,0,Immediate isolation,312,21,333,0,97.070396
+Earth,0,Immediate isolation,312,22,334,0,99.1711
+Earth,0,Immediate isolation,312,23,335,0,101.076437
+Earth,0,Immediate isolation,312,24,336,0,102.753309
+Earth,0,Immediate isolation,312,25,337,0,104.087791
+Earth,0,Immediate isolation,312,26,338,0,104.989103
+Earth,0,Immediate isolation,312,27,339,0,105.395897
+Earth,0,Immediate isolation,312,28,340,0,105.280487
+Earth,0,Immediate isolation,312,29,341,0,104.650756
+Earth,0,Immediate isolation,312,30,342,0,103.453634
+Earth,0,Immediate isolation,312,31,343,0,101.928622
+Earth,0,Immediate isolation,312,32,344,0,100.016574
+Earth,0,Immediate isolation,312,33,345,0,97.907027
+Earth,0,Immediate isolation,312,34,346,0,95.51039
+Earth,0,Immediate isolation,312,35,347,0,93.772922
+Earth,0,Immediate isolation,312,36,348,0,92.051426
+Earth,0,Immediate isolation,312,37,349,0,90.472016
+Earth,0,Immediate isolation,312,38,350,0,89.898135
+Earth,0,Immediate isolation,312,39,351,0,89.352912
+Earth,0,Immediate isolation,312,40,352,0,89.893554
+Earth,0,Immediate isolation,312,41,353,0,90.627447
+Earth,0,Immediate isolation,312,42,354,0,91.777776
+Earth,0,Immediate isolation,312,43,355,0,93.298481
+Earth,0,Immediate isolation,312,44,356,0,95.101208
+Earth,0,Immediate isolation,312,45,357,0,97.070331
+Earth,0,Immediate isolation,312,46,358,0,99.171069
+Earth,0,Immediate isolation,312,47,359,0,101.076423
+Earth,0,Immediate isolation,312,48,360,0,102.753302
+Earth,0,Immediate isolation,312,49,361,0,104.087787
+Earth,0,Immediate isolation,312,50,362,0,104.989101
+Earth,0,Immediate isolation,312,51,363,0,105.395896
+Earth,0,Immediate isolation,312,52,364,0,105.280487
+Earth,0,Immediate isolation,312,53,365,0,104.650756
+Earth,0,Immediate isolation,312,54,366,0,103.453634
+Earth,0,Immediate isolation,312,55,367,0,101.927161
+Earth,0,Immediate isolation,312,56,368,0,100.01429
+Earth,0,Immediate isolation,312,57,369,0,97.904246
+Earth,0,Immediate isolation,312,58,370,0,95.507295
+Earth,0,Immediate isolation,312,59,371,0,93.769635
+Earth,0,Immediate isolation,312,60,372,0,92.048045
+Earth,0,Immediate isolation,312,61,373,0,90.468626
+Earth,0,Immediate isolation,312,62,374,0,89.894814
+Earth,0,Immediate isolation,312,63,375,0,89.349727
+Earth,0,Immediate isolation,312,64,376,0,89.890562
+Earth,0,Immediate isolation,312,65,377,0,90.626032
+Earth,0,Immediate isolation,312,66,378,0,91.777108
+Earth,0,Immediate isolation,312,67,379,0,93.298165
+Earth,0,Immediate isolation,312,68,380,0,95.101059
+Earth,0,Immediate isolation,312,69,381,0,97.07026
+Earth,0,Immediate isolation,312,70,382,0,99.171036
+Earth,0,Immediate isolation,312,71,383,0,101.076407
+Earth,12,Combined,531,0,531,280.150985,47.484817
+Earth,12,Combined,531,1,532,278.598159,47.410756
+Earth,12,Combined,531,2,533,281.032975,47.525452
+Earth,12,Combined,531,3,534,284.786101,47.598889
+Earth,12,Combined,531,4,535,278.596787,47.244129
+Earth,12,Combined,531,5,536,280.570732,47.275413
+Earth,12,Combined,531,6,537,0,35.584632
+Earth,12,Combined,531,7,538,0,35.242314
+Earth,12,Combined,531,8,539,0,35.434336
+Earth,12,Combined,531,9,540,0,35.380652
+Earth,12,Combined,531,10,541,0,35.091164
+Earth,12,Combined,531,11,542,0,35.340301
+Earth,12,Combined,531,12,543,0,35.094776
+Earth,12,Combined,531,13,544,0,35.391485
+Earth,12,Combined,531,14,545,0,35.429664
+Earth,12,Combined,531,15,546,0,35.465602
+Earth,12,Combined,531,16,547,0,35.506161
+Earth,12,Combined,531,17,548,0,35.552618
+Earth,12,Combined,531,18,549,0,35.603492
+Earth,12,Combined,531,19,550,0,35.751969
+Earth,12,Combined,531,20,551,0,35.802712
+Earth,12,Combined,531,21,552,0,35.848344
+Earth,12,Combined,531,22,553,0,35.885805
+Earth,12,Combined,531,23,554,0,35.912598
+Earth,12,Combined,531,24,555,0,35.926969
+Earth,12,Combined,531,25,556,0,35.928032
+Earth,12,Combined,531,26,557,0,35.915813
+Earth,12,Combined,531,27,558,0,35.795256
+Earth,12,Combined,531,28,559,0,35.747852
+Earth,12,Combined,531,29,560,0,35.673057
+Earth,12,Combined,531,30,561,0,35.587983
+Earth,12,Combined,531,31,562,0,35.242116
+Earth,12,Combined,531,32,563,0,35.430682
+Earth,12,Combined,531,33,564,0,35.373638
+Earth,12,Combined,531,34,565,0,35.080892
+Earth,12,Combined,531,35,566,0,35.326879
+Earth,12,Combined,531,36,567,0,35.078316
+Earth,12,Combined,531,37,568,0,35.372098
+Earth,12,Combined,531,38,569,0,35.407878
+Earth,12,Combined,531,39,570,0,35.441246
+Earth,12,Combined,531,40,571,0,35.479208
+Earth,12,Combined,531,41,572,0,35.523102
+Earth,12,Combined,531,42,573,0,35.571467
+Earth,12,Combined,531,43,574,0,35.717489
+Earth,12,Combined,531,44,575,0,35.765824
+Earth,12,Combined,531,45,576,0,35.809085
+Earth,12,Combined,531,46,577,0,35.844202
+Earth,12,Combined,531,47,578,0,35.868668
+Earth,12,Combined,531,48,579,0,35.880724
+Earth,12,Combined,531,49,580,0,35.879478
+Earth,12,Combined,531,50,581,0,35.864957
+Earth,12,Combined,531,51,582,0,35.742104
+Earth,12,Combined,531,52,583,0,35.691946
+Earth,12,Combined,531,53,584,0,35.61463
+Earth,12,Combined,531,54,585,0,35.52716
+Earth,12,Combined,531,55,586,0,35.178979
+Earth,12,Combined,531,56,587,0,35.365304
+Earth,12,Combined,531,57,588,0,35.306095
+Earth,12,Combined,531,58,589,0,35.011265
+Earth,12,Combined,531,59,590,0,35.255258
+Earth,12,Combined,531,60,591,0,35.004791
+Earth,12,Combined,531,61,592,0,35.296762
+Earth,12,Combined,531,62,593,0,35.331251
+Earth,12,Combined,531,63,594,0,35.36313
+Earth,12,Combined,531,64,595,0,35.399555
+Earth,12,Combined,531,65,596,0,35.441927
+Earth,12,Combined,531,66,597,0,35.488804
+Earth,12,Combined,531,67,598,0,35.633374
+Earth,12,Combined,531,68,599,0,35.680287
+Earth,12,Combined,531,69,600,0,35.722147
+Earth,12,Combined,531,70,601,0,35.755871
+Earth,12,Combined,531,71,602,0,35.778945
+Earth,12,Normal branch,555,0,555,280.207844,47.51061
+Earth,12,Normal branch,555,1,556,278.643097,47.432871
+Earth,12,Normal branch,555,2,557,281.066191,47.543918
+Earth,12,Normal branch,555,3,558,284.807792,47.613734
+Earth,12,Normal branch,555,4,559,278.606827,47.254929
+Earth,12,Normal branch,555,5,560,280.569474,47.282417
+Earth,12,Normal branch,555,6,561,0,35.587983
+Earth,12,Normal branch,555,7,562,0,35.242116
+Earth,12,Normal branch,555,8,563,0,35.430682
+Earth,12,Normal branch,555,9,564,0,35.373638
+Earth,12,Normal branch,555,10,565,0,35.080892
+Earth,12,Normal branch,555,11,566,0,35.326879
+Earth,12,Normal branch,555,12,567,0,35.078316
+Earth,12,Normal branch,555,13,568,0,35.372098
+Earth,12,Normal branch,555,14,569,0,35.407878
+Earth,12,Normal branch,555,15,570,0,35.441246
+Earth,12,Normal branch,555,16,571,0,35.479208
+Earth,12,Normal branch,555,17,572,0,35.523102
+Earth,12,Normal branch,555,18,573,0,35.571467
+Earth,12,Normal branch,555,19,574,0,35.717489
+Earth,12,Normal branch,555,20,575,0,35.765824
+Earth,12,Normal branch,555,21,576,0,35.809085
+Earth,12,Normal branch,555,22,577,0,35.844202
+Earth,12,Normal branch,555,23,578,0,35.868668
+Earth,12,Normal branch,555,24,579,0,35.880724
+Earth,12,Normal branch,555,25,580,0,35.879478
+Earth,12,Normal branch,555,26,581,0,35.864957
+Earth,12,Normal branch,555,27,582,0,35.742104
+Earth,12,Normal branch,555,28,583,0,35.691946
+Earth,12,Normal branch,555,29,584,0,35.61463
+Earth,12,Normal branch,555,30,585,0,35.52716
+Earth,12,Normal branch,555,31,586,0,35.178979
+Earth,12,Normal branch,555,32,587,0,35.365304
+Earth,12,Normal branch,555,33,588,0,35.306095
+Earth,12,Normal branch,555,34,589,0,35.011265
+Earth,12,Normal branch,555,35,590,0,35.255258
+Earth,12,Normal branch,555,36,591,0,35.004791
+Earth,12,Normal branch,555,37,592,0,35.296762
+Earth,12,Normal branch,555,38,593,0,35.331251
+Earth,12,Normal branch,555,39,594,0,35.36313
+Earth,12,Normal branch,555,40,595,0,35.399555
+Earth,12,Normal branch,555,41,596,0,35.441927
+Earth,12,Normal branch,555,42,597,0,35.488804
+Earth,12,Normal branch,555,43,598,0,35.633374
+Earth,12,Normal branch,555,44,599,0,35.680287
+Earth,12,Normal branch,555,45,600,0,35.722147
+Earth,12,Normal branch,555,46,601,0,35.755871
+Earth,12,Normal branch,555,47,602,0,35.778945
+Earth,12,Normal branch,555,48,603,0,35.789604
+Earth,12,Normal branch,555,49,604,0,35.786951
+Earth,12,Normal branch,555,50,605,0,35.771012
+Earth,12,Normal branch,555,51,606,0,35.646734
+Earth,12,Normal branch,555,52,607,0,35.594665
+Earth,12,Normal branch,555,53,608,0,35.51566
+Earth,12,Normal branch,555,54,609,0,35.426613
+Earth,12,Normal branch,555,55,610,0,35.076924
+Earth,12,Normal branch,555,56,611,0,35.261801
+Earth,12,Normal branch,555,57,612,0,35.201204
+Earth,12,Normal branch,555,58,613,0,34.905054
+Earth,12,Normal branch,555,59,614,0,35.147801
+Earth,12,Normal branch,555,60,615,0,34.896168
+Earth,12,Normal branch,555,61,616,0,35.187051
+Earth,12,Normal branch,555,62,617,0,35.220969
+Earth,12,Normal branch,555,63,618,0,35.25206
+Earth,12,Normal branch,555,64,619,0,35.287634
+Earth,12,Normal branch,555,65,620,0,35.329155
+Earth,12,Normal branch,555,66,621,0,35.375203
+Earth,12,Normal branch,555,67,622,0,35.518969
+Earth,12,Normal branch,555,68,623,0,35.565094
+Earth,12,Normal branch,555,69,624,0,35.606174
+Earth,12,Normal branch,555,70,625,0,35.639118
+Earth,12,Normal branch,555,71,626,0,35.6614
+Earth,12,Protected path,516,0,516,284.435374,47.120082
+Earth,12,Protected path,516,1,517,275.151157,46.366497
+Earth,12,Protected path,516,2,518,283.404479,47.036939
+Earth,12,Protected path,516,3,519,277.843571,46.513494
+Earth,12,Protected path,516,4,520,279.450354,46.893587
+Earth,12,Protected path,516,5,521,276.827737,46.800863
+Earth,12,Protected path,516,6,522,0,35.404541
+Earth,12,Protected path,516,7,523,0,35.44928
+Earth,12,Protected path,516,8,524,0,35.499859
+Earth,12,Protected path,516,9,525,0,35.554776
+Earth,12,Protected path,516,10,526,0,35.707218
+Earth,12,Protected path,516,11,527,0,35.761854
+Earth,12,Protected path,516,12,528,0,35.811319
+Earth,12,Protected path,516,13,529,0,35.852563
+Earth,12,Protected path,516,14,530,0,35.883097
+Earth,12,Protected path,516,15,531,0,35.901177
+Earth,12,Protected path,516,16,532,0,35.905917
+Earth,12,Protected path,516,17,533,0,35.897348
+Earth,12,Protected path,516,18,534,0,35.78041
+Earth,12,Protected path,516,19,535,0,35.737051
+Earth,12,Protected path,516,20,536,0,35.666052
+Earth,12,Protected path,516,21,537,0,35.584632
+Earth,12,Protected path,516,22,538,0,35.242314
+Earth,12,Protected path,516,23,539,0,35.434336
+Earth,12,Protected path,516,24,540,0,35.380652
+Earth,12,Protected path,516,25,541,0,35.091164
+Earth,12,Protected path,516,26,542,0,35.340301
+Earth,12,Protected path,516,27,543,0,35.094776
+Earth,12,Protected path,516,28,544,0,35.391485
+Earth,12,Protected path,516,29,545,0,35.429664
+Earth,12,Protected path,516,30,546,0,35.465602
+Earth,12,Protected path,516,31,547,0,35.506161
+Earth,12,Protected path,516,32,548,0,35.552618
+Earth,12,Protected path,516,33,549,0,35.603492
+Earth,12,Protected path,516,34,550,0,35.751969
+Earth,12,Protected path,516,35,551,0,35.802712
+Earth,12,Protected path,516,36,552,0,35.848344
+Earth,12,Protected path,516,37,553,0,35.885805
+Earth,12,Protected path,516,38,554,0,35.912598
+Earth,12,Protected path,516,39,555,0,35.926969
+Earth,12,Protected path,516,40,556,0,35.928032
+Earth,12,Protected path,516,41,557,0,35.915813
+Earth,12,Protected path,516,42,558,0,35.795256
+Earth,12,Protected path,516,43,559,0,35.747852
+Earth,12,Protected path,516,44,560,0,35.673057
+Earth,12,Protected path,516,45,561,0,35.587983
+Earth,12,Protected path,516,46,562,0,35.242116
+Earth,12,Protected path,516,47,563,0,35.430682
+Earth,12,Protected path,516,48,564,0,35.373638
+Earth,12,Protected path,516,49,565,0,35.080892
+Earth,12,Protected path,516,50,566,0,35.326879
+Earth,12,Protected path,516,51,567,0,35.078316
+Earth,12,Protected path,516,52,568,0,35.372098
+Earth,12,Protected path,516,53,569,0,35.407878
+Earth,12,Protected path,516,54,570,0,35.441246
+Earth,12,Protected path,516,55,571,0,35.479208
+Earth,12,Protected path,516,56,572,0,35.523102
+Earth,12,Protected path,516,57,573,0,35.571467
+Earth,12,Protected path,516,58,574,0,35.717489
+Earth,12,Protected path,516,59,575,0,35.765824
+Earth,12,Protected path,516,60,576,0,35.809085
+Earth,12,Protected path,516,61,577,0,35.844202
+Earth,12,Protected path,516,62,578,0,35.868668
+Earth,12,Protected path,516,63,579,0,35.880724
+Earth,12,Protected path,516,64,580,0,35.879478
+Earth,12,Protected path,516,65,581,0,35.864957
+Earth,12,Protected path,516,66,582,0,35.742104
+Earth,12,Protected path,516,67,583,0,35.691946
+Earth,12,Protected path,516,68,584,0,35.61463
+Earth,12,Protected path,516,69,585,0,35.52716
+Earth,12,Protected path,516,70,586,0,35.178979
+Earth,12,Protected path,516,71,587,0,35.365304
+Earth,12,Immediate isolation,518,0,518,0,35.261712
+Earth,12,Immediate isolation,518,1,519,0,35.020907
+Earth,12,Immediate isolation,518,2,520,0,35.3222
+Earth,12,Immediate isolation,518,3,521,0,35.36442
+Earth,12,Immediate isolation,518,4,522,0,35.404541
+Earth,12,Immediate isolation,518,5,523,0,35.44928
+Earth,12,Immediate isolation,518,6,524,0,35.499859
+Earth,12,Immediate isolation,518,7,525,0,35.554776
+Earth,12,Immediate isolation,518,8,526,0,35.707218
+Earth,12,Immediate isolation,518,9,527,0,35.761854
+Earth,12,Immediate isolation,518,10,528,0,35.811319
+Earth,12,Immediate isolation,518,11,529,0,35.852563
+Earth,12,Immediate isolation,518,12,530,0,35.883097
+Earth,12,Immediate isolation,518,13,531,0,35.901177
+Earth,12,Immediate isolation,518,14,532,0,35.905917
+Earth,12,Immediate isolation,518,15,533,0,35.897348
+Earth,12,Immediate isolation,518,16,534,0,35.78041
+Earth,12,Immediate isolation,518,17,535,0,35.737051
+Earth,12,Immediate isolation,518,18,536,0,35.666052
+Earth,12,Immediate isolation,518,19,537,0,35.584632
+Earth,12,Immediate isolation,518,20,538,0,35.242314
+Earth,12,Immediate isolation,518,21,539,0,35.434336
+Earth,12,Immediate isolation,518,22,540,0,35.380652
+Earth,12,Immediate isolation,518,23,541,0,35.091164
+Earth,12,Immediate isolation,518,24,542,0,35.340301
+Earth,12,Immediate isolation,518,25,543,0,35.094776
+Earth,12,Immediate isolation,518,26,544,0,35.391485
+Earth,12,Immediate isolation,518,27,545,0,35.429664
+Earth,12,Immediate isolation,518,28,546,0,35.465602
+Earth,12,Immediate isolation,518,29,547,0,35.506161
+Earth,12,Immediate isolation,518,30,548,0,35.552618
+Earth,12,Immediate isolation,518,31,549,0,35.603492
+Earth,12,Immediate isolation,518,32,550,0,35.751969
+Earth,12,Immediate isolation,518,33,551,0,35.802712
+Earth,12,Immediate isolation,518,34,552,0,35.848344
+Earth,12,Immediate isolation,518,35,553,0,35.885805
+Earth,12,Immediate isolation,518,36,554,0,35.912598
+Earth,12,Immediate isolation,518,37,555,0,35.926969
+Earth,12,Immediate isolation,518,38,556,0,35.928032
+Earth,12,Immediate isolation,518,39,557,0,35.915813
+Earth,12,Immediate isolation,518,40,558,0,35.795256
+Earth,12,Immediate isolation,518,41,559,0,35.747852
+Earth,12,Immediate isolation,518,42,560,0,35.673057
+Earth,12,Immediate isolation,518,43,561,0,35.587983
+Earth,12,Immediate isolation,518,44,562,0,35.242116
+Earth,12,Immediate isolation,518,45,563,0,35.430682
+Earth,12,Immediate isolation,518,46,564,0,35.373638
+Earth,12,Immediate isolation,518,47,565,0,35.080892
+Earth,12,Immediate isolation,518,48,566,0,35.326879
+Earth,12,Immediate isolation,518,49,567,0,35.078316
+Earth,12,Immediate isolation,518,50,568,0,35.372098
+Earth,12,Immediate isolation,518,51,569,0,35.407878
+Earth,12,Immediate isolation,518,52,570,0,35.441246
+Earth,12,Immediate isolation,518,53,571,0,35.479208
+Earth,12,Immediate isolation,518,54,572,0,35.523102
+Earth,12,Immediate isolation,518,55,573,0,35.571467
+Earth,12,Immediate isolation,518,56,574,0,35.717489
+Earth,12,Immediate isolation,518,57,575,0,35.765824
+Earth,12,Immediate isolation,518,58,576,0,35.809085
+Earth,12,Immediate isolation,518,59,577,0,35.844202
+Earth,12,Immediate isolation,518,60,578,0,35.868668
+Earth,12,Immediate isolation,518,61,579,0,35.880724
+Earth,12,Immediate isolation,518,62,580,0,35.879478
+Earth,12,Immediate isolation,518,63,581,0,35.864957
+Earth,12,Immediate isolation,518,64,582,0,35.742104
+Earth,12,Immediate isolation,518,65,583,0,35.691946
+Earth,12,Immediate isolation,518,66,584,0,35.61463
+Earth,12,Immediate isolation,518,67,585,0,35.52716
+Earth,12,Immediate isolation,518,68,586,0,35.178979
+Earth,12,Immediate isolation,518,69,587,0,35.365304
+Earth,12,Immediate isolation,518,70,588,0,35.306095
+Earth,12,Immediate isolation,518,71,589,0,35.011265
+Earth,36,Combined,795,0,795,263.869222,42.432082
+Earth,36,Combined,795,1,796,262.30949,42.350314
+Earth,36,Combined,795,2,797,264.737629,42.456539
+Earth,36,Combined,795,3,798,268.484325,42.520983
+Earth,36,Combined,795,4,799,262.284852,42.151377
+Earth,36,Combined,795,5,800,264.250872,42.170723
+Earth,36,Combined,795,6,801,0,30.47013
+Earth,36,Combined,795,7,802,0,30.120198
+Earth,36,Combined,795,8,803,0,30.307149
+Earth,36,Combined,795,9,804,0,30.25123
+Earth,36,Combined,795,10,805,0,29.962418
+Earth,36,Combined,795,11,806,0,30.214941
+Earth,36,Combined,795,12,807,0,29.975028
+Earth,36,Combined,795,13,808,0,30.278858
+Earth,36,Combined,795,14,809,0,30.330048
+Earth,36,Combined,795,15,810,0,30.375569
+Earth,36,Combined,795,16,811,0,30.423617
+Earth,36,Combined,795,17,812,0,30.47597
+Earth,36,Combined,795,18,813,0,30.531322
+Earth,36,Combined,795,19,814,0,30.682913
+Earth,36,Combined,795,20,815,0,30.735419
+Earth,36,Combined,795,21,816,0,30.781467
+Earth,36,Combined,795,22,817,0,30.818019
+Earth,36,Combined,795,23,818,0,30.84263
+Earth,36,Combined,795,24,819,0,30.853644
+Earth,36,Combined,795,25,820,0,30.85032
+Earth,36,Combined,795,26,821,0,30.832884
+Earth,36,Combined,795,27,822,0,30.706521
+Earth,36,Combined,795,28,823,0,30.647278
+Earth,36,Combined,795,29,824,0,30.563555
+Earth,36,Combined,795,30,825,0,30.471655
+Earth,36,Combined,795,31,826,0,30.121124
+Earth,36,Combined,795,32,827,0,30.307529
+Earth,36,Combined,795,33,828,0,30.251116
+Earth,36,Combined,795,34,829,0,29.961869
+Earth,36,Combined,795,35,830,0,30.214019
+Earth,36,Combined,795,36,831,0,29.973797
+Earth,36,Combined,795,37,832,0,30.277379
+Earth,36,Combined,795,38,833,0,30.328912
+Earth,36,Combined,795,39,834,0,30.374479
+Earth,36,Combined,795,40,835,0,30.422456
+Earth,36,Combined,795,41,836,0,30.474697
+Earth,36,Combined,795,42,837,0,30.529923
+Earth,36,Combined,795,43,838,0,30.681379
+Earth,36,Combined,795,44,839,0,30.733736
+Earth,36,Combined,795,45,840,0,30.779618
+Earth,36,Combined,795,46,841,0,30.815975
+Earth,36,Combined,795,47,842,0,30.840357
+Earth,36,Combined,795,48,843,0,30.851104
+Earth,36,Combined,795,49,844,0,30.847471
+Earth,36,Combined,795,50,845,0,30.829687
+Earth,36,Combined,795,51,846,0,30.702939
+Earth,36,Combined,795,52,847,0,30.642694
+Earth,36,Combined,795,53,848,0,30.558228
+Earth,36,Combined,795,54,849,0,30.465706
+Earth,36,Combined,795,55,850,0,30.114621
+Earth,36,Combined,795,56,851,0,30.300525
+Earth,36,Combined,795,57,852,0,30.243663
+Earth,36,Combined,795,58,853,0,29.954026
+Earth,36,Combined,795,59,854,0,30.205846
+Earth,36,Combined,795,60,855,0,29.965358
+Earth,36,Combined,795,61,856,0,30.268737
+Earth,36,Combined,795,62,857,0,30.320665
+Earth,36,Combined,795,63,858,0,30.366324
+Earth,36,Combined,795,64,859,0,30.414275
+Earth,36,Combined,795,65,860,0,30.466446
+Earth,36,Combined,795,66,861,0,30.521587
+Earth,36,Combined,795,67,862,0,30.672949
+Earth,36,Combined,795,68,863,0,30.7252
+Earth,36,Combined,795,69,864,0,30.770954
+Earth,36,Combined,795,70,865,0,30.807156
+Earth,36,Combined,795,71,866,0,30.831348
+Earth,36,Normal branch,819,0,819,263.897188,42.437284
+Earth,36,Normal branch,819,1,820,262.336302,42.355159
+Earth,36,Normal branch,819,2,821,264.763265,42.460988
+Earth,36,Normal branch,819,3,822,268.508764,42.524999
+Earth,36,Normal branch,819,4,823,262.307669,42.154355
+Earth,36,Normal branch,819,5,824,264.272254,42.172915
+Earth,36,Normal branch,819,6,825,0,30.471655
+Earth,36,Normal branch,819,7,826,0,30.121124
+Earth,36,Normal branch,819,8,827,0,30.307529
+Earth,36,Normal branch,819,9,828,0,30.251116
+Earth,36,Normal branch,819,10,829,0,29.961869
+Earth,36,Normal branch,819,11,830,0,30.214019
+Earth,36,Normal branch,819,12,831,0,29.973797
+Earth,36,Normal branch,819,13,832,0,30.277379
+Earth,36,Normal branch,819,14,833,0,30.328912
+Earth,36,Normal branch,819,15,834,0,30.374479
+Earth,36,Normal branch,819,16,835,0,30.422456
+Earth,36,Normal branch,819,17,836,0,30.474697
+Earth,36,Normal branch,819,18,837,0,30.529923
+Earth,36,Normal branch,819,19,838,0,30.681379
+Earth,36,Normal branch,819,20,839,0,30.733736
+Earth,36,Normal branch,819,21,840,0,30.779618
+Earth,36,Normal branch,819,22,841,0,30.815975
+Earth,36,Normal branch,819,23,842,0,30.840357
+Earth,36,Normal branch,819,24,843,0,30.851104
+Earth,36,Normal branch,819,25,844,0,30.847471
+Earth,36,Normal branch,819,26,845,0,30.829687
+Earth,36,Normal branch,819,27,846,0,30.702939
+Earth,36,Normal branch,819,28,847,0,30.642694
+Earth,36,Normal branch,819,29,848,0,30.558228
+Earth,36,Normal branch,819,30,849,0,30.465706
+Earth,36,Normal branch,819,31,850,0,30.114621
+Earth,36,Normal branch,819,32,851,0,30.300525
+Earth,36,Normal branch,819,33,852,0,30.243663
+Earth,36,Normal branch,819,34,853,0,29.954026
+Earth,36,Normal branch,819,35,854,0,30.205846
+Earth,36,Normal branch,819,36,855,0,29.965358
+Earth,36,Normal branch,819,37,856,0,30.268737
+Earth,36,Normal branch,819,38,857,0,30.320665
+Earth,36,Normal branch,819,39,858,0,30.366324
+Earth,36,Normal branch,819,40,859,0,30.414275
+Earth,36,Normal branch,819,41,860,0,30.466446
+Earth,36,Normal branch,819,42,861,0,30.521587
+Earth,36,Normal branch,819,43,862,0,30.672949
+Earth,36,Normal branch,819,44,863,0,30.7252
+Earth,36,Normal branch,819,45,864,0,30.770954
+Earth,36,Normal branch,819,46,865,0,30.807156
+Earth,36,Normal branch,819,47,866,0,30.831348
+Earth,36,Normal branch,819,48,867,0,30.841867
+Earth,36,Normal branch,819,49,868,0,30.837964
+Earth,36,Normal branch,819,50,869,0,30.81987
+Earth,36,Normal branch,819,51,870,0,30.692775
+Earth,36,Normal branch,819,52,871,0,30.631557
+Earth,36,Normal branch,819,53,872,0,30.54638
+Earth,36,Normal branch,819,54,873,0,30.45327
+Earth,36,Normal branch,819,55,874,0,30.101667
+Earth,36,Normal branch,819,56,875,0,30.287105
+Earth,36,Normal branch,819,57,876,0,30.229831
+Earth,36,Normal branch,819,58,877,0,29.939838
+Earth,36,Normal branch,819,59,878,0,30.191364
+Earth,36,Normal branch,819,60,879,0,29.950646
+Earth,36,Normal branch,819,61,880,0,30.253855
+Earth,36,Normal branch,819,62,881,0,30.306221
+Earth,36,Normal branch,819,63,882,0,30.352011
+Earth,36,Normal branch,819,64,883,0,30.399971
+Earth,36,Normal branch,819,65,884,0,30.452106
+Earth,36,Normal branch,819,66,885,0,30.507195
+Earth,36,Normal branch,819,67,886,0,30.658496
+Earth,36,Normal branch,819,68,887,0,30.710671
+Earth,36,Normal branch,819,69,888,0,30.75633
+Earth,36,Normal branch,819,70,889,0,30.792409
+Earth,36,Normal branch,819,71,890,0,30.816443
+Earth,36,Protected path,795,0,795,263.869222,42.432082
+Earth,36,Protected path,795,1,796,262.30949,42.350314
+Earth,36,Protected path,795,2,797,264.737629,42.456539
+Earth,36,Protected path,795,3,798,268.484325,42.520983
+Earth,36,Protected path,795,4,799,262.284852,42.151377
+Earth,36,Protected path,795,5,800,264.250872,42.170723
+Earth,36,Protected path,795,6,801,0,30.47013
+Earth,36,Protected path,795,7,802,0,30.120198
+Earth,36,Protected path,795,8,803,0,30.307149
+Earth,36,Protected path,795,9,804,0,30.25123
+Earth,36,Protected path,795,10,805,0,29.962418
+Earth,36,Protected path,795,11,806,0,30.214941
+Earth,36,Protected path,795,12,807,0,29.975028
+Earth,36,Protected path,795,13,808,0,30.278858
+Earth,36,Protected path,795,14,809,0,30.330048
+Earth,36,Protected path,795,15,810,0,30.375569
+Earth,36,Protected path,795,16,811,0,30.423617
+Earth,36,Protected path,795,17,812,0,30.47597
+Earth,36,Protected path,795,18,813,0,30.531322
+Earth,36,Protected path,795,19,814,0,30.682913
+Earth,36,Protected path,795,20,815,0,30.735419
+Earth,36,Protected path,795,21,816,0,30.781467
+Earth,36,Protected path,795,22,817,0,30.818019
+Earth,36,Protected path,795,23,818,0,30.84263
+Earth,36,Protected path,795,24,819,0,30.853644
+Earth,36,Protected path,795,25,820,0,30.85032
+Earth,36,Protected path,795,26,821,0,30.832884
+Earth,36,Protected path,795,27,822,0,30.706521
+Earth,36,Protected path,795,28,823,0,30.647278
+Earth,36,Protected path,795,29,824,0,30.563555
+Earth,36,Protected path,795,30,825,0,30.471655
+Earth,36,Protected path,795,31,826,0,30.121124
+Earth,36,Protected path,795,32,827,0,30.307529
+Earth,36,Protected path,795,33,828,0,30.251116
+Earth,36,Protected path,795,34,829,0,29.961869
+Earth,36,Protected path,795,35,830,0,30.214019
+Earth,36,Protected path,795,36,831,0,29.973797
+Earth,36,Protected path,795,37,832,0,30.277379
+Earth,36,Protected path,795,38,833,0,30.328912
+Earth,36,Protected path,795,39,834,0,30.374479
+Earth,36,Protected path,795,40,835,0,30.422456
+Earth,36,Protected path,795,41,836,0,30.474697
+Earth,36,Protected path,795,42,837,0,30.529923
+Earth,36,Protected path,795,43,838,0,30.681379
+Earth,36,Protected path,795,44,839,0,30.733736
+Earth,36,Protected path,795,45,840,0,30.779618
+Earth,36,Protected path,795,46,841,0,30.815975
+Earth,36,Protected path,795,47,842,0,30.840357
+Earth,36,Protected path,795,48,843,0,30.851104
+Earth,36,Protected path,795,49,844,0,30.847471
+Earth,36,Protected path,795,50,845,0,30.829687
+Earth,36,Protected path,795,51,846,0,30.702939
+Earth,36,Protected path,795,52,847,0,30.642694
+Earth,36,Protected path,795,53,848,0,30.558228
+Earth,36,Protected path,795,54,849,0,30.465706
+Earth,36,Protected path,795,55,850,0,30.114621
+Earth,36,Protected path,795,56,851,0,30.300525
+Earth,36,Protected path,795,57,852,0,30.243663
+Earth,36,Protected path,795,58,853,0,29.954026
+Earth,36,Protected path,795,59,854,0,30.205846
+Earth,36,Protected path,795,60,855,0,29.965358
+Earth,36,Protected path,795,61,856,0,30.268737
+Earth,36,Protected path,795,62,857,0,30.320665
+Earth,36,Protected path,795,63,858,0,30.366324
+Earth,36,Protected path,795,64,859,0,30.414275
+Earth,36,Protected path,795,65,860,0,30.466446
+Earth,36,Protected path,795,66,861,0,30.521587
+Earth,36,Protected path,795,67,862,0,30.672949
+Earth,36,Protected path,795,68,863,0,30.7252
+Earth,36,Protected path,795,69,864,0,30.770954
+Earth,36,Protected path,795,70,865,0,30.807156
+Earth,36,Protected path,795,71,866,0,30.831348
+Earth,36,Immediate isolation,781,0,781,0,29.954475
+Earth,36,Immediate isolation,781,1,782,0,30.207426
+Earth,36,Immediate isolation,781,2,783,0,29.967878
+Earth,36,Immediate isolation,781,3,784,0,30.272009
+Earth,36,Immediate isolation,781,4,785,0,30.322921
+Earth,36,Immediate isolation,781,5,786,0,30.368454
+Earth,36,Immediate isolation,781,6,787,0,30.416627
+Earth,36,Immediate isolation,781,7,788,0,30.469146
+Earth,36,Immediate isolation,781,8,789,0,30.524677
+Earth,36,Immediate isolation,781,9,790,0,30.676455
+Earth,36,Immediate isolation,781,10,791,0,30.729159
+Earth,36,Immediate isolation,781,11,792,0,30.775426
+Earth,36,Immediate isolation,781,12,793,0,30.812222
+Earth,36,Immediate isolation,781,13,794,0,30.837111
+Earth,36,Immediate isolation,781,14,795,0,30.848442
+Earth,36,Immediate isolation,781,15,796,0,30.845475
+Earth,36,Immediate isolation,781,16,797,0,30.828435
+Earth,36,Immediate isolation,781,17,798,0,30.702505
+Earth,36,Immediate isolation,781,18,799,0,30.6443
+Earth,36,Immediate isolation,781,19,800,0,30.561363
+Earth,36,Immediate isolation,781,20,801,0,30.47013
+Earth,36,Immediate isolation,781,21,802,0,30.120198
+Earth,36,Immediate isolation,781,22,803,0,30.307149
+Earth,36,Immediate isolation,781,23,804,0,30.25123
+Earth,36,Immediate isolation,781,24,805,0,29.962418
+Earth,36,Immediate isolation,781,25,806,0,30.214941
+Earth,36,Immediate isolation,781,26,807,0,29.975028
+Earth,36,Immediate isolation,781,27,808,0,30.278858
+Earth,36,Immediate isolation,781,28,809,0,30.330048
+Earth,36,Immediate isolation,781,29,810,0,30.375569
+Earth,36,Immediate isolation,781,30,811,0,30.423617
+Earth,36,Immediate isolation,781,31,812,0,30.47597
+Earth,36,Immediate isolation,781,32,813,0,30.531322
+Earth,36,Immediate isolation,781,33,814,0,30.682913
+Earth,36,Immediate isolation,781,34,815,0,30.735419
+Earth,36,Immediate isolation,781,35,816,0,30.781467
+Earth,36,Immediate isolation,781,36,817,0,30.818019
+Earth,36,Immediate isolation,781,37,818,0,30.84263
+Earth,36,Immediate isolation,781,38,819,0,30.853644
+Earth,36,Immediate isolation,781,39,820,0,30.85032
+Earth,36,Immediate isolation,781,40,821,0,30.832884
+Earth,36,Immediate isolation,781,41,822,0,30.706521
+Earth,36,Immediate isolation,781,42,823,0,30.647278
+Earth,36,Immediate isolation,781,43,824,0,30.563555
+Earth,36,Immediate isolation,781,44,825,0,30.471655
+Earth,36,Immediate isolation,781,45,826,0,30.121124
+Earth,36,Immediate isolation,781,46,827,0,30.307529
+Earth,36,Immediate isolation,781,47,828,0,30.251116
+Earth,36,Immediate isolation,781,48,829,0,29.961869
+Earth,36,Immediate isolation,781,49,830,0,30.214019
+Earth,36,Immediate isolation,781,50,831,0,29.973797
+Earth,36,Immediate isolation,781,51,832,0,30.277379
+Earth,36,Immediate isolation,781,52,833,0,30.328912
+Earth,36,Immediate isolation,781,53,834,0,30.374479
+Earth,36,Immediate isolation,781,54,835,0,30.422456
+Earth,36,Immediate isolation,781,55,836,0,30.474697
+Earth,36,Immediate isolation,781,56,837,0,30.529923
+Earth,36,Immediate isolation,781,57,838,0,30.681379
+Earth,36,Immediate isolation,781,58,839,0,30.733736
+Earth,36,Immediate isolation,781,59,840,0,30.779618
+Earth,36,Immediate isolation,781,60,841,0,30.815975
+Earth,36,Immediate isolation,781,61,842,0,30.840357
+Earth,36,Immediate isolation,781,62,843,0,30.851104
+Earth,36,Immediate isolation,781,63,844,0,30.847471
+Earth,36,Immediate isolation,781,64,845,0,30.829687
+Earth,36,Immediate isolation,781,65,846,0,30.702939
+Earth,36,Immediate isolation,781,66,847,0,30.642694
+Earth,36,Immediate isolation,781,67,848,0,30.558228
+Earth,36,Immediate isolation,781,68,849,0,30.465706
+Earth,36,Immediate isolation,781,69,850,0,30.114621
+Earth,36,Immediate isolation,781,70,851,0,30.300525
+Earth,36,Immediate isolation,781,71,852,0,30.243663
+Moon,0,Combined,8451,0,8451,1008.395208,279.037689
+Moon,0,Combined,8451,1,8452,1006.836117,278.958888
+Moon,0,Combined,8451,2,8453,1009.274942,279.082153
+Moon,0,Combined,8451,3,8454,1013.04153,279.176529
+Moon,0,Combined,8451,4,8455,1006.880394,278.862735
+Moon,0,Combined,8451,5,8456,1008.904087,278.965018
+Moon,0,Combined,8451,6,8457,0,267.344003
+Moon,0,Combined,8451,7,8458,0,267.081434
+Moon,0,Combined,8451,8,8459,0,267.343205
+Moon,0,Combined,8451,9,8460,0,267.343205
+Moon,0,Combined,8451,10,8461,0,267.087019
+Moon,0,Combined,8451,11,8462,0,267.346397
+Moon,0,Combined,8451,12,8463,0,267.087019
+Moon,0,Combined,8451,13,8464,0,267.346397
+Moon,0,Combined,8451,14,8465,0,267.346397
+Moon,0,Combined,8451,15,8466,0,267.346397
+Moon,0,Combined,8451,16,8467,0,267.346397
+Moon,0,Combined,8451,17,8468,0,267.346397
+Moon,0,Combined,8451,18,8469,0,267.346397
+Moon,0,Combined,8451,19,8470,0,267.442394
+Moon,0,Combined,8451,20,8471,0,267.442394
+Moon,0,Combined,8451,21,8472,0,267.442394
+Moon,0,Combined,8451,22,8473,0,267.442394
+Moon,0,Combined,8451,23,8474,0,267.442394
+Moon,0,Combined,8451,24,8475,0,267.442394
+Moon,0,Combined,8451,25,8476,0,267.442394
+Moon,0,Combined,8451,26,8477,0,267.442394
+Moon,0,Combined,8451,27,8478,0,267.346397
+Moon,0,Combined,8451,28,8479,0,267.344003
+Moon,0,Combined,8451,29,8480,0,267.344003
+Moon,0,Combined,8451,30,8481,0,267.344003
+Moon,0,Combined,8451,31,8482,0,267.081434
+Moon,0,Combined,8451,32,8483,0,267.343205
+Moon,0,Combined,8451,33,8484,0,267.343205
+Moon,0,Combined,8451,34,8485,0,267.087019
+Moon,0,Combined,8451,35,8486,0,267.346397
+Moon,0,Combined,8451,36,8487,0,267.087019
+Moon,0,Combined,8451,37,8488,0,267.346397
+Moon,0,Combined,8451,38,8489,0,267.346397
+Moon,0,Combined,8451,39,8490,0,267.346397
+Moon,0,Combined,8451,40,8491,0,267.346397
+Moon,0,Combined,8451,41,8492,0,267.346397
+Moon,0,Combined,8451,42,8493,0,267.346397
+Moon,0,Combined,8451,43,8494,0,267.442394
+Moon,0,Combined,8451,44,8495,0,267.442394
+Moon,0,Combined,8451,45,8496,0,267.442394
+Moon,0,Combined,8451,46,8497,0,267.442394
+Moon,0,Combined,8451,47,8498,0,267.442394
+Moon,0,Combined,8451,48,8499,0,267.442394
+Moon,0,Combined,8451,49,8500,0,267.442394
+Moon,0,Combined,8451,50,8501,0,267.442394
+Moon,0,Combined,8451,51,8502,0,267.346397
+Moon,0,Combined,8451,52,8503,0,267.344003
+Moon,0,Combined,8451,53,8504,0,267.344003
+Moon,0,Combined,8451,54,0,0,267.442394
+Moon,0,Combined,8451,55,1,0,267.442394
+Moon,0,Combined,8451,56,2,0,267.442394
+Moon,0,Combined,8451,57,3,0,267.442394
+Moon,0,Combined,8451,58,4,0,267.442394
+Moon,0,Combined,8451,59,5,0,267.442394
+Moon,0,Combined,8451,60,6,0,267.346397
+Moon,0,Combined,8451,61,7,0,267.344003
+Moon,0,Combined,8451,62,8,0,267.344003
+Moon,0,Combined,8451,63,9,0,267.344003
+Moon,0,Combined,8451,64,10,0,267.081434
+Moon,0,Combined,8451,65,11,0,267.343205
+Moon,0,Combined,8451,66,12,0,267.343205
+Moon,0,Combined,8451,67,13,0,267.087019
+Moon,0,Combined,8451,68,14,0,267.346397
+Moon,0,Combined,8451,69,15,0,267.087019
+Moon,0,Combined,8451,70,16,0,267.346397
+Moon,0,Combined,8451,71,17,0,267.346397
+Moon,0,Normal branch,1035,0,1035,1008.395208,279.037689
+Moon,0,Normal branch,1035,1,1036,1006.836117,278.958888
+Moon,0,Normal branch,1035,2,1037,1009.274942,279.082153
+Moon,0,Normal branch,1035,3,1038,1013.04153,279.176529
+Moon,0,Normal branch,1035,4,1039,1006.880394,278.862735
+Moon,0,Normal branch,1035,5,1040,1008.904087,278.965018
+Moon,0,Normal branch,1035,6,1041,0,267.344003
+Moon,0,Normal branch,1035,7,1042,0,267.081434
+Moon,0,Normal branch,1035,8,1043,0,267.343205
+Moon,0,Normal branch,1035,9,1044,0,267.343205
+Moon,0,Normal branch,1035,10,1045,0,267.087019
+Moon,0,Normal branch,1035,11,1046,0,267.346397
+Moon,0,Normal branch,1035,12,1047,0,267.087019
+Moon,0,Normal branch,1035,13,1048,0,267.346397
+Moon,0,Normal branch,1035,14,1049,0,267.346397
+Moon,0,Normal branch,1035,15,1050,0,267.346397
+Moon,0,Normal branch,1035,16,1051,0,267.346397
+Moon,0,Normal branch,1035,17,1052,0,267.346397
+Moon,0,Normal branch,1035,18,1053,0,267.346397
+Moon,0,Normal branch,1035,19,1054,0,267.442394
+Moon,0,Normal branch,1035,20,1055,0,267.442394
+Moon,0,Normal branch,1035,21,1056,0,267.442394
+Moon,0,Normal branch,1035,22,1057,0,267.442394
+Moon,0,Normal branch,1035,23,1058,0,267.442394
+Moon,0,Normal branch,1035,24,1059,0,267.442394
+Moon,0,Normal branch,1035,25,1060,0,267.442394
+Moon,0,Normal branch,1035,26,1061,0,267.442394
+Moon,0,Normal branch,1035,27,1062,0,267.346397
+Moon,0,Normal branch,1035,28,1063,0,267.344003
+Moon,0,Normal branch,1035,29,1064,0,267.344003
+Moon,0,Normal branch,1035,30,1065,0,267.344003
+Moon,0,Normal branch,1035,31,1066,0,267.081434
+Moon,0,Normal branch,1035,32,1067,0,267.343205
+Moon,0,Normal branch,1035,33,1068,0,267.343205
+Moon,0,Normal branch,1035,34,1069,0,267.087019
+Moon,0,Normal branch,1035,35,1070,0,267.346397
+Moon,0,Normal branch,1035,36,1071,0,267.087019
+Moon,0,Normal branch,1035,37,1072,0,267.346397
+Moon,0,Normal branch,1035,38,1073,0,267.346397
+Moon,0,Normal branch,1035,39,1074,0,267.346397
+Moon,0,Normal branch,1035,40,1075,0,267.346397
+Moon,0,Normal branch,1035,41,1076,0,267.346397
+Moon,0,Normal branch,1035,42,1077,0,267.346397
+Moon,0,Normal branch,1035,43,1078,0,267.442394
+Moon,0,Normal branch,1035,44,1079,0,267.442394
+Moon,0,Normal branch,1035,45,1080,0,267.442394
+Moon,0,Normal branch,1035,46,1081,0,267.442394
+Moon,0,Normal branch,1035,47,1082,0,267.442394
+Moon,0,Normal branch,1035,48,1083,0,267.442394
+Moon,0,Normal branch,1035,49,1084,0,267.442394
+Moon,0,Normal branch,1035,50,1085,0,267.442394
+Moon,0,Normal branch,1035,51,1086,0,267.346397
+Moon,0,Normal branch,1035,52,1087,0,267.344003
+Moon,0,Normal branch,1035,53,1088,0,267.344003
+Moon,0,Normal branch,1035,54,1089,0,267.344003
+Moon,0,Normal branch,1035,55,1090,0,267.081434
+Moon,0,Normal branch,1035,56,1091,0,267.343205
+Moon,0,Normal branch,1035,57,1092,0,267.343205
+Moon,0,Normal branch,1035,58,1093,0,267.087019
+Moon,0,Normal branch,1035,59,1094,0,267.346397
+Moon,0,Normal branch,1035,60,1095,0,267.087019
+Moon,0,Normal branch,1035,61,1096,0,267.346397
+Moon,0,Normal branch,1035,62,1097,0,267.346397
+Moon,0,Normal branch,1035,63,1098,0,267.346397
+Moon,0,Normal branch,1035,64,1099,0,267.346397
+Moon,0,Normal branch,1035,65,1100,0,267.346397
+Moon,0,Normal branch,1035,66,1101,0,267.346397
+Moon,0,Normal branch,1035,67,1102,0,267.442394
+Moon,0,Normal branch,1035,68,1103,0,267.442394
+Moon,0,Normal branch,1035,69,1104,0,267.442394
+Moon,0,Normal branch,1035,70,1105,0,267.442394
+Moon,0,Normal branch,1035,71,1106,0,267.442394
+Moon,0,Protected path,8442,0,8442,1001.912567,278.614041
+Moon,0,Protected path,8442,1,8443,1006.659465,278.853962
+Moon,0,Protected path,8442,2,8444,1007.267979,278.884718
+Moon,0,Protected path,8442,3,8445,1010.155327,279.030652
+Moon,0,Protected path,8442,4,8446,1006.89385,278.961806
+Moon,0,Protected path,8442,5,8447,1013.680204,279.304807
+Moon,0,Protected path,8442,6,8448,0,267.442394
+Moon,0,Protected path,8442,7,8449,0,267.442394
+Moon,0,Protected path,8442,8,8450,0,267.442394
+Moon,0,Protected path,8442,9,8451,0,267.442394
+Moon,0,Protected path,8442,10,8452,0,267.442394
+Moon,0,Protected path,8442,11,8453,0,267.442394
+Moon,0,Protected path,8442,12,8454,0,267.346397
+Moon,0,Protected path,8442,13,8455,0,267.344003
+Moon,0,Protected path,8442,14,8456,0,267.344003
+Moon,0,Protected path,8442,15,8457,0,267.344003
+Moon,0,Protected path,8442,16,8458,0,267.081434
+Moon,0,Protected path,8442,17,8459,0,267.343205
+Moon,0,Protected path,8442,18,8460,0,267.343205
+Moon,0,Protected path,8442,19,8461,0,267.087019
+Moon,0,Protected path,8442,20,8462,0,267.346397
+Moon,0,Protected path,8442,21,8463,0,267.087019
+Moon,0,Protected path,8442,22,8464,0,267.346397
+Moon,0,Protected path,8442,23,8465,0,267.346397
+Moon,0,Protected path,8442,24,8466,0,267.346397
+Moon,0,Protected path,8442,25,8467,0,267.346397
+Moon,0,Protected path,8442,26,8468,0,267.346397
+Moon,0,Protected path,8442,27,8469,0,267.346397
+Moon,0,Protected path,8442,28,8470,0,267.442394
+Moon,0,Protected path,8442,29,8471,0,267.442394
+Moon,0,Protected path,8442,30,8472,0,267.442394
+Moon,0,Protected path,8442,31,8473,0,267.442394
+Moon,0,Protected path,8442,32,8474,0,267.442394
+Moon,0,Protected path,8442,33,8475,0,267.442394
+Moon,0,Protected path,8442,34,8476,0,267.442394
+Moon,0,Protected path,8442,35,8477,0,267.442394
+Moon,0,Protected path,8442,36,8478,0,267.346397
+Moon,0,Protected path,8442,37,8479,0,267.344003
+Moon,0,Protected path,8442,38,8480,0,267.344003
+Moon,0,Protected path,8442,39,8481,0,267.344003
+Moon,0,Protected path,8442,40,8482,0,267.081434
+Moon,0,Protected path,8442,41,8483,0,267.343205
+Moon,0,Protected path,8442,42,8484,0,267.343205
+Moon,0,Protected path,8442,43,8485,0,267.087019
+Moon,0,Protected path,8442,44,8486,0,267.346397
+Moon,0,Protected path,8442,45,8487,0,267.087019
+Moon,0,Protected path,8442,46,8488,0,267.346397
+Moon,0,Protected path,8442,47,8489,0,267.346397
+Moon,0,Protected path,8442,48,8490,0,267.346397
+Moon,0,Protected path,8442,49,8491,0,267.346397
+Moon,0,Protected path,8442,50,8492,0,267.346397
+Moon,0,Protected path,8442,51,8493,0,267.346397
+Moon,0,Protected path,8442,52,8494,0,267.442394
+Moon,0,Protected path,8442,53,8495,0,267.442394
+Moon,0,Protected path,8442,54,8496,0,267.442394
+Moon,0,Protected path,8442,55,8497,0,267.442394
+Moon,0,Protected path,8442,56,8498,0,267.442394
+Moon,0,Protected path,8442,57,8499,0,267.442394
+Moon,0,Protected path,8442,58,8500,0,267.442394
+Moon,0,Protected path,8442,59,8501,0,267.442394
+Moon,0,Protected path,8442,60,8502,0,267.346397
+Moon,0,Protected path,8442,61,8503,0,267.344003
+Moon,0,Protected path,8442,62,8504,0,267.344003
+Moon,0,Protected path,8442,63,0,0,267.442394
+Moon,0,Protected path,8442,64,1,0,267.442394
+Moon,0,Protected path,8442,65,2,0,267.442394
+Moon,0,Protected path,8442,66,3,0,267.442394
+Moon,0,Protected path,8442,67,4,0,267.442394
+Moon,0,Protected path,8442,68,5,0,267.442394
+Moon,0,Protected path,8442,69,6,0,267.346397
+Moon,0,Protected path,8442,70,7,0,267.344003
+Moon,0,Protected path,8442,71,8,0,267.344003
+Moon,0,Immediate isolation,8440,0,8440,0,267.346397
+Moon,0,Immediate isolation,8440,1,8441,0,267.346397
+Moon,0,Immediate isolation,8440,2,8442,0,267.346397
+Moon,0,Immediate isolation,8440,3,8443,0,267.346397
+Moon,0,Immediate isolation,8440,4,8444,0,267.346397
+Moon,0,Immediate isolation,8440,5,8445,0,267.346397
+Moon,0,Immediate isolation,8440,6,8446,0,267.442394
+Moon,0,Immediate isolation,8440,7,8447,0,267.442394
+Moon,0,Immediate isolation,8440,8,8448,0,267.442394
+Moon,0,Immediate isolation,8440,9,8449,0,267.442394
+Moon,0,Immediate isolation,8440,10,8450,0,267.442394
+Moon,0,Immediate isolation,8440,11,8451,0,267.442394
+Moon,0,Immediate isolation,8440,12,8452,0,267.442394
+Moon,0,Immediate isolation,8440,13,8453,0,267.442394
+Moon,0,Immediate isolation,8440,14,8454,0,267.346397
+Moon,0,Immediate isolation,8440,15,8455,0,267.344003
+Moon,0,Immediate isolation,8440,16,8456,0,267.344003
+Moon,0,Immediate isolation,8440,17,8457,0,267.344003
+Moon,0,Immediate isolation,8440,18,8458,0,267.081434
+Moon,0,Immediate isolation,8440,19,8459,0,267.343205
+Moon,0,Immediate isolation,8440,20,8460,0,267.343205
+Moon,0,Immediate isolation,8440,21,8461,0,267.087019
+Moon,0,Immediate isolation,8440,22,8462,0,267.346397
+Moon,0,Immediate isolation,8440,23,8463,0,267.087019
+Moon,0,Immediate isolation,8440,24,8464,0,267.346397
+Moon,0,Immediate isolation,8440,25,8465,0,267.346397
+Moon,0,Immediate isolation,8440,26,8466,0,267.346397
+Moon,0,Immediate isolation,8440,27,8467,0,267.346397
+Moon,0,Immediate isolation,8440,28,8468,0,267.346397
+Moon,0,Immediate isolation,8440,29,8469,0,267.346397
+Moon,0,Immediate isolation,8440,30,8470,0,267.442394
+Moon,0,Immediate isolation,8440,31,8471,0,267.442394
+Moon,0,Immediate isolation,8440,32,8472,0,267.442394
+Moon,0,Immediate isolation,8440,33,8473,0,267.442394
+Moon,0,Immediate isolation,8440,34,8474,0,267.442394
+Moon,0,Immediate isolation,8440,35,8475,0,267.442394
+Moon,0,Immediate isolation,8440,36,8476,0,267.442394
+Moon,0,Immediate isolation,8440,37,8477,0,267.442394
+Moon,0,Immediate isolation,8440,38,8478,0,267.346397
+Moon,0,Immediate isolation,8440,39,8479,0,267.344003
+Moon,0,Immediate isolation,8440,40,8480,0,267.344003
+Moon,0,Immediate isolation,8440,41,8481,0,267.344003
+Moon,0,Immediate isolation,8440,42,8482,0,267.081434
+Moon,0,Immediate isolation,8440,43,8483,0,267.343205
+Moon,0,Immediate isolation,8440,44,8484,0,267.343205
+Moon,0,Immediate isolation,8440,45,8485,0,267.087019
+Moon,0,Immediate isolation,8440,46,8486,0,267.346397
+Moon,0,Immediate isolation,8440,47,8487,0,267.087019
+Moon,0,Immediate isolation,8440,48,8488,0,267.346397
+Moon,0,Immediate isolation,8440,49,8489,0,267.346397
+Moon,0,Immediate isolation,8440,50,8490,0,267.346397
+Moon,0,Immediate isolation,8440,51,8491,0,267.346397
+Moon,0,Immediate isolation,8440,52,8492,0,267.346397
+Moon,0,Immediate isolation,8440,53,8493,0,267.346397
+Moon,0,Immediate isolation,8440,54,8494,0,267.442394
+Moon,0,Immediate isolation,8440,55,8495,0,267.442394
+Moon,0,Immediate isolation,8440,56,8496,0,267.442394
+Moon,0,Immediate isolation,8440,57,8497,0,267.442394
+Moon,0,Immediate isolation,8440,58,8498,0,267.442394
+Moon,0,Immediate isolation,8440,59,8499,0,267.442394
+Moon,0,Immediate isolation,8440,60,8500,0,267.442394
+Moon,0,Immediate isolation,8440,61,8501,0,267.442394
+Moon,0,Immediate isolation,8440,62,8502,0,267.346397
+Moon,0,Immediate isolation,8440,63,8503,0,267.344003
+Moon,0,Immediate isolation,8440,64,8504,0,267.344003
+Moon,0,Immediate isolation,8440,65,0,0,267.442394
+Moon,0,Immediate isolation,8440,66,1,0,267.442394
+Moon,0,Immediate isolation,8440,67,2,0,267.442394
+Moon,0,Immediate isolation,8440,68,3,0,267.442394
+Moon,0,Immediate isolation,8440,69,4,0,267.442394
+Moon,0,Immediate isolation,8440,70,5,0,267.442394
+Moon,0,Immediate isolation,8440,71,6,0,267.346397
+Moon,12,Combined,8451,0,8451,316.516829,61.917669
+Moon,12,Combined,8451,1,8452,314.957739,61.838868
+Moon,12,Combined,8451,2,8453,317.396563,61.962133
+Moon,12,Combined,8451,3,8454,321.163151,62.056509
+Moon,12,Combined,8451,4,8455,315.002015,61.742715
+Moon,12,Combined,8451,5,8456,317.025708,61.844998
+Moon,12,Combined,8451,6,8457,0,50.223983
+Moon,12,Combined,8451,7,8458,0,49.961414
+Moon,12,Combined,8451,8,8459,0,50.223185
+Moon,12,Combined,8451,9,8460,0,50.223185
+Moon,12,Combined,8451,10,8461,0,49.966999
+Moon,12,Combined,8451,11,8462,0,50.226377
+Moon,12,Combined,8451,12,8463,0,49.966999
+Moon,12,Combined,8451,13,8464,0,50.226377
+Moon,12,Combined,8451,14,8465,0,50.226377
+Moon,12,Combined,8451,15,8466,0,50.226377
+Moon,12,Combined,8451,16,8467,0,50.226377
+Moon,12,Combined,8451,17,8468,0,50.226377
+Moon,12,Combined,8451,18,8469,0,50.226377
+Moon,12,Combined,8451,19,8470,0,50.322374
+Moon,12,Combined,8451,20,8471,0,50.322374
+Moon,12,Combined,8451,21,8472,0,50.322374
+Moon,12,Combined,8451,22,8473,0,50.322374
+Moon,12,Combined,8451,23,8474,0,50.322374
+Moon,12,Combined,8451,24,8475,0,50.322374
+Moon,12,Combined,8451,25,8476,0,50.322374
+Moon,12,Combined,8451,26,8477,0,50.322374
+Moon,12,Combined,8451,27,8478,0,50.226377
+Moon,12,Combined,8451,28,8479,0,50.223983
+Moon,12,Combined,8451,29,8480,0,50.223983
+Moon,12,Combined,8451,30,8481,0,50.223983
+Moon,12,Combined,8451,31,8482,0,49.961414
+Moon,12,Combined,8451,32,8483,0,50.223185
+Moon,12,Combined,8451,33,8484,0,50.223185
+Moon,12,Combined,8451,34,8485,0,49.966999
+Moon,12,Combined,8451,35,8486,0,50.226377
+Moon,12,Combined,8451,36,8487,0,49.966999
+Moon,12,Combined,8451,37,8488,0,50.226377
+Moon,12,Combined,8451,38,8489,0,50.226377
+Moon,12,Combined,8451,39,8490,0,50.226377
+Moon,12,Combined,8451,40,8491,0,50.226377
+Moon,12,Combined,8451,41,8492,0,50.226377
+Moon,12,Combined,8451,42,8493,0,50.226377
+Moon,12,Combined,8451,43,8494,0,50.322374
+Moon,12,Combined,8451,44,8495,0,50.322374
+Moon,12,Combined,8451,45,8496,0,50.322374
+Moon,12,Combined,8451,46,8497,0,50.322374
+Moon,12,Combined,8451,47,8498,0,50.322374
+Moon,12,Combined,8451,48,8499,0,50.322374
+Moon,12,Combined,8451,49,8500,0,50.322374
+Moon,12,Combined,8451,50,8501,0,50.322374
+Moon,12,Combined,8451,51,8502,0,50.226377
+Moon,12,Combined,8451,52,8503,0,50.223983
+Moon,12,Combined,8451,53,8504,0,50.223983
+Moon,12,Combined,8451,54,0,0,50.322374
+Moon,12,Combined,8451,55,1,0,50.322374
+Moon,12,Combined,8451,56,2,0,50.322374
+Moon,12,Combined,8451,57,3,0,50.322374
+Moon,12,Combined,8451,58,4,0,50.322374
+Moon,12,Combined,8451,59,5,0,50.322374
+Moon,12,Combined,8451,60,6,0,50.226377
+Moon,12,Combined,8451,61,7,0,50.223983
+Moon,12,Combined,8451,62,8,0,50.223983
+Moon,12,Combined,8451,63,9,0,50.223983
+Moon,12,Combined,8451,64,10,0,49.961414
+Moon,12,Combined,8451,65,11,0,50.223185
+Moon,12,Combined,8451,66,12,0,50.223185
+Moon,12,Combined,8451,67,13,0,49.966999
+Moon,12,Combined,8451,68,14,0,50.226377
+Moon,12,Combined,8451,69,15,0,49.966999
+Moon,12,Combined,8451,70,16,0,50.226377
+Moon,12,Combined,8451,71,17,0,50.226377
+Moon,12,Normal branch,6651,0,6651,316.516829,61.917669
+Moon,12,Normal branch,6651,1,6652,314.957739,61.838868
+Moon,12,Normal branch,6651,2,6653,317.396563,61.962133
+Moon,12,Normal branch,6651,3,6654,321.163151,62.056509
+Moon,12,Normal branch,6651,4,6655,315.002015,61.742715
+Moon,12,Normal branch,6651,5,6656,317.025708,61.844998
+Moon,12,Normal branch,6651,6,6657,0,50.223983
+Moon,12,Normal branch,6651,7,6658,0,49.961414
+Moon,12,Normal branch,6651,8,6659,0,50.223185
+Moon,12,Normal branch,6651,9,6660,0,50.223185
+Moon,12,Normal branch,6651,10,6661,0,49.966999
+Moon,12,Normal branch,6651,11,6662,0,50.226377
+Moon,12,Normal branch,6651,12,6663,0,49.966999
+Moon,12,Normal branch,6651,13,6664,0,50.226377
+Moon,12,Normal branch,6651,14,6665,0,50.226377
+Moon,12,Normal branch,6651,15,6666,0,50.226377
+Moon,12,Normal branch,6651,16,6667,0,50.226377
+Moon,12,Normal branch,6651,17,6668,0,50.226377
+Moon,12,Normal branch,6651,18,6669,0,50.226377
+Moon,12,Normal branch,6651,19,6670,0,50.322374
+Moon,12,Normal branch,6651,20,6671,0,50.322374
+Moon,12,Normal branch,6651,21,6672,0,50.322374
+Moon,12,Normal branch,6651,22,6673,0,50.322374
+Moon,12,Normal branch,6651,23,6674,0,50.322374
+Moon,12,Normal branch,6651,24,6675,0,50.322374
+Moon,12,Normal branch,6651,25,6676,0,50.322374
+Moon,12,Normal branch,6651,26,6677,0,50.322374
+Moon,12,Normal branch,6651,27,6678,0,50.226377
+Moon,12,Normal branch,6651,28,6679,0,50.223983
+Moon,12,Normal branch,6651,29,6680,0,50.223983
+Moon,12,Normal branch,6651,30,6681,0,50.223983
+Moon,12,Normal branch,6651,31,6682,0,49.961414
+Moon,12,Normal branch,6651,32,6683,0,50.223185
+Moon,12,Normal branch,6651,33,6684,0,50.223185
+Moon,12,Normal branch,6651,34,6685,0,49.966999
+Moon,12,Normal branch,6651,35,6686,0,50.226377
+Moon,12,Normal branch,6651,36,6687,0,49.966999
+Moon,12,Normal branch,6651,37,6688,0,50.226377
+Moon,12,Normal branch,6651,38,6689,0,50.226377
+Moon,12,Normal branch,6651,39,6690,0,50.226377
+Moon,12,Normal branch,6651,40,6691,0,50.226377
+Moon,12,Normal branch,6651,41,6692,0,50.226377
+Moon,12,Normal branch,6651,42,6693,0,50.226377
+Moon,12,Normal branch,6651,43,6694,0,50.322374
+Moon,12,Normal branch,6651,44,6695,0,50.322374
+Moon,12,Normal branch,6651,45,6696,0,50.322374
+Moon,12,Normal branch,6651,46,6697,0,50.322374
+Moon,12,Normal branch,6651,47,6698,0,50.322374
+Moon,12,Normal branch,6651,48,6699,0,50.322374
+Moon,12,Normal branch,6651,49,6700,0,50.322374
+Moon,12,Normal branch,6651,50,6701,0,50.322374
+Moon,12,Normal branch,6651,51,6702,0,50.226377
+Moon,12,Normal branch,6651,52,6703,0,50.223983
+Moon,12,Normal branch,6651,53,6704,0,50.223983
+Moon,12,Normal branch,6651,54,6705,0,50.223983
+Moon,12,Normal branch,6651,55,6706,0,49.961414
+Moon,12,Normal branch,6651,56,6707,0,50.223185
+Moon,12,Normal branch,6651,57,6708,0,50.223185
+Moon,12,Normal branch,6651,58,6709,0,49.966999
+Moon,12,Normal branch,6651,59,6710,0,50.226377
+Moon,12,Normal branch,6651,60,6711,0,49.966999
+Moon,12,Normal branch,6651,61,6712,0,50.226377
+Moon,12,Normal branch,6651,62,6713,0,50.226377
+Moon,12,Normal branch,6651,63,6714,0,50.226377
+Moon,12,Normal branch,6651,64,6715,0,50.226377
+Moon,12,Normal branch,6651,65,6716,0,50.226377
+Moon,12,Normal branch,6651,66,6717,0,50.226377
+Moon,12,Normal branch,6651,67,6718,0,50.322374
+Moon,12,Normal branch,6651,68,6719,0,50.322374
+Moon,12,Normal branch,6651,69,6720,0,50.322374
+Moon,12,Normal branch,6651,70,6721,0,50.322374
+Moon,12,Normal branch,6651,71,6722,0,50.322374
+Moon,12,Protected path,8490,0,8490,310.034188,61.494021
+Moon,12,Protected path,8490,1,8491,314.781086,61.733942
+Moon,12,Protected path,8490,2,8492,315.3896,61.764698
+Moon,12,Protected path,8490,3,8493,318.276948,61.910633
+Moon,12,Protected path,8490,4,8494,315.015471,61.841786
+Moon,12,Protected path,8490,5,8495,321.801825,62.184787
+Moon,12,Protected path,8490,6,8496,0,50.322374
+Moon,12,Protected path,8490,7,8497,0,50.322374
+Moon,12,Protected path,8490,8,8498,0,50.322374
+Moon,12,Protected path,8490,9,8499,0,50.322374
+Moon,12,Protected path,8490,10,8500,0,50.322374
+Moon,12,Protected path,8490,11,8501,0,50.322374
+Moon,12,Protected path,8490,12,8502,0,50.226377
+Moon,12,Protected path,8490,13,8503,0,50.223983
+Moon,12,Protected path,8490,14,8504,0,50.223983
+Moon,12,Protected path,8490,15,0,0,50.322374
+Moon,12,Protected path,8490,16,1,0,50.322374
+Moon,12,Protected path,8490,17,2,0,50.322374
+Moon,12,Protected path,8490,18,3,0,50.322374
+Moon,12,Protected path,8490,19,4,0,50.322374
+Moon,12,Protected path,8490,20,5,0,50.322374
+Moon,12,Protected path,8490,21,6,0,50.226377
+Moon,12,Protected path,8490,22,7,0,50.223983
+Moon,12,Protected path,8490,23,8,0,50.223983
+Moon,12,Protected path,8490,24,9,0,50.223983
+Moon,12,Protected path,8490,25,10,0,49.961414
+Moon,12,Protected path,8490,26,11,0,50.223185
+Moon,12,Protected path,8490,27,12,0,50.223185
+Moon,12,Protected path,8490,28,13,0,49.966999
+Moon,12,Protected path,8490,29,14,0,50.226377
+Moon,12,Protected path,8490,30,15,0,49.966999
+Moon,12,Protected path,8490,31,16,0,50.226377
+Moon,12,Protected path,8490,32,17,0,50.226377
+Moon,12,Protected path,8490,33,18,0,50.226377
+Moon,12,Protected path,8490,34,19,0,50.226377
+Moon,12,Protected path,8490,35,20,0,50.226377
+Moon,12,Protected path,8490,36,21,0,50.226377
+Moon,12,Protected path,8490,37,22,0,50.322374
+Moon,12,Protected path,8490,38,23,0,50.322374
+Moon,12,Protected path,8490,39,24,0,50.322374
+Moon,12,Protected path,8490,40,25,0,50.322374
+Moon,12,Protected path,8490,41,26,0,50.322374
+Moon,12,Protected path,8490,42,27,0,50.322374
+Moon,12,Protected path,8490,43,28,0,50.322374
+Moon,12,Protected path,8490,44,29,0,50.322374
+Moon,12,Protected path,8490,45,30,0,50.226377
+Moon,12,Protected path,8490,46,31,0,50.223983
+Moon,12,Protected path,8490,47,32,0,50.223983
+Moon,12,Protected path,8490,48,33,0,50.223983
+Moon,12,Protected path,8490,49,34,0,49.961414
+Moon,12,Protected path,8490,50,35,0,50.223185
+Moon,12,Protected path,8490,51,36,0,50.223185
+Moon,12,Protected path,8490,52,37,0,49.966999
+Moon,12,Protected path,8490,53,38,0,50.226377
+Moon,12,Protected path,8490,54,39,0,49.966999
+Moon,12,Protected path,8490,55,40,0,50.226377
+Moon,12,Protected path,8490,56,41,0,50.226377
+Moon,12,Protected path,8490,57,42,0,50.226377
+Moon,12,Protected path,8490,58,43,0,50.226377
+Moon,12,Protected path,8490,59,44,0,50.226377
+Moon,12,Protected path,8490,60,45,0,50.226377
+Moon,12,Protected path,8490,61,46,0,50.322374
+Moon,12,Protected path,8490,62,47,0,50.322374
+Moon,12,Protected path,8490,63,48,0,50.322374
+Moon,12,Protected path,8490,64,49,0,50.322374
+Moon,12,Protected path,8490,65,50,0,50.322374
+Moon,12,Protected path,8490,66,51,0,50.322374
+Moon,12,Protected path,8490,67,52,0,50.322374
+Moon,12,Protected path,8490,68,53,0,50.322374
+Moon,12,Protected path,8490,69,54,0,50.226377
+Moon,12,Protected path,8490,70,55,0,50.223983
+Moon,12,Protected path,8490,71,56,0,50.223983
+Moon,12,Immediate isolation,8440,0,8440,0,50.226377
+Moon,12,Immediate isolation,8440,1,8441,0,50.226377
+Moon,12,Immediate isolation,8440,2,8442,0,50.226377
+Moon,12,Immediate isolation,8440,3,8443,0,50.226377
+Moon,12,Immediate isolation,8440,4,8444,0,50.226377
+Moon,12,Immediate isolation,8440,5,8445,0,50.226377
+Moon,12,Immediate isolation,8440,6,8446,0,50.322374
+Moon,12,Immediate isolation,8440,7,8447,0,50.322374
+Moon,12,Immediate isolation,8440,8,8448,0,50.322374
+Moon,12,Immediate isolation,8440,9,8449,0,50.322374
+Moon,12,Immediate isolation,8440,10,8450,0,50.322374
+Moon,12,Immediate isolation,8440,11,8451,0,50.322374
+Moon,12,Immediate isolation,8440,12,8452,0,50.322374
+Moon,12,Immediate isolation,8440,13,8453,0,50.322374
+Moon,12,Immediate isolation,8440,14,8454,0,50.226377
+Moon,12,Immediate isolation,8440,15,8455,0,50.223983
+Moon,12,Immediate isolation,8440,16,8456,0,50.223983
+Moon,12,Immediate isolation,8440,17,8457,0,50.223983
+Moon,12,Immediate isolation,8440,18,8458,0,49.961414
+Moon,12,Immediate isolation,8440,19,8459,0,50.223185
+Moon,12,Immediate isolation,8440,20,8460,0,50.223185
+Moon,12,Immediate isolation,8440,21,8461,0,49.966999
+Moon,12,Immediate isolation,8440,22,8462,0,50.226377
+Moon,12,Immediate isolation,8440,23,8463,0,49.966999
+Moon,12,Immediate isolation,8440,24,8464,0,50.226377
+Moon,12,Immediate isolation,8440,25,8465,0,50.226377
+Moon,12,Immediate isolation,8440,26,8466,0,50.226377
+Moon,12,Immediate isolation,8440,27,8467,0,50.226377
+Moon,12,Immediate isolation,8440,28,8468,0,50.226377
+Moon,12,Immediate isolation,8440,29,8469,0,50.226377
+Moon,12,Immediate isolation,8440,30,8470,0,50.322374
+Moon,12,Immediate isolation,8440,31,8471,0,50.322374
+Moon,12,Immediate isolation,8440,32,8472,0,50.322374
+Moon,12,Immediate isolation,8440,33,8473,0,50.322374
+Moon,12,Immediate isolation,8440,34,8474,0,50.322374
+Moon,12,Immediate isolation,8440,35,8475,0,50.322374
+Moon,12,Immediate isolation,8440,36,8476,0,50.322374
+Moon,12,Immediate isolation,8440,37,8477,0,50.322374
+Moon,12,Immediate isolation,8440,38,8478,0,50.226377
+Moon,12,Immediate isolation,8440,39,8479,0,50.223983
+Moon,12,Immediate isolation,8440,40,8480,0,50.223983
+Moon,12,Immediate isolation,8440,41,8481,0,50.223983
+Moon,12,Immediate isolation,8440,42,8482,0,49.961414
+Moon,12,Immediate isolation,8440,43,8483,0,50.223185
+Moon,12,Immediate isolation,8440,44,8484,0,50.223185
+Moon,12,Immediate isolation,8440,45,8485,0,49.966999
+Moon,12,Immediate isolation,8440,46,8486,0,50.226377
+Moon,12,Immediate isolation,8440,47,8487,0,49.966999
+Moon,12,Immediate isolation,8440,48,8488,0,50.226377
+Moon,12,Immediate isolation,8440,49,8489,0,50.226377
+Moon,12,Immediate isolation,8440,50,8490,0,50.226377
+Moon,12,Immediate isolation,8440,51,8491,0,50.226377
+Moon,12,Immediate isolation,8440,52,8492,0,50.226377
+Moon,12,Immediate isolation,8440,53,8493,0,50.226377
+Moon,12,Immediate isolation,8440,54,8494,0,50.322374
+Moon,12,Immediate isolation,8440,55,8495,0,50.322374
+Moon,12,Immediate isolation,8440,56,8496,0,50.322374
+Moon,12,Immediate isolation,8440,57,8497,0,50.322374
+Moon,12,Immediate isolation,8440,58,8498,0,50.322374
+Moon,12,Immediate isolation,8440,59,8499,0,50.322374
+Moon,12,Immediate isolation,8440,60,8500,0,50.322374
+Moon,12,Immediate isolation,8440,61,8501,0,50.322374
+Moon,12,Immediate isolation,8440,62,8502,0,50.226377
+Moon,12,Immediate isolation,8440,63,8503,0,50.223983
+Moon,12,Immediate isolation,8440,64,8504,0,50.223983
+Moon,12,Immediate isolation,8440,65,0,0,50.322374
+Moon,12,Immediate isolation,8440,66,1,0,50.322374
+Moon,12,Immediate isolation,8440,67,2,0,50.322374
+Moon,12,Immediate isolation,8440,68,3,0,50.322374
+Moon,12,Immediate isolation,8440,69,4,0,50.322374
+Moon,12,Immediate isolation,8440,70,5,0,50.322374
+Moon,12,Immediate isolation,8440,71,6,0,50.226377
+Moon,36,Combined,8499,0,8499,307.051148,58.57783
+Moon,36,Combined,8499,1,8500,305.492057,58.499029
+Moon,36,Combined,8499,2,8501,307.930882,58.622294
+Moon,36,Combined,8499,3,8502,311.69747,58.71667
+Moon,36,Combined,8499,4,8503,305.536334,58.402876
+Moon,36,Combined,8499,5,8504,307.560027,58.505159
+Moon,36,Combined,8499,6,0,0,46.982535
+Moon,36,Combined,8499,7,1,0,46.982535
+Moon,36,Combined,8499,8,2,0,46.982535
+Moon,36,Combined,8499,9,3,0,46.982535
+Moon,36,Combined,8499,10,4,0,46.982535
+Moon,36,Combined,8499,11,5,0,46.982535
+Moon,36,Combined,8499,12,6,0,46.886538
+Moon,36,Combined,8499,13,7,0,46.884144
+Moon,36,Combined,8499,14,8,0,46.884144
+Moon,36,Combined,8499,15,9,0,46.884144
+Moon,36,Combined,8499,16,10,0,46.621575
+Moon,36,Combined,8499,17,11,0,46.883346
+Moon,36,Combined,8499,18,12,0,46.883346
+Moon,36,Combined,8499,19,13,0,46.62716
+Moon,36,Combined,8499,20,14,0,46.886538
+Moon,36,Combined,8499,21,15,0,46.62716
+Moon,36,Combined,8499,22,16,0,46.886538
+Moon,36,Combined,8499,23,17,0,46.886538
+Moon,36,Combined,8499,24,18,0,46.886538
+Moon,36,Combined,8499,25,19,0,46.886538
+Moon,36,Combined,8499,26,20,0,46.886538
+Moon,36,Combined,8499,27,21,0,46.886538
+Moon,36,Combined,8499,28,22,0,46.982535
+Moon,36,Combined,8499,29,23,0,46.982535
+Moon,36,Combined,8499,30,24,0,46.982535
+Moon,36,Combined,8499,31,25,0,46.982535
+Moon,36,Combined,8499,32,26,0,46.982535
+Moon,36,Combined,8499,33,27,0,46.982535
+Moon,36,Combined,8499,34,28,0,46.982535
+Moon,36,Combined,8499,35,29,0,46.982535
+Moon,36,Combined,8499,36,30,0,46.886538
+Moon,36,Combined,8499,37,31,0,46.884144
+Moon,36,Combined,8499,38,32,0,46.884144
+Moon,36,Combined,8499,39,33,0,46.884144
+Moon,36,Combined,8499,40,34,0,46.621575
+Moon,36,Combined,8499,41,35,0,46.883346
+Moon,36,Combined,8499,42,36,0,46.883346
+Moon,36,Combined,8499,43,37,0,46.62716
+Moon,36,Combined,8499,44,38,0,46.886538
+Moon,36,Combined,8499,45,39,0,46.62716
+Moon,36,Combined,8499,46,40,0,46.886538
+Moon,36,Combined,8499,47,41,0,46.886538
+Moon,36,Combined,8499,48,42,0,46.886538
+Moon,36,Combined,8499,49,43,0,46.886538
+Moon,36,Combined,8499,50,44,0,46.886538
+Moon,36,Combined,8499,51,45,0,46.886538
+Moon,36,Combined,8499,52,46,0,46.982535
+Moon,36,Combined,8499,53,47,0,46.982535
+Moon,36,Combined,8499,54,48,0,46.982535
+Moon,36,Combined,8499,55,49,0,46.982535
+Moon,36,Combined,8499,56,50,0,46.982535
+Moon,36,Combined,8499,57,51,0,46.982535
+Moon,36,Combined,8499,58,52,0,46.982535
+Moon,36,Combined,8499,59,53,0,46.982535
+Moon,36,Combined,8499,60,54,0,46.886538
+Moon,36,Combined,8499,61,55,0,46.884144
+Moon,36,Combined,8499,62,56,0,46.884144
+Moon,36,Combined,8499,63,57,0,46.884144
+Moon,36,Combined,8499,64,58,0,46.621575
+Moon,36,Combined,8499,65,59,0,46.883346
+Moon,36,Combined,8499,66,60,0,46.883346
+Moon,36,Combined,8499,67,61,0,46.62716
+Moon,36,Combined,8499,68,62,0,46.886538
+Moon,36,Combined,8499,69,63,0,46.62716
+Moon,36,Combined,8499,70,64,0,46.886538
+Moon,36,Combined,8499,71,65,0,46.886538
+Moon,36,Normal branch,123,0,123,307.051148,58.57783
+Moon,36,Normal branch,123,1,124,305.492057,58.499029
+Moon,36,Normal branch,123,2,125,307.930882,58.622294
+Moon,36,Normal branch,123,3,126,311.69747,58.71667
+Moon,36,Normal branch,123,4,127,305.536334,58.402876
+Moon,36,Normal branch,123,5,128,307.560027,58.505159
+Moon,36,Normal branch,123,6,129,0,46.884144
+Moon,36,Normal branch,123,7,130,0,46.621575
+Moon,36,Normal branch,123,8,131,0,46.883346
+Moon,36,Normal branch,123,9,132,0,46.883346
+Moon,36,Normal branch,123,10,133,0,46.62716
+Moon,36,Normal branch,123,11,134,0,46.886538
+Moon,36,Normal branch,123,12,135,0,46.62716
+Moon,36,Normal branch,123,13,136,0,46.886538
+Moon,36,Normal branch,123,14,137,0,46.886538
+Moon,36,Normal branch,123,15,138,0,46.886538
+Moon,36,Normal branch,123,16,139,0,46.886538
+Moon,36,Normal branch,123,17,140,0,46.886538
+Moon,36,Normal branch,123,18,141,0,46.886538
+Moon,36,Normal branch,123,19,142,0,46.982535
+Moon,36,Normal branch,123,20,143,0,46.982535
+Moon,36,Normal branch,123,21,144,0,46.982535
+Moon,36,Normal branch,123,22,145,0,46.982535
+Moon,36,Normal branch,123,23,146,0,46.982535
+Moon,36,Normal branch,123,24,147,0,46.982535
+Moon,36,Normal branch,123,25,148,0,46.982535
+Moon,36,Normal branch,123,26,149,0,46.982535
+Moon,36,Normal branch,123,27,150,0,46.886538
+Moon,36,Normal branch,123,28,151,0,46.884144
+Moon,36,Normal branch,123,29,152,0,46.884144
+Moon,36,Normal branch,123,30,153,0,46.884144
+Moon,36,Normal branch,123,31,154,0,46.621575
+Moon,36,Normal branch,123,32,155,0,46.883346
+Moon,36,Normal branch,123,33,156,0,46.883346
+Moon,36,Normal branch,123,34,157,0,46.62716
+Moon,36,Normal branch,123,35,158,0,46.886538
+Moon,36,Normal branch,123,36,159,0,46.62716
+Moon,36,Normal branch,123,37,160,0,46.886538
+Moon,36,Normal branch,123,38,161,0,46.886538
+Moon,36,Normal branch,123,39,162,0,46.886538
+Moon,36,Normal branch,123,40,163,0,46.886538
+Moon,36,Normal branch,123,41,164,0,46.886538
+Moon,36,Normal branch,123,42,165,0,46.886538
+Moon,36,Normal branch,123,43,166,0,46.982535
+Moon,36,Normal branch,123,44,167,0,46.982535
+Moon,36,Normal branch,123,45,168,0,46.982535
+Moon,36,Normal branch,123,46,169,0,46.982535
+Moon,36,Normal branch,123,47,170,0,46.982535
+Moon,36,Normal branch,123,48,171,0,46.982535
+Moon,36,Normal branch,123,49,172,0,46.982535
+Moon,36,Normal branch,123,50,173,0,46.982535
+Moon,36,Normal branch,123,51,174,0,46.886538
+Moon,36,Normal branch,123,52,175,0,46.884144
+Moon,36,Normal branch,123,53,176,0,46.884144
+Moon,36,Normal branch,123,54,177,0,46.884144
+Moon,36,Normal branch,123,55,178,0,46.621575
+Moon,36,Normal branch,123,56,179,0,46.883346
+Moon,36,Normal branch,123,57,180,0,46.883346
+Moon,36,Normal branch,123,58,181,0,46.62716
+Moon,36,Normal branch,123,59,182,0,46.886538
+Moon,36,Normal branch,123,60,183,0,46.62716
+Moon,36,Normal branch,123,61,184,0,46.886538
+Moon,36,Normal branch,123,62,185,0,46.886538
+Moon,36,Normal branch,123,63,186,0,46.886538
+Moon,36,Normal branch,123,64,187,0,46.886538
+Moon,36,Normal branch,123,65,188,0,46.886538
+Moon,36,Normal branch,123,66,189,0,46.886538
+Moon,36,Normal branch,123,67,190,0,46.982535
+Moon,36,Normal branch,123,68,191,0,46.982535
+Moon,36,Normal branch,123,69,192,0,46.982535
+Moon,36,Normal branch,123,70,193,0,46.982535
+Moon,36,Normal branch,123,71,194,0,46.982535
+Moon,36,Protected path,8490,0,8490,300.568507,58.154182
+Moon,36,Protected path,8490,1,8491,305.315405,58.394103
+Moon,36,Protected path,8490,2,8492,305.923919,58.424859
+Moon,36,Protected path,8490,3,8493,308.811266,58.570794
+Moon,36,Protected path,8490,4,8494,305.54979,58.501947
+Moon,36,Protected path,8490,5,8495,312.336143,58.844948
+Moon,36,Protected path,8490,6,8496,0,46.982535
+Moon,36,Protected path,8490,7,8497,0,46.982535
+Moon,36,Protected path,8490,8,8498,0,46.982535
+Moon,36,Protected path,8490,9,8499,0,46.982535
+Moon,36,Protected path,8490,10,8500,0,46.982535
+Moon,36,Protected path,8490,11,8501,0,46.982535
+Moon,36,Protected path,8490,12,8502,0,46.886538
+Moon,36,Protected path,8490,13,8503,0,46.884144
+Moon,36,Protected path,8490,14,8504,0,46.884144
+Moon,36,Protected path,8490,15,0,0,46.982535
+Moon,36,Protected path,8490,16,1,0,46.982535
+Moon,36,Protected path,8490,17,2,0,46.982535
+Moon,36,Protected path,8490,18,3,0,46.982535
+Moon,36,Protected path,8490,19,4,0,46.982535
+Moon,36,Protected path,8490,20,5,0,46.982535
+Moon,36,Protected path,8490,21,6,0,46.886538
+Moon,36,Protected path,8490,22,7,0,46.884144
+Moon,36,Protected path,8490,23,8,0,46.884144
+Moon,36,Protected path,8490,24,9,0,46.884144
+Moon,36,Protected path,8490,25,10,0,46.621575
+Moon,36,Protected path,8490,26,11,0,46.883346
+Moon,36,Protected path,8490,27,12,0,46.883346
+Moon,36,Protected path,8490,28,13,0,46.62716
+Moon,36,Protected path,8490,29,14,0,46.886538
+Moon,36,Protected path,8490,30,15,0,46.62716
+Moon,36,Protected path,8490,31,16,0,46.886538
+Moon,36,Protected path,8490,32,17,0,46.886538
+Moon,36,Protected path,8490,33,18,0,46.886538
+Moon,36,Protected path,8490,34,19,0,46.886538
+Moon,36,Protected path,8490,35,20,0,46.886538
+Moon,36,Protected path,8490,36,21,0,46.886538
+Moon,36,Protected path,8490,37,22,0,46.982535
+Moon,36,Protected path,8490,38,23,0,46.982535
+Moon,36,Protected path,8490,39,24,0,46.982535
+Moon,36,Protected path,8490,40,25,0,46.982535
+Moon,36,Protected path,8490,41,26,0,46.982535
+Moon,36,Protected path,8490,42,27,0,46.982535
+Moon,36,Protected path,8490,43,28,0,46.982535
+Moon,36,Protected path,8490,44,29,0,46.982535
+Moon,36,Protected path,8490,45,30,0,46.886538
+Moon,36,Protected path,8490,46,31,0,46.884144
+Moon,36,Protected path,8490,47,32,0,46.884144
+Moon,36,Protected path,8490,48,33,0,46.884144
+Moon,36,Protected path,8490,49,34,0,46.621575
+Moon,36,Protected path,8490,50,35,0,46.883346
+Moon,36,Protected path,8490,51,36,0,46.883346
+Moon,36,Protected path,8490,52,37,0,46.62716
+Moon,36,Protected path,8490,53,38,0,46.886538
+Moon,36,Protected path,8490,54,39,0,46.62716
+Moon,36,Protected path,8490,55,40,0,46.886538
+Moon,36,Protected path,8490,56,41,0,46.886538
+Moon,36,Protected path,8490,57,42,0,46.886538
+Moon,36,Protected path,8490,58,43,0,46.886538
+Moon,36,Protected path,8490,59,44,0,46.886538
+Moon,36,Protected path,8490,60,45,0,46.886538
+Moon,36,Protected path,8490,61,46,0,46.982535
+Moon,36,Protected path,8490,62,47,0,46.982535
+Moon,36,Protected path,8490,63,48,0,46.982535
+Moon,36,Protected path,8490,64,49,0,46.982535
+Moon,36,Protected path,8490,65,50,0,46.982535
+Moon,36,Protected path,8490,66,51,0,46.982535
+Moon,36,Protected path,8490,67,52,0,46.982535
+Moon,36,Protected path,8490,68,53,0,46.982535
+Moon,36,Protected path,8490,69,54,0,46.886538
+Moon,36,Protected path,8490,70,55,0,46.884144
+Moon,36,Protected path,8490,71,56,0,46.884144
+Moon,36,Immediate isolation,8488,0,8488,0,46.886538
+Moon,36,Immediate isolation,8488,1,8489,0,46.886538
+Moon,36,Immediate isolation,8488,2,8490,0,46.886538
+Moon,36,Immediate isolation,8488,3,8491,0,46.886538
+Moon,36,Immediate isolation,8488,4,8492,0,46.886538
+Moon,36,Immediate isolation,8488,5,8493,0,46.886538
+Moon,36,Immediate isolation,8488,6,8494,0,46.982535
+Moon,36,Immediate isolation,8488,7,8495,0,46.982535
+Moon,36,Immediate isolation,8488,8,8496,0,46.982535
+Moon,36,Immediate isolation,8488,9,8497,0,46.982535
+Moon,36,Immediate isolation,8488,10,8498,0,46.982535
+Moon,36,Immediate isolation,8488,11,8499,0,46.982535
+Moon,36,Immediate isolation,8488,12,8500,0,46.982535
+Moon,36,Immediate isolation,8488,13,8501,0,46.982535
+Moon,36,Immediate isolation,8488,14,8502,0,46.886538
+Moon,36,Immediate isolation,8488,15,8503,0,46.884144
+Moon,36,Immediate isolation,8488,16,8504,0,46.884144
+Moon,36,Immediate isolation,8488,17,0,0,46.982535
+Moon,36,Immediate isolation,8488,18,1,0,46.982535
+Moon,36,Immediate isolation,8488,19,2,0,46.982535
+Moon,36,Immediate isolation,8488,20,3,0,46.982535
+Moon,36,Immediate isolation,8488,21,4,0,46.982535
+Moon,36,Immediate isolation,8488,22,5,0,46.982535
+Moon,36,Immediate isolation,8488,23,6,0,46.886538
+Moon,36,Immediate isolation,8488,24,7,0,46.884144
+Moon,36,Immediate isolation,8488,25,8,0,46.884144
+Moon,36,Immediate isolation,8488,26,9,0,46.884144
+Moon,36,Immediate isolation,8488,27,10,0,46.621575
+Moon,36,Immediate isolation,8488,28,11,0,46.883346
+Moon,36,Immediate isolation,8488,29,12,0,46.883346
+Moon,36,Immediate isolation,8488,30,13,0,46.62716
+Moon,36,Immediate isolation,8488,31,14,0,46.886538
+Moon,36,Immediate isolation,8488,32,15,0,46.62716
+Moon,36,Immediate isolation,8488,33,16,0,46.886538
+Moon,36,Immediate isolation,8488,34,17,0,46.886538
+Moon,36,Immediate isolation,8488,35,18,0,46.886538
+Moon,36,Immediate isolation,8488,36,19,0,46.886538
+Moon,36,Immediate isolation,8488,37,20,0,46.886538
+Moon,36,Immediate isolation,8488,38,21,0,46.886538
+Moon,36,Immediate isolation,8488,39,22,0,46.982535
+Moon,36,Immediate isolation,8488,40,23,0,46.982535
+Moon,36,Immediate isolation,8488,41,24,0,46.982535
+Moon,36,Immediate isolation,8488,42,25,0,46.982535
+Moon,36,Immediate isolation,8488,43,26,0,46.982535
+Moon,36,Immediate isolation,8488,44,27,0,46.982535
+Moon,36,Immediate isolation,8488,45,28,0,46.982535
+Moon,36,Immediate isolation,8488,46,29,0,46.982535
+Moon,36,Immediate isolation,8488,47,30,0,46.886538
+Moon,36,Immediate isolation,8488,48,31,0,46.884144
+Moon,36,Immediate isolation,8488,49,32,0,46.884144
+Moon,36,Immediate isolation,8488,50,33,0,46.884144
+Moon,36,Immediate isolation,8488,51,34,0,46.621575
+Moon,36,Immediate isolation,8488,52,35,0,46.883346
+Moon,36,Immediate isolation,8488,53,36,0,46.883346
+Moon,36,Immediate isolation,8488,54,37,0,46.62716
+Moon,36,Immediate isolation,8488,55,38,0,46.886538
+Moon,36,Immediate isolation,8488,56,39,0,46.62716
+Moon,36,Immediate isolation,8488,57,40,0,46.886538
+Moon,36,Immediate isolation,8488,58,41,0,46.886538
+Moon,36,Immediate isolation,8488,59,42,0,46.886538
+Moon,36,Immediate isolation,8488,60,43,0,46.886538
+Moon,36,Immediate isolation,8488,61,44,0,46.886538
+Moon,36,Immediate isolation,8488,62,45,0,46.886538
+Moon,36,Immediate isolation,8488,63,46,0,46.982535
+Moon,36,Immediate isolation,8488,64,47,0,46.982535
+Moon,36,Immediate isolation,8488,65,48,0,46.982535
+Moon,36,Immediate isolation,8488,66,49,0,46.982535
+Moon,36,Immediate isolation,8488,67,50,0,46.982535
+Moon,36,Immediate isolation,8488,68,51,0,46.982535
+Moon,36,Immediate isolation,8488,69,52,0,46.982535
+Moon,36,Immediate isolation,8488,70,53,0,46.982535
+Moon,36,Immediate isolation,8488,71,54,0,46.886538
+Mars,0,Combined,7842,0,7842,892.821024,244.608277
+Mars,0,Combined,7842,1,7843,919.934859,251.990377
+Mars,0,Combined,7842,2,7844,934.689327,256.537783
+Mars,0,Combined,7842,3,7845,942.635742,258.298788
+Mars,0,Combined,7842,4,7846,935.038024,256.845104
+Mars,0,Combined,7842,5,7847,928.359273,252.888263
+Mars,0,Combined,7842,6,7848,0,233.914681
+Mars,0,Combined,7842,7,7849,0,224.385349
+Mars,0,Combined,7842,8,7850,0,213.152187
+Mars,0,Combined,7842,9,7851,0,200.974543
+Mars,0,Combined,7842,10,7852,0,188.647307
+Mars,0,Combined,7842,11,7853,0,176.971237
+Mars,0,Combined,7842,12,7854,0,166.615611
+Mars,0,Combined,7842,13,7855,0,158.452598
+Mars,0,Combined,7842,14,7856,0,152.943362
+Mars,0,Combined,7842,15,7857,0,150.465789
+Mars,0,Combined,7842,16,7858,0,150.934575
+Mars,0,Combined,7842,17,7859,0,155.095091
+Mars,0,Combined,7842,18,7860,0,161.851516
+Mars,0,Combined,7842,19,7861,0,170.572192
+Mars,0,Combined,7842,20,7862,0,181.532488
+Mars,0,Combined,7842,21,7863,0,193.03725
+Mars,0,Combined,7842,22,7864,0,205.379314
+Mars,0,Combined,7842,23,7865,0,217.017181
+Mars,0,Combined,7842,24,7866,0,227.481989
+Mars,0,Combined,7842,25,7867,0,236.125268
+Mars,0,Combined,7842,26,7868,0,242.415272
+Mars,0,Combined,7842,27,7869,0,245.966765
+Mars,0,Combined,7842,28,7870,0,246.658879
+Mars,0,Combined,7842,29,7871,0,244.263554
+Mars,0,Combined,7842,30,7872,0,239.023384
+Mars,0,Combined,7842,31,7873,0,231.001669
+Mars,0,Combined,7842,32,7874,0,220.805966
+Mars,0,Combined,7842,33,7875,0,209.162289
+Mars,0,Combined,7842,34,7876,0,196.843004
+Mars,0,Combined,7842,35,7877,0,184.648363
+Mars,0,Combined,7842,36,7878,0,173.275751
+Mars,0,Combined,7842,37,7879,0,163.657155
+Mars,0,Combined,7842,38,7880,0,156.3447
+Mars,0,Combined,7842,39,7881,0,151.83401
+Mars,0,Combined,7842,40,7882,0,150.176471
+Mars,0,Combined,7842,41,7883,0,152.26273
+Mars,0,Combined,7842,42,7884,0,157.190161
+Mars,0,Combined,7842,43,7885,0,164.497204
+Mars,0,Combined,7842,44,7886,0,174.390182
+Mars,0,Combined,7842,45,7887,0,185.275001
+Mars,0,Combined,7842,46,7888,0,197.49307
+Mars,0,Combined,7842,47,7889,0,209.509218
+Mars,0,Combined,7842,48,7890,0,220.826205
+Mars,0,Combined,7842,49,7891,0,230.738503
+Mars,0,Combined,7842,50,7892,0,238.633647
+Mars,0,Combined,7842,51,7893,0,244.026799
+Mars,0,Combined,7842,52,7894,0,246.684008
+Mars,0,Combined,7842,53,7895,0,246.257056
+Mars,0,Combined,7842,54,7896,0,242.868362
+Mars,0,Combined,7842,55,7897,0,236.661033
+Mars,0,Combined,7842,56,7898,0,227.822161
+Mars,0,Combined,7842,57,7899,0,217.050701
+Mars,0,Combined,7842,58,7900,0,205.089225
+Mars,0,Combined,7842,59,7901,0,192.722702
+Mars,0,Combined,7842,60,7902,0,180.657536
+Mars,0,Combined,7842,61,7903,0,169.864595
+Mars,0,Combined,7842,62,7904,0,160.966749
+Mars,0,Combined,7842,63,7905,0,154.560401
+Mars,0,Combined,7842,64,7906,0,150.822164
+Mars,0,Combined,7842,65,7907,0,150.783551
+Mars,0,Combined,7842,66,7908,0,153.6875
+Mars,0,Combined,7842,67,7909,0,159.349016
+Mars,0,Combined,7842,68,7910,0,167.917312
+Mars,0,Combined,7842,69,7911,0,177.872109
+Mars,0,Combined,7842,70,7912,0,189.632756
+Mars,0,Combined,7842,71,7913,0,201.695504
+Mars,0,Normal branch,8804,0,8804,911.897186,249.109372
+Mars,0,Normal branch,8804,1,8805,933.174683,255.120083
+Mars,0,Normal branch,8804,2,8806,940.531403,258.43724
+Mars,0,Normal branch,8804,3,8807,949.564257,259.496625
+Mars,0,Normal branch,8804,4,8808,929.936112,256.828299
+Mars,0,Normal branch,8804,5,8809,926.256536,252.78472
+Mars,0,Normal branch,8804,6,8810,0,229.569886
+Mars,0,Normal branch,8804,7,8811,0,213.549627
+Mars,0,Normal branch,8804,8,8812,0,195.535735
+Mars,0,Normal branch,8804,9,8813,0,177.292963
+Mars,0,Normal branch,8804,10,8814,0,160.242554
+Mars,0,Normal branch,8804,11,8815,0,145.902863
+Mars,0,Normal branch,8804,12,8816,0,135.286495
+Mars,0,Normal branch,8804,13,8817,0,129.201625
+Mars,0,Normal branch,8804,14,8818,0,127.841566
+Mars,0,Normal branch,8804,15,8819,0,132.06109
+Mars,0,Normal branch,8804,16,8820,0,140.757929
+Mars,0,Normal branch,8804,17,8821,0,153.279587
+Mars,0,Normal branch,8804,18,8822,0,166.763168
+Mars,0,Normal branch,8804,19,8823,0,178.014553
+Mars,0,Normal branch,8804,20,8824,0,189.796422
+Mars,0,Normal branch,8804,21,8825,0,201.407936
+Mars,0,Normal branch,8804,22,8826,0,212.75153
+Mars,0,Normal branch,8804,23,8827,0,223.298636
+Mars,0,Normal branch,8804,24,8828,0,232.490691
+Mars,0,Normal branch,8804,25,8829,0,239.818832
+Mars,0,Normal branch,8804,26,8830,0,244.967299
+Mars,0,Normal branch,8804,27,8831,0,247.459179
+Mars,0,Normal branch,8804,28,8832,0,247.250677
+Mars,0,Normal branch,8804,29,8833,0,244.355946
+Mars,0,Normal branch,8804,30,8834,0,238.136204
+Mars,0,Normal branch,8804,31,8835,0,224.537416
+Mars,0,Normal branch,8804,32,8836,0,207.577216
+Mars,0,Normal branch,8804,33,8837,0,189.283133
+Mars,0,Normal branch,8804,34,8838,0,171.212392
+Mars,0,Normal branch,8804,35,8839,0,155.002275
+Mars,0,Normal branch,8804,36,8840,0,141.818032
+Mars,0,Normal branch,8804,37,8841,0,132.668061
+Mars,0,Normal branch,8804,38,8842,0,127.984913
+Mars,0,Normal branch,8804,39,8843,0,128.881065
+Mars,0,Normal branch,8804,40,8844,0,134.505069
+Mars,0,Normal branch,8804,41,8845,0,144.423448
+Mars,0,Normal branch,8804,42,8846,0,158.649054
+Mars,0,Normal branch,8804,43,8847,0,170.524019
+Mars,0,Normal branch,8804,44,8848,0,182.204244
+Mars,0,Normal branch,8804,45,8849,0,193.757948
+Mars,0,Normal branch,8804,46,8850,0,205.32164
+Mars,0,Normal branch,8804,47,8851,0,216.452851
+Mars,0,Normal branch,8804,48,8852,0,226.598289
+Mars,0,Normal branch,8804,49,8853,0,235.208185
+Mars,0,Normal branch,8804,50,8854,0,241.897899
+Mars,0,Normal branch,8804,51,8855,0,246.103868
+Mars,0,Normal branch,8804,52,8856,0,247.684859
+Mars,0,Normal branch,8804,53,8857,0,246.55286
+Mars,0,Normal branch,8804,54,8858,0,242.774809
+Mars,0,Normal branch,8804,55,8859,0,233.813896
+Mars,0,Normal branch,8804,56,8860,0,218.91899
+Mars,0,Normal branch,8804,57,8861,0,201.355412
+Mars,0,Normal branch,8804,58,8862,0,182.925242
+Mars,0,Normal branch,8804,59,8863,0,165.407379
+Mars,0,Normal branch,8804,60,8864,0,150.103551
+Mars,0,Normal branch,8804,61,8865,0,138.19535
+Mars,0,Normal branch,8804,62,8866,0,130.332718
+Mars,0,Normal branch,8804,63,8867,0,127.877339
+Mars,0,Normal branch,8804,64,8868,0,130.236533
+Mars,0,Normal branch,8804,65,8869,0,137.219688
+Mars,0,Normal branch,8804,66,8870,0,149.043055
+Mars,0,Normal branch,8804,67,8871,0,162.946736
+Mars,0,Normal branch,8804,68,8872,0,174.722563
+Mars,0,Normal branch,8804,69,8873,0,186.135638
+Mars,0,Normal branch,8804,70,8874,0,197.71252
+Mars,0,Normal branch,8804,71,8875,0,209.179932
+Mars,0,Protected path,7834,0,7834,648.543437,164.649875
+Mars,0,Protected path,7834,1,7835,661.336955,170.492189
+Mars,0,Protected path,7834,2,7836,697.946357,179.302613
+Mars,0,Protected path,7834,3,7837,720.524782,188.760342
+Mars,0,Protected path,7834,4,7838,764.700903,200.92022
+Mars,0,Protected path,7834,5,7839,796.857755,212.439214
+Mars,0,Protected path,7834,6,7840,0,213.06875
+Mars,0,Protected path,7834,7,7841,0,224.010889
+Mars,0,Protected path,7834,8,7842,0,233.340633
+Mars,0,Protected path,7834,9,7843,0,240.482812
+Mars,0,Protected path,7834,10,7844,0,244.999461
+Mars,0,Protected path,7834,11,7845,0,246.614532
+Mars,0,Protected path,7834,12,7846,0,245.325692
+Mars,0,Protected path,7834,13,7847,0,241.025851
+Mars,0,Protected path,7834,14,7848,0,233.914681
+Mars,0,Protected path,7834,15,7849,0,224.385349
+Mars,0,Protected path,7834,16,7850,0,213.152187
+Mars,0,Protected path,7834,17,7851,0,200.974543
+Mars,0,Protected path,7834,18,7852,0,188.647307
+Mars,0,Protected path,7834,19,7853,0,176.971237
+Mars,0,Protected path,7834,20,7854,0,166.615611
+Mars,0,Protected path,7834,21,7855,0,158.452598
+Mars,0,Protected path,7834,22,7856,0,152.943362
+Mars,0,Protected path,7834,23,7857,0,150.465789
+Mars,0,Protected path,7834,24,7858,0,150.934575
+Mars,0,Protected path,7834,25,7859,0,155.095091
+Mars,0,Protected path,7834,26,7860,0,161.851516
+Mars,0,Protected path,7834,27,7861,0,170.572192
+Mars,0,Protected path,7834,28,7862,0,181.532488
+Mars,0,Protected path,7834,29,7863,0,193.03725
+Mars,0,Protected path,7834,30,7864,0,205.379314
+Mars,0,Protected path,7834,31,7865,0,217.017181
+Mars,0,Protected path,7834,32,7866,0,227.481989
+Mars,0,Protected path,7834,33,7867,0,236.125268
+Mars,0,Protected path,7834,34,7868,0,242.415272
+Mars,0,Protected path,7834,35,7869,0,245.966765
+Mars,0,Protected path,7834,36,7870,0,246.658879
+Mars,0,Protected path,7834,37,7871,0,244.263554
+Mars,0,Protected path,7834,38,7872,0,239.023384
+Mars,0,Protected path,7834,39,7873,0,231.001669
+Mars,0,Protected path,7834,40,7874,0,220.805966
+Mars,0,Protected path,7834,41,7875,0,209.162289
+Mars,0,Protected path,7834,42,7876,0,196.843004
+Mars,0,Protected path,7834,43,7877,0,184.648363
+Mars,0,Protected path,7834,44,7878,0,173.275751
+Mars,0,Protected path,7834,45,7879,0,163.657155
+Mars,0,Protected path,7834,46,7880,0,156.3447
+Mars,0,Protected path,7834,47,7881,0,151.83401
+Mars,0,Protected path,7834,48,7882,0,150.176471
+Mars,0,Protected path,7834,49,7883,0,152.26273
+Mars,0,Protected path,7834,50,7884,0,157.190161
+Mars,0,Protected path,7834,51,7885,0,164.497204
+Mars,0,Protected path,7834,52,7886,0,174.390182
+Mars,0,Protected path,7834,53,7887,0,185.275001
+Mars,0,Protected path,7834,54,7888,0,197.49307
+Mars,0,Protected path,7834,55,7889,0,209.509218
+Mars,0,Protected path,7834,56,7890,0,220.826205
+Mars,0,Protected path,7834,57,7891,0,230.738503
+Mars,0,Protected path,7834,58,7892,0,238.633647
+Mars,0,Protected path,7834,59,7893,0,244.026799
+Mars,0,Protected path,7834,60,7894,0,246.684008
+Mars,0,Protected path,7834,61,7895,0,246.257056
+Mars,0,Protected path,7834,62,7896,0,242.868362
+Mars,0,Protected path,7834,63,7897,0,236.661033
+Mars,0,Protected path,7834,64,7898,0,227.822161
+Mars,0,Protected path,7834,65,7899,0,217.050701
+Mars,0,Protected path,7834,66,7900,0,205.089225
+Mars,0,Protected path,7834,67,7901,0,192.722702
+Mars,0,Protected path,7834,68,7902,0,180.657536
+Mars,0,Protected path,7834,69,7903,0,169.864595
+Mars,0,Protected path,7834,70,7904,0,160.966749
+Mars,0,Protected path,7834,71,7905,0,154.560401
+Mars,0,Immediate isolation,7834,0,7834,0,153.073956
+Mars,0,Immediate isolation,7834,1,7835,0,159.195953
+Mars,0,Immediate isolation,7834,2,7836,0,167.463092
+Mars,0,Immediate isolation,7834,3,7837,0,177.389909
+Mars,0,Immediate isolation,7834,4,7838,0,189.133339
+Mars,0,Immediate isolation,7834,5,7839,0,200.934973
+Mars,0,Immediate isolation,7834,6,7840,0,213.06875
+Mars,0,Immediate isolation,7834,7,7841,0,224.010889
+Mars,0,Immediate isolation,7834,8,7842,0,233.340633
+Mars,0,Immediate isolation,7834,9,7843,0,240.482812
+Mars,0,Immediate isolation,7834,10,7844,0,244.999461
+Mars,0,Immediate isolation,7834,11,7845,0,246.614532
+Mars,0,Immediate isolation,7834,12,7846,0,245.325692
+Mars,0,Immediate isolation,7834,13,7847,0,241.025851
+Mars,0,Immediate isolation,7834,14,7848,0,233.914681
+Mars,0,Immediate isolation,7834,15,7849,0,224.385349
+Mars,0,Immediate isolation,7834,16,7850,0,213.152187
+Mars,0,Immediate isolation,7834,17,7851,0,200.974543
+Mars,0,Immediate isolation,7834,18,7852,0,188.647307
+Mars,0,Immediate isolation,7834,19,7853,0,176.971237
+Mars,0,Immediate isolation,7834,20,7854,0,166.615611
+Mars,0,Immediate isolation,7834,21,7855,0,158.452598
+Mars,0,Immediate isolation,7834,22,7856,0,152.943362
+Mars,0,Immediate isolation,7834,23,7857,0,150.465789
+Mars,0,Immediate isolation,7834,24,7858,0,150.934575
+Mars,0,Immediate isolation,7834,25,7859,0,155.095091
+Mars,0,Immediate isolation,7834,26,7860,0,161.851516
+Mars,0,Immediate isolation,7834,27,7861,0,170.572192
+Mars,0,Immediate isolation,7834,28,7862,0,181.532488
+Mars,0,Immediate isolation,7834,29,7863,0,193.03725
+Mars,0,Immediate isolation,7834,30,7864,0,205.379314
+Mars,0,Immediate isolation,7834,31,7865,0,217.017181
+Mars,0,Immediate isolation,7834,32,7866,0,227.481989
+Mars,0,Immediate isolation,7834,33,7867,0,236.125268
+Mars,0,Immediate isolation,7834,34,7868,0,242.415272
+Mars,0,Immediate isolation,7834,35,7869,0,245.966765
+Mars,0,Immediate isolation,7834,36,7870,0,246.658879
+Mars,0,Immediate isolation,7834,37,7871,0,244.263554
+Mars,0,Immediate isolation,7834,38,7872,0,239.023384
+Mars,0,Immediate isolation,7834,39,7873,0,231.001669
+Mars,0,Immediate isolation,7834,40,7874,0,220.805966
+Mars,0,Immediate isolation,7834,41,7875,0,209.162289
+Mars,0,Immediate isolation,7834,42,7876,0,196.843004
+Mars,0,Immediate isolation,7834,43,7877,0,184.648363
+Mars,0,Immediate isolation,7834,44,7878,0,173.275751
+Mars,0,Immediate isolation,7834,45,7879,0,163.657155
+Mars,0,Immediate isolation,7834,46,7880,0,156.3447
+Mars,0,Immediate isolation,7834,47,7881,0,151.83401
+Mars,0,Immediate isolation,7834,48,7882,0,150.176471
+Mars,0,Immediate isolation,7834,49,7883,0,152.26273
+Mars,0,Immediate isolation,7834,50,7884,0,157.190161
+Mars,0,Immediate isolation,7834,51,7885,0,164.497204
+Mars,0,Immediate isolation,7834,52,7886,0,174.390182
+Mars,0,Immediate isolation,7834,53,7887,0,185.275001
+Mars,0,Immediate isolation,7834,54,7888,0,197.49307
+Mars,0,Immediate isolation,7834,55,7889,0,209.509218
+Mars,0,Immediate isolation,7834,56,7890,0,220.826205
+Mars,0,Immediate isolation,7834,57,7891,0,230.738503
+Mars,0,Immediate isolation,7834,58,7892,0,238.633647
+Mars,0,Immediate isolation,7834,59,7893,0,244.026799
+Mars,0,Immediate isolation,7834,60,7894,0,246.684008
+Mars,0,Immediate isolation,7834,61,7895,0,246.257056
+Mars,0,Immediate isolation,7834,62,7896,0,242.868362
+Mars,0,Immediate isolation,7834,63,7897,0,236.661033
+Mars,0,Immediate isolation,7834,64,7898,0,227.822161
+Mars,0,Immediate isolation,7834,65,7899,0,217.050701
+Mars,0,Immediate isolation,7834,66,7900,0,205.089225
+Mars,0,Immediate isolation,7834,67,7901,0,192.722702
+Mars,0,Immediate isolation,7834,68,7902,0,180.657536
+Mars,0,Immediate isolation,7834,69,7903,0,169.864595
+Mars,0,Immediate isolation,7834,70,7904,0,160.966749
+Mars,0,Immediate isolation,7834,71,7905,0,154.560401
+Mars,12,Combined,10947,0,10947,261.141734,44.165006
+Mars,12,Combined,10947,1,10948,259.713455,44.269447
+Mars,12,Combined,10947,2,10949,262.262929,44.547614
+Mars,12,Combined,10947,3,10950,266.114699,44.761093
+Mars,12,Combined,10947,4,10951,260.009263,44.524959
+Mars,12,Combined,10947,5,10952,262.056588,44.659824
+Mars,12,Combined,10947,6,10953,0,33.024768
+Mars,12,Combined,10947,7,10954,0,32.702119
+Mars,12,Combined,10947,8,10955,0,32.823557
+Mars,12,Combined,10947,9,10956,0,32.571675
+Mars,12,Combined,10947,10,10957,0,32.001766
+Mars,12,Combined,10947,11,10958,0,31.920982
+Mars,12,Combined,10947,12,10959,0,31.325678
+Mars,12,Combined,10947,13,10960,0,31.282235
+Mars,12,Combined,10947,14,10961,0,31.038949
+Mars,12,Combined,10947,15,10962,0,30.87692
+Mars,12,Combined,10947,16,10963,0,30.810687
+Mars,12,Combined,10947,17,10964,0,30.845845
+Mars,12,Combined,10947,18,10965,0,30.978508
+Mars,12,Combined,10947,19,10966,0,31.292144
+Mars,12,Combined,10947,20,10967,0,31.56843
+Mars,12,Combined,10947,21,10968,0,31.795913
+Mars,12,Combined,10947,22,10969,0,32.012724
+Mars,12,Combined,10947,23,10970,0,32.228042
+Mars,12,Combined,10947,24,10971,0,32.43838
+Mars,12,Combined,10947,25,10972,0,32.635451
+Mars,12,Combined,10947,26,10973,0,32.809975
+Mars,12,Combined,10947,27,10974,0,32.857469
+Mars,12,Combined,10947,28,10975,0,32.960632
+Mars,12,Combined,10947,29,10976,0,33.02327
+Mars,12,Combined,10947,30,10977,0,33.040051
+Mars,12,Combined,10947,31,10978,0,32.74758
+Mars,12,Combined,10947,32,10979,0,32.934083
+Mars,12,Combined,10947,33,10980,0,32.7482
+Mars,12,Combined,10947,34,10981,0,32.214186
+Mars,12,Combined,10947,35,10982,0,32.14692
+Mars,12,Combined,10947,36,10983,0,31.545217
+Mars,12,Combined,10947,37,10984,0,31.476552
+Mars,12,Combined,10947,38,10985,0,31.191029
+Mars,12,Combined,10947,39,10986,0,30.973147
+Mars,12,Combined,10947,40,10987,0,30.842449
+Mars,12,Combined,10947,41,10988,0,30.810573
+Mars,12,Combined,10947,42,10989,0,30.87988
+Mars,12,Combined,10947,43,10990,0,31.139377
+Mars,12,Combined,10947,44,10991,0,31.382007
+Mars,12,Combined,10947,45,10992,0,31.642179
+Mars,12,Combined,10947,46,10993,0,31.867216
+Mars,12,Combined,10947,47,10994,0,32.085009
+Mars,12,Combined,10947,48,10995,0,32.300178
+Mars,12,Combined,10947,49,10996,0,32.507446
+Mars,12,Combined,10947,50,10997,0,32.698097
+Mars,12,Combined,10947,51,10998,0,32.76708
+Mars,12,Combined,10947,52,10999,0,32.896033
+Mars,12,Combined,10947,53,11000,0,32.98749
+Mars,12,Combined,10947,54,11001,0,33.034767
+Mars,12,Combined,10947,55,11002,0,32.773076
+Mars,12,Combined,10947,56,11003,0,32.989228
+Mars,12,Combined,10947,57,11004,0,32.891641
+Mars,12,Combined,10947,58,11005,0,32.408553
+Mars,12,Combined,10947,59,11006,0,32.367522
+Mars,12,Combined,10947,60,11007,0,31.771691
+Mars,12,Combined,10947,61,11008,0,31.689748
+Mars,12,Combined,10947,62,11009,0,31.372759
+Mars,12,Combined,10947,63,11010,0,31.107436
+Mars,12,Combined,10947,64,11011,0,30.917254
+Mars,12,Combined,10947,65,11012,0,30.819275
+Mars,12,Combined,10947,66,11013,0,30.822068
+Mars,12,Combined,10947,67,11014,0,31.020742
+Mars,12,Combined,10947,68,11015,0,31.213354
+Mars,12,Combined,10947,69,11016,0,31.47858
+Mars,12,Combined,10947,70,11017,0,31.72084
+Mars,12,Combined,10947,71,11018,0,31.941676
+Mars,12,Normal branch,11739,0,11739,261.545872,44.53272
+Mars,12,Normal branch,11739,1,11740,260.046091,44.537453
+Mars,12,Normal branch,11739,2,11741,262.511879,44.698784
+Mars,12,Normal branch,11739,3,11742,266.271809,44.783962
+Mars,12,Normal branch,11739,4,11743,260.070636,44.414047
+Mars,12,Normal branch,11739,5,11744,262.002962,44.38805
+Mars,12,Normal branch,11739,6,11745,0,32.516957
+Mars,12,Normal branch,11739,7,11746,0,31.936679
+Mars,12,Normal branch,11739,8,11747,0,31.850651
+Mars,12,Normal branch,11739,9,11748,0,31.504572
+Mars,12,Normal branch,11739,10,11749,0,30.933693
+Mars,12,Normal branch,11739,11,11750,0,30.93697
+Mars,12,Normal branch,11739,12,11751,0,30.502713
+Mars,12,Normal branch,11739,13,11752,0,30.684015
+Mars,12,Normal branch,11739,14,11753,0,30.70943
+Mars,12,Normal branch,11739,15,11754,0,30.835455
+Mars,12,Normal branch,11739,16,11755,0,31.050301
+Mars,12,Normal branch,11739,17,11756,0,31.335143
+Mars,12,Normal branch,11739,18,11757,0,31.570503
+Mars,12,Normal branch,11739,19,11758,0,31.887785
+Mars,12,Normal branch,11739,20,11759,0,32.107
+Mars,12,Normal branch,11739,21,11760,0,32.321705
+Mars,12,Normal branch,11739,22,11761,0,32.523843
+Mars,12,Normal branch,11739,23,11762,0,32.704007
+Mars,12,Normal branch,11739,24,11763,0,32.853457
+Mars,12,Normal branch,11739,25,11764,0,32.965015
+Mars,12,Normal branch,11739,26,11765,0,33.03343
+Mars,12,Normal branch,11739,27,11766,0,32.95951
+Mars,12,Normal branch,11739,28,11767,0,32.931783
+Mars,12,Normal branch,11739,29,11768,0,32.860114
+Mars,12,Normal branch,11739,30,11769,0,32.684551
+Mars,12,Normal branch,11739,31,11770,0,32.144743
+Mars,12,Normal branch,11739,32,11771,0,32.07494
+Mars,12,Normal branch,11739,33,11772,0,31.724204
+Mars,12,Normal branch,11739,34,11773,0,31.129213
+Mars,12,Normal branch,11739,35,11774,0,31.090791
+Mars,12,Normal branch,11739,36,11775,0,30.600589
+Mars,12,Normal branch,11739,37,11776,0,30.716631
+Mars,12,Normal branch,11739,38,11777,0,30.673503
+Mars,12,Normal branch,11739,39,11778,0,30.734029
+Mars,12,Normal branch,11739,40,11779,0,30.892154
+Mars,12,Normal branch,11739,41,11780,0,31.133429
+Mars,12,Normal branch,11739,42,11781,0,31.406229
+Mars,12,Normal branch,11739,43,11782,0,31.733163
+Mars,12,Normal branch,11739,44,11783,0,31.954898
+Mars,12,Normal branch,11739,45,11784,0,32.174014
+Mars,12,Normal branch,11739,46,11785,0,32.385878
+Mars,12,Normal branch,11739,47,11786,0,32.581823
+Mars,12,Normal branch,11739,48,11787,0,32.752597
+Mars,12,Normal branch,11739,49,11788,0,32.889962
+Mars,12,Normal branch,11739,50,11789,0,32.987385
+Mars,12,Normal branch,11739,51,11790,0,32.944315
+Mars,12,Normal branch,11739,52,11791,0,32.947879
+Mars,12,Normal branch,11739,53,11792,0,32.906522
+Mars,12,Normal branch,11739,54,11793,0,32.819667
+Mars,12,Normal branch,11739,55,11794,0,32.334601
+Mars,12,Normal branch,11739,56,11795,0,32.293446
+Mars,12,Normal branch,11739,57,11796,0,31.950272
+Mars,12,Normal branch,11739,58,11797,0,31.343224
+Mars,12,Normal branch,11739,59,11798,0,31.274121
+Mars,12,Normal branch,11739,60,11799,0,30.736744
+Mars,12,Normal branch,11739,61,11800,0,30.792943
+Mars,12,Normal branch,11739,62,11801,0,30.682652
+Mars,12,Normal branch,11739,63,11802,0,30.67491
+Mars,12,Normal branch,11739,64,11803,0,30.769881
+Mars,12,Normal branch,11739,65,11804,0,30.958461
+Mars,12,Normal branch,11739,66,11805,0,31.223793
+Mars,12,Normal branch,11739,67,11806,0,31.574375
+Mars,12,Normal branch,11739,68,11807,0,31.801377
+Mars,12,Normal branch,11739,69,11808,0,32.022826
+Mars,12,Normal branch,11739,70,11809,0,32.240621
+Mars,12,Normal branch,11739,71,11810,0,32.448323
+Mars,12,Protected path,10940,0,10940,258.908396,42.461735
+Mars,12,Protected path,10940,1,10941,261.931691,42.798112
+Mars,12,Protected path,10940,2,10942,258.858001,42.992581
+Mars,12,Protected path,10940,3,10943,265.817629,43.578499
+Mars,12,Protected path,10940,4,10944,252.59393,43.122957
+Mars,12,Protected path,10940,5,10945,263.44388,43.88035
+Mars,12,Protected path,10940,6,10946,0,32.366939
+Mars,12,Protected path,10940,7,10947,0,32.569712
+Mars,12,Protected path,10940,8,10948,0,32.752954
+Mars,12,Protected path,10940,9,10949,0,32.907856
+Mars,12,Protected path,10940,10,10950,0,32.930961
+Mars,12,Protected path,10940,11,10951,0,33.006227
+Mars,12,Protected path,10940,12,10952,0,33.038809
+Mars,12,Protected path,10940,13,10953,0,33.024768
+Mars,12,Protected path,10940,14,10954,0,32.702119
+Mars,12,Protected path,10940,15,10955,0,32.823557
+Mars,12,Protected path,10940,16,10956,0,32.571675
+Mars,12,Protected path,10940,17,10957,0,32.001766
+Mars,12,Protected path,10940,18,10958,0,31.920982
+Mars,12,Protected path,10940,19,10959,0,31.325678
+Mars,12,Protected path,10940,20,10960,0,31.282235
+Mars,12,Protected path,10940,21,10961,0,31.038949
+Mars,12,Protected path,10940,22,10962,0,30.87692
+Mars,12,Protected path,10940,23,10963,0,30.810687
+Mars,12,Protected path,10940,24,10964,0,30.845845
+Mars,12,Protected path,10940,25,10965,0,30.978508
+Mars,12,Protected path,10940,26,10966,0,31.292144
+Mars,12,Protected path,10940,27,10967,0,31.56843
+Mars,12,Protected path,10940,28,10968,0,31.795913
+Mars,12,Protected path,10940,29,10969,0,32.012724
+Mars,12,Protected path,10940,30,10970,0,32.228042
+Mars,12,Protected path,10940,31,10971,0,32.43838
+Mars,12,Protected path,10940,32,10972,0,32.635451
+Mars,12,Protected path,10940,33,10973,0,32.809975
+Mars,12,Protected path,10940,34,10974,0,32.857469
+Mars,12,Protected path,10940,35,10975,0,32.960632
+Mars,12,Protected path,10940,36,10976,0,33.02327
+Mars,12,Protected path,10940,37,10977,0,33.040051
+Mars,12,Protected path,10940,38,10978,0,32.74758
+Mars,12,Protected path,10940,39,10979,0,32.934083
+Mars,12,Protected path,10940,40,10980,0,32.7482
+Mars,12,Protected path,10940,41,10981,0,32.214186
+Mars,12,Protected path,10940,42,10982,0,32.14692
+Mars,12,Protected path,10940,43,10983,0,31.545217
+Mars,12,Protected path,10940,44,10984,0,31.476552
+Mars,12,Protected path,10940,45,10985,0,31.191029
+Mars,12,Protected path,10940,46,10986,0,30.973147
+Mars,12,Protected path,10940,47,10987,0,30.842449
+Mars,12,Protected path,10940,48,10988,0,30.810573
+Mars,12,Protected path,10940,49,10989,0,30.87988
+Mars,12,Protected path,10940,50,10990,0,31.139377
+Mars,12,Protected path,10940,51,10991,0,31.382007
+Mars,12,Protected path,10940,52,10992,0,31.642179
+Mars,12,Protected path,10940,53,10993,0,31.867216
+Mars,12,Protected path,10940,54,10994,0,32.085009
+Mars,12,Protected path,10940,55,10995,0,32.300178
+Mars,12,Protected path,10940,56,10996,0,32.507446
+Mars,12,Protected path,10940,57,10997,0,32.698097
+Mars,12,Protected path,10940,58,10998,0,32.76708
+Mars,12,Protected path,10940,59,10999,0,32.896033
+Mars,12,Protected path,10940,60,11000,0,32.98749
+Mars,12,Protected path,10940,61,11001,0,33.034767
+Mars,12,Protected path,10940,62,11002,0,32.773076
+Mars,12,Protected path,10940,63,11003,0,32.989228
+Mars,12,Protected path,10940,64,11004,0,32.891641
+Mars,12,Protected path,10940,65,11005,0,32.408553
+Mars,12,Protected path,10940,66,11006,0,32.367522
+Mars,12,Protected path,10940,67,11007,0,31.771691
+Mars,12,Protected path,10940,68,11008,0,31.689748
+Mars,12,Protected path,10940,69,11009,0,31.372759
+Mars,12,Protected path,10940,70,11010,0,31.107436
+Mars,12,Protected path,10940,71,11011,0,30.917254
+Mars,12,Immediate isolation,10940,0,10940,0,30.923414
+Mars,12,Immediate isolation,10940,1,10941,0,31.113856
+Mars,12,Immediate isolation,10940,2,10942,0,31.473169
+Mars,12,Immediate isolation,10940,3,10943,0,31.716087
+Mars,12,Immediate isolation,10940,4,10944,0,31.936868
+Mars,12,Immediate isolation,10940,5,10945,0,32.153694
+Mars,12,Immediate isolation,10940,6,10946,0,32.366939
+Mars,12,Immediate isolation,10940,7,10947,0,32.569712
+Mars,12,Immediate isolation,10940,8,10948,0,32.752954
+Mars,12,Immediate isolation,10940,9,10949,0,32.907856
+Mars,12,Immediate isolation,10940,10,10950,0,32.930961
+Mars,12,Immediate isolation,10940,11,10951,0,33.006227
+Mars,12,Immediate isolation,10940,12,10952,0,33.038809
+Mars,12,Immediate isolation,10940,13,10953,0,33.024768
+Mars,12,Immediate isolation,10940,14,10954,0,32.702119
+Mars,12,Immediate isolation,10940,15,10955,0,32.823557
+Mars,12,Immediate isolation,10940,16,10956,0,32.571675
+Mars,12,Immediate isolation,10940,17,10957,0,32.001766
+Mars,12,Immediate isolation,10940,18,10958,0,31.920982
+Mars,12,Immediate isolation,10940,19,10959,0,31.325678
+Mars,12,Immediate isolation,10940,20,10960,0,31.282235
+Mars,12,Immediate isolation,10940,21,10961,0,31.038949
+Mars,12,Immediate isolation,10940,22,10962,0,30.87692
+Mars,12,Immediate isolation,10940,23,10963,0,30.810687
+Mars,12,Immediate isolation,10940,24,10964,0,30.845845
+Mars,12,Immediate isolation,10940,25,10965,0,30.978508
+Mars,12,Immediate isolation,10940,26,10966,0,31.292144
+Mars,12,Immediate isolation,10940,27,10967,0,31.56843
+Mars,12,Immediate isolation,10940,28,10968,0,31.795913
+Mars,12,Immediate isolation,10940,29,10969,0,32.012724
+Mars,12,Immediate isolation,10940,30,10970,0,32.228042
+Mars,12,Immediate isolation,10940,31,10971,0,32.43838
+Mars,12,Immediate isolation,10940,32,10972,0,32.635451
+Mars,12,Immediate isolation,10940,33,10973,0,32.809975
+Mars,12,Immediate isolation,10940,34,10974,0,32.857469
+Mars,12,Immediate isolation,10940,35,10975,0,32.960632
+Mars,12,Immediate isolation,10940,36,10976,0,33.02327
+Mars,12,Immediate isolation,10940,37,10977,0,33.040051
+Mars,12,Immediate isolation,10940,38,10978,0,32.74758
+Mars,12,Immediate isolation,10940,39,10979,0,32.934083
+Mars,12,Immediate isolation,10940,40,10980,0,32.7482
+Mars,12,Immediate isolation,10940,41,10981,0,32.214186
+Mars,12,Immediate isolation,10940,42,10982,0,32.14692
+Mars,12,Immediate isolation,10940,43,10983,0,31.545217
+Mars,12,Immediate isolation,10940,44,10984,0,31.476552
+Mars,12,Immediate isolation,10940,45,10985,0,31.191029
+Mars,12,Immediate isolation,10940,46,10986,0,30.973147
+Mars,12,Immediate isolation,10940,47,10987,0,30.842449
+Mars,12,Immediate isolation,10940,48,10988,0,30.810573
+Mars,12,Immediate isolation,10940,49,10989,0,30.87988
+Mars,12,Immediate isolation,10940,50,10990,0,31.139377
+Mars,12,Immediate isolation,10940,51,10991,0,31.382007
+Mars,12,Immediate isolation,10940,52,10992,0,31.642179
+Mars,12,Immediate isolation,10940,53,10993,0,31.867216
+Mars,12,Immediate isolation,10940,54,10994,0,32.085009
+Mars,12,Immediate isolation,10940,55,10995,0,32.300178
+Mars,12,Immediate isolation,10940,56,10996,0,32.507446
+Mars,12,Immediate isolation,10940,57,10997,0,32.698097
+Mars,12,Immediate isolation,10940,58,10998,0,32.76708
+Mars,12,Immediate isolation,10940,59,10999,0,32.896033
+Mars,12,Immediate isolation,10940,60,11000,0,32.98749
+Mars,12,Immediate isolation,10940,61,11001,0,33.034767
+Mars,12,Immediate isolation,10940,62,11002,0,32.773076
+Mars,12,Immediate isolation,10940,63,11003,0,32.989228
+Mars,12,Immediate isolation,10940,64,11004,0,32.891641
+Mars,12,Immediate isolation,10940,65,11005,0,32.408553
+Mars,12,Immediate isolation,10940,66,11006,0,32.367522
+Mars,12,Immediate isolation,10940,67,11007,0,31.771691
+Mars,12,Immediate isolation,10940,68,11008,0,31.689748
+Mars,12,Immediate isolation,10940,69,11009,0,31.372759
+Mars,12,Immediate isolation,10940,70,11010,0,31.107436
+Mars,12,Immediate isolation,10940,71,11011,0,30.917254
+Mars,36,Combined,11787,0,11787,251.670882,41.036223
+Mars,36,Combined,11787,1,11788,250.209889,41.094962
+Mars,36,Combined,11787,2,11789,252.718397,41.315824
+Mars,36,Combined,11787,3,11790,256.523014,41.463301
+Mars,36,Combined,11787,4,11791,250.366496,41.155637
+Mars,36,Combined,11787,5,11792,252.361148,41.216737
+Mars,36,Combined,11787,6,11793,0,29.509043
+Mars,36,Combined,11787,7,11794,0,29.024154
+Mars,36,Combined,11787,8,11795,0,28.983178
+Mars,36,Combined,11787,9,11796,0,28.640186
+Mars,36,Combined,11787,10,11797,0,28.033322
+Mars,36,Combined,11787,11,11798,0,27.964405
+Mars,36,Combined,11787,12,11799,0,27.427216
+Mars,36,Combined,11787,13,11800,0,27.483606
+Mars,36,Combined,11787,14,11801,0,27.373507
+Mars,36,Combined,11787,15,11802,0,27.365959
+Mars,36,Combined,11787,16,11803,0,27.461124
+Mars,36,Combined,11787,17,11804,0,27.649897
+Mars,36,Combined,11787,18,11805,0,27.915422
+Mars,36,Combined,11787,19,11806,0,28.266195
+Mars,36,Combined,11787,20,11807,0,28.493386
+Mars,36,Combined,11787,21,11808,0,28.715022
+Mars,36,Combined,11787,22,11809,0,28.933001
+Mars,36,Combined,11787,23,11810,0,29.140886
+Mars,36,Combined,11787,24,11811,0,29.329596
+Mars,36,Combined,11787,25,11812,0,29.490128
+Mars,36,Combined,11787,26,11813,0,29.614785
+Mars,36,Combined,11787,27,11814,0,29.601696
+Mars,36,Combined,11787,28,11815,0,29.636608
+Mars,36,Combined,11787,29,11816,0,29.626562
+Mars,36,Combined,11787,30,11817,0,29.569549
+Mars,36,Combined,11787,31,11818,0,29.175683
+Mars,36,Combined,11787,32,11819,0,29.185158
+Mars,36,Combined,11787,33,11820,0,28.865859
+Mars,36,Combined,11787,34,11821,0,28.260914
+Mars,36,Combined,11787,35,11822,0,28.173946
+Mars,36,Combined,11787,36,11823,0,27.600338
+Mars,36,Combined,11787,37,11824,0,27.604788
+Mars,36,Combined,11787,38,11825,0,27.431696
+Mars,36,Combined,11787,39,11826,0,27.355865
+Mars,36,Combined,11787,40,11827,0,27.383793
+Mars,36,Combined,11787,41,11828,0,27.512398
+Mars,36,Combined,11787,42,11829,0,27.729705
+Mars,36,Combined,11787,43,11830,0,28.112742
+Mars,36,Combined,11787,44,11831,0,28.347554
+Mars,36,Combined,11787,45,11832,0,28.569055
+Mars,36,Combined,11787,46,11833,0,28.788666
+Mars,36,Combined,11787,47,11834,0,29.003686
+Mars,36,Combined,11787,48,11835,0,29.205946
+Mars,36,Combined,11787,49,11836,0,29.386006
+Mars,36,Combined,11787,50,11837,0,29.535132
+Mars,36,Combined,11787,51,11838,0,29.550177
+Mars,36,Combined,11787,52,11839,0,29.615522
+Mars,36,Combined,11787,53,11840,0,29.636807
+Mars,36,Combined,11787,54,11841,0,29.610607
+Mars,36,Combined,11787,55,11842,0,29.275474
+Mars,36,Combined,11787,56,11843,0,29.358516
+Mars,36,Combined,11787,57,11844,0,29.079071
+Mars,36,Combined,11787,58,11845,0,28.489834
+Mars,36,Combined,11787,59,11846,0,28.397702
+Mars,36,Combined,11787,60,11847,0,27.79948
+Mars,36,Combined,11787,61,11848,0,27.761761
+Mars,36,Combined,11787,62,11849,0,27.532331
+Mars,36,Combined,11787,63,11850,0,27.390959
+Mars,36,Combined,11787,64,11851,0,27.350193
+Mars,36,Combined,11787,65,11852,0,27.413282
+Mars,36,Combined,11787,66,11853,0,27.573971
+Mars,36,Combined,11787,67,11854,0,27.913636
+Mars,36,Combined,11787,68,11855,0,28.186274
+Mars,36,Combined,11787,69,11856,0,28.417705
+Mars,36,Combined,11787,70,11857,0,28.640075
+Mars,36,Combined,11787,71,11858,0,28.859723
+Mars,36,Normal branch,11763,0,11763,251.733206,41.132724
+Mars,36,Normal branch,11763,1,11764,250.253865,41.165654
+Mars,36,Normal branch,11763,2,11765,252.741747,41.357504
+Mars,36,Normal branch,11763,3,11766,256.52443,41.474129
+Mars,36,Normal branch,11763,4,11767,250.345663,41.135173
+Mars,36,Normal branch,11763,5,11768,252.318764,41.165959
+Mars,36,Normal branch,11763,6,11769,0,29.369556
+Mars,36,Normal branch,11763,7,11770,0,28.829924
+Mars,36,Normal branch,11763,8,11771,0,28.7603
+Mars,36,Normal branch,11763,9,11772,0,28.409745
+Mars,36,Normal branch,11763,10,11773,0,27.814937
+Mars,36,Normal branch,11763,11,11774,0,27.776701
+Mars,36,Normal branch,11763,12,11775,0,27.286687
+Mars,36,Normal branch,11763,13,11776,0,27.402918
+Mars,36,Normal branch,11763,14,11777,0,27.359981
+Mars,36,Normal branch,11763,15,11778,0,27.420698
+Mars,36,Normal branch,11763,16,11779,0,27.579015
+Mars,36,Normal branch,11763,17,11780,0,27.820481
+Mars,36,Normal branch,11763,18,11781,0,28.093469
+Mars,36,Normal branch,11763,19,11782,0,28.420591
+Mars,36,Normal branch,11763,20,11783,0,28.642512
+Mars,36,Normal branch,11763,21,11784,0,28.86181
+Mars,36,Normal branch,11763,22,11785,0,29.073855
+Mars,36,Normal branch,11763,23,11786,0,29.269978
+Mars,36,Normal branch,11763,24,11787,0,29.440929
+Mars,36,Normal branch,11763,25,11788,0,29.578468
+Mars,36,Normal branch,11763,26,11789,0,29.676065
+Mars,36,Normal branch,11763,27,11790,0,29.633168
+Mars,36,Normal branch,11763,28,11791,0,29.636906
+Mars,36,Normal branch,11763,29,11792,0,29.595723
+Mars,36,Normal branch,11763,30,11793,0,29.509043
+Mars,36,Normal branch,11763,31,11794,0,29.024154
+Mars,36,Normal branch,11763,32,11795,0,28.983178
+Mars,36,Normal branch,11763,33,11796,0,28.640186
+Mars,36,Normal branch,11763,34,11797,0,28.033322
+Mars,36,Normal branch,11763,35,11798,0,27.964405
+Mars,36,Normal branch,11763,36,11799,0,27.427216
+Mars,36,Normal branch,11763,37,11800,0,27.483606
+Mars,36,Normal branch,11763,38,11801,0,27.373507
+Mars,36,Normal branch,11763,39,11802,0,27.365959
+Mars,36,Normal branch,11763,40,11803,0,27.461124
+Mars,36,Normal branch,11763,41,11804,0,27.649897
+Mars,36,Normal branch,11763,42,11805,0,27.915422
+Mars,36,Normal branch,11763,43,11806,0,28.266195
+Mars,36,Normal branch,11763,44,11807,0,28.493386
+Mars,36,Normal branch,11763,45,11808,0,28.715022
+Mars,36,Normal branch,11763,46,11809,0,28.933001
+Mars,36,Normal branch,11763,47,11810,0,29.140886
+Mars,36,Normal branch,11763,48,11811,0,29.329596
+Mars,36,Normal branch,11763,49,11812,0,29.490128
+Mars,36,Normal branch,11763,50,11813,0,29.614785
+Mars,36,Normal branch,11763,51,11814,0,29.601696
+Mars,36,Normal branch,11763,52,11815,0,29.636608
+Mars,36,Normal branch,11763,53,11816,0,29.626562
+Mars,36,Normal branch,11763,54,11817,0,29.569549
+Mars,36,Normal branch,11763,55,11818,0,29.175683
+Mars,36,Normal branch,11763,56,11819,0,29.185158
+Mars,36,Normal branch,11763,57,11820,0,28.865859
+Mars,36,Normal branch,11763,58,11821,0,28.260914
+Mars,36,Normal branch,11763,59,11822,0,28.173946
+Mars,36,Normal branch,11763,60,11823,0,27.600338
+Mars,36,Normal branch,11763,61,11824,0,27.604788
+Mars,36,Normal branch,11763,62,11825,0,27.431696
+Mars,36,Normal branch,11763,63,11826,0,27.355865
+Mars,36,Normal branch,11763,64,11827,0,27.383793
+Mars,36,Normal branch,11763,65,11828,0,27.512398
+Mars,36,Normal branch,11763,66,11829,0,27.729705
+Mars,36,Normal branch,11763,67,11830,0,28.112742
+Mars,36,Normal branch,11763,68,11831,0,28.347554
+Mars,36,Normal branch,11763,69,11832,0,28.569055
+Mars,36,Normal branch,11763,70,11833,0,28.788666
+Mars,36,Normal branch,11763,71,11834,0,29.003686
+Mars,36,Protected path,11285,0,11285,251.027438,39.20984
+Mars,36,Protected path,11285,1,11286,254.917341,39.476854
+Mars,36,Protected path,11285,2,11287,248.935199,39.413967
+Mars,36,Protected path,11285,3,11288,251.14319,39.774617
+Mars,36,Protected path,11285,4,11289,247.233888,39.794801
+Mars,36,Protected path,11285,5,11290,250.568658,39.912137
+Mars,36,Protected path,11285,6,11291,0,28.814249
+Mars,36,Protected path,11285,7,11292,0,29.021808
+Mars,36,Protected path,11285,8,11293,0,28.955637
+Mars,36,Protected path,11285,9,11294,0,29.378452
+Mars,36,Protected path,11285,10,11295,0,29.248069
+Mars,36,Protected path,11285,11,11296,0,29.595882
+Mars,36,Protected path,11285,12,11297,0,29.639628
+Mars,36,Protected path,11285,13,11298,0,29.636637
+Mars,36,Protected path,11285,14,11299,0,29.586985
+Mars,36,Protected path,11285,15,11300,0,29.477521
+Mars,36,Protected path,11285,16,11301,0,29.241666
+Mars,36,Protected path,11285,17,11302,0,29.030582
+Mars,36,Protected path,11285,18,11303,0,28.689769
+Mars,36,Protected path,11285,19,11304,0,28.34666
+Mars,36,Protected path,11285,20,11305,0,28.030653
+Mars,36,Protected path,11285,21,11306,0,27.769051
+Mars,36,Protected path,11285,22,11307,0,27.585007
+Mars,36,Protected path,11285,23,11308,0,27.495007
+Mars,36,Protected path,11285,24,11309,0,27.506875
+Mars,36,Protected path,11285,25,11310,0,27.522927
+Mars,36,Protected path,11285,26,11311,0,27.722079
+Mars,36,Protected path,11285,27,11312,0,27.995193
+Mars,36,Protected path,11285,28,11313,0,28.234925
+Mars,36,Protected path,11285,29,11314,0,28.193545
+Mars,36,Protected path,11285,30,11315,0,28.673378
+Mars,36,Protected path,11285,31,11316,0,28.887426
+Mars,36,Protected path,11285,32,11317,0,28.833861
+Mars,36,Protected path,11285,33,11318,0,29.27522
+Mars,36,Protected path,11285,34,11319,0,29.168409
+Mars,36,Protected path,11285,35,11320,0,29.54361
+Mars,36,Protected path,11285,36,11321,0,29.617225
+Mars,36,Protected path,11285,37,11322,0,29.645198
+Mars,36,Protected path,11285,38,11323,0,29.626198
+Mars,36,Protected path,11285,39,11324,0,29.561034
+Mars,36,Protected path,11285,40,11325,0,29.405178
+Mars,36,Protected path,11285,41,11326,0,29.238131
+Mars,36,Protected path,11285,42,11327,0,28.916555
+Mars,36,Protected path,11285,43,11328,0,28.571756
+Mars,36,Protected path,11285,44,11329,0,28.234612
+Mars,36,Protected path,11285,45,11330,0,27.934105
+Mars,36,Protected path,11285,46,11331,0,27.696482
+Mars,36,Protected path,11285,47,11332,0,27.542936
+Mars,36,Protected path,11285,48,11333,0,27.487196
+Mars,36,Protected path,11285,49,11334,0,27.437888
+Mars,36,Protected path,11285,50,11335,0,27.579742
+Mars,36,Protected path,11285,51,11336,0,27.808141
+Mars,36,Protected path,11285,52,11337,0,28.083061
+Mars,36,Protected path,11285,53,11338,0,28.04971
+Mars,36,Protected path,11285,54,11339,0,28.530675
+Mars,36,Protected path,11285,55,11340,0,28.747856
+Mars,36,Protected path,11285,56,11341,0,28.702837
+Mars,36,Protected path,11285,57,11342,0,29.158911
+Mars,36,Protected path,11285,58,11343,0,29.072495
+Mars,36,Protected path,11285,59,11344,0,29.472728
+Mars,36,Protected path,11285,60,11345,0,29.574743
+Mars,36,Protected path,11285,61,11346,0,29.633129
+Mars,36,Protected path,11285,62,11347,0,29.645162
+Mars,36,Protected path,11285,63,11348,0,29.610233
+Mars,36,Protected path,11285,64,11349,0,29.529886
+Mars,36,Protected path,11285,65,11350,0,29.423868
+Mars,36,Protected path,11285,66,11351,0,29.134989
+Mars,36,Protected path,11285,67,11352,0,28.801073
+Mars,36,Protected path,11285,68,11353,0,28.455012
+Mars,36,Protected path,11285,69,11354,0,28.12684
+Mars,36,Protected path,11285,70,11355,0,27.844755
+Mars,36,Protected path,11285,71,11356,0,27.633549
+Mars,36,Immediate isolation,11384,0,11384,0,27.522969
+Mars,36,Immediate isolation,11384,1,11385,0,27.726742
+Mars,36,Immediate isolation,11384,2,11386,0,27.739253
+Mars,36,Immediate isolation,11384,3,11387,0,28.24008
+Mars,36,Immediate isolation,11384,4,11388,0,28.461325
+Mars,36,Immediate isolation,11384,5,11389,0,28.423426
+Mars,36,Immediate isolation,11384,6,11390,0,28.896993
+Mars,36,Immediate isolation,11384,7,11391,0,28.840187
+Mars,36,Immediate isolation,11384,8,11392,0,29.281274
+Mars,36,Immediate isolation,11384,9,11393,0,29.433353
+Mars,36,Immediate isolation,11384,10,11394,0,29.548498
+Mars,36,Immediate isolation,11384,11,11395,0,29.62128
+Mars,36,Immediate isolation,11384,12,11396,0,29.648306
+Mars,36,Immediate isolation,11384,13,11397,0,29.628287
+Mars,36,Immediate isolation,11384,14,11398,0,29.658073
+Mars,36,Immediate isolation,11384,15,11399,0,29.499022
+Mars,36,Immediate isolation,11384,16,11400,0,29.233677
+Mars,36,Immediate isolation,11384,17,11401,0,28.910482
+Mars,36,Immediate isolation,11384,18,11402,0,28.564725
+Mars,36,Immediate isolation,11384,19,11403,0,28.227322
+Mars,36,Immediate isolation,11384,20,11404,0,27.927276
+Mars,36,Immediate isolation,11384,21,11405,0,27.69079
+Mars,36,Immediate isolation,11384,22,11406,0,27.442951
+Mars,36,Immediate isolation,11384,23,11407,0,27.386925
+Mars,36,Immediate isolation,11384,24,11408,0,27.435928
+Mars,36,Immediate isolation,11384,25,11409,0,27.582499
+Mars,36,Immediate isolation,11384,26,11410,0,27.550487
+Mars,36,Immediate isolation,11384,27,11411,0,28.086872
+Mars,36,Immediate isolation,11384,28,11412,0,28.316414
+Mars,36,Immediate isolation,11384,29,11413,0,28.279878
+Mars,36,Immediate isolation,11384,30,11414,0,28.75679
+Mars,36,Immediate isolation,11384,31,11415,0,28.708726
+Mars,36,Immediate isolation,11384,32,11416,0,29.164707
+Mars,36,Immediate isolation,11384,33,11417,0,29.337336
+Mars,36,Immediate isolation,11384,34,11418,0,29.477641
+Mars,36,Immediate isolation,11384,35,11419,0,29.578924
+Mars,36,Immediate isolation,11384,36,11420,0,29.636435
+Mars,36,Immediate isolation,11384,37,11421,0,29.647491
+Mars,36,Immediate isolation,11384,38,11422,0,29.707526
+Mars,36,Immediate isolation,11384,39,11423,0,29.626133
+Mars,36,Immediate isolation,11384,40,11424,0,29.420796
+Mars,36,Immediate isolation,11384,41,11425,0,29.129639
+Mars,36,Immediate isolation,11384,42,11426,0,28.794223
+Mars,36,Immediate isolation,11384,43,11427,0,28.44739
+Mars,36,Immediate isolation,11384,44,11428,0,28.119181
+Mars,36,Immediate isolation,11384,45,11429,0,27.837784
+Mars,36,Immediate isolation,11384,46,11430,0,27.531922
+Mars,36,Immediate isolation,11384,47,11431,0,27.409955
+Mars,36,Immediate isolation,11384,48,11432,0,27.391247
+Mars,36,Immediate isolation,11384,49,11433,0,27.474568
+Mars,36,Immediate isolation,11384,50,11434,0,27.389205
+Mars,36,Immediate isolation,11384,51,11435,0,27.906022
+Mars,36,Immediate isolation,11384,52,11436,0,28.1634
+Mars,36,Immediate isolation,11384,53,11437,0,28.133511
+Mars,36,Immediate isolation,11384,54,11438,0,28.612838
+Mars,36,Immediate isolation,11384,55,11439,0,28.570214
+Mars,36,Immediate isolation,11384,56,11440,0,29.037246
+Mars,36,Immediate isolation,11384,57,11441,0,29.226892
+Mars,36,Immediate isolation,11384,58,11442,0,29.389505
+Mars,36,Immediate isolation,11384,59,11443,0,29.517268
+Mars,36,Immediate isolation,11384,60,11444,0,29.604134
+Mars,36,Immediate isolation,11384,61,11445,0,29.646053
+Mars,36,Immediate isolation,11384,62,11446,0,29.737058
+Mars,36,Immediate isolation,11384,63,11447,0,29.68532
+Mars,36,Immediate isolation,11384,64,11448,0,29.569733
+Mars,36,Immediate isolation,11384,65,11449,0,29.329254
+Mars,36,Immediate isolation,11384,66,11450,0,29.018721
+Mars,36,Immediate isolation,11384,67,11451,0,28.675647
+Mars,36,Immediate isolation,11384,68,11452,0,28.331593
+Mars,36,Immediate isolation,11384,69,11453,0,28.016054
+Mars,36,Immediate isolation,11384,70,11454,0,27.660308
+Mars,36,Immediate isolation,11384,71,11455,0,27.476943

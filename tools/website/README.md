@@ -94,3 +94,7 @@ The demo runs in one browser tab. Navigation within the app retains the exercise
 
 
 Use `#habitat/assembly/walk/ROOF12` and `#habitat/assembly/walk/ROOF36` for the two walking surfaces. The map, rim constraint, collision envelopes, ground selector and perimeter reference are in `website/walk17.js`, `website/zr7.js` and `website/terrain13.js`. The preferred Zucrow plot remains hypothetical and unsecured. Keep the full site walking and rover-driving scope in Stage 29.
+
+## Stage 18
+
+Open `#habitat/battery` or `#systems/battery` for the chronological comparison. Build the nine cases using the [battery method](../battery/README.md). Rebuild `website/files18.js` after changing any battery deliverable and run `node tools/battery/check.cjs`. The solar page retains the original 90% model. The battery page uses the closed-record 85% dispatch. Keep the mission stage references aligned with the queue. Stage 19 is structural FEA and Stage 20 uses the resulting geometry for airflow CFD. Only live assets belong in public builds. The private repository preserves previous public files under `Old/` at their prior paths.
