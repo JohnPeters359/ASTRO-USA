@@ -1,0 +1,18 @@
+﻿code,event,assumption
+base,Scheduled harvest,"Mature staggered crops. Regular exercise, recovery and power."
+pair,Paired exercise,Two crewmembers at once. Keep daily gas demand unchanged and compare 15-minute peaks.
+dark,Six hours dark,"Remove light at noon on day 1. Continue respiration, drying and waste demand. Harvest damage unknown."
+batch,Rice batch discarded,Quarantine every rice harvest on days 1–7. No consumption or recovery credit from that batch.
+bay,One wheat bay lost,"Remove F-W01 from day 1. Withdraw its harvest, gas exchange and vapor. Keep electrical capacity available."
+west,West wing offline,No west production for the entire mission. Keep all shells pressurized and full electrical budget.
+process,Process demand +10%,Increase oxygen used to oxidize crop residues through the mission. Hold carbon return fixed.
+delivery,1% plant O₂ loss,Lose 1% of gross plant oxygen before it reaches the shared inventory.
+dryer,West dryer failed,"Six hours without west capture, starting at noon on day 1. No later recapture. Check for condensation immediately."
+drain,Return path blocked,Hold captured farm water separately for eight hours from noon on day 1. Reject any overflow.
+cloud,Low solar output,"Run Stage 17 adverse irradiance for the entire mission, with the same starting charge."
+off,BLiSS lost,Isolate the core from day 1. No farm or biological returns. One powered air train and a 15% respiratory allowance.
+bank,One CO₂ bed path lost,"As for BLiSS loss, with only one 3.7 kg/day CO₂ removal unit left."
+both,Both air trains lost,"As for BLiSS loss, with zero active gas capacity. Credit 72 h of proposed stores only for comparison."
+trip,Common power failure,Trip generation and normal storage at start. Lose BLiSS and feed core demand from a single independent A or B bank. No recharge.
+hold,Retain half the surplus,Divert half the mean edible surplus from process return to reserve inventory. Storage and quality remain unverified.
+carbon,No supplemental CO₂,Solve for yield with crew and process carbon only. Use a reversible CO₂ buffer and keep full light and vapor loads.

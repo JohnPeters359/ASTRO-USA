@@ -1125,7 +1125,7 @@ const MISSION = {
    "Airlock and atmosphere retention",
    "All",
    "04 05 12",
-   "P11 isolates both compartments at the center divider. The north rover and east EVA doors share the outer lock. Its 24.84 m³ starting geometry exceeds the Stage 14 gas exchange proxy of 20.09 m³. Reconcile equipment before updating gas budgets.",
+   "P11 separates the inner and outer lock. The rover and EVA exits share the 24.84 m³ outer volume. Each complete outer exchange at 95% recovery loses 1.24 m³ of cabin gas before loose equipment. Keep the 24.00 m³ inner side isolated.",
    "Test pressure isolation, transfer and dust boundaries. Account separately for O2, N2 and other gas losses to leakage, cycling, purges and sampling with measured pump-back and makeup.",
    "Air and HVAC",
    "T22 T23",
@@ -1137,7 +1137,7 @@ const MISSION = {
    "All",
    "05 08 12",
    "The 90-day P07 estimate averages 99.55% O2 before transfer losses. Compare 8.2 and 10.2 psia within the 0.5–2.0 atm absolute structural envelope. Medical, fire and decompression reviews remain open.",
-   "Measure plant and process gas exchange, working buffers and losses. Demonstrate clean gas transfer, two independent air trains, local alarms and 72-hour reserves under failed power, cooling and research conditions. Use the Stage 19 geometry revision for the Stage 20 airflow model.",
+   "Measure plant and process gas exchange, working buffers and losses. Demonstrate clean gas transfer, two independent air trains, local alarms and 72-hour reserves under failed power, cooling and research conditions. Verify the Stage 20 exercise fan failure, farm humidity and airlock tracer results with measurements.",
    "Air and HVAC",
    "T23",
    "14 20"
@@ -1147,7 +1147,7 @@ const MISSION = {
    "Thermal control",
    "All",
    "03 05 08",
-   "Stage 15 compares the opaque ZR7 and ZR1 at 22 °C in three environments and three cover states. It includes farm loads, the seven-day galley schedule, vapor, air exchange, recovery, outages and cold start.",
+   "Stage 15 compares the opaque ZR7 and ZR1 at 22 °C in three environments and three cover states. It includes farm loads, the seven-day galley schedule, vapor, air exchange, recovery, outages and cold start. Use the P11 exchange correction for off-world sensitivity.",
    "Verify local weather, soil contact, thermal bridges, moisture, equipment COP and recovery, door cycling, cold starts, protected rejection surfaces and full loss of power with measured data. Reconcile the hourly loads with Stage 16. Use the Stage 19 geometry revision for the Stage 20 airflow model.",
    "Thermal",
    "T18 T23",
@@ -1821,7 +1821,7 @@ const MISSION = {
   ],
   [
    "primary-habitat/mission/Mission_requirements.csv",
-   13552
+   13635
   ],
   [
    "primary-habitat/mission/Site_scenarios.csv",

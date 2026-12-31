@@ -1,0 +1,32 @@
+.mission21{margin-top:12px}
+.mission21 .cfsel{grid-template-columns:1.1fr 1fr 1fr 1.5fr}
+.mission21 .mission-intro{margin:16px 0 10px}
+.mission-kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.mission-kpi div{display:grid;gap:4px;background:#eef4f7;border-radius:8px;padding:14px}
+.mission-kpi b{font:700 clamp(20px,2.1vw,30px)/1.15 "Space Grotesk",Inter,sans-serif;letter-spacing:-.03em;color:#113953;font-variant-numeric:tabular-nums}
+.mission-kpi small{font-size:12px;color:#415e70}
+.mission-kpi small:first-child{font-size:13px;font-weight:700;color:#16675d}
+.mission21 p.mission-flag{background:#e3f5ed;color:#184b41;border-left:3px solid #198273;padding:12px 16px;margin:12px 0}
+.mission21 p.mission-flag.warn{background:#fff1d7;color:#754413;border-color:#c68636}
+.mission-chart{background:#102c43;color:#e4f2f7;padding:15px 20px 6px;border-radius:12px}
+.mission-chart .mission-header,.mission-value{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 16px}
+.mission-chart .mission-header h2{color:#fff;margin:0;font-size:20px}
+.mission-header select{background:#1c4059;color:white;border:1px solid #56748c;border-radius:5px;padding:6px;margin-left:10px;font:inherit}
+.mission-chart svg{display:block;max-width:100%;width:100%;max-height:285px}
+.mission-chart svg text{font:14px Inter,sans-serif;fill:#d0e1ea}
+.mission-value{font-size:14px;font-variant-numeric:tabular-nums;padding-top:9px;border-top:1px solid #39556b}
+.mission-value span{color:#63e0c1}.mission-value span:last-child{color:#edc77d}
+.mission-chart .cfslice input{accent-color:#69d4bc}
+.mission21 #m21Details details{padding:0 14px;background:white;border:1px solid #cbd8df;border-radius:8px;margin:12px 0}
+.mission21 #m21Details summary{padding:14px 0;font-weight:700;font-size:16px;cursor:pointer;color:#164663}
+.mission21 #m21Details p{font-size:14px;line-height:1.55}
+.mission21 #m21Details a:not(.outline){text-decoration:underline;text-underline-offset:3px}
+.mission21 #m21Details .cftable{margin-bottom:12px}
+@media(max-width:900px){.mission21 .cfsel,.mission-kpi{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:570px){.mission21 .cfsel{grid-template-columns:1fr}.mission-chart{padding:12px}.mission-chart svg text{font-size:20px}.mission-kpi div{padding:9px}.mission-kpi small{font-size:11px}.mission-kpi b{font-size:18px}.mission-value{font-size:12px}.mission-value strong{width:100%}.mission-header label{font-size:12px}.mission21 .cftable td,.mission21 .cftable th{padding:8px;font-size:12px}.mission21 .cftable td:first-child{white-space:normal;min-width:110px}}
+.mission21 select{appearance:auto;-webkit-appearance:menulist;cursor:pointer}
+.mission21 .mission-header label{display:flex;gap:10px;align-items:center}
+.mission21 .mission-header select{margin-left:0}
+.mission21 #m21Details{margin-top:20px}
+.mission21 #m21Details summary{display:list-item;list-style:disclosure-closed inside}
+.mission21 #m21Details details[open]>summary{list-style-type:disclosure-open}

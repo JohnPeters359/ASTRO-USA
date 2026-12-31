@@ -1,0 +1,83 @@
+﻿tag,zone,use,closest_m,blocked_m,exit_a,exit_b,review
+C-A3,C,Hygiene and laundry,13.0,29.5,C-X5B,C-X5A,Retain existing function and route. Verify clearances.
+C-A4,C,Wastewater collection,46.5,63.0,C-X5A,C-X5B,Retain existing function and route. Verify clearances.
+C-A5,C,Medical and exercise,13.0,29.5,C-X5A,C-X5B,"Medical priority. Suspend exercise for privacy, treatment or lost airflow."
+C-A6,C,"Power, air and controls",39.5,52.0,C-X5A,C-X5B,Retain existing function and route. Verify clearances.
+CQ-03,C,Crew quarters 5–6,13.0,29.5,C-X5A,C-X5B,Retain existing function and route. Verify clearances.
+ECL-01,C,Independent ECLSS,34.0,50.5,C-X5A,C-X5B,"Independent air equipment. Verify isolation, cooling, air monitoring and power."
+F-E01,E,Turnip greens,13.0,25.5,E-X1A,E-X3A,Retain existing function and route. Verify clearances.
+F-E02,E,Dry soybeans,18.5,31.0,E-X1A,E-X3A,Retain existing function and route. Verify clearances.
+F-E03,E,Dry soybeans,24.0,36.5,E-X1A,E-X3A,Retain existing function and route. Verify clearances.
+F-E04,E,White flour,29.5,42.0,E-X1A,E-X3A,Retain existing function and route. Verify clearances.
+F-E05,E,White rice,35.0,47.5,E-X1A,E-X3A,Retain existing function and route. Verify clearances.
+F-E06,E,Peanuts,40.5,53.0,E-X1B,E-X1A,Retain existing function and route. Verify clearances.
+F-E07,E,Peanuts,35.0,47.5,E-X1B,E-X3B,Retain existing function and route. Verify clearances.
+F-E08,E,Tomatoes,29.5,42.0,E-X1B,E-X3B,Retain existing function and route. Verify clearances.
+F-E09,E,Potatoes,24.0,36.5,E-X1B,E-X3B,Retain existing function and route. Verify clearances.
+F-E10,E,Dry soybeans,18.5,31.0,E-X1B,E-X3B,Retain existing function and route. Verify clearances.
+F-E11,E,White flour,13.0,25.5,E-X1B,E-X3B,Retain existing function and route. Verify clearances.
+F-E12,E,White rice,13.0,25.5,E-X1A,E-X3A,Retain existing function and route. Verify clearances.
+F-E13,E,White rice,18.5,31.0,E-X1A,E-X3A,Retain existing function and route. Verify clearances.
+F-E14,E,Peanuts,24.0,36.5,E-X1A,E-X3A,Retain existing function and route. Verify clearances.
+F-E15,E,Peanuts,29.5,42.0,E-X1A,E-X3A,Retain existing function and route. Verify clearances.
+F-E16,E,Potatoes,35.0,47.5,E-X1A,E-X3A,Retain existing function and route. Verify clearances.
+F-E17,E,Dry soybeans,40.5,53.0,E-X1B,E-X3B,Retain existing function and route. Verify clearances.
+F-E18,E,Dry soybeans,35.0,47.5,E-X1B,E-X3B,Retain existing function and route. Verify clearances.
+F-E19,E,White rice,29.5,42.0,E-X1B,E-X3B,Retain existing function and route. Verify clearances.
+F-E20,E,White rice,24.0,36.5,E-X1B,E-X3B,Retain existing function and route. Verify clearances.
+F-E21,E,Peanuts,18.5,31.0,E-X1B,E-X3B,Retain existing function and route. Verify clearances.
+F-E22,E,Peanuts,13.0,25.5,E-X1B,E-X3B,Retain existing function and route. Verify clearances.
+F-S01,S,White rice,13.0,25.5,S-X1A,S-X3A,Retain existing function and route. Verify clearances.
+F-S02,S,Peanuts,18.5,31.0,S-X1A,S-X3A,Retain existing function and route. Verify clearances.
+F-S03,S,Peanuts,24.0,36.5,S-X1A,S-X3A,Retain existing function and route. Verify clearances.
+F-S04,S,Turnip greens,29.5,42.0,S-X1A,S-X3A,Retain existing function and route. Verify clearances.
+F-S05,S,Dry soybeans,35.0,47.5,S-X1A,S-X3A,Retain existing function and route. Verify clearances.
+F-S06,S,Dry soybeans,40.5,53.0,S-X1B,S-X3B,Retain existing function and route. Verify clearances.
+F-S07,S,White flour,35.0,47.5,S-X1B,S-X3B,Retain existing function and route. Verify clearances.
+F-S08,S,White rice,29.5,42.0,S-X1B,S-X3B,Retain existing function and route. Verify clearances.
+F-S09,S,Peanuts,24.0,36.5,S-X1B,S-X3B,Retain existing function and route. Verify clearances.
+F-S10,S,Peanuts,18.5,31.0,S-X1B,S-X3B,Retain existing function and route. Verify clearances.
+F-S11,S,Tomatoes,13.0,25.5,S-X1B,S-X3B,Retain existing function and route. Verify clearances.
+F-S12,S,Dry soybeans,13.0,25.5,S-X1A,S-X3A,Retain existing function and route. Verify clearances.
+F-S13,S,Dry soybeans,18.5,31.0,S-X1A,S-X3A,Retain existing function and route. Verify clearances.
+F-S14,S,White flour,24.0,36.5,S-X1A,S-X3A,Retain existing function and route. Verify clearances.
+F-S15,S,White rice,29.5,42.0,S-X1A,S-X3A,Retain existing function and route. Verify clearances.
+F-S16,S,Peanuts,35.0,47.5,S-X3A,S-X3B,Retain existing function and route. Verify clearances.
+F-S17,S,Peanuts,40.5,53.0,S-X3B,S-X3A,Retain existing function and route. Verify clearances.
+F-S18,S,Peanuts,35.0,47.5,S-X3B,S-X3A,Retain existing function and route. Verify clearances.
+F-S19,S,Potatoes,29.5,42.0,S-X1B,S-X3B,Retain existing function and route. Verify clearances.
+F-S20,S,Dry soybeans,24.0,36.5,S-X1B,S-X3B,Retain existing function and route. Verify clearances.
+F-S21,S,White flour,18.5,31.0,S-X1B,S-X3B,Retain existing function and route. Verify clearances.
+F-S22,S,White rice,13.0,25.5,S-X1B,S-X3B,Retain existing function and route. Verify clearances.
+F-W01,W,White flour,13.0,25.5,W-X1A,W-X3A,Retain existing function and route. Verify clearances.
+F-W02,W,White rice,18.5,31.0,W-X1A,W-X3A,Retain existing function and route. Verify clearances.
+F-W03,W,Peanuts,24.0,36.5,W-X1A,W-X3A,Retain existing function and route. Verify clearances.
+F-W04,W,Peanuts,29.5,42.0,W-X1A,W-X3A,Retain existing function and route. Verify clearances.
+F-W05,W,Turnip greens,35.0,47.5,W-X1A,W-X3A,Retain existing function and route. Verify clearances.
+F-W06,W,Dry soybeans,40.5,53.0,W-X1A,W-X3A,Retain existing function and route. Verify clearances.
+F-W07,W,Dry soybeans,35.0,47.5,W-X1B,W-X3B,Retain existing function and route. Verify clearances.
+F-W08,W,White flour,29.5,42.0,W-X1B,W-X3B,Retain existing function and route. Verify clearances.
+F-W09,W,White rice,24.0,36.5,W-X1B,W-X3B,Retain existing function and route. Verify clearances.
+F-W10,W,Peanuts,18.5,31.0,W-X1B,W-X3B,Retain existing function and route. Verify clearances.
+F-W11,W,Peanuts,13.0,25.5,W-X1B,W-X3B,Retain existing function and route. Verify clearances.
+F-W12,W,Tomatoes,13.0,25.5,W-X1A,W-X3A,Retain existing function and route. Verify clearances.
+F-W13,W,Potatoes,18.5,31.0,W-X1A,W-X3A,Retain existing function and route. Verify clearances.
+F-W14,W,Dry soybeans,24.0,36.5,W-X1A,W-X3A,Retain existing function and route. Verify clearances.
+F-W15,W,White flour,29.5,42.0,W-X1A,W-X3A,Retain existing function and route. Verify clearances.
+F-W16,W,White rice,35.0,47.5,W-X3A,W-X3B,Retain existing function and route. Verify clearances.
+F-W17,W,White rice,40.5,53.0,W-X3A,W-X3B,Retain existing function and route. Verify clearances.
+F-W18,W,Peanuts,35.0,47.5,W-X3B,W-X3A,Retain existing function and route. Verify clearances.
+F-W19,W,Peanuts,29.5,42.0,W-X1B,W-X3B,Retain existing function and route. Verify clearances.
+F-W20,W,Potatoes,24.0,36.5,W-X1B,W-X3B,Retain existing function and route. Verify clearances.
+F-W21,W,Dry soybeans,18.5,31.0,W-X1B,W-X3B,Retain existing function and route. Verify clearances.
+F-W22,W,Dry soybeans,13.0,25.5,W-X1B,W-X3B,Retain existing function and route. Verify clearances.
+M-B8,C,Culinary mycoponics,46.5,63.0,C-X5B,C-X5A,Research only. Zero additional nutrition and gas credit.
+PK-01,C,Food inspection,13.0,29.5,C-X5B,C-X5A,Retain existing function and route. Verify clearances.
+PW-01,C,Clean water and reserves,52.0,64.5,C-X5B,C-X5A,Retain existing function and route. Verify clearances.
+U-A3,C,Crew quarters 1–2,18.5,31.0,C-X5B,C-X5A,Retain existing function and route. Verify clearances.
+U-A4,C,Crew quarters 3–4,18.5,31.0,C-X5A,C-X5B,Retain existing function and route. Verify clearances.
+U-A5,C,Research lab and repair,34.0,50.5,C-X5B,C-X5A,Science and maintenance on separate schedules. Check replacement space and contamination controls.
+U-A6,C,Crew terminal and supplies,39.5,52.0,C-X5B,C-X5A,Bookable quiet room at the crew terminal. Schedule supply access outside quiet use. Check acoustic separation.
+U-B4,C,Galley and dining,18.5,31.0,C-X5B,C-X5A,Retain existing function and route. Verify clearances.
+U-B5,C,Lounge and dry storage,18.5,31.0,C-X5A,C-X5B,Shared lounge and dry storage. Keep exit and inspection paths clear.
+WT-01,C,Water recovery and isolation,52.0,64.5,C-X5A,C-X5B,Retain existing function and route. Verify clearances.

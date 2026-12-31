@@ -13,9 +13,19 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The explorer is public. The source repository is private. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
+## Stage 21 · Six-person mission simulator
+
+**21 of 30 stages released.** [Simulate a mission](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/sim) · [Review report](primary-habitat/integration/ASTRO-USA_Mission21.pdf) · [459 cases](primary-habitat/integration/Mission-cases.csv) · [Methods and checks](tools/integration/README.md)
+
+Keep P11 at three wings of 22. The standard menu needs 65 bays to cover a lost bay, or 66 with every crop present in each wing. The 63-bay comparison saves 206 kWh/day in light but changes the menu, lowers choline and increases carbon feed. No shell or support change is proposed.
+
+For 90 days at Zucrow under 12 inches of cover, scheduled harvests deliver 113.0% of planned calories. After process demand the plants provide 99.55% of crew oxygen. Including modeled leakage drops coverage to 91.86%. The run requires 39.06 kg of oxygen makeup and 72.17 kg of CO₂ feed. Without supplemental carbon, harvest falls to 91.75% of menu energy and net oxygen to 87.38%. These estimates depend on unverified yields and recovery. Nutrition, safety and independent power remain open.
+
+Zucrow is a hypothetical preferred plot we would like to secure and build on. It is unconfirmed and unsecured. Stage 22 covers crew operations, responder access and discharge to grade.
+
 ## Stage 20 · Whole-assembly FEA and CFD
 
-**20 of 30 stages released.** [Whole assembly](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/whole) · [Assembly report](primary-habitat/flow/ASTRO-USA_Assembly20.pdf) · [Interactive airflow maps](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/flow) · [Seven-page review](primary-habitat/flow/ASTRO-USA_Airflow20.pdf) · [Calculations](primary-habitat/flow/Stage20-Review.zip) · [CAD air boundaries](primary-habitat/flow/P11-Flow-planes.zip) · [Methods and limits](tools/flow/README.md)
+[Whole assembly](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/whole) · [Assembly report](primary-habitat/flow/ASTRO-USA_Assembly20.pdf) · [Interactive airflow maps](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/flow) · [Seven-page review](primary-habitat/flow/ASTRO-USA_Airflow20.pdf) · [Calculations](primary-habitat/flow/Stage20-Review.zip) · [CAD air boundaries](primary-habitat/flow/P11-Flow-planes.zip) · [Methods and limits](tools/flow/README.md)
 
 The connected frame and airflow models share 269 zone IDs. The 73 structural cases include direct soil, panel, cleaner and pressure loads. Under a 36-inch wet cover the largest movement was 29.72 mm at the west tunnel. Two trial midpoint supports reduce the maximum to 21.48 mm, while raising the highest point reaction to 3.15 MN. In eight full 3D airflow runs, loss of west-wing drying brings four rice bays to the 22 °C saturation reference within six modeled minutes on both grids tested. Use these results for planning physical tests. The frame idealizes joints and the airflow solver omits condensation.
 
