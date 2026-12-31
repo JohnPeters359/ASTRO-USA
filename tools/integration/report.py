@@ -47,7 +47,7 @@ def start(i,title,sub):
     text(32,23,'CONCEPT REVIEW    /    30 DEC 2026     •     Zucrow unconfirmed   /   No approval for use',9,'m',gray)
     text(760,23,f'{i}  /  7',9,'m',teal,90,'r')
 def pill(x,y,t,v,n,fill=ice,w=174):
-    rect(x,y,w,76,fill);text(x+11,y+56,t,9,'m',gray,w-21);text(x+11,y+29,v,19,'h',ink,w-21);text(x+11,y+11,n,9.3,'r',gray,w-21)
+    rect(x,y,w,76,fill);text(x+11,y+56,t,9,'b',gray,w-21);text(x+11,y+29,v,19,'h',ink,w-21);text(x+11,y+11,n,9.3,'r',gray,w-21)
 def call(y,title,message,fill=mint):
     rect(32,y,728,64,fill)
     text(44,y+43,title,12,'b',teal if fill==mint else gold)
@@ -119,3 +119,10 @@ text(44,85,'Project Stages 11–20 and Stage 21 Methods.md  /  NASA OCHMO-TB-004
 for x,t,u in [(44,'Explore the 459 cases','https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/sim'),(290,'NASA crew gas reference','https://www.nasa.gov/wp-content/uploads/2023/12/ochmo-tb-004-carbon-dioxide.pdf'),(530,'NASA nutrition reference','https://ntrs.nasa.gov/citations/20205008306')]:
     text(x,68,t,10,'b',blue);c.linkURL(u,(x,64,x+180,80),relative=0)
 end();c.save()
+
+# Verify all glyphs in the rendered report, including chemical subscripts.
+import fitz
+with fitz.open(D/'ASTRO-USA_Mission21.pdf')as doc:
+    assert len(doc)==7
+    assert all(not any(q in p.get_text()for q in ('\x00','\ufffd'))for p in doc)
+    assert all(t in doc[0].get_text()for t in ('NET PLANT O₂','O₂ WITH LEAKS','CO₂ FEED'))
