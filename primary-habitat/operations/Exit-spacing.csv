@@ -1,0 +1,20 @@
+﻿Zone,A,B,Spacing m,Review
+C,C-X5A,C-X5B,30.0,Straight plan distance only. Fire separation and discharge unresolved.
+W,W-X3A,W-X3B,68.5,Straight plan distance only. Fire separation and discharge unresolved.
+W,W-X3A,W-X1A,25.0,Straight plan distance only. Fire separation and discharge unresolved.
+W,W-X3A,W-X1B,72.919,Straight plan distance only. Fire separation and discharge unresolved.
+W,W-X3B,W-X1A,72.919,Straight plan distance only. Fire separation and discharge unresolved.
+W,W-X3B,W-X1B,25.0,Straight plan distance only. Fire separation and discharge unresolved.
+W,W-X1A,W-X1B,68.5,Straight plan distance only. Fire separation and discharge unresolved.
+E,E-X1B,E-X1A,68.5,Straight plan distance only. Fire separation and discharge unresolved.
+E,E-X1B,E-X3B,25.0,Straight plan distance only. Fire separation and discharge unresolved.
+E,E-X1B,E-X3A,72.919,Straight plan distance only. Fire separation and discharge unresolved.
+E,E-X1A,E-X3B,72.919,Straight plan distance only. Fire separation and discharge unresolved.
+E,E-X1A,E-X3A,25.0,Straight plan distance only. Fire separation and discharge unresolved.
+E,E-X3B,E-X3A,68.5,Straight plan distance only. Fire separation and discharge unresolved.
+S,S-X3B,S-X1B,25.0,Straight plan distance only. Fire separation and discharge unresolved.
+S,S-X3B,S-X3A,68.5,Straight plan distance only. Fire separation and discharge unresolved.
+S,S-X3B,S-X1A,72.919,Straight plan distance only. Fire separation and discharge unresolved.
+S,S-X1B,S-X3A,72.919,Straight plan distance only. Fire separation and discharge unresolved.
+S,S-X1B,S-X1A,68.5,Straight plan distance only. Fire separation and discharge unresolved.
+S,S-X3A,S-X1A,25.0,Straight plan distance only. Fire separation and discharge unresolved.

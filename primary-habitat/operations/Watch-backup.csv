@@ -1,0 +1,16 @@
+﻿Other continuous kW,Hours,Device kW,AC source kW,AC energy kWh,Indicative nameplate kWh,Limit
+0,1,6.3336,6.7378,6.738,14.591,Separate planning comparison only. No critical bank credit. Verify real loads and transfer.
+0,4,6.3336,6.7378,26.951,58.364,Separate planning comparison only. No critical bank credit. Verify real loads and transfer.
+0,8,6.3336,6.7378,53.903,116.728,Separate planning comparison only. No critical bank credit. Verify real loads and transfer.
+0,24,6.3336,6.7378,161.708,350.184,Separate planning comparison only. No critical bank credit. Verify real loads and transfer.
+0,72,6.3336,6.7378,485.123,1050.553,Separate planning comparison only. No critical bank credit. Verify real loads and transfer.
+2,1,8.3336,8.8655,8.865,19.199,Separate planning comparison only. No critical bank credit. Verify real loads and transfer.
+2,4,8.3336,8.8655,35.462,76.794,Separate planning comparison only. No critical bank credit. Verify real loads and transfer.
+2,8,8.3336,8.8655,70.924,153.588,Separate planning comparison only. No critical bank credit. Verify real loads and transfer.
+2,24,8.3336,8.8655,212.772,460.765,Separate planning comparison only. No critical bank credit. Verify real loads and transfer.
+2,72,8.3336,8.8655,638.315,1382.295,Separate planning comparison only. No critical bank credit. Verify real loads and transfer.
+5,1,11.3336,12.057,12.057,26.11,Separate planning comparison only. No critical bank credit. Verify real loads and transfer.
+5,4,11.3336,12.057,48.228,104.439,Separate planning comparison only. No critical bank credit. Verify real loads and transfer.
+5,8,11.3336,12.057,96.456,208.879,Separate planning comparison only. No critical bank credit. Verify real loads and transfer.
+5,24,11.3336,12.057,289.367,626.636,Separate planning comparison only. No critical bank credit. Verify real loads and transfer.
+5,72,11.3336,12.057,868.102,1879.908,Separate planning comparison only. No critical bank credit. Verify real loads and transfer.

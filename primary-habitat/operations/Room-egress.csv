@@ -1,0 +1,83 @@
+﻿Room,Zone,Use,Closest,Base m,Lost segment,Alternate,Blocked m,Added m,Closest landing lost then,Landing lost m,Pair separation m,Junction loss maximum finite m,Junction losses with no local path,Grade
+C-A3,C,Hygiene and laundry,C-X5A,13.0,29,C-X5B,29.5,16.5,C-X5B,29.5,30.0,29.5,0,Open beyond threshold
+C-A4,C,Wastewater collection,C-X5A,46.5,29,C-X5B,63.0,16.5,C-X5B,63.0,30.0,63.0,0,Open beyond threshold
+C-A5,C,Medical and exercise,C-X5A,13.0,29,C-X5B,29.5,16.5,C-X5B,29.5,30.0,29.5,0,Open beyond threshold
+C-A6,C,"Power, air and controls",C-X5A,39.5,188,C-X5A,52.0,12.5,C-X5B,45.0,30.0,52.0,0,Open beyond threshold
+CQ-03,C,Crew quarters 5–6,C-X5B,13.0,30,C-X5A,29.5,16.5,C-X5A,29.5,30.0,29.5,0,Open beyond threshold
+ECL-01,C,Independent ECLSS,C-X5A,34.0,29,C-X5B,50.5,16.5,C-X5B,50.5,30.0,50.5,0,Open beyond threshold
+F-E01,E,Turnip greens,E-X1A,13.0,93,E-X1A,25.5,12.5,E-X3A,25.5,25.0,25.5,0,Open beyond threshold
+F-E02,E,Dry soybeans,E-X1A,18.5,93,E-X1A,31.0,12.5,E-X3A,31.0,25.0,31.0,0,Open beyond threshold
+F-E03,E,Dry soybeans,E-X1A,24.0,93,E-X1A,36.5,12.5,E-X3A,36.5,25.0,36.5,0,Open beyond threshold
+F-E04,E,White flour,E-X1A,29.5,93,E-X1A,42.0,12.5,E-X3A,42.0,25.0,42.0,0,Open beyond threshold
+F-E05,E,White rice,E-X1A,35.0,201,E-X1A,47.5,12.5,E-X1B,46.0,25.0,47.5,0,Open beyond threshold
+F-E06,E,Peanuts,E-X1B,40.5,203,E-X1B,53.0,12.5,E-X1A,40.5,68.5,53.0,0,Open beyond threshold
+F-E07,E,Peanuts,E-X1B,35.0,205,E-X1B,47.5,12.5,E-X1A,46.0,25.0,47.5,0,Open beyond threshold
+F-E08,E,Tomatoes,E-X1B,29.5,101,E-X1B,42.0,12.5,E-X3B,42.0,25.0,42.0,0,Open beyond threshold
+F-E09,E,Potatoes,E-X1B,24.0,102,E-X1B,36.5,12.5,E-X3B,36.5,25.0,36.5,0,Open beyond threshold
+F-E10,E,Dry soybeans,E-X1B,18.5,103,E-X1B,31.0,12.5,E-X3B,31.0,25.0,31.0,0,Open beyond threshold
+F-E11,E,White flour,E-X1B,13.0,104,E-X1B,25.5,12.5,E-X3B,25.5,25.0,25.5,0,Open beyond threshold
+F-E12,E,White rice,E-X3A,13.0,119,E-X1A,25.5,12.5,E-X1A,25.5,25.0,25.5,0,Open beyond threshold
+F-E13,E,White rice,E-X3A,18.5,119,E-X1A,31.0,12.5,E-X1A,31.0,25.0,31.0,0,Open beyond threshold
+F-E14,E,Peanuts,E-X3A,24.0,119,E-X1A,36.5,12.5,E-X1A,36.5,25.0,36.5,0,Open beyond threshold
+F-E15,E,Peanuts,E-X3A,29.5,119,E-X1A,42.0,12.5,E-X1A,42.0,25.0,42.0,0,Open beyond threshold
+F-E16,E,Potatoes,E-X3A,35.0,224,E-X1A,47.5,12.5,E-X3B,46.0,25.0,47.5,0,Open beyond threshold
+F-E17,E,Dry soybeans,E-X3B,40.5,226,E-X1B,53.0,12.5,E-X3A,40.5,25.0,53.0,0,Open beyond threshold
+F-E18,E,Dry soybeans,E-X3B,35.0,228,E-X1B,47.5,12.5,E-X3A,46.0,25.0,47.5,0,Open beyond threshold
+F-E19,E,White rice,E-X3B,29.5,127,E-X1B,42.0,12.5,E-X1B,42.0,25.0,42.0,0,Open beyond threshold
+F-E20,E,White rice,E-X3B,24.0,128,E-X1B,36.5,12.5,E-X1B,36.5,25.0,36.5,0,Open beyond threshold
+F-E21,E,Peanuts,E-X3B,18.5,129,E-X1B,31.0,12.5,E-X1B,31.0,25.0,31.0,0,Open beyond threshold
+F-E22,E,Peanuts,E-X3B,13.0,130,E-X1B,25.5,12.5,E-X1B,25.5,25.0,25.5,0,Open beyond threshold
+F-S01,S,White rice,S-X1A,13.0,137,S-X3A,25.5,12.5,S-X3A,25.5,25.0,25.5,0,Open beyond threshold
+F-S02,S,Peanuts,S-X1A,18.5,137,S-X3A,31.0,12.5,S-X3A,31.0,25.0,31.0,0,Open beyond threshold
+F-S03,S,Peanuts,S-X1A,24.0,137,S-X3A,36.5,12.5,S-X3A,36.5,25.0,36.5,0,Open beyond threshold
+F-S04,S,Turnip greens,S-X1A,29.5,137,S-X3A,42.0,12.5,S-X3A,42.0,25.0,42.0,0,Open beyond threshold
+F-S05,S,Dry soybeans,S-X1A,35.0,245,S-X3A,47.5,12.5,S-X1B,46.0,25.0,47.5,0,Open beyond threshold
+F-S06,S,Dry soybeans,S-X1B,40.5,247,S-X3B,53.0,12.5,S-X1A,40.5,25.0,53.0,0,Open beyond threshold
+F-S07,S,White flour,S-X1B,35.0,249,S-X3B,47.5,12.5,S-X1A,46.0,25.0,47.5,0,Open beyond threshold
+F-S08,S,White rice,S-X1B,29.5,145,S-X3B,42.0,12.5,S-X3B,42.0,25.0,42.0,0,Open beyond threshold
+F-S09,S,Peanuts,S-X1B,24.0,146,S-X3B,36.5,12.5,S-X3B,36.5,25.0,36.5,0,Open beyond threshold
+F-S10,S,Peanuts,S-X1B,18.5,147,S-X3B,31.0,12.5,S-X3B,31.0,25.0,31.0,0,Open beyond threshold
+F-S11,S,Tomatoes,S-X1B,13.0,148,S-X3B,25.5,12.5,S-X3B,25.5,25.0,25.5,0,Open beyond threshold
+F-S12,S,Dry soybeans,S-X3A,13.0,163,S-X3A,25.5,12.5,S-X1A,25.5,25.0,25.5,0,Open beyond threshold
+F-S13,S,Dry soybeans,S-X3A,18.5,163,S-X3A,31.0,12.5,S-X1A,31.0,25.0,31.0,0,Open beyond threshold
+F-S14,S,White flour,S-X3A,24.0,163,S-X3A,36.5,12.5,S-X1A,36.5,25.0,36.5,0,Open beyond threshold
+F-S15,S,White rice,S-X3A,29.5,163,S-X3A,42.0,12.5,S-X1A,42.0,25.0,42.0,0,Open beyond threshold
+F-S16,S,Peanuts,S-X3A,35.0,268,S-X3A,47.5,12.5,S-X3B,46.0,68.5,47.5,0,Open beyond threshold
+F-S17,S,Peanuts,S-X3B,40.5,270,S-X3B,53.0,12.5,S-X3A,40.5,68.5,53.0,0,Open beyond threshold
+F-S18,S,Peanuts,S-X3B,35.0,272,S-X3B,47.5,12.5,S-X3A,46.0,68.5,47.5,0,Open beyond threshold
+F-S19,S,Potatoes,S-X3B,29.5,171,S-X3B,42.0,12.5,S-X1B,42.0,25.0,42.0,0,Open beyond threshold
+F-S20,S,Dry soybeans,S-X3B,24.0,172,S-X3B,36.5,12.5,S-X1B,36.5,25.0,36.5,0,Open beyond threshold
+F-S21,S,White flour,S-X3B,18.5,173,S-X3B,31.0,12.5,S-X1B,31.0,25.0,31.0,0,Open beyond threshold
+F-S22,S,White rice,S-X3B,13.0,174,S-X3B,25.5,12.5,S-X1B,25.5,25.0,25.5,0,Open beyond threshold
+F-W01,W,White flour,W-X1A,13.0,49,W-X3A,25.5,12.5,W-X3A,25.5,25.0,25.5,0,Open beyond threshold
+F-W02,W,White rice,W-X1A,18.5,49,W-X3A,31.0,12.5,W-X3A,31.0,25.0,31.0,0,Open beyond threshold
+F-W03,W,Peanuts,W-X1A,24.0,49,W-X3A,36.5,12.5,W-X3A,36.5,25.0,36.5,0,Open beyond threshold
+F-W04,W,Peanuts,W-X1A,29.5,49,W-X3A,42.0,12.5,W-X3A,42.0,25.0,42.0,0,Open beyond threshold
+F-W05,W,Turnip greens,W-X1A,35.0,289,W-X3A,47.5,12.5,W-X1B,46.0,25.0,47.5,0,Open beyond threshold
+F-W06,W,Dry soybeans,W-X1A,40.5,291,W-X3A,53.0,12.5,W-X1B,40.5,25.0,53.0,0,Open beyond threshold
+F-W07,W,Dry soybeans,W-X1B,35.0,293,W-X3B,47.5,12.5,W-X1A,46.0,25.0,47.5,0,Open beyond threshold
+F-W08,W,White flour,W-X1B,29.5,57,W-X3B,42.0,12.5,W-X3B,42.0,25.0,42.0,0,Open beyond threshold
+F-W09,W,White rice,W-X1B,24.0,58,W-X3B,36.5,12.5,W-X3B,36.5,25.0,36.5,0,Open beyond threshold
+F-W10,W,Peanuts,W-X1B,18.5,59,W-X3B,31.0,12.5,W-X3B,31.0,25.0,31.0,0,Open beyond threshold
+F-W11,W,Peanuts,W-X1B,13.0,60,W-X3B,25.5,12.5,W-X3B,25.5,25.0,25.5,0,Open beyond threshold
+F-W12,W,Tomatoes,W-X3A,13.0,75,W-X3A,25.5,12.5,W-X1A,25.5,25.0,25.5,0,Open beyond threshold
+F-W13,W,Potatoes,W-X3A,18.5,75,W-X3A,31.0,12.5,W-X1A,31.0,25.0,31.0,0,Open beyond threshold
+F-W14,W,Dry soybeans,W-X3A,24.0,75,W-X3A,36.5,12.5,W-X1A,36.5,25.0,36.5,0,Open beyond threshold
+F-W15,W,White flour,W-X3A,29.5,75,W-X3A,42.0,12.5,W-X1A,42.0,25.0,42.0,0,Open beyond threshold
+F-W16,W,White rice,W-X3A,35.0,312,W-X3A,47.5,12.5,W-X3B,46.0,68.5,47.5,0,Open beyond threshold
+F-W17,W,White rice,W-X3A,40.5,314,W-X3A,53.0,12.5,W-X3B,40.5,68.5,53.0,0,Open beyond threshold
+F-W18,W,Peanuts,W-X3B,35.0,316,W-X3B,47.5,12.5,W-X3A,46.0,68.5,47.5,0,Open beyond threshold
+F-W19,W,Peanuts,W-X3B,29.5,83,W-X3B,42.0,12.5,W-X1B,42.0,25.0,42.0,0,Open beyond threshold
+F-W20,W,Potatoes,W-X3B,24.0,84,W-X3B,36.5,12.5,W-X1B,36.5,25.0,36.5,0,Open beyond threshold
+F-W21,W,Dry soybeans,W-X3B,18.5,85,W-X3B,31.0,12.5,W-X1B,31.0,25.0,31.0,0,Open beyond threshold
+F-W22,W,Dry soybeans,W-X3B,13.0,86,W-X3B,25.5,12.5,W-X1B,25.5,25.0,25.5,0,Open beyond threshold
+M-B8,C,Culinary mycoponics,C-X5B,46.5,30,C-X5A,63.0,16.5,C-X5A,63.0,30.0,63.0,0,Open beyond threshold
+PK-01,C,Food inspection,C-X5B,13.0,30,C-X5A,29.5,16.5,C-X5A,29.5,30.0,29.5,0,Open beyond threshold
+PW-01,C,Clean water and reserves,C-X5B,52.0,330,C-X5B,64.5,12.5,C-X5A,57.5,30.0,64.5,0,Open beyond threshold
+U-A3,C,Crew quarters 1–2,C-X5A,18.5,331,C-X5A,31.0,12.5,C-X5B,24.0,30.0,31.0,0,Open beyond threshold
+U-A4,C,Crew quarters 3–4,C-X5B,18.5,333,C-X5B,31.0,12.5,C-X5A,24.0,30.0,31.0,0,Open beyond threshold
+U-A5,C,Research lab and repair,C-X5B,34.0,30,C-X5A,50.5,16.5,C-X5A,50.5,30.0,50.5,0,Open beyond threshold
+U-A6,C,Crew terminal and supplies,C-X5B,39.5,338,C-X5B,52.0,12.5,C-X5A,45.0,30.0,52.0,0,Open beyond threshold
+U-B4,C,Galley and dining,C-X5B,18.5,340,C-X5B,31.0,12.5,C-X5A,24.0,30.0,31.0,0,Open beyond threshold
+U-B5,C,Lounge and dry storage,C-X5A,18.5,342,C-X5A,31.0,12.5,C-X5B,24.0,30.0,31.0,0,Open beyond threshold
+WT-01,C,Water recovery and isolation,C-X5A,52.0,344,C-X5A,64.5,12.5,C-X5B,57.5,30.0,64.5,0,Open beyond threshold

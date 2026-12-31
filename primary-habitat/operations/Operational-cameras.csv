@@ -1,0 +1,113 @@
+﻿ID,Station,Subject,View,Target,Group,Origin,Ground,Audio,Recording,Condition
+CAM-01,HUB,Hub junction,Inside,"Toward +Y travel, crop to junction",Core,P09,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-02,U-B4,Commons,Inside,Fixed on galley equipment only,Core,P09,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-03,U-A5,Lab,Inside,Bench equipment only,Core,P09,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-04,F-W01,West farm · F-W01,Inside,Plant rack face,West farm,P09,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-05,C-A6,Utilities,Inside,"Equipment aisle, hide displays",Core,P09,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-06,AL,Entry,Inside,Outer threshold only. Mask the changing area.,Lock and rover,P09,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-07,W-X3A,Exit W-X3A,Outside,Inward to landing only,Landings,P09,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-08,E-X3B,Exit E-X3B,Outside,Inward to landing only,Landings,P09,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-09,C-X5A,Exit C-X5A,Outside,Inward to landing only,Landings,P09,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-10,C-X5B,Exit C-X5B,Outside,Inward to landing only,Landings,P09,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-11,DOCK,Rover interface,Outside,"Outside facing sleeve, no inward view",Lock and rover,P09,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-12,Y,Crew field,Outside,Work cell boundary only,Yard and control,P09,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-13,RV,Rover course,Outside,Staging strip only,Lock and rover,P09,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-14,PV1,PV 1,Outside,Local service point,Solar,P09,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-15,PV2,PV 2,Outside,Local service point,Solar,P09,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-16,F-W02,F-W02 · White rice,Inside,Rack face and spill tray only,West farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-17,F-W03,F-W03 · Peanuts,Inside,Rack face and spill tray only,West farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-18,F-W04,F-W04 · Peanuts,Inside,Rack face and spill tray only,West farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-19,F-W05,F-W05 · Turnip greens,Inside,Rack face and spill tray only,West farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-20,F-W06,F-W06 · Dry soybeans,Inside,Rack face and spill tray only,West farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-21,F-W07,F-W07 · Dry soybeans,Inside,Rack face and spill tray only,West farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-22,F-W08,F-W08 · White flour,Inside,Rack face and spill tray only,West farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-23,F-W09,F-W09 · White rice,Inside,Rack face and spill tray only,West farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-24,F-W10,F-W10 · Peanuts,Inside,Rack face and spill tray only,West farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-25,F-W11,F-W11 · Peanuts,Inside,Rack face and spill tray only,West farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-26,F-W12,F-W12 · Tomatoes,Inside,Rack face and spill tray only,West farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-27,F-W13,F-W13 · Potatoes,Inside,Rack face and spill tray only,West farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-28,F-W14,F-W14 · Dry soybeans,Inside,Rack face and spill tray only,West farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-29,F-W15,F-W15 · White flour,Inside,Rack face and spill tray only,West farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-30,F-W16,F-W16 · White rice,Inside,Rack face and spill tray only,West farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-31,F-W17,F-W17 · White rice,Inside,Rack face and spill tray only,West farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-32,F-W18,F-W18 · Peanuts,Inside,Rack face and spill tray only,West farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-33,F-W19,F-W19 · Peanuts,Inside,Rack face and spill tray only,West farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-34,F-W20,F-W20 · Potatoes,Inside,Rack face and spill tray only,West farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-35,F-W21,F-W21 · Dry soybeans,Inside,Rack face and spill tray only,West farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-36,F-W22,F-W22 · Dry soybeans,Inside,Rack face and spill tray only,West farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-37,F-E01,F-E01 · Turnip greens,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-38,F-E02,F-E02 · Dry soybeans,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-39,F-E03,F-E03 · Dry soybeans,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-40,F-E04,F-E04 · White flour,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-41,F-E05,F-E05 · White rice,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-42,F-E06,F-E06 · Peanuts,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-43,F-E07,F-E07 · Peanuts,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-44,F-E08,F-E08 · Tomatoes,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-45,F-E09,F-E09 · Potatoes,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-46,F-E10,F-E10 · Dry soybeans,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-47,F-E11,F-E11 · White flour,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-48,F-E12,F-E12 · White rice,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-49,F-E13,F-E13 · White rice,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-50,F-E14,F-E14 · Peanuts,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-51,F-E15,F-E15 · Peanuts,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-52,F-E16,F-E16 · Potatoes,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-53,F-E17,F-E17 · Dry soybeans,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-54,F-E18,F-E18 · Dry soybeans,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-55,F-E19,F-E19 · White rice,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-56,F-E20,F-E20 · White rice,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-57,F-E21,F-E21 · Peanuts,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-58,F-E22,F-E22 · Peanuts,Inside,Rack face and spill tray only,East farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-59,F-S01,F-S01 · White rice,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-60,F-S02,F-S02 · Peanuts,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-61,F-S03,F-S03 · Peanuts,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-62,F-S04,F-S04 · Turnip greens,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-63,F-S05,F-S05 · Dry soybeans,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-64,F-S06,F-S06 · Dry soybeans,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-65,F-S07,F-S07 · White flour,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-66,F-S08,F-S08 · White rice,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-67,F-S09,F-S09 · Peanuts,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-68,F-S10,F-S10 · Peanuts,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-69,F-S11,F-S11 · Tomatoes,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-70,F-S12,F-S12 · Dry soybeans,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-71,F-S13,F-S13 · Dry soybeans,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-72,F-S14,F-S14 · White flour,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-73,F-S15,F-S15 · White rice,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-74,F-S16,F-S16 · Peanuts,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-75,F-S17,F-S17 · Peanuts,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-76,F-S18,F-S18 · Peanuts,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-77,F-S19,F-S19 · Potatoes,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-78,F-S20,F-S20 · Dry soybeans,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-79,F-S21,F-S21 · White flour,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-80,F-S22,F-S22 · White rice,Inside,Rack face and spill tray only,South farm,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-81,W-X1A,Exit W-X1A,Outside,Landing and outward approach,Landings,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-82,W-X1B,Exit W-X1B,Outside,Landing and outward approach,Landings,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-83,W-X3B,Exit W-X3B,Outside,Landing and outward approach,Landings,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-84,E-X1A,Exit E-X1A,Outside,Landing and outward approach,Landings,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-85,E-X1B,Exit E-X1B,Outside,Landing and outward approach,Landings,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-86,E-X3A,Exit E-X3A,Outside,Landing and outward approach,Landings,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-87,S-X1A,Exit S-X1A,Outside,Landing and outward approach,Landings,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-88,S-X1B,Exit S-X1B,Outside,Landing and outward approach,Landings,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-89,S-X3A,Exit S-X3A,Outside,Landing and outward approach,Landings,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-90,S-X3B,Exit S-X3B,Outside,Landing and outward approach,Landings,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-91,TN-W,West tunnel,Inside,Travel lane only. Mask door interiors.,Tunnels,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-92,TN-E,East tunnel,Inside,Travel lane only. Mask door interiors.,Tunnels,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-93,TN-S,South tunnel,Inside,Travel lane only. Mask door interiors.,Tunnels,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-94,TN-N,North tunnel,Inside,Travel lane only. Mask door interiors.,Tunnels,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-95,ECL-01,Independent ECLSS,Inside,"Equipment only. No displays, labels or adjacent doorways.",Core,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-96,PW-01,Clean water and reserves,Inside,"Equipment only. No displays, labels or adjacent doorways.",Core,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-97,WT-01,Water recovery and isolation,Inside,"Equipment only. No displays, labels or adjacent doorways.",Core,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-98,C-A4,Wastewater collection,Inside,"Equipment only. No displays, labels or adjacent doorways.",Core,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-99,PK-01,Food inspection,Inside,"Equipment only. No displays, labels or adjacent doorways.",Core,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-100,M-B8,Culinary mycoponics,Inside,"Equipment only. No displays, labels or adjacent doorways.",Core,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-101,EVA,EVA portal,Outside,Exterior landing looking away from the chamber,Lock and rover,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-102,RAMP,EVA ramp toe,Outside,Last flight and lower landing,Lock and rover,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-103,N,Rover approach,Outside,Dock alignment lane only,Lock and rover,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-104,L,Response lane,Outside,Emergency access strip,Yard and control,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-105,MC,Mission Control,Outside,Exterior entrance only,Yard and control,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-106,MA,Control apron,Outside,Response staging only,Yard and control,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-107,T,Transfer corridor,Outside,PV access lane,Solar,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-108,RF-W,Roof PV W,Outside,Panel field and cleaner travel. Covered option only.,Solar,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-109,RF-E,Roof PV E,Outside,Panel field and cleaner travel. Covered option only.,Solar,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-110,RF-S,Roof PV S,Outside,Panel field and cleaner travel. Covered option only.,Solar,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-111,RF-IW,Roof PV IW,Outside,Panel field and cleaner travel. Covered option only.,Solar,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.
+CAM-112,RF-IE,Roof PV IE,Outside,Panel field and cleaner travel. Covered option only.,Solar,Stage 22,Read-only on link,Disabled,Disabled,Simulated only. Verify fixed masks and visibility with doors open and closed.

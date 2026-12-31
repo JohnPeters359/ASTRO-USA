@@ -229,13 +229,13 @@ const MISSION = {
  "Control_equipment": [
   [
    "MC01",
-   "Interior cameras",
-   "6",
+   "Fixed operational cameras",
+   "112",
    "each",
    "Build",
    "Q19 Q37",
-   "One visible fixed PoE unit each at H, B, C, G, D and E. Audio disabled. Provide local indication.",
-   "Verify fields of view with doors open before each mission. Test blackout and lens condition.",
+   "See Operational-cameras.csv. Continuous read-only access for Mission Control when linked, no crew approval. No audio or recording. Exclude all private areas.",
+   "Witness masks, lens condition, link loss and automatic return. Keep physical systems separate from the public simulation.",
    "",
    ""
   ],
@@ -254,31 +254,31 @@ const MISSION = {
   [
    "MC03",
    "Mount, backing, strain relief and cover",
-   "6",
+   "112",
    "sets",
    "Build",
    "Q19 Q37",
-   "One tamper-evident assembly per camera. Review moisture and vibration in G and D.",
+   "One secured assembly per fixed view. Check vibration, moisture, temperature and exposure at each location.",
    "Inspect fasteners, covers and labels at turnover.",
    "",
    ""
   ],
   [
    "MC04",
-   "Visible camera state and local inhibit",
-   "6",
+   "Camera state indicator and fixed privacy masks",
+   "112",
    "sets",
    "Build",
    "Q19 Q37",
-   "One linked indicator and privacy control per view. Use physical isolation where required.",
-   "Witness local inhibit and fail-closed state under link failure.",
+   "Visible state for each camera. Use fixed fields and physical masking. Reserve maintenance isolation for qualified service.",
+   "Check with doors open and shut. Blank on lost signal. Restore automatically when the link returns.",
    "",
    ""
   ],
   [
    "MC05",
    "Wired camera drops",
-   "6",
+   "112",
    "runs",
    "Build",
    "Q19 Q37",
@@ -289,12 +289,12 @@ const MISSION = {
   ],
   [
    "MC06",
-   "Managed network switch",
+   "Distributed managed switching",
    "1",
-   "each",
+   "lot",
    "Build",
    "Q19 Q37",
-   "Habitat rack. Allow six camera PoE ports, gateway and uplink plus spare ports. Verify port and PoE budgets.",
+   "Allow 112 camera connections with independent uplinks and spare capacity. Check powered ports, fiber distances and fault domains. Refer to Video-budget.csv.",
    "Keep configuration backup, test outage behavior and approve updates.",
    "",
    ""
@@ -306,7 +306,7 @@ const MISSION = {
    "each",
    "Build",
    "Q15 Q33",
-   "Habitat rack. Read-only mirror of time-tagged values plus approved camera relay. Default recording off.",
+   "Time-tagged read-only mirror and authenticated operational video relay. No approval prompt. Exclude public access, audio and recording.",
    "Verify time sync, restart, viewer permissions and stale-data behavior.",
    "",
    ""
@@ -325,25 +325,25 @@ const MISSION = {
   ],
   [
    "MC09",
-   "Recessed virtual windows",
+   "Recessed virtual windows · early paired study",
    "2",
    "assemblies",
    "Build",
    "Q15 Q33",
-   "Two matched displays inboard of the opaque end wall. Include trim, baffle, removable service cassette, mechanical retention, ventilation and cable access per unit. Share the synchronized player and blackout control once.",
+   "Historical two-screen test only. P11 has one display in each of three cabins. Reconcile in the Stage 23 bill before pricing.",
    "Meter both displays and player. Check temperatures, service access, sightlines, matched scale, manual blackout, independent alarm operation and scene indication.",
    "",
    ""
   ],
   [
    "MC10",
-   "Sensor channels for the demo",
-   "12",
-   "channels",
+   "P11 register integration",
+   "1",
+   "lot",
    "Build",
    "Q15 Q33",
-   "H pressure and O2, B CO2 and RH, A C G D E air temperature, G RH, D tank level and power. Count channels separately from instruments.",
-   "Replace this allowance with the tagged stage 8 instrument BOM, including calibration and spares.",
+   "Reconcile 3,987 tags against the device register once. The 12 pinned readings are a subset. Avoid duplicate camera and equipment costs.",
+   "Qualify each measurement, status channel, backup and calibration procedure separately.",
    "",
    ""
   ],
@@ -414,7 +414,7 @@ const MISSION = {
    "set",
    "Build",
    "Q19 Q37",
-   "One multiview display with six tiles, mount, video decoder and cabling.",
+   "Selectable four-view display and full-screen inspection of any of 112 channels. Include decoder, cabling and mounting.",
    "Review simultaneous viewing and positive loss-of-signal notice.",
    "",
    ""
@@ -498,7 +498,7 @@ const MISSION = {
    "year",
    "Annual",
    "Q40 Q49",
-   "Roster by occupied seat-hours, mission days, handovers, relief and professional coverage.",
+   "Two occupied ground seats around the clock with three 15-minute handovers per day. Add breaks, relief, field and incident response.",
    "Retain paid supervision. Credit only authorized student shifts.",
    "",
    ""
@@ -1103,7 +1103,7 @@ const MISSION = {
    "Responder access and fire",
    "All",
    "04 06 13",
-   "P11 retains 14 perimeter landings and removes both interior pockets. The longest remaining core path with a blocked segment is 64.5 m to a threshold. The EVA ramp has no independent emergency exit credit. Discharge to grade requires review.",
+   "P11 retains 14 perimeter landings and removes both interior pockets. The longest remaining core path with a blocked segment is 64.5 m to a threshold. The EVA ramp has no independent emergency exit credit. Discharge to grade requires review. Stage 22 checked 29,766 single segment cuts. Two pairs of candidate ramp footprints overlap. No exit is verified to grade.",
    "Provide independent escape and assisted rescue with a primary route obstructed. Get hazard-specific prevention, detection, suppression, egress and emergency lighting approved. Witness a power-loss drill.",
    "Safety",
    "T22 T24 T34",
@@ -1224,33 +1224,33 @@ const MISSION = {
    "Sensors and timebase",
    "All",
    "07 08",
-   "Demo channels have synthetic values. The drawing omits physical tags.",
+   "Stage 22 maps 3,987 tags at 122 stations. The twelve pinned signals and register readouts are simulated. Installation, calibration, timing and independent checks remain open.",
    "Assign a tag, unit, location, accuracy, calibration interval, independent check, latency and failure state to each point. Demonstrate stale-data flags on both terminals.",
    "Software",
    "T06 T24",
-   "8"
+   "8 22"
   ],
   [
    "R22",
    "Ground Mission Control",
    "Earth",
    "07 08 14",
-   "Allow a separate two-seat room outside the habitat with a monitored data link.",
+   "Two seats per watch across three shifts require 49.5 person-hours daily including handovers, before relief and field response. Mission Control can view all 112 simulated operational cameras on a working link at any hour without crew approval. Exclude private areas. Audio and recording remain off.",
    "Confirm an approved room, operator roster, equipment and replacement costs. Witness privacy masking, camera outage, link failure, backup voice and display recovery with no loss of local controls.",
    "Operations",
    "T24 T25 T30",
-   "8 9"
+   "8 9 22"
   ],
   [
    "R23",
    "Crew authority",
    "All",
    "07 14",
-   "A crew terminal shares synthetic telemetry with the ground desk.",
+   "A crew terminal shares synthetic telemetry with the ground desk. Ground video is read-only and automatically resumes after recovery. Lighting changes retain crew approval. Local safety controls remain independent.",
    "Prove local access, independent annunciation and manual control under network loss. Confirm delayed ground messages cannot override local safety decisions. Log mode, source time and acknowledgment.",
    "Software",
    "T24",
-   "9"
+   "9 22"
   ],
   [
    "R24",
@@ -1367,7 +1367,7 @@ const MISSION = {
    "Suit and mobility",
    "All",
    "04 08",
-   "Analog suit and two-person electric rover are proposed.",
+   "Analog suit and two-person electric rover are proposed. The rover sleeve and EVA ramp share the lock. Verify protected separation and assisted transfer, including the narrow vehicle lane offset.",
    "Separate mobility and thermal trials from static docking and vehicle tests. Document independent recovery, approvals, training, service and operating cost.",
    "Operations",
    "T22 T29 T34",
@@ -1378,7 +1378,7 @@ const MISSION = {
    "Reduced gravity yard",
    "Earth",
    "07 08",
-   "P05 reserves 50 × 60 m for a separate terrain yard. Stage 19 screens one 15 × 10 m inert test cell. No design or operation with people has been approved.",
+   "P05 reserves 50 × 60 m for a separate terrain yard. Stage 19 screens one 15 × 10 m inert test cell. No design or operation with people has been approved. Exercise loss of controls and recovery with an inert surrogate before considering human access.",
    "Require site and structural review, professional design, surrogate testing, independent protection, rescue, human research and operating approvals before occupancy.",
    "Safety",
    "T11 T24 T34",
@@ -1805,7 +1805,7 @@ const MISSION = {
   ],
   [
    "primary-habitat/mission/Control_equipment.csv",
-   5743
+   6064
   ],
   [
    "primary-habitat/mission/Crew_day.csv",
@@ -1821,7 +1821,7 @@ const MISSION = {
   ],
   [
    "primary-habitat/mission/Mission_requirements.csv",
-   14422
+   15270
   ],
   [
    "primary-habitat/mission/Site_scenarios.csv",

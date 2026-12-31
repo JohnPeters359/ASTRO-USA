@@ -6,14 +6,14 @@ const Operator9=(()=>{
  const clock=t=>[Math.floor(t/3600)%24,Math.floor(t/60)%60,t%60].map(x=>String(x).padStart(2,'0')).join(':');
  const instant=t=>'D'+(1+Math.floor(t/86400))+' '+clock(t);
  const copy=o=>JSON.parse(JSON.stringify(o));
- const allCams=()=>INSTRUMENTS.cameras.map(r=>r[0]);
+ const allCams=()=>Watch22.cam.map(r=>r[0]);
  function auto(k,t){
     const h=Math.floor(t/3600)%24;
     return h<6||h>=22?(k==='U-B4'?25:10):h<7?45:h<19?80:35;
  }
  function create(){
     const devices=Object.fromEntries(zones.map(k=>[k,{scene:'Off',manual:null,request:null,lost:false}]));
-    return {t:base,devices,active:{},events:[],privacy:{},lost:{},fail:{},gaps:{},excursions:[],frozen:null,high:false,seq:0};
+    return {t:base,devices,active:{},events:[],lost:{},fail:{},gaps:{},excursions:[],frozen:null,high:false,seq:0};
  }
  function note(s,by,what,target,result,reason=''){
     s.events.unshift({seq:++s.seq,t:s.t,by,what,target,result,reason});
@@ -54,11 +54,12 @@ const Operator9=(()=>{
  }
  function viewCam(s,id,who){
     if(who==='Ground'&&s.frozen)return 'No link';
+    if(!['Ground','Crew'].includes(who)||!Watch22.byCam.has(id))return 'Unknown channel';
     if(s.lost[id])return 'Signal lost';
-    return s.privacy[id]?'Preview':'Inhibited';
+    return 'Preview';
  }
  function sample(s,i,t=s.t){
-    const key=INSTRUMENTS.channel[i][4];
+    const key=STATIONS12.channel[i][4];
     if((s.fail[key]!==undefined&&t>=s.fail[key])||s.gaps[key]?.some(([a,b])=>a<=t&&t<b))return null;
     return Field.values(t-t%Field.dt)[i]+(i===2&&((s.high!==false&&t>=s.high)||s.excursions.some(([a,b])=>a<=t&&t<b))?300:0);
  }
@@ -75,11 +76,7 @@ const Operator9=(()=>{
        if(!a.present)delete s.active[key];
        return done(a.present?'Acknowledged':'Closed',a.desc);
     }
-    if(op==='Camera'){
-       if(who!=='Crew'||!allCams().includes(key)||typeof value!=='boolean')return reject('Only the crew can change a preview.');
-       if(value&&s.lost[key])return reject('Restore the signal first.');
-       s.privacy[key]=value;return done(value?'Preview allowed':'Inhibited');
-    }
+    if(op==='Camera')return reject('Operational views are read-only.');
     if(!Object.hasOwn(s.devices,key))return reject('Use a listed room.');
     const d=s.devices[key];
     if(op==='Request'||op==='Override'){
@@ -125,14 +122,13 @@ const Operator9=(()=>{
           s.frozen=null;alarm(s,'LINK',false,'Ground reconnected');
           note(s,'System','Resync','All stations','Current snapshot','No commands replayed');
        }
-    }else if(kind==='Sensor'&&INSTRUMENTS.channel.some(r=>r[4]===k)){
+    }else if(kind==='Sensor'&&Watch22.byID.has(k)&&!Watch22.byCam.has(k)){
        const failed=s.fail[k]===undefined;
        if(failed)s.fail[k]=s.t;
        else{(s.gaps[k]??=[]).push([s.fail[k],s.t]);delete s.fail[k]}
        alarm(s,k,failed,'Measurement unavailable');
     }else if(kind==='Camera'&&allCams().includes(k)){
        const failed=s.lost[k]=!s.lost[k];
-       if(failed)s.privacy[k]=false;
        alarm(s,k,failed,'Camera signal lost');
     }else if(kind==='Feedback'&&Object.hasOwn(s.devices,k)){
        const d=s.devices[k];d.lost=!d.lost;

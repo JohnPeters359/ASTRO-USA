@@ -1026,18 +1026,18 @@ const MISSION = {
    "Crew program",
    "All",
    "09 14",
-   "Six people over 14, 30 and 90 Earth days. Activity assumptions are provisional.",
+   "Six people over 14, 30 and 90 Earth days. Activity assumptions are provisional. Stage 21 tracks exercise timing and reserves U-A6 for quiet use between service visits.",
    "Rehearse shift overlap, service work, access, food, exercise and a medical transfer with six stand-ins. Record route conflicts before locking room sizes.",
    "Crew Operations",
    "T02 T25",
-   "7"
+   "7 21"
   ],
   [
    "R04",
    "Mission inventory",
    "All",
    "09 10 14",
-   "First occupancy assumes complete stores and a conventional fallback.",
+   "First occupancy assumes complete stores and a conventional fallback. Stage 21 compares 459 cases. The 90-day menu needs 834.84 kg before packaging or loss if all harvests fail. Do not double-count opening stock.",
    "Weigh and locate food, cold chain, water, hygiene, first aid, controls, spares and waste at start, daily and end. Show usable stock after a missed resupply and safe exit.",
    "Logistics",
    "T02 T29",
@@ -1136,11 +1136,11 @@ const MISSION = {
    "Atmosphere and fallback",
    "All",
    "05 08 12",
-   "The 90-day P07 estimate averages 99.55% O2 before transfer losses. Compare 8.2 and 10.2 psia within the 0.5–2.0 atm absolute structural envelope. Medical, fire and decompression reviews remain open.",
+   "The 90-day P07 estimate averages 99.55% O2 before transfer losses. Compare 8.2 and 10.2 psia within the 0.5–2.0 atm absolute structural envelope. Medical, fire and decompression reviews remain open. P11 gives 91.86% coverage including 0.01% daily losses in the 90-day sealed Earth comparison. Both backup paths lost leaves a gas gap on day four with proposed stores.",
    "Measure plant and process gas exchange, working buffers and losses. Demonstrate clean gas transfer, two independent air trains, local alarms and 72-hour reserves under failed power, cooling and research conditions. Verify the Stage 20 exercise fan failure, farm humidity and airlock tracer results with measurements.",
    "Air and HVAC",
    "T23",
-   "14 20"
+   "14 20 21"
   ],
   [
    "R14",
@@ -1180,33 +1180,33 @@ const MISSION = {
    "Water segregation",
    "All",
    "10 11 13 18",
-   "Flow paths are conceptual. Quality release authority is open.",
+   "Flow paths are conceptual. Quality release authority is open. The 90-day Earth estimate includes galley and oxygen feed. It excludes washing, research, emergency and medical contingencies.",
    "Show potable, hygiene, lab, condensate, reject and waste balances separately. Prove isolation, off-spec diversion, approved sampling, independent supply and disposal before any reuse.",
    "Water and Waste",
    "T26",
-   "12"
+   "12 21"
   ],
   [
    "R18",
    "Residuals and nutrients",
    "All",
    "15 17 18 19",
-   "Stage 13 projects a 0.793 kg CO2/day gap at 96% crop and 90% separate solids return. Recovery and product suitability remain unverified.",
+   "Stage 13 projects a 0.793 kg CO2/day gap at 96% crop and 90% separate solids return. Recovery and product suitability remain unverified. Check daily withdrawal, technical reject, dry residue pulses and carbon feed against the Stage 21 ledgers.",
    "Track stocks and losses of water, carbon and elemental N, P and K separately from atmospheric N2. Reconcile rejects and external inputs. Verify containment and permitted disposal.",
    "Water and Waste",
    "T26 T27",
-   "13"
+   "13 21"
   ],
   [
    "R19",
    "Food production",
    "All",
    "11 16 20",
-   "Lunar canopy cases are stress inputs. Nutrition and yields require independent review.",
+   "Lunar canopy cases are stress inputs. Nutrition and yields require independent review. Retain 22 bays per wing. Protein and calorie coverage do not resolve micronutrient gaps. Check the 90-day no-supplemental-carbon case.",
    "Measure edible yield and losses, food energy, nutritional gaps, growing area, watts, water and downtime. Credit only accepted food. Verify full stored fallback at pilot scale.",
    "Food Production",
    "T27 T28",
-   "10 11"
+   "10 11 21"
   ],
   [
    "R20",
@@ -1821,7 +1821,7 @@ const MISSION = {
   ],
   [
    "primary-habitat/mission/Mission_requirements.csv",
-   13635
+   14422
   ],
   [
    "primary-habitat/mission/Site_scenarios.csv",

@@ -1,0 +1,6 @@
+﻿Days,Seats,Shifts per day,Seat shifts,Staffed h,Overlap h,Total person h,Handovers by seat,Limit
+1,2,3,6,48,1.5,49.5,6,"Additional field staff, incident response, rest relief and training excluded"
+7,2,3,42,336,10.5,346.5,42,"Additional field staff, incident response, rest relief and training excluded"
+14,2,3,84,672,21.0,693.0,84,"Additional field staff, incident response, rest relief and training excluded"
+30,2,3,180,1440,45.0,1485.0,180,"Additional field staff, incident response, rest relief and training excluded"
+90,2,3,540,4320,135.0,4455.0,540,"Additional field staff, incident response, rest relief and training excluded"

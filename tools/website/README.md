@@ -2,6 +2,8 @@
 
 The site runs from the repository root. It uses plain HTML, CSS and JavaScript, with local fonts and assets. There is no compilation step. The navigation tabs use URL fragments, so they also work when the project sits below a path prefix.
 
+[Stage 22](../operations/README.md) connects the P11 watch register, cameras and route review. Test `#control/ground/sensors/AIR-MC`, `#control/ground/cameras/CAM-112`, `#habitat/operations` and both desks during outages.
+
 [Stage 21](../integration/README.md) adds the six-person simulator and archived case tables. Check `#habitat/sim`, `#habitat/sim/Moon-12-base-90` and `#habitat/sim/Earth-12-both-14`. Keep superseded public files in `Old/` in the private repository.
 
 [Stage 20](../flow/README.md) generates the CFD grids, pressure-volume inventory, review tables and P11 boundary overlay after Stage 19. Check `#habitat/whole`, `#habitat/whole/West`, `#habitat/flow`, `#habitat/flow/gym-off`, `#habitat/flow/wheat-dryer-off` and the revised gas and backup pages. Run `python -B tools/flow/check.py` and `node tools/flow/check.cjs` before release.

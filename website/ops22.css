@@ -1,0 +1,35 @@
+/* P11 continuous watch */
+.wstrip,.olinks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 16px}
+.wstrip a,.olinks a{border:1px solid #c8dbe1;border-radius:13px;padding:13px 17px;background:white;color:#17675f;font-size:14px;font-weight:600}
+.wstrip a:hover,.olinks a:hover{background:#e3f8f1}
+.wstrip b,.olinks strong{display:block;color:#18364d;font:700 25px Space,sans-serif}
+.wfilter,.wwall,.obrief{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.wfilter{margin:12px 0}.wtools .o9row h2{margin:0}
+.wtools .o9row span,.wnav span{font:13px var(--mono);color:#126b60}
+.wtools label,.oplan label{display:block;font-weight:600;color:#3c5368;font-size:13px;min-width:0}
+.wtools input,.o9 .wtools select,.oplan select{display:block;width:100%;min-width:0;max-width:100%;font:14px Inter, sans-serif;padding:10px 12px;border:1px solid #b3c8d5;border-radius:8px;color:#162f41;background:white;margin-top:5px}
+.o9 .wtools button[aria-pressed=true],#watchMulti button[aria-pressed=true]{background:#07655f;color:white;border-color:#7de1c3}
+.o9 #watchSensor .o9meta{margin:17px 0;overflow-wrap:anywhere}
+#watchSensor .o9small{color:#cbe1eb}#watchSensor strong{font:15px var(--mono);color:#80ebd2}#watchValue{margin:19px 0 12px;overflow-wrap:anywhere}
+#watchSensor .o9actions{gap:9px 16px}.o9 .o9actions a.o9link{font-weight:600}#watchSensor .o9link{color:#9af5df}
+.o9 .wrows{display:grid;gap:5px}
+.o9 .wrows button{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,.65fr) minmax(0,1fr);gap:10px;align-items:center;text-align:left;font-size:14px;background:#fff;border:1px solid #d8e3e9;padding:11px 15px;font-weight:500;overflow-wrap:anywhere}
+.wrows small{display:block;color:#4c6475;margin-top:3px}
+.o9 .wrows button[aria-pressed=true]{border-color:#127269;background:#e8faf6}
+.wrows b{text-align:right;color:#095952}.wnav{margin:14px 0 20px}
+.wframe{min-width:0}.wframe .o9feed{aspect-ratio:17/9}.wframe canvas{width:100%;height:100%;object-fit:cover;display:block}
+.wwall{margin-bottom:15px}.wwall .o9feed{margin-bottom:4px}.wwall .o9feedfoot,.wwall .o9feedhead{font-size:10px;padding:3px 7px}.wwall .o9feedhead{left:6px;top:6px}.wwall .o9feedfoot{right:6px;bottom:6px}.wwall .o9blocked b{font-size:16px}
+.wwall .wframe button{width:100%;font-size:13px}.o9cams button,.o9test select{min-width:0;overflow-wrap:anywhere}.o9test label{min-width:0}.o9test select{width:100%;max-width:100%}
+.z12 .olinks{grid-template-columns:repeat(4,minmax(0,1fr))}.ops22 .oplan{display:grid;grid-template-columns:minmax(265px,1fr) minmax(0,1.65fr);gap:24px;align-items:center}
+.ops22 .oplan>div{min-width:0}.oplan label{margin-top:13px}
+#oResult{margin:18px 0;padding:14px;border-radius:12px;background:#e5f6f2}#oResult strong{display:block;font:700 35px Space,sans-serif;color:#12695d}
+#oResult p{margin:7px 0 0}.oplan p,.ops22 details p{font-size:14px;line-height:1.52}
+.omap{background:#0e2639;border-radius:16px;padding:13px;overflow:hidden}.omap svg{display:block;width:100%}
+.okey{display:flex;gap:8px 15px;justify-content:center;flex-wrap:wrap;font:12px var(--mono);color:#ffcc69;padding:8px}
+.okey span:nth-child(2){color:#76efc9}.okey span:nth-child(n+3){color:#ff9a71}.owarn{background:#fff2d4;border-left:4px solid #c87333;padding:13px 16px;line-height:1.5}
+.otable{overflow-x:auto}.ops22 .otable table{font-size:14px;border-collapse:collapse;width:100%;min-width:720px}.otable th,.otable td{padding:10px 12px;line-height:1.5;text-align:left;border-bottom:1px solid #d8e3e9}.otable th{color:white;background:#16384e;white-space:nowrap}.otable tr:nth-child(even){background:#f1f7f9}
+.obrief{align-items:start;margin-top:18px}.obrief details{background:#f4f8f9;border:1px solid #dfe9ed;border-radius:8px;padding:12px 15px}.obrief summary{cursor:pointer;font-weight:600;color:#17495f}
+@media(max-width:980px){.ops22 .oplan{grid-template-columns:1fr}.z12 .olinks{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:610px){.wfilter,.obrief,.wwall{grid-template-columns:minmax(0,1fr)}.wstrip a,.olinks a{padding:9px;font-size:12px}.wstrip b,.olinks strong{font-size:19px}.o9 .wrows button{padding:9px;font-size:12px;gap:5px}.o9 .o9cams{grid-template-columns:repeat(2,minmax(0,1fr))}.o9 .wtools{padding:14px}.o9 .wtools .o9actions{flex-wrap:wrap}.omap{padding:5px}.wnav span{font-size:11px}}
+#watchMix[hidden]{display:none}#watchMix .wfilter{grid-template-columns:repeat(auto-fit,minmax(166px,1fr))}.o9alert b a{color:#8b4018;text-decoration:underline}
+#opsLoad{scroll-margin-top:146px}.z12 .owarn a{font-weight:600;color:#085c60}

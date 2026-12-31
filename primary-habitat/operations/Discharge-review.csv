@@ -1,0 +1,15 @@
+﻿Exit,Threshold X,Threshold Y,Rise m,Opening length m,Opening width m,Straight m,Short m,Folded study m,Study width m,Total width left m,Pad min margin m,Conflict with,Fold X min,Fold Y min,Fold X max,Fold Y max,Status
+C-X5A,-15,16.75,1.5308,12.0,4.6,24.4656,12.4656,10.6335,4.4,0.2,40.05,None in rectangle test,-25.633,14.55,-15.0,18.95,No discharge credit
+C-X5B,15,16.75,1.5308,12.0,4.6,24.4656,12.4656,10.6335,4.4,0.2,40.05,None in rectangle test,15,14.55,25.633,18.95,No discharge credit
+W-X1A,-38,-34.25,1.5308,16.0,4.6,24.4656,8.4656,10.6335,4.4,0.2,28.117,S-X1B,-40.2,-44.883,-35.8,-34.25,No discharge credit
+W-X1B,-38,34.25,1.5308,16.0,4.6,24.4656,8.4656,10.6335,4.4,0.2,14.117,None in rectangle test,-40.2,34.25,-35.8,44.883,No discharge credit
+W-X3A,-63,-34.25,1.5308,16.0,4.6,24.4656,8.4656,10.6335,4.4,0.2,8.8,None in rectangle test,-65.2,-44.883,-60.8,-34.25,No discharge credit
+W-X3B,-63,34.25,1.5308,16.0,4.6,24.4656,8.4656,10.6335,4.4,0.2,8.8,None in rectangle test,-65.2,34.25,-60.8,44.883,No discharge credit
+E-X1A,38,34.25,1.5308,16.0,4.6,24.4656,8.4656,10.6335,4.4,0.2,14.117,None in rectangle test,35.8,34.25,40.2,44.883,No discharge credit
+E-X1B,38,-34.25,1.5308,16.0,4.6,24.4656,8.4656,10.6335,4.4,0.2,28.117,S-X1A,35.8,-44.883,40.2,-34.25,No discharge credit
+E-X3A,63,34.25,1.5308,16.0,4.6,24.4656,8.4656,10.6335,4.4,0.2,8.8,None in rectangle test,60.8,34.25,65.2,44.883,No discharge credit
+E-X3B,63,-34.25,1.5308,16.0,4.6,24.4656,8.4656,10.6335,4.4,0.2,8.8,None in rectangle test,60.8,-44.883,65.2,-34.25,No discharge credit
+S-X1A,34.25,-40,1.5308,12.0,4.6,24.4656,12.4656,10.6335,4.4,0.2,29.117,E-X1B,34.25,-42.2,44.883,-37.8,No discharge credit
+S-X1B,-34.25,-40,1.5308,12.0,4.6,24.4656,12.4656,10.6335,4.4,0.2,29.117,W-X1A,-44.883,-42.2,-34.25,-37.8,No discharge credit
+S-X3A,34.25,-65,1.5308,12.0,4.6,24.4656,12.4656,10.6335,4.4,0.2,5.8,None in rectangle test,34.25,-67.2,44.883,-62.8,No discharge credit
+S-X3B,-34.25,-65,1.5308,12.0,4.6,24.4656,12.4656,10.6335,4.4,0.2,5.8,None in rectangle test,-44.883,-67.2,-34.25,-62.8,No discharge credit

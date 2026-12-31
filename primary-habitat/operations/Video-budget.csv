@@ -1,0 +1,5 @@
+﻿Group,Count,Load W,Load kWh per day,Source kWh per day at 97 pct,At 2 Mbps,At 4 Mbps,At 8 Mbps,4 Mbps with 25 pct overhead
+Original channels,15,225,5.4,5.567,30,60,120,75.0
+Added channels,97,1455,34.92,36.0,194,388,776,485.0
+All planned cameras,112,1680,40.32,41.567,224,448,896,560.0
+Four previews,4,60,1.44,1.485,8,16,32,20.0

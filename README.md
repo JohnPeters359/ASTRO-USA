@@ -13,9 +13,17 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The explorer is public. The source repository is private. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
+## Stage 22 · Crew operations and safety
+
+**22 of 30 stages released.** [Mission Control](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/ground) · [All sensors](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/ground/sensors) · [Camera desk](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/ground/cameras) · [Route review](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/operations) · [Report](primary-habitat/operations/ASTRO-USA_Operations22.pdf) · [Methods](tools/operations/README.md)
+
+Both simulated consoles share 3,987 equipment tags at 122 stations. Ground has continuous read-only access to 112 operational views without crew approval. No physical devices, public video feeds, audio or recording are connected. Keep the camera fields clear of private areas. The 12 pinned trends remain on the overview. Use the full register to select or export other signals. An outage blanks ground video and holds the last received values. On reconnect, available views return automatically. Cabin lighting requests still need crew acceptance.
+
+All 82 rooms retain a local path to a perimeter threshold in the single-segment screen. The longest alternate from the core is 64.5 m. Discharge to grade remains unresolved at 14 landings. Study footprints overlap at both south corners. The separate EVA door and rover transfer share a chamber. Neither counts as a separate emergency exit. Do not expand or occupy based on this screen.
+
 ## Stage 21 · Six-person mission simulator
 
-**21 of 30 stages released.** [Simulate a mission](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/sim) · [Review report](primary-habitat/integration/ASTRO-USA_Mission21.pdf) · [459 cases](primary-habitat/integration/Mission-cases.csv) · [Methods and checks](tools/integration/README.md)
+[Simulate a mission](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/sim) · [Review report](primary-habitat/integration/ASTRO-USA_Mission21.pdf) · [459 cases](primary-habitat/integration/Mission-cases.csv) · [Methods and checks](tools/integration/README.md)
 
 Keep P11 at three wings of 22. The standard menu needs 65 bays to cover a lost bay, or 66 with every crop present in each wing. The 63-bay comparison saves 206 kWh/day in light but changes the menu, lowers choline and increases carbon feed. No shell or support change is proposed.
 
@@ -184,7 +192,7 @@ Each cabin includes two opposed berths with privacy tracks, two personal lockers
 
 - Use the [current habitat and farms STEP](primary-habitat/power/ASTRO-USA_ZR7_P08.zip) with the [site STEP](primary-habitat/power/ASTRO-USA_ZC01_P04.zip). For the cabin interior, use the [two-person detail STEP](primary-habitat/food/ASTRO-USA_BAY_P03.zip) and [placement table](primary-habitat/water/Quarters.csv).
 - The [archived operator guide](primary-habitat/controls/ASTRO-USA_Controls.pdf) and [archived DXFs](primary-habitat/controls/Stage09-Review.zip) preserve the old station labels. Refer to P08 for the current core assignments and three wings.
-- Request a change from Mission Control, switch to the crew terminal, and test local control, privacy and link loss. The 15 camera channels are simulated. Views in the six interior channels now use the CAD model.
+- Exercise the lighting request and link loss. View any of the 112 operational channels on the camera desk.
 
 ## Stage 08 · Archived Zucrow P02 and instrument baseline
 
@@ -277,7 +285,7 @@ Use the T-102 alternatives to resolve the A-102 clearance conflict before lockin
 
 | Explore | What to try |
 | --- | --- |
-| [Mission Control](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control) | Open one of six simulated cameras. Test an outage, then inspect the local crew terminal while the ground values stay frozen. |
+| [Mission Control](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control) | Search all tags, select any operational camera and test a link outage from both desks. |
 | [Interior tour](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/walk/H) | Move between eight illustrated viewpoints. Drag or use arrow keys to look around. The camera wall uses separate fixed renders. |
 | [Virtual windows](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/windows) | Compare two recessed displays showing a continuous lunar scene, Mars or a blank screen. The exterior remains opaque. |
 | [Farms and solar](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#mission/land) | Vary tier count, wall bays, building levels, area, roof credit and additional loads. The December result is a screening estimate. |
