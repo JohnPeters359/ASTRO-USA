@@ -1,0 +1,5 @@
+﻿Source,Document,Use,URL
+NASA Office of the Chief Health and Medical Officer,"OCHMO-TB-004, V2 6004",One-hour comparison only. No personal exposure or compliance finding.,https://www.nasa.gov/ochmo-tb-004-carbon-dioxide-2/
+NASA Glenn,Spatial convergence,Check multiple grids. Voxel geometry and nonmonotone results limit extrapolation.,https://www.grc.nasa.gov/www/wind/valid/tutorial/spatconv.html
+NASA Glenn,Iterative convergence,Review the quantities of interest and residuals separately.,https://www.grc.nasa.gov/www/wind/valid/tutorial/iterconv.html
+NIST Chemistry WebBook SRD 69,"Water, Antoine coefficients 273 to 303 K",Bridgeman and Aldrich fit at 295.15 K. Pressure in bar.,https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185&Mask=4

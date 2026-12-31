@@ -27,10 +27,15 @@ const Air14=(()=>{
     const fraction=leak/100+AIR14.lock*events*(1-recovery/100)/AIR14.V;
     return {o:s.O2*fraction,n:s.N2*fraction,c:s.CO2*fraction};
  }
+ function p11loss(s,leak,recovery,events){
+    const volume=INVENT20.V*leak/100+INVENT20.lock*events*(1-recovery/100);
+    const q=volume/INVENT20.V0;
+    return {o:s.O2*q,n:s.N2*q,c:s.CO2*q};
+ }
  function page({frame,metrics,fmt,deckSVG,a},detail){
     const m=AIR14, tabs=[['','Crop cycle'],['inventory','Pressure & gas'],['routes','Air routes'],['backup','Backup & failures']];
     if(!tabs.some(x=>x[0]===detail))detail='';
-    const nav=`<nav class="airnav" aria-label="Air study">${tabs.map(([k,n])=>`<a href="${base+(k?'/'+k:'')}" ${k===detail?'aria-current="page"':''}>${n}</a>`).join('')}</nav>`;
+    const nav=`<nav class="airnav" aria-label="Air study">${tabs.map(([k,n])=>`<a href="${base+(k?'/'+k:'')}" ${k===detail?'aria-current="page"':''}>${n}</a>`).join('')}<a href="#habitat/flow">Airflow CFD</a></nav>`;
     const links=(...items)=>`<div class="zlinks">${items.join('')}</div>`;
     const mount=(inside)=>frame('Ventilation and air management','air',nav+inside+`<section class="paper zafter airrefs"><strong>Stage 14 · Engineering study</strong><p>All values are modeled. The habitat has no approved occupied pressure, breathing mixture, fire protection system or verified emergency duration.</p>${links(csv('Air-sources','Technical references'),csv('Evidence-log','Blank verification log'),a('#habitat/files','All drawings'),a('#plan/queue','Review queue'))}</section>`,actions());
     const bind=(ids,f)=>{ids.forEach(k=>el('air'+k).onchange=f);f()};
@@ -64,13 +69,13 @@ const Air14=(()=>{
        ${select('airEvents','Shared outer lock cycles per day',['None','One','Two'],1)}
        <p>Leak and lock scenarios assume a pressure sink. Zucrow normally exchanges air with the outdoors. The P11 rover hatch and east EVA door share one outer chamber. Count complete gas exchanges across both routes. A return may need a second cycle.</p></aside></div>
        <div class="zgrid"><section class="paper"><h2>Makeup at constant pressure</h2><div id="airLost"></div>
-       <p>Uniform composition at 22 °C, 50% RH and 2 mmHg CO₂. Free volume is estimated from cylinders and assumed equipment displacement. This Stage 14 comparison retains its ${fmt(m.lock,2)} m³ proxy. P11 gives a 24.84 m³ outer reference volume before final equipment. Recheck gas consumption with the occupied volume. No crop credit for nitrogen.</p>
-       ${links(csv('Zone-inventory','Gas by zone'),csv('Volume-proxy','Volume estimates'),csv('Gas-loss','162 loss cases'),csv('Total-makeup','Combined requirements'),a('#habitat/pressure','Vacuum and shell loads'),a('#habitat/structure','P11 geometry'))}</section>
+       <p>Uniform composition at 22 °C, 50% RH and 2 mmHg CO₂. The P11 estimate uses revised room and hub voids, porous crop volumes and both lock air solids. Galleries, sleeves and tunnels retain Stage 14 estimates. Each event counts only the 24.84 m³ outer chamber. The earlier 20.09 m³ allowance understated exchange by 23.6% relative to that allowance. Recheck after final equipment and occupant displacement. No crop credit for nitrogen.</p>
+       ${links(download('primary-habitat/flow/Inventory.csv','P11 inventory'),download('primary-habitat/flow/Volumes.csv','269 zones'),download('primary-habitat/flow/Loss.csv','162 loss cases'),download('primary-habitat/flow/Makeup.csv','P11 makeup'),a('#habitat/flow','Flow and tracer maps'),a('#habitat/pressure','Vacuum and shell loads'),a('#habitat/structure','P11 geometry'))}</section>
        <section class="paper"><h2>Medical and fire review</h2><p>The two candidate lunar mixtures give 128.2 and 127.3 mmHg inspired oxygen. Both are below NASA’s 145–155 mmHg normoxia target and near its monitored mild hypoxia limit. Medical review must address exposure duration, monitoring, exercise, suit transitions and rescue.</p><p>Each enriched mixture needs separate ignition and flame propagation testing at its actual pressure. Review oxygen equipment, contaminants, detection and compartment isolation. Keep the terrestrial analog at local ambient conditions pending formal review.</p>
        ${links(outside(m.sources[0][3],'NASA human systems standard'),outside(m.sources[2][3],'Flammability research'),csv('Atmospheres','Six gas cases'))}</section></div>`);
        bind(['Mix','Leak','Recover','Events'],()=>{
-          const k=idx('Mix'),s=m.atm[k],{o,n,c}=loss(s,[.01,.1,.5][idx('Leak')],[0,95,99][idx('Recover')],idx('Events'));
-          el('airGas').innerHTML=`<div class="zey">${s.name} · ${s.basis}</div><div class="znum">${fmt(s.P,2)} <span>kPa abs</span></div><p>${k>3?'Structural load only. This gas inventory is hypothetical.':k>1?'Lunar study mixture. No crew setpoint has been selected.':'Air comparison at local or standard barometric pressure.'}</p>`+metrics([['Estimated free volume',fmt(m.V,0)+' m³'],['Dry O₂ fraction',fmt(s.f*100,2)+'%'],['Cabin O₂ / N₂ partial pressures',fmt(s.ppO2,2)+' / '+fmt(s.ppN2,2)+' kPa'],['Inspired O₂',fmt(s.inspired,1)+' mmHg'],['O₂ inventory',fmt(s.O2,1)+' kg'],['N₂ inventory',fmt(s.N2,1)+' kg'],['CO₂ / water vapor',fmt(s.CO2,1)+' / '+fmt(s.H2O,1)+' kg']]);
+          const k=idx('Mix'),v=m.atm[k],s={...v},ratio=INVENT20.V/INVENT20.V0;for(const j of ['O2','N2','CO2','H2O'])s[j]*=ratio;const {o,n,c}=p11loss(v,[.01,.1,.5][idx('Leak')],[0,95,99][idx('Recover')],idx('Events'));
+          el('airGas').innerHTML=`<div class="zey">${s.name} · ${s.basis}</div><div class="znum">${fmt(s.P,2)} <span>kPa abs</span></div><p>${k>3?'Structural load only. This gas inventory is hypothetical.':k>1?'Lunar study mixture. No crew setpoint has been selected.':'Air comparison at local or standard barometric pressure.'}</p>`+metrics([['Estimated free volume',fmt(INVENT20.V,0)+' m³'],['Dry O₂ fraction',fmt(s.f*100,2)+'%'],['Cabin O₂ / N₂ partial pressures',fmt(s.ppO2,2)+' / '+fmt(s.ppN2,2)+' kPa'],['Inspired O₂',fmt(s.inspired,1)+' mmHg'],['O₂ inventory',fmt(s.O2,1)+' kg'],['N₂ inventory',fmt(s.N2,1)+' kg'],['CO₂ / water vapor',fmt(s.CO2,1)+' / '+fmt(s.H2O,1)+' kg']]);
           el('airLost').innerHTML=metrics([['O₂ lost each day',fmt(o,3)+' kg'],['N₂ lost each day',fmt(n,3)+' kg'],['CO₂ lost each day',fmt(c,3)+' kg'],['90 days of lost O₂ / N₂',fmt(90*o,1)+' / '+fmt(90*n,1)+' kg'],...(k>3?[]:[['90-day O₂ need with P07 crop gap',fmt(90*o+m.cases[1].rows[2].O2add,2)+' kg'],['90-day CO₂ need with P07 crop gap',fmt(90*c+m.cases[1].rows[2].CO2add,2)+' kg'],['Crop share including lost O₂',fmt(100*m.cases[1].rows[2].netO2/(4.92+o),2)+'%']])]);
        });
     }else if(detail==='routes'){
@@ -80,7 +85,7 @@ const Air14=(()=>{
        ${select('airRoom','Destination',keys.map(k=>k+' · '+m.routes[k].name),keys.indexOf('C-A5'))}
        ${select('airFail','Availability',['Both available','A unavailable','B unavailable'])}<div id="airRun"></div>
        <p>Each loop reserves separate supply and return ducts. The routes share no graph junctions. Installed clearances, smoke separation and fan performance remain open.</p></aside></div>
-       <div class="zgrid"><section class="paper"><h2>Breathing-zone screen</h2>
+       <div class="zgrid"><section class="paper"><h2>Earlier mixed-room comparison</h2><div class="zlinks">${a('#habitat/flow','View P11 room gradients') }${download('primary-habitat/flow/Terminals.csv','P11 flow planes')}</div>
        <p>Compare a mixed room with the NASA one-hour CO₂ limit of 3 mmHg. Inlet CO₂ is fixed at 2 mmHg. These estimates cannot resolve stagnant pockets. Stage 20 will model circulation using P11, including the split divider and duct boundaries.</p><div class="airfields">${select('airRoomTest','Occupied room',['U-A3 · Cabin','U-A4 · Cabin','CQ-03 · Cabin','U-B4 · Dining','C-A5 · Exercise'],4)}${select('airFlow','Delivery',['One full path','Pair exercising','Half flow','No flow for a day'])}</div><div id="airMixing"></div>
        ${links(csv('Room-mixing','All room checks'),csv('Paths','Route coordinates'),file('M-1403.dxf','Plan DXF'))}</section>
        <section class="paper"><h2>Earth outdoor air</h2>${select('airOut','Outdoor flow per person',['5 L/s','10 L/s','15 L/s'],1)}<div id="airFresh"></div><p>Six crew, staggered exercise and 420 ppm at the intake. A qualified reviewer must determine actual outdoor ventilation and local source capture. Moon and Mars modes isolate all outdoor connections.</p></section></div>
@@ -100,19 +105,19 @@ const Air14=(()=>{
     }else{
        mount(`<div class="zgrid"><section class="zblue" id="airFaultOut" aria-live="polite"></section><aside class="zpanel"><div class="zey">Independent ECLSS</div><h2>Review a failure</h2>${select('airFault','Challenge',m.faults.map(r=>r[0]),2)}
        <p>Two power feeds each need two CO₂ units, one oxygen generator and independent mixing, sensing, humidity control and heat rejection. Equipment ratings are comparison values.</p>${links(csv('Equipment','Equipment schedule'),csv('Failure-review','14 failure reviews'))}</aside></div>
-       <div class="zgrid"><section class="paper"><h2>72-hour emergency inventory</h2><p>No biological credit. Six-person demand includes 15% margin. The whole habitat uses one outer lock cycle each day at 95% recovery. Core isolation assumes no cycles.</p>
+       <div class="zgrid"><section class="paper"><h2>P11 emergency inventory · 72 hours</h2><p>No biological credit. Six-person demand includes 15% margin. The whole habitat uses one outer lock cycle each day at 95% recovery. Core isolation assumes no cycles.</p>
        <div class="airfields">${select('airSpace','Scope',['Whole habitat','Core only'])}${select('airAtm','Atmosphere',m.atm.slice(0,4).map(r=>r.name),2)}${select('airLoss','Daily leak',['0.01%','0.1%','0.5%'],1)}</div><div id="airReserve"></div><p>The generator is an alternative supply. Its maximum rating requires verification. Usable gas excludes residuals and tank hardware. Keep an independent 60.03 L drinking and hygiene reserve.</p></section>
        <section class="paper"><h2>Moisture and heat</h2>${select('airWet','Area',['West wing','East wing','South wing','Core · crew only'],1)}<div id="airHum"></div>
        <p>With all three wings and six crew, the concurrent latent load peaks at ${fmt(m.peak,1)} kW. Each bay needs its own drying loop. The rise from 50% to 60% RH assumes constant temperature, perfect mixing and no moisture removal.</p></section></div>
        <section class="paper zafter"><h2>Containment and trace gases</h2><p>Keep raw farm, laboratory, hygiene and process air out of the crew return. Credit only independently monitored clean gas transfers. The four tunnels, both lock chambers and docking sleeve need isolated local loops. Trace-media life and contaminant limits depend on the source, exposure duration and actual removal efficiency.</p>
-       ${links(csv('Emergency-reserve','Reserve cases'),csv('Humidity','Humidity loads'),csv('Moisture-profile','Thermal handoff'),csv('Trace-cleanup','Trace removal'))}</section>`);
+       ${links(download('primary-habitat/flow/Reserve.csv','P11 reserve cases'),csv('Humidity','Humidity loads'),csv('Moisture-profile','Thermal handoff'),csv('Trace-cleanup','Trace removal'))}</section>`);
        bind(['Fault'],()=>{const [name,status,why,action]=m.faults[idx('Fault')];el('airFaultOut').innerHTML=`<div class="zey">${status}</div><h2>${name}</h2><p>${why}</p><div class="airevidence"><b>What still needs verification</b><p>${action}</p></div>`});
        bind(['Space','Atm','Loss'],()=>{
-          const r=m.reserves[6*idx('Atm')+2*idx('Loss')+idx('Space')];
+          const r=INVENT20.reserves[6*idx('Atm')+2*idx('Loss')+idx('Space')];
           el('airReserve').innerHTML=metrics([['Usable O₂',fmt(r[8],2)+' kg'],['Usable N₂',fmt(r[9],2)+' kg'],['CO₂ removal capacity',fmt(r[10],3)+' kg'],['One generator margin',fmt(r[7],3)+' kg/day'],['Alternative water feed',fmt(r[11],2)+' L']]);
        });
        bind(['Wet'],()=>{const i=idx('Wet'),r=m.wet[i];el('airHum').innerHTML=metrics([['Water vapor',fmt(r.kgDay,1)+' kg/day'],['Peak removal',fmt(r.peakKgH,2)+' kg/h'],['Peak latent heat',fmt(r.maxLatentKW,2)+' kW'],['Air-only RH rise',fmt(r.minutesTo60,1)+' min'],...(i<3?[['Peak 6 h capture',fmt(m.pairs[i][1],1)+' / 550 L']]:[])])});
     }
  }
- return {page,actions,loss};
+ return {page,actions,loss,p11loss};
 })();

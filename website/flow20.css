@@ -1,0 +1,36 @@
+.c20{font:500 14px/1.45 Inter,sans-serif;color:#173b54}
+.cfpresets,.cfslice{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:15px 0}
+.c20 button,.cfsel select{border:1px solid #bbcdda;background:white;border-radius:7px;cursor:pointer;color:#17354d;font:600 13px Inter,sans-serif;padding:10px 12px}
+.c20 button:hover,.c20 button:focus-visible,.c20 button[aria-pressed=true]{border-color:#107c71;background:#d9f2ec;color:#10443f}
+.cfpresets span{margin-right:4px}
+.cfsel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cfsel label{font-size:13px;display:grid;gap:6px}
+.cfsel select{width:100%;min-width:0;height:44px;font-size:14px}
+.cfchart{border-radius:10px;overflow:hidden;background:#0e2538;color:#e2edf4}
+.cfchart canvas{display:block;margin:auto;width:100%;cursor:crosshair}
+#cfprobe{border-top:1px solid #365064;padding:10px 15px;text-align:center;font-size:13px;font-variant-numeric:tabular-nums}
+.cflegend{height:10px;border-radius:6px;background:linear-gradient(90deg,#14325e,#1f649a,#149b9f,#6fca9e,#f8d569,#ee843b,#af2c30);margin-top:13px}
+#cfscale{display:flex;justify-content:space-between;color:#40596c;font-size:12px;padding:5px 0}
+.cfslice input{flex:1;min-width:100px;padding:0;margin:0;accent-color:#11786d;cursor:pointer}
+.cfslice label{font-variant-numeric:tabular-nums}
+.c20 .cfsmall{font-size:12px;color:#5a6e7c}
+.c20 .cfalert{background:#fff0d4;border-left:3px solid #b77916;color:#704312;padding:11px 13px}
+.cftable{overflow:auto}
+.cftable table{border-collapse:collapse;width:100%;text-align:right;font-size:14px;font-variant-numeric:tabular-nums}
+.cftable th,.cftable td{text-align:right;padding:9px 14px;border-bottom:1px solid #dae4ea;white-space:nowrap}
+.cftable th{background:#132f47;color:white;font-size:13px;line-height:1.35}
+.cftable tr.cfselrow{background:#e7f4f1}
+.cftable td:first-child,.cftable th:first-child{text-align:left}
+@media(max-width:960px){.cfsel{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.cfsel{grid-template-columns:minmax(0,1fr);gap:7px}.cfsel label{display:flex;align-items:center;justify-content:space-between}.cfsel select{width:64%;font-size:13px}.cfslice label{width:100%}.c20 .cfmap{padding:15px}.cfpresets button{padding:8px}.cfpresets span{display:none}#cfprobe{font-size:12px}}
+#wholeMap{background:#0e2538;border-radius:12px;padding:6px;margin:10px 0}
+#wholeMap svg{display:block;width:100%;max-height:64vh;min-height:260px}
+#wholeMap g[data-id]{stroke:#0b233a;stroke-width:.23;cursor:pointer}
+#wholeMap g[data-id]:hover,#wholeMap g.picked{stroke:#fff;stroke-width:.54;filter:brightness(1.08)}
+#wholeScale{display:flex;justify-content:space-between;font-size:12px;font-variant-numeric:tabular-nums}
+.wholebar{height:11px;margin:12px 0 3px;border-radius:3px;background:linear-gradient(90deg,#204a79 12.5%,#1f74a5 12.5% 25%,#0b99a3 25% 37.5%,#58bda8 37.5% 50%,#d7d976 50% 62.5%,#f2ab50 62.5% 75%,#e06941 75% 87.5%,#be3941 87.5%)}
+.wholefocus{margin:16px 0;border-top:2px solid #96c2c0;padding-top:18px}
+#wholeLocal .zread div,#wholeValues .zread div{padding:7px 0}
+
+#wholeMap g[data-id]:hover{stroke:#9ce8ed;stroke-width:.35}
+#wholeMap g[data-id].picked{stroke:white;stroke-width:.55}

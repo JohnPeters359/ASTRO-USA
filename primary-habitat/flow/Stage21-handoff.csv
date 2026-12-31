@@ -1,0 +1,12 @@
+﻿Zone,Event,Evidence,Action
+Assembly,Long tunnel flexibility and support load,Assembly-FEA / Assembly-refinement,"Verify joint stiffness, bearing travel and foundations. Compare independent cover support and two tunnel piers. No retrofit has been approved."
+West,Shared dryer outage in 22 bays,Assembly-CFD / Assembly-zone-CFD,"Test backup supply, drain and heat removal for rice at F-W02, F-W09, F-W16 and F-W17. Include wet gallery sensors."
+C-A5,"Two simultaneous exercise loads, loss of ventilation",gym-A / gym-half / gym-off,Model common fan failure and backup delay. Check independent flow sensing and stop the trial on loss of verified flow.
+U-A3,Supply and return placement,bunk-A / bunk-short,Keep the separated ends in the next fit study. Check both berths and a blocked return with tracer measurements.
+F-W01,Local wheat drying unavailable,wheat-A / wheat-dryer-off / wheat-off,"Include backup dehumidification, condensate storage, heat rejection and a correlated power failure. The saturation time is not an allowed outage."
+F-W05,Local turnip drying unavailable,leaf-A / leaf-dryer-off,Test an independent level of crop monitoring. Do not extrapolate either bay to all 66 farms without a crop schedule.
+AL,Transfer across inner divider,door-A / door-bridge,"Isolate exterior doors and track relief, purge, air recovery and sensor health separately. Tracer exchange excludes dust deposition."
+Inventory,Three mission durations,Volumes / Loss / Makeup / Reserve,Use revised P11 estimates. Apply daily leaks and discrete shared outer exchanges once. Keep startup gas separate from running makeup and 72 h contingency.
+Thermal,Off-world makeup only,Exchange-heat,Apply the delta once per event where Stage 15 already carries an exchange. Recalculate if the gas state changes.
+P11,No cuts in pressure boundaries,Terminals / Air-solid-check,"Send any opening, support, restraint or geometry change through structural review before repeating the affected flow cases."
+Power,No fission credit,Stage 18 battery and Stage 19 brush energy,"Keep the brush energy, fans, standby losses and dryer electrical load in the power balance. Avoid counting an existing end use twice."

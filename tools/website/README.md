@@ -2,7 +2,9 @@
 
 The site runs from the repository root. It uses plain HTML, CSS and JavaScript, with local fonts and assets. There is no compilation step. The navigation tabs use URL fragments, so they also work when the project sits below a path prefix.
 
-[Stage 19 revision](../reinforce/README.md) updates P10 to P11. Run its generators last. Preserve P09 coordinates and the P05 rack schedule. Check `#habitat/structure`, `#habitat/brush` and the covered site. Run `node tools/reinforce/check.cjs` and `node tools/structure/check.cjs` to verify the current revision and retained studies. Keep older dated studies for comparison. Serve the active site without `Old/`. When superseding a public file, preserve the prior bytes at `Old/<original path>` in the private project.
+[Stage 20](../flow/README.md) generates the CFD grids, pressure-volume inventory, review tables and P11 boundary overlay after Stage 19. Check `#habitat/whole`, `#habitat/whole/West`, `#habitat/flow`, `#habitat/flow/gym-off`, `#habitat/flow/wheat-dryer-off` and the revised gas and backup pages. Run `python -B tools/flow/check.py` and `node tools/flow/check.cjs` before release.
+
+[Stage 19 revision](../reinforce/README.md) updates P10 to P11. Run these generators after Stage 18. Preserve P09 coordinates and the P05 rack schedule. Check `#habitat/structure`, `#habitat/brush` and the covered site. Run `node tools/reinforce/check.cjs` and `node tools/structure/check.cjs` to verify the current revision and retained studies. Keep older dated studies for comparison. Serve the active site without `Old/`. When superseding a public file, preserve the prior bytes at `Old/<original path>` in the private project.
 
 [Stage 16](../power/README.md) revises the Stage 12 geometry to ZR7 P08 and ZC01 P04. Run Stage 16 generators before Stage 17 to retain the closed core ends, continuous cover, updated stations and two solar fields. The plan, room selector, walkthrough, exit study, site view, farm and water calculators share the original identifiers and revised data. See `website/zr7.js` for routing. Earlier reviewed designs are retained as reference studies.
 

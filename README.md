@@ -13,9 +13,19 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The explorer is public. The source repository is private. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
+## Stage 20 · Whole-assembly FEA and CFD
+
+**20 of 30 stages released.** [Whole assembly](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/whole) · [Assembly report](primary-habitat/flow/ASTRO-USA_Assembly20.pdf) · [Interactive airflow maps](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/flow) · [Seven-page review](primary-habitat/flow/ASTRO-USA_Airflow20.pdf) · [Calculations](primary-habitat/flow/Stage20-Review.zip) · [CAD air boundaries](primary-habitat/flow/P11-Flow-planes.zip) · [Methods and limits](tools/flow/README.md)
+
+The connected frame and airflow models share 269 zone IDs. The 73 structural cases include direct soil, panel, cleaner and pressure loads. Under a 36-inch wet cover the largest movement was 29.72 mm at the west tunnel. Two trial midpoint supports reduce the maximum to 21.48 mm, while raising the highest point reaction to 3.15 MN. In eight full 3D airflow runs, loss of west-wing drying brings four rice bays to the 22 °C saturation reference within six modeled minutes on both grids tested. Use these results for planning physical tests. The frame idealizes joints and the airflow solver omits condensation.
+
+Across 31 operating cases, 21 numerical comparisons and six additional failure checks, two results affect backup sizing. The highest one-hour exercise cell rose from 2.47 to 3.14 mmHg CO₂ when the fans stopped. The wheat bay reached the 22 °C saturation reference in about 24 minutes with its local dryer off. Startup simulations need physical verification. No pressure boundaries changed.
+
+The [gas budget](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/air/inventory) uses the P11 outer chamber of 24.84 m³ and a provisional total volume of 15,398 m³. At 95% recovery a full outer exchange loses 1.24 m³ of cabin gas. The [next review](primary-habitat/flow/Stage21-handoff.csv) integrates the six-person mission over 14, 30 and 90 days. Zucrow remains a hypothetical preferred plot. It has not been confirmed or secured.
+
 ## Stage 19 · Reinforced habitat, cover loads and solar cleaning
 
-**19 of 30 stages released.** [Pressure explorer](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/structure) · [Automatic brush](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/brush) · [Review](primary-habitat/reinforce/ASTRO-USA_P11.pdf) · [P11 assembly](primary-habitat/reinforce/ASTRO-USA_ZR7_P11.zip) · [Cleaning overlays](primary-habitat/reinforce/P11-Brush.zip) · [Methods](tools/reinforce/README.md) · [Queue](REVIEW_QUEUE.md)
+[Pressure explorer](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/structure) · [Automatic brush](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/brush) · [Review](primary-habitat/reinforce/ASTRO-USA_P11.pdf) · [P11 assembly](primary-habitat/reinforce/ASTRO-USA_ZR7_P11.zip) · [Cleaning overlays](primary-habitat/reinforce/P11-Brush.zip) · [Methods](tools/reinforce/README.md) · [Queue](REVIEW_QUEUE.md)
 
 The P11 trial adds 751 complete rings to 80 mm aluminum walls with 170 mm ends and divider. Three 22-bay farms connect to the core. The north lock serves the rover and separate EVA ramp. P09 room positions and P05 sites remain fixed. Zucrow is a preferred hypothetical plot. The team has no confirmed or secured site.
 
@@ -25,7 +35,6 @@ Each solar table has a single-axis brush covering its full slope. The upper 108 
 
 The 12-inch lunar case uses 112.71 MWh in the most demanding reference night. The working battery reaches its minimum for 272 of 8,505 modeled hours. The site now plots its charge through daylight and darkness. A separate explanation considers future dedicated surface fission. No NASA power is allocated and the solar balance is unchanged.
 
-**Next up is Stage 20, airflow CFD.** Use [P11-changes.csv](primary-habitat/reinforce/P11-changes.csv), [P11-CFD.csv](primary-habitat/reinforce/P11-CFD.csv) and [Airlock-P11.zip](primary-habitat/reinforce/Airlock-P11.zip). Return changes to openings, pressure or supports for structural review.
 
 ## Stage 18 · Batteries and backup
 

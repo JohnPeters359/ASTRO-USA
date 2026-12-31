@@ -1070,7 +1070,7 @@ const MISSION = {
    "Structural limits",
    "All",
    "04",
-   "The 0.5–2.0 atm absolute range remains a design requirement. Stage 19 found that a 20 mm aluminum ring trial falls below the inward pressure from 0.5 atm inside and 1 atm outside. No rated shell.",
+   "P11 models the 0.5–2 atm absolute range using 80 mm room, lock and hub walls with 40 mm rings and 170 mm closures. Fixed settlement can cause uplift. Openings, joints, hold-downs and pressure qualification remain open.",
    "Include zero outside at 0.5, 1 and 2 atm inside. Check inward Earth pressure, isolation in both directions, buckling, fatigue, joints, foundations, transport, deployment, wind, snow and the two level cover depths by gravity case. Require independent analysis and qualification.",
    "Structures",
    "T13 T14 T18",
@@ -1103,7 +1103,7 @@ const MISSION = {
    "Responder access and fire",
    "All",
    "04 06 13",
-   "P10 retains 14 perimeter landings and removes both interior pockets. The longest remaining core path with a blocked segment is 64.5 m to a threshold. The EVA ramp has no independent emergency exit credit. Discharge to grade requires review.",
+   "P11 retains 14 perimeter landings and removes both interior pockets. The longest remaining core path with a blocked segment is 64.5 m to a threshold. The EVA ramp has no independent emergency exit credit. Discharge to grade requires review.",
    "Provide independent escape and assisted rescue with a primary route obstructed. Get hazard-specific prevention, detection, suppression, egress and emergency lighting approved. Witness a power-loss drill.",
    "Safety",
    "T22 T24 T34",
@@ -1125,7 +1125,7 @@ const MISSION = {
    "Airlock and atmosphere retention",
    "All",
    "04 05 12",
-   "P10 isolates both compartments at the center divider. The north rover and east EVA doors share the outer lock. Its 25.78 m³ starting geometry exceeds the Stage 14 gas exchange proxy of 20.09 m³. Reconcile equipment before updating gas budgets.",
+   "P11 isolates both compartments at the center divider. The north rover and east EVA doors share the outer lock. Its 24.84 m³ starting geometry exceeds the Stage 14 gas exchange proxy of 20.09 m³. Reconcile equipment before updating gas budgets.",
    "Test pressure isolation, transfer and dust boundaries. Account separately for O2, N2 and other gas losses to leakage, cycling, purges and sampling with measured pump-back and makeup.",
    "Air and HVAC",
    "T22 T23",
@@ -1158,7 +1158,7 @@ const MISSION = {
    "Power and solar",
    "All",
    "01 03",
-   "P05 has 4,256 × 440 W panels per ground field and 1,530 additional panels on the covered habitat. At Purdue under 12 inches of cover, predicted December production is 259.88 MWh against 236.79 MWh of full load. With 90% round-trip storage the net margin is 5.53 MWh before capacity limits. The Mini-Hab pilot remains separate.",
+   "P05 has 4,256 × 440 W panels per ground field and 1,530 additional panels on the covered habitat. At Purdue under 12 inches of cover, predicted December production is 259.88 MWh against 236.79 MWh of full load. With 90% round-trip storage the net margin is 5.53 MWh before capacity limits. P11 adds 412 single-axis brush drives. Allow another 7.79 kWh per site cycle before losses and grant no yield credit. The Mini-Hab pilot remains separate.",
    "Meter all paths, including farm, thermal, mission control, rover and new EVA equipment. Check local hourly weather, shading, tilt, clipped output and snow downtime. Verify the 358 kW base and 438 kW stress peaks and independent starts.",
    "Power",
    "T21",
@@ -1356,7 +1356,7 @@ const MISSION = {
    "Crew lock and transfer",
    "All",
    "04 14",
-   "P10 shares the outer chamber between two mutually exclusive routes. A separate EVA door leads past the apron and down three 7.2 m ramp runs with 2 m landings. Confirm rover clearance, two-way personnel access, dust separation and assisted recovery.",
+   "P11 shares the outer chamber between two mutually exclusive routes. A separate EVA door leads past the apron and down three 7.2 m ramp runs with 2 m landings. Confirm rover clearance, two-way personnel access, dust separation and assisted recovery.",
    "Test a mock return with the rover immobilized, blocked link and power lost. Preserve independent escape. Flight pressure qualification is separate.",
    "Operations",
    "T22 T34",
@@ -1821,7 +1821,7 @@ const MISSION = {
   ],
   [
    "primary-habitat/mission/Mission_requirements.csv",
-   13409
+   13552
   ],
   [
    "primary-habitat/mission/Site_scenarios.csv",

@@ -14,7 +14,7 @@ const Reinforce=(()=>{
  const lookup=(k,e,d,p,i)=>P11_MODEL[k].rows.find(v=>v[0]===e&&v[1]===d&&v[2]===p&&v[3]===i);
  const sheet=a=>`<section class="paper zafter"><div class="zey">Stage 19 revision · pressure structure</div><h2>P11 reinforced habitat</h2>
  <p>All 82 room barrels, the hub and the airlock use a continuous 80 mm aluminum wall. The full rings add 40 mm outward at their stations. The end plates and center divider are 170 mm thick. Import STEP geometry in millimeters. Keep the air volumes separate from material takeoffs.</p>
- <div class="zlinks">${a('#habitat/structure','Combined load cases')}${doc()}${get('ASTRO-USA_ZR7_P11.zip','P11 habitat STEP')}${get('P11-Sections.zip','Pressure shells and lock')}${get('Airlock-P11.zip','CFD air volumes')}${table('P11-rings','Ring locations')}${table('P11-masses','Barrel masses')}${table('P11-closures','End plates')}${table('P11-changes','Design decisions')}${table('P11-CFD','CFD inputs')}</div></section>`;
+ <div class="zlinks">${a('#habitat/structure','Combined load cases')}${doc()}${get('ASTRO-USA_ZR7_P11.zip','P11 habitat STEP')}${get('P11-Sections.zip','Pressure shells and lock')}${get('Airlock-P11.zip','CFD air volumes')}${table('P11-rings','Ring locations')}${table('P11-masses','Barrel masses')}${table('P11-closures','End plates')}${table('P11-changes','Design decisions')}${a('#habitat/whole','Whole assembly FEA and CFD')}${a('#habitat/flow','View airflow results')}${table('P11-CFD','CFD inputs')}</div></section>`;
  function diagram(k,r){
    const b=P11_MODEL[k],X=z=>60+(z-b.start)*612/b.length;
    const bars=b.rings.map(([a,z,m])=>`<rect x="${X(a)}" y="90" width="${X(z)-X(a)}" height="124" fill="${m==='Hoop'?'#246772':'#956121'}" rx="2"/>`).join('');
