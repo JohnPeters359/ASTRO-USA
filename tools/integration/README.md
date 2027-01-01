@@ -48,4 +48,4 @@ python -B tools/integration/package.py
 node tools/integration/check.cjs
 ```
 
-The generated JavaScript holds fixed study results and the download inventory. The site itself runs offline with local assets. Keep the private archive outside the public distribution.
+The generated JavaScript holds fixed study results and the download inventory. The site itself runs offline with local assets. Keep the public `Old/` archive off the website branch.

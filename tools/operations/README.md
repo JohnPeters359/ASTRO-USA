@@ -37,7 +37,7 @@ Cover-screen.csv samples 100 locations at two cover depths with full and 75% rem
 
 ## Reproduce from the repository root
 
-Use the existing project Python environment with NumPy, ReportLab and the fonts referenced in report.py, plus Node. The data package includes the review tables and report. The private repository also contains generators, source datasets and regression tests.
+Use the existing project Python environment with NumPy, ReportLab and the fonts referenced in report.py, plus Node. The data package includes the review tables and report. The public repository also contains generators, source datasets and regression tests.
 
 ```sh
 python -B tools/operations/study.py

@@ -42,4 +42,4 @@ python -B tools/handover/package.py
 node tools/handover/check.cjs
 ```
 
-Recheck the geometry and all published findings after any source change. The site reads `website/handover-data.js` and `website/handover-files.js`. Retain superseded material in the private repository under `Old/` with its former path.
+Recheck the geometry and all published findings after any source change. The site reads `website/handover-data.js` and `website/handover-files.js`. Retain superseded material in the public repository under `Old/` with its former path.

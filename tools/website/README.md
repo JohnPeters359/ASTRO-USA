@@ -22,7 +22,11 @@ done
 
 ## Publishing
 
-Copy only index.html, SHA256SUMS, website, primary-habitat, systems, publications, downloads and moon-base-challenge to the static directory. Exclude Old, tools and repository metadata. Test the staged directory and serve that directory locally for browser checks. Never serve the private repository root.
+The [project site](https://johnpeters359.github.io/ASTRO-USA/) publishes from `gh-pages` at `/(root)`. Changes on `main` require a separate update to `gh-pages`. Keep the public archive, tools and review notes on `main`.
+
+1. From the root of `main`, copy only `index.html`, `SHA256SUMS`, `website/`, `primary-habitat/`, `systems/`, `publications/`, `downloads/` and `moon-base-challenge/` to a clean staging directory outside the repository.
+2. Run `python3 tools/website/audit.py /path/to/staging` and serve the staging directory locally for the browser checks below. Keep asset paths relative so they resolve under `/ASTRO-USA/`.
+3. Update the `gh-pages` branch to match the tested directory, retaining its empty `.nojekyll` file. Review the changes, commit and push. Confirm the Pages deployment succeeds and check the live overview, guided tour, Explore and a download.
 
 Open the overview and use Start guided tour. Check every stop, the chapter list, previous, skip, pause, resume, restart, reposition and finish. Test crew and operator controls, the three training tracks, the free-drive rover and the 12 and 36 inch covers. Open the library and match actual link destinations against the checklist. The selected stop and pause state stay in the current browser session.
 
