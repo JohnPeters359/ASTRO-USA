@@ -1,6 +1,6 @@
 # Six-person food and oxygen study
 
-Start with the [ten review sheets](../../primary-habitat/food/ASTRO-USA_Food.pdf) or the [interactive food study](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/food). The calculations describe an unoccupied testbed concept. Do not use them to set breathing equipment, prescribe diets, authorize occupancy or order construction.
+Start with the [ten review sheets](../../primary-habitat/food/ASTRO-USA_Food.pdf) or the [interactive food study](https://johnpeters359.github.io/ASTRO-USA/#habitat/food). The calculations describe an unoccupied testbed concept. Do not use them to set breathing equipment, prescribe diets, authorize occupancy or order construction.
 
 ## Which files go together
 

@@ -7,15 +7,15 @@ Purdue University · Space & Earth Analogs Research Chapter (SEARCH) · West Laf
 
 ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars missions. This repository brings together the habitat work plan, system drawings, conference materials and SEARCH’s Moon Base Challenge studies.
 
-## [Open the interactive habitat explorer](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/)
+## [Open the interactive habitat explorer](https://johnpeters359.github.io/ASTRO-USA/)
 
-[Systems and interfaces](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#systems) · [Earth, Moon and Mars](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site) · [Planning costs](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs) · [Review queue](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#plan/queue) · [Library](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#library)
+[Systems and interfaces](https://johnpeters359.github.io/ASTRO-USA/#systems) · [Earth, Moon and Mars](https://johnpeters359.github.io/ASTRO-USA/#site) · [Planning costs](https://johnpeters359.github.io/ASTRO-USA/#costs) · [Review queue](https://johnpeters359.github.io/ASTRO-USA/#plan/queue) · [Library](https://johnpeters359.github.io/ASTRO-USA/#library)
 
 The explorer is public. The source repository is private. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
 ## Stage 29 · Walk the site and drive the rover
 
-**29 of 30 stages released.** [Explore Zucrow](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#game) · [Mission Control entrance](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#game/MC) · [Central hub](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#game/HUB) · [Controls and checks](tools/game/README.md)
+**29 of 30 stages released.** [Explore Zucrow](https://johnpeters359.github.io/ASTRO-USA/#game) · [Mission Control entrance](https://johnpeters359.github.io/ASTRO-USA/#game/MC) · [Central hub](https://johnpeters359.github.io/ASTRO-USA/#game/HUB) · [Controls and checks](tools/game/README.md)
 
 Pick Earth, Moon or Mars to change the ground, yard, rover course and habitat mound. Select no cover, 12 inches or 36 inches separately. Use Locations for all 82 rooms, the two solar fields and the walkable cover. The preferred Zucrow plot has not been confirmed or secured.
 
@@ -23,13 +23,13 @@ Jump with Space on foot. Use Locations → East slope and walk up or down the ba
 
 ## Stage 28 · Mission training
 
-[Open training](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#training) · [Habitat crew](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#training/crew) · [Mission Control](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#training/ground) · [SEARCH students](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#training/build) · [Training guide and checks](tools/training/README.md)
+[Open training](https://johnpeters359.github.io/ASTRO-USA/#training) · [Habitat crew](https://johnpeters359.github.io/ASTRO-USA/#training/crew) · [Mission Control](https://johnpeters359.github.io/ASTRO-USA/#training/ground) · [SEARCH students](https://johnpeters359.github.io/ASTRO-USA/#training/build) · [Training guide and checks](tools/training/README.md)
 
 Each track has five topics with three questions each and a four-part mission. Master each decision by answering correctly. Retry missed questions and use the linked evidence to check the reasoning. Progress stays in the current browser and can be exported to CSV. Completion records knowledge practice only. Supervised demonstrations and work authorization remain separate.
 
 ## Stage 27 · Zucrow handover
 
-[Review the plot](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/handover) · [Handover brief](primary-habitat/handover/ASTRO-USA_Handover27.pdf) · [Drawing and verification set](primary-habitat/handover/Stage27-Review.zip) · [Rebuild and review](tools/handover/README.md)
+[Review the plot](https://johnpeters359.github.io/ASTRO-USA/#site/handover) · [Handover brief](primary-habitat/handover/ASTRO-USA_Handover27.pdf) · [Drawing and verification set](primary-habitat/handover/Stage27-Review.zip) · [Rebuild and review](tools/handover/README.md)
 
 This is a coordination review only. The preferred Zucrow plot is hypothetical, unconfirmed and unsecured. ZR7 M23 keeps the single floor, three 22-bay wings and shared north lock. C-2701, A-2702 and C-2703 share hub coordinates in meters. The STEP layers use millimeters. No site or pressure authorization, construction release or occupancy approval is claimed.
 
@@ -37,7 +37,7 @@ Two folded ramp pairs still overlap. The covered footprint comes within 0.50 m o
 
 ## Stage 26 · Funding and delivery
 
-[Funding plan](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/funding) · [Funding brief](primary-habitat/funding/ASTRO-USA_Funding26.pdf) · [Cost, quote and funding records](primary-habitat/funding/Stage26-Review.zip) · [Reproduction guide](tools/funding/README.md)
+[Funding plan](https://johnpeters359.github.io/ASTRO-USA/#costs/funding) · [Funding brief](primary-habitat/funding/ASTRO-USA_Funding26.pdf) · [Cost, quote and funding records](primary-habitat/funding/Stage26-Review.zip) · [Reproduction guide](tools/funding/README.md)
 
 The proposed first 90 days need about $103,346 in the paid case. This includes $73,950 of feasibility and design work already in Stage 24 and a separate $29,396 allowance for a two-berth bay and connector fit trial. The proposed Zucrow plot remains unconfirmed and unsecured. No confirmed transferable cash or equipment is credited. Stage 27 keeps this one design for site verification and handover.
 
@@ -45,22 +45,22 @@ The 12-inch plan spans 60 modeled months from authorization to handover. Constru
 
 ## Stage 25 · Operating budget
 
-[Operating calculator](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/operating) · [Six-page report](primary-habitat/operating/ASTRO-USA_Operating25.pdf) · [Review files](primary-habitat/operating/Stage25-Review.zip) · [Reproduce the estimate](tools/operating/README.md)
+[Operating calculator](https://johnpeters359.github.io/ASTRO-USA/#costs/operating) · [Six-page report](primary-habitat/operating/ASTRO-USA_Operating25.pdf) · [Review files](primary-habitat/operating/Stage25-Review.zip) · [Reproduce the estimate](tools/operating/README.md)
 
 One 90-day mission for six people with 12 inches of cover adds about $388,000 to a $1.73 million uncrewed operating year. The farm runs throughout the year. With a $1.99 million annual replacement provision, the planning total is $4.10 million with paid staff or $4.08 million with supervised student preparation. None of the operating rates or contributions are confirmed. The calculator compares durations, cover, staff coverage, dim December, service costs and battery life. Q49–Q57 remain open for quotes.
 
-**Stage 27 uses the existing [Zucrow layout](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/zucrow) only** for builder handover, feasibility checks and outstanding permissions. The preferred plot remains hypothetical, unconfirmed and unsecured. Earlier site layouts are historical references.
+**Stage 27 uses the existing [Zucrow layout](https://johnpeters359.github.io/ASTRO-USA/#site/zucrow) only** for builder handover, feasibility checks and outstanding permissions. The preferred plot remains hypothetical, unconfirmed and unsecured. Earlier site layouts are historical references.
 
 
 ## Stage 24 · Capital and labor
 
-[Capital budget](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs) · [Cover comparison](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/cover) · [Item detail](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/ledger) · [Report](primary-habitat/capital/ASTRO-USA_Capital24.pdf) · [Calculation guide](tools/capital/README.md)
+[Capital budget](https://johnpeters359.github.io/ASTRO-USA/#costs) · [Cover comparison](https://johnpeters359.github.io/ASTRO-USA/#costs/cover) · [Item detail](https://johnpeters359.github.io/ASTRO-USA/#costs/ledger) · [Report](primary-habitat/capital/ASTRO-USA_Capital24.pdf) · [Calculation guide](tools/capital/README.md)
 
 The hypothetical Zucrow project has a $217.8 million planning estimate with 12 inches of cover, including a $59.4 million risk reserve. With 6,458.5 donated hours, paid supervision reduces net savings to about $171,000. No donations, prices, site rights or construction approvals are confirmed. Costs change substantially with fabrication labor, storage and the independent deck. The 443-line mapping keeps alternative banks, repeated equipment and mission flows separate. Stage 25 covers operating expenses.
 
 ## Stage 23 · Mission Control CAD and master materials bill
 
-[Explore the building](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/building) · [Walk in from the apron](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/building/entry) · [Bill of materials](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/materials) · [Room index](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/materials/rooms) · [Review](primary-habitat/materials/ASTRO-USA_Materials23.pdf)
+[Explore the building](https://johnpeters359.github.io/ASTRO-USA/#control/building) · [Walk in from the apron](https://johnpeters359.github.io/ASTRO-USA/#control/building/entry) · [Bill of materials](https://johnpeters359.github.io/ASTRO-USA/#habitat/materials) · [Room index](https://johnpeters359.github.io/ASTRO-USA/#habitat/materials/rooms) · [Review](primary-habitat/materials/ASTRO-USA_Materials23.pdf)
 
 The proposed 8 × 6 m ground building has two operator stations, a four-view video wall, equipment and backup power, a restroom and a break area. All 20 proposed monitoring points link to the simulation. The entrance camera looks outward. No real cameras or equipment are connected. The full site game is Stage 29.
 
@@ -70,7 +70,7 @@ The [443-line bill](primary-habitat/materials/Materials.csv) separates 97 counte
 
 ## Stage 22 · Crew operations and safety
 
-[Mission Control](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/ground) · [All sensors](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/ground/sensors) · [Camera desk](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/ground/cameras) · [Route review](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/operations) · [Report](primary-habitat/operations/ASTRO-USA_Operations22.pdf) · [Methods](tools/operations/README.md)
+[Mission Control](https://johnpeters359.github.io/ASTRO-USA/#control/ground) · [All sensors](https://johnpeters359.github.io/ASTRO-USA/#control/ground/sensors) · [Camera desk](https://johnpeters359.github.io/ASTRO-USA/#control/ground/cameras) · [Route review](https://johnpeters359.github.io/ASTRO-USA/#habitat/operations) · [Report](primary-habitat/operations/ASTRO-USA_Operations22.pdf) · [Methods](tools/operations/README.md)
 
 Both simulated consoles share 3,987 equipment tags at 122 stations. Ground has continuous read-only access to 112 operational views without crew approval. No physical devices, public video feeds, audio or recording are connected. Keep the camera fields clear of private areas. The 12 pinned trends remain on the overview. Use the full register to select or export other signals. An outage blanks ground video and holds the last received values. On reconnect, available views return automatically. Cabin lighting requests still need crew acceptance.
 
@@ -78,7 +78,7 @@ All 82 rooms retain a local path to a perimeter threshold in the single-segment 
 
 ## Stage 21 · Six-person mission simulator
 
-[Simulate a mission](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/sim) · [Review report](primary-habitat/integration/ASTRO-USA_Mission21.pdf) · [459 cases](primary-habitat/integration/Mission-cases.csv) · [Methods and checks](tools/integration/README.md)
+[Simulate a mission](https://johnpeters359.github.io/ASTRO-USA/#habitat/sim) · [Review report](primary-habitat/integration/ASTRO-USA_Mission21.pdf) · [459 cases](primary-habitat/integration/Mission-cases.csv) · [Methods and checks](tools/integration/README.md)
 
 Keep P11 at three wings of 22. The standard menu needs 65 bays to cover a lost bay, or 66 with every crop present in each wing. The 63-bay comparison saves 206 kWh/day in light but changes the menu, lowers choline and increases carbon feed. No shell or support change is proposed.
 
@@ -88,30 +88,30 @@ Zucrow is a hypothetical preferred plot we would like to secure and build on. It
 
 ## Stage 20 · Whole-assembly FEA and CFD
 
-[Whole assembly](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/whole) · [Assembly report](primary-habitat/flow/ASTRO-USA_Assembly20.pdf) · [Interactive airflow maps](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/flow) · [Seven-page review](primary-habitat/flow/ASTRO-USA_Airflow20.pdf) · [Calculations](primary-habitat/flow/Stage20-Review.zip) · [CAD air boundaries](primary-habitat/flow/P11-Flow-planes.zip) · [Methods and limits](tools/flow/README.md)
+[Whole assembly](https://johnpeters359.github.io/ASTRO-USA/#habitat/whole) · [Assembly report](primary-habitat/flow/ASTRO-USA_Assembly20.pdf) · [Interactive airflow maps](https://johnpeters359.github.io/ASTRO-USA/#habitat/flow) · [Seven-page review](primary-habitat/flow/ASTRO-USA_Airflow20.pdf) · [Calculations](primary-habitat/flow/Stage20-Review.zip) · [CAD air boundaries](primary-habitat/flow/P11-Flow-planes.zip) · [Methods and limits](tools/flow/README.md)
 
 The connected frame and airflow models share 269 zone IDs. The 73 structural cases include direct soil, panel, cleaner and pressure loads. Under a 36-inch wet cover the largest movement was 29.72 mm at the west tunnel. Two trial midpoint supports reduce the maximum to 21.48 mm, while raising the highest point reaction to 3.15 MN. In eight full 3D airflow runs, loss of west-wing drying brings four rice bays to the 22 °C saturation reference within six modeled minutes on both grids tested. Use these results for planning physical tests. The frame idealizes joints and the airflow solver omits condensation.
 
 Across 31 operating cases, 21 numerical comparisons and six additional failure checks, two results affect backup sizing. The highest one-hour exercise cell rose from 2.47 to 3.14 mmHg CO₂ when the fans stopped. The wheat bay reached the 22 °C saturation reference in about 24 minutes with its local dryer off. Startup simulations need physical verification. No pressure boundaries changed.
 
-The [gas budget](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/air/inventory) uses the P11 outer chamber of 24.84 m³ and a provisional total volume of 15,398 m³. At 95% recovery a full outer exchange loses 1.24 m³ of cabin gas. The [next review](primary-habitat/flow/Stage21-handoff.csv) integrates the six-person mission over 14, 30 and 90 days. Zucrow remains a hypothetical preferred plot. It has not been confirmed or secured.
+The [gas budget](https://johnpeters359.github.io/ASTRO-USA/#habitat/air/inventory) uses the P11 outer chamber of 24.84 m³ and a provisional total volume of 15,398 m³. At 95% recovery a full outer exchange loses 1.24 m³ of cabin gas. The [next review](primary-habitat/flow/Stage21-handoff.csv) integrates the six-person mission over 14, 30 and 90 days. Zucrow remains a hypothetical preferred plot. It has not been confirmed or secured.
 
 ## Stage 19 · Reinforced habitat, cover loads and solar cleaning
 
-[Pressure explorer](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/structure) · [Automatic brush](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/brush) · [Review](primary-habitat/reinforce/ASTRO-USA_P11.pdf) · [P11 assembly](primary-habitat/reinforce/ASTRO-USA_ZR7_P11.zip) · [Cleaning overlays](primary-habitat/reinforce/P11-Brush.zip) · [Methods](tools/reinforce/README.md) · [Queue](REVIEW_QUEUE.md)
+[Pressure explorer](https://johnpeters359.github.io/ASTRO-USA/#habitat/structure) · [Automatic brush](https://johnpeters359.github.io/ASTRO-USA/#habitat/brush) · [Review](primary-habitat/reinforce/ASTRO-USA_P11.pdf) · [P11 assembly](primary-habitat/reinforce/ASTRO-USA_ZR7_P11.zip) · [Cleaning overlays](primary-habitat/reinforce/P11-Brush.zip) · [Methods](tools/reinforce/README.md) · [Queue](REVIEW_QUEUE.md)
 
 The P11 trial adds 751 complete rings to 80 mm aluminum walls with 170 mm ends and divider. Three 22-bay farms connect to the core. The north lock serves the rover and separate EVA ramp. P09 room positions and P05 sites remain fixed. Zucrow is a preferred hypothetical plot. The team has no confirmed or secured site.
 
 Of 1,452 pressure and gravity combinations, 78 produce uplift under fixed restraint. Compatible tilt restores positive reactions in that idealization. Actual joints, door corners, soil transfer and pressure qualification remain unresolved. The 0.5–2 atm absolute range is a requirement. The cylindrical sections and plates alone weigh about 3,106 tonnes. No pressure test or occupancy approval follows from this study.
 
-Each solar table has a single-axis brush covering its full slope. The upper 108 cleaners add 8.03 tonnes to the overhead loads. The 304 ground tables have their own cleaners. Budget 7.79 kWh per site cycle before losses and check coating wear. The [P10 comparison](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/structure/p10) and [lunar night study](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/battery/moon) remain available.
+Each solar table has a single-axis brush covering its full slope. The upper 108 cleaners add 8.03 tonnes to the overhead loads. The 304 ground tables have their own cleaners. Budget 7.79 kWh per site cycle before losses and check coating wear. The [P10 comparison](https://johnpeters359.github.io/ASTRO-USA/#habitat/structure/p10) and [lunar night study](https://johnpeters359.github.io/ASTRO-USA/#habitat/battery/moon) remain available.
 
 The 12-inch lunar case uses 112.71 MWh in the most demanding reference night. The working battery reaches its minimum for 272 of 8,505 modeled hours. The site now plots its charge through daylight and darkness. A separate explanation considers future dedicated surface fission. No NASA power is allocated and the solar balance is unchanged.
 
 
 ## Stage 18 · Batteries and backup
 
-[Compare storage and alternate power](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/battery) · [Study](primary-habitat/battery/ASTRO-USA_Battery18.pdf) · [Review package](primary-habitat/battery/Stage18-Review.zip) · [Calculation methods](tools/battery/README.md) · [Review queue](REVIEW_QUEUE.md)
+[Compare storage and alternate power](https://johnpeters359.github.io/ASTRO-USA/#habitat/battery) · [Study](primary-habitat/battery/ASTRO-USA_Battery18.pdf) · [Review package](primary-habitat/battery/Stage18-Review.zip) · [Calculation methods](tools/battery/README.md) · [Review queue](REVIEW_QUEUE.md)
 
 The 12-inch Purdue case uses a 28 MWh working battery with a 1.5 MW converter. With aging, temperature and charge limits, 16.128 MWh remains accessible before discharge losses. At 85% round-trip efficiency, the base December needs energy carried in from November. The dim case requires 55.17 MWh of outside supply in December. Test a 500 kW alternate source. No connection or independent supply is secured.
 
@@ -121,11 +121,11 @@ Two protected banks of 5.75 MWh and a 3.75 MWh wet shutdown bank raise installed
 
 **Preferred site under consideration.** Zucrow is the preferred plot we are exploring for ASTRO-USA. We hope to secure it and build here. The proposed layout is hypothetical. The site has not been confirmed or secured.
 
-[Walk on 12 inches of cover](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/walk/ROOF12) · [Walk on 36 inches of cover](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/walk/ROOF36)
+[Walk on 12 inches of cover](https://johnpeters359.github.io/ASTRO-USA/#habitat/assembly/walk/ROOF12) · [Walk on 36 inches of cover](https://johnpeters359.github.io/ASTRO-USA/#habitat/assembly/walk/ROOF36)
 
 The walkthrough supports Earth soil and lunar or Martian regolith. Switch depth in place, walk along the panel aisles and use the overhead map to check position. The virtual jump does not represent a physical staircase. The line around the image trace is a concept fence only. Stage 29 extends traversal to the whole site and adds rover driving.
 
-[December model](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/solar) · [Covered site](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/zucrow/cover) · [Rover and EVA access](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/rover) · [Ramp walkthrough](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/walk/EVA)
+[December model](https://johnpeters359.github.io/ASTRO-USA/#habitat/solar) · [Covered site](https://johnpeters359.github.io/ASTRO-USA/#site/zucrow/cover) · [Rover and EVA access](https://johnpeters359.github.io/ASTRO-USA/#habitat/assembly/rover) · [Ramp walkthrough](https://johnpeters359.github.io/ASTRO-USA/#habitat/assembly/walk/EVA)
 
 [Review sheets](primary-habitat/solar/ASTRO-USA_Solar17.pdf) · [Schedules and CAD plan](primary-habitat/solar/Stage17-Review.zip) · [ZR7 P09 habitat](primary-habitat/solar/ASTRO-USA_ZR7_P09.zip) · [ZC01 P05 site](primary-habitat/solar/ASTRO-USA_ZC01_P05.zip) · [Level covers](primary-habitat/power/ZR7-P08-Level-Cover.zip) · [Matching solar overlays](primary-habitat/solar/ZR7-Solar-Overlays.zip) · [Model and checks](tools/solar/README.md)
 
@@ -137,7 +137,7 @@ P09 adds an east EVA hatch next to the north rover connection. The two routes sh
 
 The hourly electrical inputs and level cover remain in use. Stage 17 supersedes the P08 assembly, P04 fields and solar comparison below.
 
-[Interactive power review](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/electrical) · [Electrical sheets](primary-habitat/power/ASTRO-USA_Power16.pdf) · [Review package](primary-habitat/power/Stage16-Review.zip) · [Methods](tools/power/README.md) · [Next up, Stage 17 solar design](REVIEW_QUEUE.md)
+[Interactive power review](https://johnpeters359.github.io/ASTRO-USA/#habitat/electrical) · [Electrical sheets](primary-habitat/power/ASTRO-USA_Power16.pdf) · [Review package](primary-habitat/power/Stage16-Review.zip) · [Methods](tools/power/README.md) · [Next up, Stage 17 solar design](REVIEW_QUEUE.md)
 
 [Previous layout](primary-habitat/power/ASTRO-USA_Site16.pdf) · [P08 habitat STEP](primary-habitat/power/ASTRO-USA_ZR7_P08.zip) · [P04 site STEP](primary-habitat/power/ASTRO-USA_ZC01_P04.zip) · [P08 cover surfaces](primary-habitat/power/ZR7-P08-Level-Cover.zip) · [Site and deck DXF](primary-habitat/power/C-1601.dxf)
 
@@ -151,7 +151,7 @@ A single surviving core path needs 35.9 kW and up to 2.56 MWh over 72 hours afte
 
 ## Stage 15 · Heating, cooling and crew meals
 
-[Thermal explorer](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/thermal) · [Interactive cookbook](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/cookbook)
+[Thermal explorer](https://johnpeters359.github.io/ASTRO-USA/#habitat/thermal) · [Interactive cookbook](https://johnpeters359.github.io/ASTRO-USA/#habitat/cookbook)
 
 The [36-page crew cookbook](primary-habitat/galley/ASTRO-USA_Crew_Cookbook.pdf) divides the P07 basket into 28 recipes for six. The seven daily menus use the same raw weights, with 3,035 kcal per person before processing losses. Use the [pull list](primary-habitat/galley/Weekly-pull.csv) and check actual stock between harvests. Test at normal Earth pressure with approved ingredients and equipment. Dietitian review, iron reduction and additional nutrient supplies remain open.
 
@@ -159,7 +159,7 @@ The [thermal report](primary-habitat/thermal/ASTRO-USA_Thermal15.pdf) compares e
 
 ## Stage 14 · Ventilation and air management
 
-[Crop cycle](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/air) · [Atmosphere and losses](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/air/inventory) · [Air routes](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/air/routes) · [Failure review](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/air/backup)
+[Crop cycle](https://johnpeters359.github.io/ASTRO-USA/#habitat/air) · [Atmosphere and losses](https://johnpeters359.github.io/ASTRO-USA/#habitat/air/inventory) · [Air routes](https://johnpeters359.github.io/ASTRO-USA/#habitat/air/routes) · [Failure review](https://johnpeters359.github.io/ASTRO-USA/#habitat/air/backup)
 
 The six-person P07 model averages 99.55% of crew oxygen demand over 90 days with ideal transfer and the assumed crop response. Only 78.91% overlaps within the same 15 minutes. The mission needs 2.01 kg additional O₂ and 71.51 kg additional CO₂ before leakage, plus 1.77 kg O₂ and 2.36 kg CO₂ of working storage at constant makeup. A 1% gross oxygen transfer loss cuts modeled supply to 95.98%. Chamber measurements and a qualified atmosphere system are still needed.
 
@@ -169,7 +169,7 @@ The proposed A and B paths use different gallery junctions for 82 bays and the h
 
 ## Stage 13 · Level cover, pressure loads and waste recovery
 
-[Covered Zucrow site](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/zucrow/cover) · [3D site](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/zucrow/cover) · [Pressure cases](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/pressure) · [Resource recovery](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/waste)
+[Covered Zucrow site](https://johnpeters359.github.io/ASTRO-USA/#site/zucrow/cover) · [3D site](https://johnpeters359.github.io/ASTRO-USA/#habitat/assembly/zucrow/cover) · [Pressure cases](https://johnpeters359.github.io/ASTRO-USA/#habitat/pressure) · [Resource recovery](https://johnpeters359.github.io/ASTRO-USA/#habitat/waste)
 
 The P09 habitat and P05 site share Earth, Moon and Mars surface controls. The 12 in and 3 ft options create a single flat-topped mound across all 82 rooms and four tunnels. Depth is measured over the central hub. The north dock and 14 perimeter thresholds have access reservations. The toe reaches within 0.5 m of three pad edges. Grading, travel from landings to grade, supports and ventilation remain open.
 
@@ -181,7 +181,7 @@ The reference farm requires an additional 0.793 kg CO₂/day at assumed 96% crop
 
 ## Stage 12 · Connected Zucrow habitat and water services
 
-[Open the 3D model](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat) · [Floor plan](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#mission/layout) · [Zucrow site](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/zucrow) · [Walkthrough](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/walk) · [Water balance](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/water)
+[Open the 3D model](https://johnpeters359.github.io/ASTRO-USA/#habitat) · [Floor plan](https://johnpeters359.github.io/ASTRO-USA/#mission/layout) · [Zucrow site](https://johnpeters359.github.io/ASTRO-USA/#site/zucrow) · [Walkthrough](https://johnpeters359.github.io/ASTRO-USA/#habitat/assembly/walk) · [Water balance](https://johnpeters359.github.io/ASTRO-USA/#habitat/water)
 
 ZR7 P09 places all 66 food bays in three wings with 22 bays each. Each wing has its own tunnel to a central habitat with 16 rooms and three two-person cabins. The fourth tunnel leads north through a shared airlock with a north rover sleeve and a separate east EVA door to a ramp. The 130 × 121.24 m assembly fits the 148 × 132 m ZC01 P05 study pad. The site still needs a survey and approval.
 
@@ -193,7 +193,7 @@ Each wing grows all seven foods. At the reference yield and supplied carbon, 1,3
 
 ## Stage 11 · Food and oxygen for six, earlier layout
 
-[Test the harvest and air balance](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/food) · [Inspect the P06 farm study](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/food/P06) · [Check the diet](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/food/diet) · [Estimate resupply](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/food/cargo)
+[Test the harvest and air balance](https://johnpeters359.github.io/ASTRO-USA/#habitat/food) · [Inspect the P06 farm study](https://johnpeters359.github.io/ASTRO-USA/#habitat/food/P06) · [Check the diet](https://johnpeters359.github.io/ASTRO-USA/#habitat/food/diet) · [Estimate resupply](https://johnpeters359.github.io/ASTRO-USA/#habitat/food/cargo)
 
 The ZR6 P06 study retains the single-story ZR1 P05 core with three two-person cabins. Two 20-bay farm wings bring the total to 66 crop bays. PK-01 is now food inspection. Research in U-A5 and culinary mycoponics in M-B8 are separate from the crops that supply the menu. The site plan needs more room at the edges and protected transfers between buildings.
 
@@ -210,7 +210,7 @@ Stage 12 separates crop condensate recovery from potable supply.
 
 ## Stage 10 · Hydroponics and crew air
 
-**[Open the T10 tower](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/farm)** · [Plant air balance](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/farm/air) · [Backup](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/farm/backup) · [Costs](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/farm/cost) · [Size for six](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/farm/size) · [Virtual interiors](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/views)
+**[Open the T10 tower](https://johnpeters359.github.io/ASTRO-USA/#habitat/farm)** · [Plant air balance](https://johnpeters359.github.io/ASTRO-USA/#habitat/farm/air) · [Backup](https://johnpeters359.github.io/ASTRO-USA/#habitat/farm/backup) · [Costs](https://johnpeters359.github.io/ASTRO-USA/#habitat/farm/cost) · [Size for six](https://johnpeters359.github.io/ASTRO-USA/#habitat/farm/size) · [Virtual interiors](https://johnpeters359.github.io/ASTRO-USA/#control/views)
 
 **ZR1 P04 is the Stage 10 comparison model.** The Primary Habitat page uses the integrated M23 layout. CQ-03 replaces FX-01 as permanent crew quarters and ECL-01 replaces FX-02 for independent backup services. The last flexible bay in P04 became food inspection in P05. Required spaces take their function name when assigned. The 42 single-deck positions and 130 passage sections have virtual CAD viewpoints. Private rooms have no camera hardware in the schedule.
 
@@ -233,7 +233,7 @@ The Stage 11 crop plan supersedes the Stage 10 area estimate. Stages 21 through 
 
 ## Stage 09 · Cabin detail and operator controls
 
-[Open CQ-03 in 3D](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/quarters) · [Inspect the door swing](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/mockup) · [Mission Control](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control) · [Crew lights and windows](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/crew/lights)
+[Open CQ-03 in 3D](https://johnpeters359.github.io/ASTRO-USA/#habitat/assembly/quarters) · [Inspect the door swing](https://johnpeters359.github.io/ASTRO-USA/#habitat/mockup) · [Mission Control](https://johnpeters359.github.io/ASTRO-USA/#control) · [Crew lights and windows](https://johnpeters359.github.io/ASTRO-USA/#control/crew/lights)
 
 The cabin detail remains at BAY P03. The P04 station register below supersedes the older labels.
 
@@ -251,7 +251,7 @@ Each cabin includes two opposed berths with privacy tracks, two personal lockers
 
 ## Stage 08 · Archived Zucrow P02 and instrument baseline
 
-[Explore the two remaining flex modules](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/flex) · [Device map](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/instruments) · [Compare price quotes](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/instruments/budget) · [Connections](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/instruments/wiring)
+[Explore the two remaining flex modules](https://johnpeters359.github.io/ASTRO-USA/#habitat/assembly/flex) · [Device map](https://johnpeters359.github.io/ASTRO-USA/#control/instruments) · [Compare price quotes](https://johnpeters359.github.io/ASTRO-USA/#control/instruments/budget) · [Connections](https://johnpeters359.github.io/ASTRO-USA/#control/instruments/wiring)
 
 Open [ZR1 P02 in STEP](primary-habitat/instruments/ASTRO-USA_ZR1_P02.zip) and [ZC01 P02](primary-habitat/mockup/ASTRO-USA_ZC01_P02.zip) together at the same origin. **This P02 study predates the FX-01 conversion.** The three previously empty positions now hold 8.50 m × Ø4.30 m cylinders. FX-01, FX-02 and FX-03 have two ends open to galleries, a clear central route, two side rails and four capped panels. Assign a provisional role in the viewer. Confirm the fit, utility allowance and exit paths before fitting out any bay. There is no assumed increase in crew size or food yield.
 
@@ -263,7 +263,7 @@ Only 35 of 72 initial equipment lines have reference prices. The priced portion 
 
 ## Stage 07 · Single-story Zucrow and crew fit trials
 
-[Compare exposed, 12 in and 3 ft of cover](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/cover) · [Crew fit lab](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/mockup) · [Rover terrain](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/rover) · [Exit paths](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/mockup/route) · [First layout costs](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/mockup/budget)
+[Compare exposed, 12 in and 3 ft of cover](https://johnpeters359.github.io/ASTRO-USA/#habitat/assembly/cover) · [Crew fit lab](https://johnpeters359.github.io/ASTRO-USA/#habitat/mockup) · [Rover terrain](https://johnpeters359.github.io/ASTRO-USA/#habitat/assembly/rover) · [Exit paths](https://johnpeters359.github.io/ASTRO-USA/#habitat/mockup/route) · [First layout costs](https://johnpeters359.github.io/ASTRO-USA/#habitat/mockup/budget)
 
 The [archived ZR1 P01](primary-habitat/mockup/ASTRO-USA_ZR1_P01.zip) replaced LR2 at Zucrow. Its original 39 positions shared a deck with four proposed side landings and a rover interface. The 80.29 × 62.50 m reservation fits the 90 × 76 m pad. The detached Mission Control building sits east of the crew yard. The rover has a separate 110 × 120 m lunar and Martian terrain field. Site use remains subject to Purdue review.
 
@@ -275,7 +275,7 @@ The soil and regolith display leaves four side approaches, the airlock, rover co
 
 ## Stage 06 · Cylindrical habitat and Zucrow site
 
-[Explore the stacked assembly](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/stacked) · [Walk inside ZR1](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/walk) · [Visit current Zucrow P02](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly/zucrow) · [13-sheet drawing set](primary-habitat/assembly/ASTRO-USA_Assembly_Review.pdf) · [DXFs and schedules](primary-habitat/assembly/Assembly-drawings.zip) · [CAD files](primary-habitat/assembly/) · [Model and checks](tools/assembly/README.md)
+[Explore the stacked assembly](https://johnpeters359.github.io/ASTRO-USA/#habitat/assembly/stacked) · [Walk inside ZR1](https://johnpeters359.github.io/ASTRO-USA/#habitat/assembly/walk) · [Visit current Zucrow P02](https://johnpeters359.github.io/ASTRO-USA/#habitat/assembly/zucrow) · [13-sheet drawing set](primary-habitat/assembly/ASTRO-USA_Assembly_Review.pdf) · [DXFs and schedules](primary-habitat/assembly/Assembly-drawings.zip) · [CAD files](primary-habitat/assembly/) · [Model and checks](tools/assembly/README.md)
 
 Use the same windowless, cylindrical geometry for Purdue and the Moon and Mars studies. Each round passage has a flat internal deck. Select a sliding section and adjust the length to see how the sleeves nest. Remove the racks before retraction. The open route stays clear of grow trays, lockers and the spaces reserved for doors and joints.
 
@@ -294,7 +294,7 @@ The static interference screen found no intersection above 0.1 mm³ across 1,570
 
 ## Stage 05 · Connected habitat layouts, revised P02
 
-[Explore layouts and doors](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#mission/layout) · [19-sheet drawing set](primary-habitat/layout/ASTRO-USA_Layout_Review.pdf) · [PDF, DXF and CSV package](primary-habitat/layout/ASTRO-USA_Layout_Review.zip) · [Door register](primary-habitat/layout/End-doors.csv) · [Reproduce the study](tools/layout/README.md)
+[Explore layouts and doors](https://johnpeters359.github.io/ASTRO-USA/#mission/layout) · [19-sheet drawing set](primary-habitat/layout/ASTRO-USA_Layout_Review.pdf) · [PDF, DXF and CSV package](primary-habitat/layout/ASTRO-USA_Layout_Review.zip) · [Door register](primary-habitat/layout/End-doors.csv) · [Reproduce the study](tools/layout/README.md)
 
 Start the 3D study with the **linear 4.30 m cylinder option**. Each horizontal cylinder has a two-way door and a connection allowance on both ends. The pilot has 36 horizontal end doors including the airlock. Expansion brings that to 76. The vertical hub adds a secured top and bottom door pair and side portals. Connecting another module changes the exit plan. Preserve a usable replacement before converting any exit.
 
@@ -309,7 +309,7 @@ The connected plans replace the early block assumptions for habitat fit. Neither
 
 ## Stage 04 · Launch packaging and deployment
 
-[Interactive launch comparison](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#mission/launch) · [Six sheets and step-by-step calculations](primary-habitat/launch/ASTRO-USA_Launch_Review.pdf) · [PDF, DXF and CSV package](primary-habitat/launch/ASTRO-USA_Launch_Review.zip) · [All 58 position checks](primary-habitat/launch/Transport-register.csv) · [Model, limits and tests](tools/launch/README.md)
+[Interactive launch comparison](https://johnpeters359.github.io/ASTRO-USA/#mission/launch) · [Six sheets and step-by-step calculations](primary-habitat/launch/ASTRO-USA_Launch_Review.pdf) · [PDF, DXF and CSV package](primary-habitat/launch/ASTRO-USA_Launch_Review.zip) · [All 58 position checks](primary-habitat/launch/Transport-register.csv) · [Model, limits and tests](tools/launch/README.md)
 
 **Carry two windowless cylinders into the layout comparison.** A 4.30 m shell with a 3.20 m clear deck leaves 18.4 mm at the ideal corners after a 120 mm radial allowance. A 4.70 m shell with a 12 × 8 ft clear section leaves 32.1 mm. At the original pitch, the larger shell leaves just 100 mm between bays. Check the service path, wall farms, escape route and hub bypass before selecting it.
 
@@ -317,16 +317,16 @@ The 4.50 × 8.80 m reference package is inside two historical profile studies. A
 
 ## Stage 03 · Site and builder review
 
-[Compare site plans](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site) · [14-sheet PDF](primary-habitat/site/drawings/ASTRO-USA_Site_Review.pdf) · [CAD and schedule ZIP](primary-habitat/site/drawings/ASTRO-USA_Site_Review.zip) · [All drawings](primary-habitat/site/drawings/) · [24 reviews remaining](REVIEW_QUEUE.md)
+[Compare site plans](https://johnpeters359.github.io/ASTRO-USA/#site) · [14-sheet PDF](primary-habitat/site/drawings/ASTRO-USA_Site_Review.pdf) · [CAD and schedule ZIP](primary-habitat/site/drawings/ASTRO-USA_Site_Review.zip) · [All drawings](primary-habitat/site/drawings/) · [24 reviews remaining](REVIEW_QUEUE.md)
 
 P02 is for feasibility and preliminary builder estimates. Print on 36 × 24 in ARCH D at actual size. Check the four-inch ruler. The 12 DXF models use international feet. [Reproduction notes](tools/site/README.md) describe units, local origins and checks. No survey, fabrication, construction, driving, suspension or occupancy release is included.
 
 | Option | Study area | Reserved | What to inspect |
 | --- | ---: | ---: | --- |
-| [ADM pilot](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/pilot) | 1 acre assumed | 1,679 m² | Six hydroponic bays and an indoor Mission Control room in ADM, subject to assignment. |
-| [ADM expanded](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/expanded) | Same acre | 2,676 m² | 26 hydroponic bays and six upper dry bays. External solar land remains separate. |
-| [Discovery Park](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/discovery) | 23.46 acres | 12.79 acres | C-106 uses the full trace including the former road reported by the team. The earlier 9.82-acre measurement overlaps it. |
-| [Zucrow area](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/zucrow) | 28.27 acres | 16.91 acres | C-108 and C-109 include a 110 × 120 m driving area, 50 × 60 m terrain yard and separate response reserve. Check visitor control, active research, airport requirements and emergency access. |
+| [ADM pilot](https://johnpeters359.github.io/ASTRO-USA/#site/pilot) | 1 acre assumed | 1,679 m² | Six hydroponic bays and an indoor Mission Control room in ADM, subject to assignment. |
+| [ADM expanded](https://johnpeters359.github.io/ASTRO-USA/#site/expanded) | Same acre | 2,676 m² | 26 hydroponic bays and six upper dry bays. External solar land remains separate. |
+| [Discovery Park](https://johnpeters359.github.io/ASTRO-USA/#site/discovery) | 23.46 acres | 12.79 acres | C-106 uses the full trace including the former road reported by the team. The earlier 9.82-acre measurement overlaps it. |
+| [Zucrow area](https://johnpeters359.github.io/ASTRO-USA/#site/zucrow) | 28.27 acres | 16.91 acres | C-108 and C-109 include a 110 × 120 m driving area, 50 × 60 m terrain yard and separate response reserve. Check visitor control, active research, airport requirements and emergency access. |
 
 Each larger site includes a freestanding 8 × 6 m Mission Control building with a restroom and break room outside the habitat pad. P02 places the Zucrow yard 12 m above PV2 in the study view and the building 14 m to its right. The rover reserve grows from 9,600 to 13,200 m² (+37.5%). These are layout choices, subject to field verification. The larger-site totals reserve an optional second 134 × 134 m solar field without claiming any energy from it. The first field tests crop lighting only. Stage 27 uses the updated Zucrow plan for builder handover. The earlier site comparisons and preliminary solar sizing above are historical. Land availability and self-sufficiency remain open.
 
@@ -340,12 +340,12 @@ Use the T-102 alternatives to resolve the A-102 clearance conflict before lockin
 
 | Explore | What to try |
 | --- | --- |
-| [Mission Control](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control) | Search all tags, select any operational camera and test a link outage from both desks. |
-| [Interior tour](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/walk/H) | Move between eight illustrated viewpoints. Drag or use arrow keys to look around. The camera wall uses separate fixed renders. |
-| [Virtual windows](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/windows) | Compare two recessed displays showing a continuous lunar scene, Mars or a blank screen. The exterior remains opaque. |
-| [Farms and solar](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#mission/land) | Vary tier count, wall bays, building levels, area, roof credit and additional loads. The December result is a screening estimate. |
-| [Surface studies](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#mission/field) | Inspect the module, airlock, parked rover transfer, analog suit and gravity study. Use the equipment registers to enter and export unit quotes. |
-| [Requirements](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#mission/gaps) | Filter 35 review requirements by environment and inspect the unresolved interface arrows. |
+| [Mission Control](https://johnpeters359.github.io/ASTRO-USA/#control) | Search all tags, select any operational camera and test a link outage from both desks. |
+| [Interior tour](https://johnpeters359.github.io/ASTRO-USA/#control/walk/H) | Move between eight illustrated viewpoints. Drag or use arrow keys to look around. The camera wall uses separate fixed renders. |
+| [Virtual windows](https://johnpeters359.github.io/ASTRO-USA/#control/windows) | Compare two recessed displays showing a continuous lunar scene, Mars or a blank screen. The exterior remains opaque. |
+| [Farms and solar](https://johnpeters359.github.io/ASTRO-USA/#mission/land) | Vary tier count, wall bays, building levels, area, roof credit and additional loads. The December result is a screening estimate. |
+| [Surface studies](https://johnpeters359.github.io/ASTRO-USA/#mission/field) | Inspect the module, airlock, parked rover transfer, analog suit and gravity study. Use the equipment registers to enter and export unit quotes. |
+| [Requirements](https://johnpeters359.github.io/ASTRO-USA/#mission/gaps) | Filter 35 review requirements by environment and inspect the unresolved interface arrows. |
 
 The 3,000 ft² baseline is the original space program. The expanded crop case adds whole segments and uses one acre as an unverified usable-land assumption. The rough Google Earth grass trace is about 1.31 acres gross. Neither establishes property rights or buildable area. All displays and telemetry are illustrative. No working hardware, CAD release, occupied test or flight certification is implied.
 
@@ -360,7 +360,7 @@ The archived illustration uses a vertical cylindrical hub, five windowless cylin
 
 ## Habitat systems
 
-Use the [interactive flowchart](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#systems) on the site. For an offline copy, open the [HTML file](systems/flowchart/ASTRO-USA_Interactive.html) on GitHub, choose **Download raw file** and open the saved file in a browser. It works offline. Choose **Flows** or **Blocks**, select a path to see both endpoints and switch layouts to keep tracing it. Press **Esc** to clear the selection.
+Use the [interactive flowchart](https://johnpeters359.github.io/ASTRO-USA/#systems) on the site. For an offline copy, open the [HTML file](systems/flowchart/ASTRO-USA_Interactive.html) on GitHub, choose **Download raw file** and open the saved file in a browser. It works offline. Choose **Flows** or **Blocks**, select a path to see both endpoints and switch layouts to keep tracing it. Press **Esc** to clear the selection.
 
 [![Landscape view of the ASTRO-USA habitat systems and flow key](systems/flowchart/ASTRO-USA_Landscape.png)](systems/flowchart/ASTRO-USA_Landscape.pdf)
 

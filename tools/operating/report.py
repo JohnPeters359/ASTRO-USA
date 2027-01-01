@@ -11,7 +11,7 @@ data=json.loads(Path('website/operating-data.js').read_text().split('=',1)[1].st
 cases=x['cases']
 a,b,c=cases
 s={r['name']:r for r in x['sets']}
-base='https://astro-usa-purdue-search.resilientgull10.chatgpt.site/'
+base='https://johnpeters359.github.io/ASTRO-USA/'
 for k,path in [('r','inter/Inter_400Regular.ttf'),('b','inter/Inter_700Bold.ttf'),('h','space-grotesk/SpaceGrotesk_700Bold.ttf'),('m','dm-mono/DMMono_400Regular.ttf')]:
     pdfmetrics.registerFont(TTFont(k,'/usr/share/fonts/truetype/artifacts/'+path))
 pdf=Canvas(str(D/'ASTRO-USA_Operating25.pdf'),pagesize=(792,612),invariant=1)

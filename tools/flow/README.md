@@ -4,7 +4,7 @@ This is a numerical screening study for a proposed habitat. Zucrow is a preferre
 
 ## Connected assembly extension
 
-[Open the whole habitat](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/whole) or start with ASTRO-USA_Assembly20.pdf. The assembly analyses supplement the room and barrel studies below. The scope is the connected habitat pressure volumes and their load paths. Exterior ramps, detached mission control, the yard, rover vehicle and ground arrays lie outside that domain.
+[Open the whole habitat](https://johnpeters359.github.io/ASTRO-USA/#habitat/whole) or start with ASTRO-USA_Assembly20.pdf. The assembly analyses supplement the room and barrel studies below. The scope is the connected habitat pressure volumes and their load paths. Exterior ramps, detached mission control, the yard, rover vehicle and ground arrays lie outside that domain.
 
 Assembly-tags.csv covers 82 horizontal bays, the central hub, 157 gallery sections, 22 side spines, four transfer tunnels, two lock halves and the dock sleeve. Assembly members use the P09 centerline placements retained at P11. Both global solutions use these 269 identifiers. The end of each branching tube connects to its receiving gallery or spine. The 217 branch links and 145 coincident interfaces form one connected component. All inputs are trial values. No site survey, hardware qualification, pressure test, construction approval or measured validation is implied. See [NASA’s modeling and simulation standard](https://standards.nasa.gov/standard/NASA/NASA-STD-7009) for guidance on evidence of model credibility.
 
@@ -36,7 +36,7 @@ Assembly-Duty.zip and Assembly-West.zip contain the full connected 3D fields. In
 
 ## Read the room results
 
-Start with [the flow explorer](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/flow) or ASTRO-USA_Airflow20.pdf. The active gas and backup pages use the Stage 20 working volumes. Earlier reports retain their dated inputs. No support or pressure boundary changed. Any such change needs another structural review before repeating the affected CFD cases.
+Start with [the flow explorer](https://johnpeters359.github.io/ASTRO-USA/#habitat/flow) or ASTRO-USA_Airflow20.pdf. The active gas and backup pages use the Stage 20 working volumes. Earlier reports retain their dated inputs. No support or pressure boundary changed. Any such change needs another structural review before repeating the affected CFD cases.
 
 - Cases.csv contains 31 operating cases followed by 21 numerical variations. Compare the columns for the first-hour spatial mean, highest cell average, standing band and instantaneous endpoint separately. The 0.65–1.85 m band excludes foliage. The slow fraction uses 0.05 m/s as a diagnostic threshold. A personal exposure estimate needs a breathing model and measurements.
 - Failure-sensitivity.csv adds six failure variations. For the exercise fan outage the highest one-hour cell value spans 3.132–3.147 mmHg across the grids and mixing tests. With the wheat dryer off the first cell reaches the 22 °C saturation reference in 23.5–26 minutes. This is a model sensitivity range. It carries no statistical confidence or safe response time.

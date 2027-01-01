@@ -56,7 +56,7 @@ def duo(y,title,left,title2,right,cutoff):
     assert min(note(32,y,349,title,left),note(411,y,349,title2,right))>cutoff
 def fmt(x,d=1):return f"{x:,.{d}f}"
 W=data('watch-data');R=data('route-data');A=data('radial12')
-url='https://astro-usa-purdue-search.resilientgull10.chatgpt.site/'
+url='https://johnpeters359.github.io/ASTRO-USA/'
 def href(x,y,label,link,width):
     text(x,y,label,10.4,'b',teal,width);c.linkURL(link,(x,y-3,x+width,y+13),relative=0,thickness=0)
 start(1,'Mission Control has direct access to 112 views','Stage 22   /   Zucrow concept   ·   Six crew, three farm wings and two staffed ground roles')

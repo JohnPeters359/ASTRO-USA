@@ -60,7 +60,7 @@ def link(x,y,t,url):
     w=fm.stringWidth(t,'b',10.3)
     text(x,y,t,10.3,'b',blue);rect(x,y-2,w,.6,blue)
     c.linkURL(url,(x,y-4,x+w,y+11),relative=0)
-site='https://astro-usa-purdue-search.resilientgull10.chatgpt.site/'
+site='https://johnpeters359.github.io/ASTRO-USA/'
 refs=rows('References')
 def lineplot(pts,col,t=1.7):
     p=c.beginPath();p.moveTo(*pts[0])
@@ -170,5 +170,5 @@ table(386,['Item','P10 condition','Before airflow modeling'],[132,282,314],[
  ['Flow network','166 branch anchors and 269 zone records','Resolve jets, heat loads and wall conditions']],23)
 duo(222,'Ramp, farms and supports','An Earth steel beam trial for the final 7.2 m ramp segment gives 42.22 mm motion. A midpoint support reduces the trial to 2.74 mm. Verify the landing and support path. Four equal small footings see 95.93 kPa under one loaded farm bay and 191.87 kPa under two. ZR7 remains one story.','Separate crew yard','A 15 × 10 m test cell fits inside the proposed 50 × 60 m crew yard. The 110 × 120 m rover area stays separate. The overhead beam comparison uses inert masses only. Human suspension needs a specialist design, arrest and rescue provisions, independent review and approval.',100)
 text(32,84,'Use the STEP files in millimeters. Keep the air solids separate. Return any changed penetration or load to structural review.',10.7,'b',teal)
-link(32,59,'Change register',site+'primary-habitat/structure/Design-changes.csv');link(203,59,'Input ledger',site+'primary-habitat/structure/CFD-inputs.csv');link(350,59,'Airlock STEP files',site+'primary-habitat/structure/Airlock-P10.zip');link(549,59,'All sources',site+'primary-habitat/structure/References.csv')
+link(32,59,'Change register','https://github.com/JohnPeters359/ASTRO-USA/blob/main/Old/primary-habitat/structure/Design-changes.csv');link(203,59,'Input ledger','https://github.com/JohnPeters359/ASTRO-USA/blob/main/Old/primary-habitat/structure/CFD-inputs.csv');link(350,59,'Airlock STEP files','https://github.com/JohnPeters359/ASTRO-USA/blob/main/Old/primary-habitat/structure/Airlock-P10.zip');link(549,59,'All sources','https://github.com/JohnPeters359/ASTRO-USA/blob/main/Old/primary-habitat/structure/References.csv')
 end();c.save()

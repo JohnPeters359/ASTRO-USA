@@ -60,7 +60,7 @@ def link(x,y,t,url):
     w=fm.stringWidth(t,'b',10.3)
     text(x,y,t,10.3,'b',blue);rect(x,y-2,w,.6,blue)
     c.linkURL(url,(x,y-4,x+w,y+11),relative=0)
-site='https://astro-usa-purdue-search.resilientgull10.chatgpt.site/'
+site='https://johnpeters359.github.io/ASTRO-USA/'
 def get(n):return rows('Assembly-'+n)
 fe={r['Key']:r for r in get('FEA')};cf={r['Key']:r for r in get('CFD')}
 colors=['#204a79','#1f74a5','#0b99a3','#58bda8','#d7d976','#f2ab50','#e06941','#be3941']

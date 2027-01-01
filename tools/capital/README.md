@@ -1,6 +1,6 @@
 # Stage 24 · Earth capital estimate
 
-[Budget](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs) · [Cover](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/cover) · [Priced bill](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/ledger) · [Basis](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/basis)
+[Budget](https://johnpeters359.github.io/ASTRO-USA/#costs) · [Cover](https://johnpeters359.github.io/ASTRO-USA/#costs/cover) · [Priced bill](https://johnpeters359.github.io/ASTRO-USA/#costs/ledger) · [Basis](https://johnpeters359.github.io/ASTRO-USA/#costs/basis)
 
 Prepared December 31, 2026 for a freestanding six-person research analog. Zucrow is a hypothetical preferred plot that has not been confirmed or secured. Use the estimates to prioritize supplier inquiries. There are no binding quotes, committed in-kind contributions or new permissions for fabrication, pressure testing, burial or occupancy.
 

@@ -1,6 +1,6 @@
 # Stage 23 · Mission Control and the M23 bill
 
-[Explore Mission Control](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/building) · [Walk in](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/building/entry) · [Materials](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/materials) · [Room list](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/materials/rooms)
+[Explore Mission Control](https://johnpeters359.github.io/ASTRO-USA/#control/building) · [Walk in](https://johnpeters359.github.io/ASTRO-USA/#control/building/entry) · [Materials](https://johnpeters359.github.io/ASTRO-USA/#habitat/materials) · [Room list](https://johnpeters359.github.io/ASTRO-USA/#habitat/materials/rooms)
 
 The proposed Zucrow location is a hypothetical preferred plot. It has not been confirmed or secured. M23 is a space and quantity study for six crew and two ground seats. It grants no pressure, electrical, occupancy, medical, rigging or construction approval.
 

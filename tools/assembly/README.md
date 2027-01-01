@@ -1,6 +1,6 @@
 # Stage 06 · Assembly review P01
 
-[3D viewer](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/assembly) · [B-300 through B-312](../../primary-habitat/assembly/ASTRO-USA_Assembly_Review.pdf) · [Model packages](../../primary-habitat/assembly/) · [Next reviews](../../REVIEW_QUEUE.md)
+[3D viewer](https://johnpeters359.github.io/ASTRO-USA/#habitat/assembly) · [B-300 through B-312](../../primary-habitat/assembly/ASTRO-USA_Assembly_Review.pdf) · [Model packages](../../primary-habitat/assembly/) · [Next reviews](../../REVIEW_QUEUE.md)
 
 Open index.html in the project root and choose **Explore the 3D assembly**. Use **Isolate** for an individual bay. Choose **Farm link** for a rack cutaway, then **Telescope** and change extension. In **Walk inside**, focus the drawing and use WASD, arrows and drag. The map and floor transfer are for checking orientation. The separate walking and driving game is scheduled for Stage 29.
 

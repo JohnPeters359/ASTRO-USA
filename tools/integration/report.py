@@ -116,7 +116,7 @@ para(32,176,728,'The Stage 20 wet 36-inch case reached 29.72 mm movement at TN-W
 rect(32,58,728,63,mint)
 text(44,103,'Sources and reproducibility',11.6,'b',teal)
 text(44,85,'Project Stages 11–20 and Stage 21 Methods.md  /  NASA OCHMO-TB-004 Rev D, p. 6  /  NASA JSC-67378, pp. 8–9',10,'r',gray)
-for x,t,u in [(44,'Explore the 459 cases','https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/sim'),(290,'NASA crew gas reference','https://www.nasa.gov/wp-content/uploads/2023/12/ochmo-tb-004-carbon-dioxide.pdf'),(530,'NASA nutrition reference','https://ntrs.nasa.gov/citations/20205008306')]:
+for x,t,u in [(44,'Explore the 459 cases','https://johnpeters359.github.io/ASTRO-USA/#habitat/sim'),(290,'NASA crew gas reference','https://www.nasa.gov/wp-content/uploads/2023/12/ochmo-tb-004-carbon-dioxide.pdf'),(530,'NASA nutrition reference','https://ntrs.nasa.gov/citations/20205008306')]:
     text(x,68,t,10,'b',blue);c.linkURL(u,(x,64,x+180,80),relative=0)
 end();c.save()
 

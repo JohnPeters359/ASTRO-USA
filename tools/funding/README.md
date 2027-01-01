@@ -1,6 +1,6 @@
 # ASTRO-USA · Stage 26 funding and delivery
 
-[Open the funding plan](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/funding)
+[Open the funding plan](https://johnpeters359.github.io/ASTRO-USA/#costs/funding)
 
 The proposed Zucrow location is hypothetical, unconfirmed and unsecured. This review uses the current single-level ZR7 M23 concept with three 22-bay wings. It assumes no verified funding transferable to this scope. The record does not establish any organization's account balance, consent to use a site, supplier commitment or approval to build or occupy the habitat.
 

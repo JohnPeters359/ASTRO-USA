@@ -1,6 +1,6 @@
 # Stage 29 · Explore Zucrow
 
-Open [the game](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#game) or open index.html and select Explore. Zucrow is the preferred hypothetical plot. The team has not secured or confirmed it.
+Open [the game](https://johnpeters359.github.io/ASTRO-USA/#game) or open index.html and select Explore. Zucrow is the preferred hypothetical plot. The team has not secured or confirmed it.
 
 ## Taking a walk
 

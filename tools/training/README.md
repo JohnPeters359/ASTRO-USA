@@ -1,12 +1,12 @@
 # ASTRO-USA · Stage 28 mission training
 
-Open [Training](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#training) in the public explorer. Each role has five topics with three multiple-choice questions per topic, plus a four-decision final scenario. Each question has one correct answer. The learner can open the existing project material from the answer review and return to the same question.
+Open [Training](https://johnpeters359.github.io/ASTRO-USA/#training) in the public explorer. Each role has five topics with three multiple-choice questions per topic, plus a four-decision final scenario. Each question has one correct answer. The learner can open the existing project material from the answer review and return to the same question.
 
 | Track | Topics | Final mission |
 | --- | --- | --- |
-| [Habitat crew](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#training/crew) | Mission and layout, daily routine, meals, resource loops and reporting | The west farm goes offline on day 18. Reconcile the current pantry and resource needs with a full-period comparison. |
-| [Mission Control](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#training/ground) | Watch staffing, telemetry, camera coverage, communication and handover | A visitor and a delivery are on the roster at shift change. A ground sample is stale and the apron view drops. |
-| [SEARCH students](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#training/build) | Drawing control, interfaces, safe work boundaries, test evidence and maintenance | Review upper brush registration, a proposed deck change and the evidence needed before ordering. |
+| [Habitat crew](https://johnpeters359.github.io/ASTRO-USA/#training/crew) | Mission and layout, daily routine, meals, resource loops and reporting | The west farm goes offline on day 18. Reconcile the current pantry and resource needs with a full-period comparison. |
+| [Mission Control](https://johnpeters359.github.io/ASTRO-USA/#training/ground) | Watch staffing, telemetry, camera coverage, communication and handover | A visitor and a delivery are on the roster at shift change. A ground sample is stale and the apron view drops. |
+| [SEARCH students](https://johnpeters359.github.io/ASTRO-USA/#training/build) | Drawing control, interfaces, safe work boundaries, test evidence and maintenance | Review upper brush registration, a proposed deck change and the evidence needed before ordering. |
 
 ## How to use the tracks
 

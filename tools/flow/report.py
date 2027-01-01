@@ -60,7 +60,7 @@ def link(x,y,t,url):
     w=fm.stringWidth(t,'b',10.3)
     text(x,y,t,10.3,'b',blue);rect(x,y-2,w,.6,blue)
     c.linkURL(url,(x,y-4,x+w,y+11),relative=0)
-site='https://astro-usa-purdue-search.resilientgull10.chatgpt.site/'
+site='https://johnpeters359.github.io/ASTRO-USA/'
 refs=rows('References')
 runs={r['Key']:r for r in rows('Cases')+rows('Failure-sensitivity')}
 def val(k,n):return float(runs[k][n]or 0)

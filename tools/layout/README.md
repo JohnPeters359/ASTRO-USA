@@ -1,6 +1,6 @@
 # Stage 05 · Layout study P02
 
-[Interactive layout](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#mission/layout) · [19-sheet PDF](../../primary-habitat/layout/ASTRO-USA_Layout_Review.pdf) · [CAD and schedules](../../primary-habitat/layout/) · [Team action list](../../REVIEW_QUEUE.md)
+[Interactive layout](https://johnpeters359.github.io/ASTRO-USA/#mission/layout) · [19-sheet PDF](../../primary-habitat/layout/ASTRO-USA_Layout_Review.pdf) · [CAD and schedules](../../primary-habitat/layout/) · [Team action list](../../REVIEW_QUEUE.md)
 
 Open the root index.html and choose **Mission → Layouts** for offline use. Select a bay or use the room menu. Try **A only**, **B only**, **Block one link** and **Add X3 + X4**. The separate-routes option assigns different targets without shared gallery junctions. A single door may reach a closer target on its own. The optional pair is an alternative lower-level calculation.
 

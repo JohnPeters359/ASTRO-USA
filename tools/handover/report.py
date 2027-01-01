@@ -9,7 +9,7 @@ D=Path('primary-habitat/handover')
 from winter import js
 import math
 g=js('handover-data')
-base='https://astro-usa-purdue-search.resilientgull10.chatgpt.site/'
+base='https://johnpeters359.github.io/ASTRO-USA/'
 for k,path in [('r','inter/Inter_400Regular.ttf'),('b','inter/Inter_700Bold.ttf'),('h','space-grotesk/SpaceGrotesk_700Bold.ttf'),('m','dm-mono/DMMono_400Regular.ttf')]:
     pdfmetrics.registerFont(TTFont(k,'/usr/share/fonts/truetype/artifacts/'+path))
 pdf=Canvas(str(D/'ASTRO-USA_Handover27.pdf'),pagesize=(792,612),invariant=1)

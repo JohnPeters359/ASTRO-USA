@@ -5,7 +5,7 @@
 **Analog Simulation Training and Research Outpost Utilizing Self-sustaining Architecture**  
 Purdue University · Space & Earth Analogs Research Chapter (SEARCH)
 
-[Project overview](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/) · [Guided tour](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#tour) · [Explore on foot or by rover](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#game) · [Document library](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#library)
+[Project overview](https://johnpeters359.github.io/ASTRO-USA/) · [Guided tour](https://johnpeters359.github.io/ASTRO-USA/#tour) · [Explore on foot or by rover](https://johnpeters359.github.io/ASTRO-USA/#game) · [Document library](https://johnpeters359.github.io/ASTRO-USA/#library)
 
 The proposed Zucrow plot is hypothetical, unconfirmed and unsecured. SEARCH would like to secure the site for a six-person Earth analog. The perimeter comes from an image trace. No site survey, right of entry, construction approval, pressure-test approval or crew safety certification is implied.
 
@@ -19,7 +19,7 @@ The proposed Zucrow plot is hypothetical, unconfirmed and unsecured. SEARCH woul
 | Structure | The P11 screening includes an 80 mm skin, reinforcement and cover and solar loads. Interior pressure spans 0.5–2.0 atm absolute with separate vacuum cases. Inspect [shell checks](primary-habitat/handover/Shell-screen.csv) before [assembly airflow](primary-habitat/flow/Assembly-CFD.csv). |
 | Power | Ground fields have 4,256 panels each. A matched 12 or 36 inch cover adds 1,530, all at 440 W. The 12 inch [reference December](primary-habitat/handover/Winter-check.csv) produces about 259.88 MWh for 238.43 MWh of integrated load. Check dim conditions and unserved hours separately. No lunar reactor is credited. |
 | Resource balances | The [90-day scenario](primary-habitat/handover/Resource-check.csv) separates crop yield from post-loss oxygen, nitrogen, water and other makeup. Diet adequacy, isolation and reserve duration still need physical validation. |
-| Costs | The [capital model](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs) separates purchases, trade and professional labor, supervised preparation, risk allowances and gifts. The [30 applicable requests](primary-habitat/worklists/03_Cost_Requests.csv) retain the original IDs. |
+| Costs | The [capital model](https://johnpeters359.github.io/ASTRO-USA/#costs) separates purchases, trade and professional labor, supervised preparation, risk allowances and gifts. The [30 applicable requests](primary-habitat/worklists/03_Cost_Requests.csv) retain the original IDs. |
 | Operations | The consoles use simulated values and camera scenes. Training covers crew, ground and student roles. Completion of an exercise does not authorize physical work. |
 
 ## Using the models

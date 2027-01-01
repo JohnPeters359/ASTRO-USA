@@ -1,6 +1,6 @@
 # Stage 25 · Operating budget
 
-[Open the calculator](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/operating) · [Zucrow site](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/zucrow) · [Quote register](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/requests)
+[Open the calculator](https://johnpeters359.github.io/ASTRO-USA/#costs/operating) · [Zucrow site](https://johnpeters359.github.io/ASTRO-USA/#site/zucrow) · [Quote register](https://johnpeters359.github.io/ASTRO-USA/#costs/requests)
 
 Prepared January 1, 2027 for the proposed six-person Earth analog. The proposed plot has not been confirmed or secured. The budget uses only the existing Zucrow design. The earlier site studies are historical. None of the placeholders represent Purdue commitments, physical test results or vendor bids.
 

@@ -4,7 +4,7 @@ The issued configuration remains ZR7 P11 with three 22-bay wings, 16 central roo
 
 ## Use the study
 
-Open [the simulator](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/sim). Select a destination, level cover, mission length and event. The comparison is always a scheduled mission at the same site and depth. The operating case changes the inventory at risk. The curves use Earth days. Day 1 starts with mature crops already planted. No startup yields, contingency subsidy or resupply service are guaranteed.
+Open [the simulator](https://johnpeters359.github.io/ASTRO-USA/#habitat/sim). Select a destination, level cover, mission length and event. The comparison is always a scheduled mission at the same site and depth. The operating case changes the inventory at risk. The curves use Earth days. Day 1 starts with mature crops already planted. No startup yields, contingency subsidy or resupply service are guaranteed.
 
 - Mission-cases.csv contains 459 rows. Each site, cover and event has a 14-, 30- and 90-day evaluation. Scenario-key.csv defines the 17 operating cases. The first gap indices start at 1 and a zero means no modeled gap in that interval.
 - Mission-traces.zip contains 13,770 daily records from the 153 longest cases. All columns after day are cumulative except usable stored energy at day end. The 27 hourly files cover scheduled, adverse and common power failure cases for nine site and cover pairs. The no-feed solution depends on duration. Its shorter cases use separately calculated curves in the explorer.

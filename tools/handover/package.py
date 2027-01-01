@@ -4,7 +4,7 @@ import json, io, csv, hashlib
 from zipfile import ZipFile, ZIP_DEFLATED, ZipInfo
 P=Path("primary-habitat")
 out=P/'handover'
-base="https://astro-usa-purdue-search.resilientgull10.chatgpt.site/primary-habitat/"
+base="https://johnpeters359.github.io/ASTRO-USA/primary-habitat/"
 records={p.name:p.read_bytes() for p in sorted(out.iterdir()) if p.suffix in ('.csv','.pdf','.dxf')}
 records['README.md']=Path('tools/handover/README.md').read_bytes()
 def rows(name):

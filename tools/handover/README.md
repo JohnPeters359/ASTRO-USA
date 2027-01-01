@@ -2,7 +2,7 @@
 
 **For coordination only.** Zucrow is the preferred hypothetical plot. The team has no confirmed or secured parcel in this study. Do not use these files for staking, construction, procurement, pressure tests or occupancy. Obtain written permission before field work.
 
-Start with `ASTRO-USA_Handover27.pdf` and the interactive [Zucrow handover](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/handover). The ZIP contains the report, three editable DXFs, the review worksheets and selected project inputs in `basis/`. Use `CAD-downloads.csv` to fetch the original model archives separately. Check each extracted member against `STEP-register.csv`. The checksums in `SHA256SUMS` cover the other files in this ZIP.
+Start with `ASTRO-USA_Handover27.pdf` and the interactive [Zucrow handover](https://johnpeters359.github.io/ASTRO-USA/#site/handover). The ZIP contains the report, three editable DXFs, the review worksheets and selected project inputs in `basis/`. Use `CAD-downloads.csv` to fetch the original model archives separately. Check each extracted member against `STEP-register.csv`. The checksums in `SHA256SUMS` cover the other files in this ZIP.
 
 ## Drawing coordination
 

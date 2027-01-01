@@ -13,7 +13,7 @@ c=canvas.Canvas(str(p/'ASTRO-USA_Mission_Basis.pdf'),pagesize=(612,792),invarian
 c.setTitle('ASTRO-USA | Mission basis and site comparison')
 c.setAuthor('ASTRO-USA design study')
 ink='#172b36';teal='#116d66';amber='#ffc341';gray='#475c65';light='#f0f4f5'
-url='https://astro-usa-purdue-search.resilientgull10.chatgpt.site/'
+url='https://johnpeters359.github.io/ASTRO-USA/'
 def box(x,t,w,h,col):
     c.setFillColor(HexColor(col));c.rect(x,792-t-h,w,h,fill=1,stroke=0)
 def text(x,t,s,face='R',size=10,color=ink):

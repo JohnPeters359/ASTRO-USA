@@ -30,7 +30,7 @@ with zipfile.ZipFile(D/'Stage23-Review.zip','w') as z:
     for f in sorted(D.iterdir()):
         if f.suffix in ['.csv','.dxf','.pdf','.png']or f.name=='Mission-Control-M23.zip':add(z,f.name,f.read_bytes())
     add(z,'Read-me.md',Path('tools/materials/README.md').read_bytes())
-    add(z,'CAD-links.txt',('\n'.join('https://astro-usa-purdue-search.resilientgull10.chatgpt.site/'+str(k)for k in sorted(D.glob('*.zip'))if not k.name.startswith('Stage'))+'\n').encode())
+    add(z,'CAD-links.txt',('\n'.join('https://johnpeters359.github.io/ASTRO-USA/'+str(k)for k in sorted(D.glob('*.zip'))if not k.name.startswith('Stage'))+'\n').encode())
     for src in sorted(set(i['Source'] for i in bill.values())):
         if not src.startswith('materials/'):
             add(z,'Sources/'+src+'.csv',(P/(src+'.csv')).read_bytes())
