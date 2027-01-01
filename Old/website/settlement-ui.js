@@ -175,7 +175,7 @@ function supplyPanel(u){
    <label><input type="checkbox" id="crSol" checked> Recover 90% of separate solids carbon</label><div id="crCalc" aria-live="polite"></div>`)
    +panel('What still ships',grid(['Allowance','Packed kg/year · 3 + 3'],stocks.map(r=>[r[0],fmt(r[7],r[7]<.001?6:3)]))
     +`<p>Packaging assumes 83% contents by delivered mass. The trace-nutrient amounts are active equivalents, with one pooled carrier allowance. Verify stability, diet assays and actual packages. Shipment masses are engineering estimates and provide no dosing instructions.</p>
-    <div class="subnav">${csv('Annual-supplies','Annual breakdown')}${csv('Carbon-recovery','Carbon & oxygen cases')}</div>`)
+    <div class="subnav">${csv('Annual-supplies','Annual breakdown')}${csv('Carbon-recovery','Carbon & oxygen cases')}<a class="textlink" href="#habitat/waste">Storage losses and resource recovery</a></div>`)
    +panel('Landed cost sensitivity',`<div id="crPrice"></div><p>Moon Base Challenge study, section 28. Scenario costs to the lunar surface, with transfer and landing assumptions. These are not contractual freight rates. The last column adds the CO₂ gap as delivered gas without tankage. Local recovery could avoid this mass.</p>${csv('Freight','All freight scenarios')}`)
    +panel('Startup and loss of harvest',`<p>A 120-day startup stock is ${fmt(initial,1)} kg. A separate 30-day reserve is ${fmt(backup,1)} kg. These are packed dry-food equivalents only. A 110-day peanut restart can outlast that reserve. Pre-grow crops, verify consecutive harvests and carry complete contingency food through the longest credible failure and resupply delay.</p>`));
  function change(){

@@ -1,24 +1,31 @@
 'use strict';
 function consolePage(){
- const op=Operator9, d=STATIONS12, routing=location.hash.split('/'), crew=routing[1]==='crew', by=crew?'Crew':'Ground';
- const modes={overview:'Overview',cameras:'Cameras',lights:'Lighting & windows',log:'Event log'};
+ const op=Operator9, d={...STATIONS12,tags:Watch22.tags,cameras:Watch22.cam}, routing=location.hash.split('/'), crew=routing[1]==='crew', by=crew?'Crew':'Ground';
+ const modes={overview:'Overview',sensors:'All sensors',cameras:'Cameras',lights:'Lighting & windows',log:'Event log'};
  const mode=routing[1]==='camera'?'cameras':Object.hasOwn(modes,routing[2])?routing[2]:'overview';
- const ui=consolePage.ui??={metric:2,cam:3,room:'CQ-03',level:45,sim:op.create(),last:Date.now(),paused:false};
+ const ui=consolePage.ui??={metric:2,cam:0,point:Watch22.byID.get('AIR-HUB')??0,room:'CQ-03',level:45,sim:op.create(),last:Date.now(),paused:false};
+ if(mode==='cameras'&&Watch22.byCam.has(routing[3]))ui.cam=Watch22.byCam.get(routing[3]);
+ if(mode==='sensors'&&Watch22.byID.has(routing[3]))ui.point=Watch22.byID.get(routing[3]);
  if(routing[1]==='camera'&&cams.includes(routing[2]))ui.cam=cams.indexOf(routing[2]);
+ if(mode==='sensors'&&routing[3]==='station'&&Watch22.stations.includes(routing[4])){
+    ui.place=routing[4];
+    ui.point=d.tags.findIndex(t=>t[2]===ui.place&&t[1]!=='CAM'&&WATCH22.category[Watch22.byID.get(t[0])]==='Sensors');
+    if(ui.point<0)ui.point=d.tags.findIndex(t=>t[2]===ui.place);
+ }
  if(mode==='lights'&&op.zones.includes(routing[3]))ui.room=routing[3];
  const path='primary-habitat/controls/',unitTags=Object.fromEntries(d.tags.map(r=>[r[0],r]));
  let s=ui.sim, snap, held,previous='';
  const roles=(who,tab)=>'#control/'+who+'/'+tab;
  const go=(target,label,active=false)=>`<a href="${target}" ${active?'aria-current="page"':''}>${label}</a>`;
- const nextDesk=roles(crew?'ground':'crew',mode);
+
  const equipment=k=>`<a class="o9link" href="#control/instruments/map/${k}">${k} · device map ↗</a>`;
  const control=(n,t,sel=false,ban=false)=>`<button type="button" data-op="${n}" ${sel?'class="o9chosen"':''}${ban?' disabled':''}>${t}</button>`;
  const fmt=(i,n)=>n===null?'—':n.toFixed([2,3,0,1,1,1,1,1,1,1,3,1][i]);
  const title=i=>['Hub pressure','Hub oxygen','Commons CO₂','Commons RH','Crew corridor','Dry lab','Crop rack','Crop humidity','Utilities','Service tank','Food pilot','Entry'][i];
  const mainArea=crew?'Crew terminal':'Mission Control';
  main.innerHTML=`<div class="sheet mission o9">
- ${toolbar(mainArea,'',`<div class="o9roles">${go(roles('ground',mode),'Ground desk',!crew)}${go(roles('crew',mode),'Crew terminal',crew)}</div>`,'Stage 21   /   ZR7 P11   ·   Simulation only')}
- <nav class="mnav">${Object.entries(modes).map(([id,label])=>go(roles(by.toLowerCase(),id),label,id===mode)).join('')}${go('#control/instruments','Instruments ↗')}${go('#habitat/assembly/quarters','Crew quarters ↗')}</nav>
+ ${toolbar(mainArea,'',`<div class="o9roles">${go(roles('ground',mode),'Ground desk',!crew)}${go(roles('crew',mode),'Crew terminal',crew)}</div>`,'Stage 22   /   ZR7 P11   ·   Simulation only')}
+ <nav class="mnav">${Object.entries(modes).map(([id,label])=>go(roles(by.toLowerCase(),id),label,id===mode)).join('')}${go('#habitat/operations','Crew safety ↗')}${go('#control/instruments','Instruments ↗')}${go('#habitat/assembly/quarters','Crew quarters ↗')}</nav>
  <div class="o9bar"><b>${crew?'U-A6 · Onboard':'MC · Detached building'}</b><strong id="o9link"></strong><span id="o9age"></span><div id="o9clock"></div></div>
  <div id="o9notice" role="status"></div>
  <div id="o9layout"><div id="o9main"></div><aside>
@@ -28,7 +35,7 @@ function consolePage(){
  <div class="o9box"><h2>Last events</h2><div id="o9recent"></div><a class="o9link" href="${roles(by.toLowerCase(),'log')}">Full event log →</a></div>
  </aside></div>
  <div class="o9box o9footer"><h2>Review materials</h2><p>Simulation runs in this browser tab. All measurements and camera images are synthetic. Fire detection, gas alarms, emergency lighting, pressure controls and door releases remain independent. No commands reach equipment.</p><div class="subnav">
- ${outside(path+'ASTRO-USA_Controls.pdf','Archive · P03 operator guide','outline')}${download('primary-habitat/solar/Stage17-Review.zip','Current DXF & records')}${go('#control/instruments/budget','Parts & cost')}${go('#control/walk/H','P11 walkthrough')}${go('#control/windows','Window study')}${go('#control/links','Original data model')}${go('#control/kit','Early budget')}</div></div></div>`;
+ ${outside('primary-habitat/operations/ASTRO-USA_Operations22.pdf','Crew and ground review','outline')}${outside(path+'ASTRO-USA_Controls.pdf','Archive · P03 operator guide','outline')}${download('primary-habitat/solar/Stage17-Review.zip','Current DXF & records')}${go('#control/instruments/budget','Parts & cost')}${go('#control/walk/H','P11 walkthrough')}${go('#control/windows','Window study')}${go('#control/links','Original data model')}${go('#control/kit','Early budget')}</div></div></div>`;
  const put=(k,v)=>{const el0=el('o9'+k);if(el0._last9!==v){el0.innerHTML=v;el0._last9=v}};
  function overview(){
     const i=ui.metric,[demo,,u,,tag,bound]=d.channel[i],zone=unitTags[tag][2];
@@ -53,21 +60,6 @@ function consolePage(){
       box.innerHTML=`<span>${title(j)}</span><strong>${fmt(j,val)} <small>${unit}</small></strong><small>${val===null?'Missing':held?'Stale · '+id:tag}</small>`;
     });
  }
- function camera(){
-    const [id,zone,lab,kind,frame]=d.cameras[ui.cam],data=unitTags[id];
-    const status=op.viewCam(s,id,by),active=status==='Preview';
-    const pic=null;
-    put('camview',`<div class="o9feed">${active?(pic?`<img alt="${lab} · CAD location" src="${pic}">`:`<canvas id="fCam" aria-label="${lab} CAD preview"></canvas>`):`<div class="o9blocked">${ico('EyeOff',29)}<b>${status}</b><span>${held?'Ground video is blank.':status==='Signal lost'?'Restore signal, then re-enable locally.':crew?'Choose Allow preview to show this synthetic view.':'Only crew can allow a preview.'}</span></div>`}
-       <div class="o9feedhead">${id}  /  ${zone}</div><div class="o9feedfoot">${active?kind==='Inside'?'CAD P11':'CAD LOCATION':'VIDEO OFF'} · SIM</div></div>
-       <div class="o9box"><div class="o9row"><h2>${lab} · ${kind}</h2>${equipment(zone)}</div>
-       <p>${frame} · ${data[7]}. Station reference ${data.slice(3,6).map(x=>x.toFixed(2)).join(' / ')} m.${zone==='PV2'?' Proposed second field of 4,256 panels.':''}</p>
-       <div class="o9actions">${crew?control('permit',active?'Inhibit preview':'Allow preview',false,status==='Signal lost')+control('hideAll','Inhibit all'):go(nextDesk,'Manage from crew terminal →')}</div></div>`);
-    if(active&&!pic)ZR7.preview(el('fCam'),zone,kind);
-    for(const [j,[ref]] of d.cameras.entries()){
-       const btn=el('cam9'+j);btn.setAttribute('aria-pressed',String(j===ui.cam));
-       const state=op.viewCam(s,ref,by);btn.querySelector('small').textContent=state;btn.className=state==='Preview'?'enabled':state==='Signal lost'?'o9bad':'';
-    }
- }
  function lights(){
    const k=ui.room,cabin=op.rooms.includes(k),l=op.light(snap,k),offline=l.feedback===null;
    const night=snap.t%86400>=79200||snap.t%86400<21600;
@@ -91,11 +83,10 @@ function consolePage(){
  const uniq=[...new Set(sourceTabs)];
  const opts=(arr,labels,sel)=>arr.map((v,i)=>`<option value="${v}" ${v===sel?'selected':''}>${labels[i]}</option>`).join('');
  const camLabel=d.cameras.map(([id,,lab])=>id+' · '+lab);
- const cards=()=>d.cameras.map(([id,,lab],i)=>`<button type="button" id="cam9${i}" data-op="cam/${i}"><b>${id}</b><span>${lab}</span><small></small></button>`).join('');
+
  const display={
- overview:()=>`<section id="o9hero" class="o9dark"></section><div class="o9row"><h2>Habitat sensors</h2><span class="o9small">12 CHANNELS · 2 s</span></div><div class="o9tiles">${d.channel.map((r,i)=>`<button id="ch9${i}" data-op="metric/${i}"></button>`).join('')}</div><p>Pick a channel to inspect its trend and station. Relative humidity is shown as RH. Readings use the earlier six-person demonstration model.</p>`,
- cameras:()=>`<div class="o9actions"><a href="#control/views" class="o9link">Explore 42 CAD interiors and 130 passages →</a></div><section id="o9camview"></section><div class="o9row"><h2>Camera directory</h2><span class="o9small">6 INSIDE · 9 OUTSIDE</span></div><div class="o9cams">${cards()}</div>
- <p>All previews start inhibited. The crew grants each separately. No audio, capture or recording. Previews use the P11 assembly and P05 site. Exterior frames are location diagrams. Commissioning requires an independent sightline and privacy check with doors open.</p>`,
+ overview:()=>`${Watch22.strip(by)}<section id="o9hero" class="o9dark"></section><div class="o9row"><h2>Selected trends</h2><span class="o9small">12 PINNED CHANNELS · 2 s</span></div><div class="o9tiles">${d.channel.map((r,i)=>`<button id="ch9${i}" data-op="metric/${i}"></button>`).join('')}</div><p>Pick a channel to inspect its trend and station. Relative humidity is shown as RH. Readings use the earlier six-person demonstration model.</p>`,
+ cameras:Watch22.cameraHTML, sensors:Watch22.sensorHTML,
  lights:()=>`<div class="o9actions" id="o9zone"></div><section id="o9lamp" class="o9dark"></section><section class="o9box"><div class="o9row"><h2>Room lighting</h2><strong id="o9desired">${ui.level}%</strong></div>
  <input type="range" aria-label="Proposed light level" min="10" max="100" step="5" id="o9level" value="${ui.level}"><div class="o9actions"><button id="o9apply" data-op="apply"></button>${crew?control('auto','Resume auto'):go(nextDesk,'Review as crew →')}</div>
  <div id="o9request"></div><p>${crew?'Manual changes replace any pending request. Auto resumes after 15 simulated minutes.':'Only the crew can approve. Unanswered requests expire in two simulated minutes.'} Values are illustrative dimmer settings. Emergency lights remain separate.</p>
@@ -104,6 +95,7 @@ function consolePage(){
  <div class="o9box"><h2>Try a handover</h2><ol><li>On the ground desk, request a light level for CQ-03.</li><li>Switch to the crew terminal and accept it. Blank the screen separately.</li><li>Drop the link. Compare the held ground trend to the current local reading.</li><li>Fail the commons air sensor. Confirm that CO₂ and humidity become unavailable. Acknowledge, then restore it.</li><li>Restore the link. Review the event record for any replayed commands.</li></ol><a class="o9link" href="primary-habitat/controls/Exercise-checks.csv">Software test results ↗</a></div>`
  };
  put('main',display[mode]());
+ const monitor=['cameras','sensors'].includes(mode)?Watch22.panel(mode,by,ui,s,refresh):null;
  if(mode==='lights')el('o9level').oninput=e=>{ui.level=+e.target.value;el('o9desired').textContent=ui.level+'%'};
  const selected=()=>d.cameras[ui.cam][0];
  function refresh(force=false){
@@ -121,19 +113,19 @@ function consolePage(){
     const alarms=Object.values(snap.active);
     const queued=op.zones.filter(z=>snap.devices[z].request);
     const room=ui.room,cam=selected(),sensor=sourceTabs[ui.metric];
-    const warn=held?'Held readings and events. Ground actions are blocked.':queued.length?'Pending approval · '+queued.join(', '):'';
+    const warn=held?'Held readings and events. Ground actions are blocked.':queued.length?'Lighting approval · '+queued.join(', '):'';
     put('notice',warn?`<a href="${roles('crew','lights')}/${queued[0]||ui.room}">${warn} Open crew terminal →</a>`:'');
     put('count',alarms.length+' open');
-    put('alarm',alarms.map(a=>`<div class="o9alert ${a.present?'':'ending'}"><b>${a.key} · ${a.desc}</b><p>${op.instant(a.t)} · ${a.present?'Active':'Returned to normal'} ${a.ack?'· Seen by '+a.ack:''}</p>${a.ack?'':control('ack/'+a.key,'Acknowledge',false,held)}</div>`).join('')||'<div class="o9clear">No active drill alarms</div>');
+    put('alarm',alarms.map(a=>`<div class="o9alert ${a.present?'':'ending'}"><b>${Watch22.byID.has(a.key)?go(Watch22.link(by,a.key),a.key+' ↗'):a.key} · ${a.desc}</b><p>${op.instant(a.t)} · ${a.present?'Active':'Returned to normal'} ${a.ack?'· Seen by '+a.ack:''}</p>${a.ack?'':control('ack/'+a.key,'Acknowledge',false,held)}</div>`).join('')||'<div class="o9clear">No active drill alarms</div>');
     put('recent',snap.events.slice(0,3).map(e=>`<div class="o9event"><small>${op.clock(e.t)} · ${e.by}</small><b>${e.target} · ${e.result}</b></div>`).join('')||'<p>Waiting for the first exercise action.</p>');
     const group=(tag,opn,options,failed)=>`<div class="o9test"><label>${tag}<select data-drill="${opn}">${options}</select></label>${control('drill/'+opn,failed?'Restore':'Fail',failed,held)}</div>`;
     put('drills',`<div class="o9actions">${control('drill/Link',s.frozen?'Restore ground link':'Drop ground link',!!s.frozen)}${control('drill/Excursion',snap.high!==false?'End CO₂ drill':'CO₂ drill',snap.high!==false,held)}</div>`+
-     group('Sensor','Sensor',opts(uniq,uniq,sensor),snap.fail[sensor]!==undefined)+
+     group('Pinned sensor','Sensor',opts(uniq,uniq,sensor),snap.fail[sensor]!==undefined)+
      group('Camera','Camera',opts(d.cameras.map(r=>r[0]),camLabel,cam),snap.lost[cam])+
      group('Light feedback','Feedback',opts(op.zones,op.zones,room),snap.devices[room].lost));
     put('timebuttons',control('clock',ui.paused?'Run':'Pause',ui.paused)+control('skip','+15 min')+control('shift',s.t%86400>=79200||s.t%86400<21600?'Wake · 06':'Sleep · 22'));
     if(mode==='overview')overview();
-    if(mode==='cameras')camera();
+    if(monitor)monitor(snap,held);
     if(mode==='lights')lights();
     if(mode==='log')put('history',snap.events.map(e=>`<div class="o9log"><div>${op.instant(e.t)}<small>${e.by} · #${e.seq}</small></div><div><b>${e.what} · ${e.target}</b><small>${e.result}${e.reason?' · '+e.reason:''}</small></div></div>`).join('')||'<p>No events yet. Start a drill to record one.</p>');
  }
@@ -141,7 +133,7 @@ function consolePage(){
     const n=e.target.dataset.drill,value=e.target.value;
     if(!n)return;
     if(n==='Sensor')ui.metric=sourceTabs.indexOf(value);
-    if(n==='Camera')ui.cam=d.cameras.findIndex(r=>r[0]===value);
+    if(n==='Camera'){ui.cam=Watch22.byCam.get(value);if(mode==='cameras')el('watchReset').click()}
     if(n==='Feedback')ui.room=value;
     refresh(true);
  };
@@ -150,7 +142,7 @@ function consolePage(){
     const [type,n]=target.dataset.op.split('/');
     const issue=(opname,key,val)=>op.command(s,by,opname,key,val);
     if(type==='metric')ui.metric=Number(n);
-    if(type==='cam')ui.cam=Number(n);
+
     if(type==='zone')ui.room=n;
     if(type==='ack')issue('Acknowledge',n);
     if(type==='clock')ui.paused=!ui.paused;
@@ -160,8 +152,6 @@ function consolePage(){
       op.advance(s,now>=79200?86400-now+21600:now<21600?21600-now:79200-now);
     }
     if(type==='drill')op.drill(s,n,({Sensor:sourceTabs[ui.metric],Camera:selected(),Feedback:ui.room})[n]);
-    if(type==='permit')issue('Camera',selected(),!s.privacy[selected()]);
-    if(type==='hideAll')for(const [id]of d.cameras)if(s.privacy[id])issue('Camera',id,false);
     if(type==='scene')issue('Scene',ui.room,n);
     if(type==='apply')issue(crew?'Override':'Request',ui.room,ui.level);
     if(type==='auto')issue('Auto',ui.room);

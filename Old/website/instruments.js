@@ -126,7 +126,7 @@ function instrumentPage(){
     '<section class="paper"><h2>Cabinet and fiber budget</h2><p>Cabinet B has the smallest PoE margin. Validate negotiated classes before ordering. The central switch has no spare optical port. The 301 m PV2 allowance uses OM4. Confirm route, loss budget and cable rating.</p>'+
     missionTable(['Cabinet','Ports','PoE budget','Reserve','Fiber allowance'],d.summary.map(([k,x,y,u,n,f,p,w,r])=>[k,u+' / '+n,p+' / '+w+' W',r+' W',d.links.find(a=>a[0]===k)[5]+' m']))+
     '<div class="subnav">'+file('Copper-drops')+file('Fiber-links')+file('Cabinet-budget')+'</div></section>'+
-    '<section class="paper"><h2>15 proposed views</h2><p>Six interior work areas and nine external points. No private quarters, hygiene rooms, medical areas or changing spaces. No audio or default recording. Obtain campus and research review before activating any real feed. The existing demo illustrates the first six only.</p>'+
+    '<section class="paper"><h2>P03 archive · 15 proposed views</h2><p>Six interior work areas and nine external points. No private quarters, hygiene rooms, medical areas or changing spaces. No audio or default recording. Obtain campus and research review before activating any real feed. Open the <a href="#control/ground/cameras">current 112 views</a> in Mission Control.</p>'+
     missionTable(['Tag','Location','View','Proposed frame'],d.cameras.map(r=>[r[0],r[1],r[2],r[4]]))+file('Camera-privacy')+'</section>';
  }
  function service(){

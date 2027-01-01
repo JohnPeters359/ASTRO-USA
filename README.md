@@ -13,9 +13,19 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The explorer is public. The source repository is private. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
+## Stage 23 · Mission Control CAD and master materials bill
+
+**23 of 30 stages released.** [Explore the building](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/building) · [Walk in from the apron](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/building/entry) · [Bill of materials](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/materials) · [Room index](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/materials/rooms) · [Review](primary-habitat/materials/ASTRO-USA_Materials23.pdf)
+
+The proposed 8 × 6 m ground building has two operator stations, a four-view video wall, equipment and backup power, a restroom and a break area. All 20 proposed monitoring points link to the simulation. The entrance camera looks outward. No real cameras or equipment are connected. The full site game is Stage 29.
+
+The M23 STEP files replace the habitat and site layout views. Keep the same hub origin for the [21,840-solid habitat](primary-habitat/materials/ASTRO-USA_ZR7_M23.zip) and the [1,525-solid site](primary-habitat/materials/ASTRO-USA_ZC01_M23.zip). The [130-solid standalone control building](primary-habitat/materials/Mission-Control-M23.zip) uses a local origin. It is already in the site assembly.
+
+The [443-line bill](primary-habitat/materials/Materials.csv) separates 97 counted entries, 215 allowances, 98 references, 31 open scopes and two options. The earlier FEA and CFD use the previous fit-out. A second generator water branch still depends on PW-01. No pressure, access or construction approval is implied. [Build and verification notes](tools/materials/README.md)
+
 ## Stage 22 · Crew operations and safety
 
-**22 of 30 stages released.** [Mission Control](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/ground) · [All sensors](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/ground/sensors) · [Camera desk](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/ground/cameras) · [Route review](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/operations) · [Report](primary-habitat/operations/ASTRO-USA_Operations22.pdf) · [Methods](tools/operations/README.md)
+[Mission Control](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/ground) · [All sensors](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/ground/sensors) · [Camera desk](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/ground/cameras) · [Route review](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/operations) · [Report](primary-habitat/operations/ASTRO-USA_Operations22.pdf) · [Methods](tools/operations/README.md)
 
 Both simulated consoles share 3,987 equipment tags at 122 stations. Ground has continuous read-only access to 112 operational views without crew approval. No physical devices, public video feeds, audio or recording are connected. Keep the camera fields clear of private areas. The 12 pinned trends remain on the overview. Use the full register to select or export other signals. An outage blanks ground video and holds the last received values. On reconnect, available views return automatically. Cabin lighting requests still need crew acceptance.
 
@@ -29,7 +39,7 @@ Keep P11 at three wings of 22. The standard menu needs 65 bays to cover a lost b
 
 For 90 days at Zucrow under 12 inches of cover, scheduled harvests deliver 113.0% of planned calories. After process demand the plants provide 99.55% of crew oxygen. Including modeled leakage drops coverage to 91.86%. The run requires 39.06 kg of oxygen makeup and 72.17 kg of CO₂ feed. Without supplemental carbon, harvest falls to 91.75% of menu energy and net oxygen to 87.38%. These estimates depend on unverified yields and recovery. Nutrition, safety and independent power remain open.
 
-Zucrow is a hypothetical preferred plot we would like to secure and build on. It is unconfirmed and unsecured. Stage 22 covers crew operations, responder access and discharge to grade.
+Zucrow is a hypothetical preferred plot we would like to secure and build on. It is unconfirmed and unsecured. Stage 22 reviews routes to thresholds. Stage 23 retains the unresolved discharges to grade.
 
 ## Stage 20 · Whole-assembly FEA and CFD
 
@@ -149,7 +159,7 @@ The ZR6 P06 study retains the single-story ZR1 P05 core with three two-person ca
 | What comes from outside the farm? | About 15.5 kg/year of routine food supplements, salt and packaging plus a CO₂ deficit of 0.793 kg/day. Without added carbon at those settings, production falls to 16,711 kcal/day. These two accounts exclude other habitat supplies. |
 | What needs testing? | The menu exceeds the standard flight iron screen. Reassess ingredients, cultivar height, actual yield, nutrient losses, recovery rates, light, heat rejection and stored food before committing to an area. |
 
-[Ten review sheets](primary-habitat/food/ASTRO-USA_Food.pdf) · [Calculations, reference tables and DXFs](primary-habitat/food/Stage11-Review.zip) · [Full campus STEP](primary-habitat/food/ASTRO-USA_ZR6_P06.zip) · [Core STEP](primary-habitat/food/ASTRO-USA_ZR1_P05.zip) · [Rack STEP](primary-habitat/food/ASTRO-USA_T11.zip) · [Reproduce the analysis](tools/food/README.md)
+[Ten review sheets](primary-habitat/food/ASTRO-USA_Food.pdf) · [Calculations, reference tables and DXFs](primary-habitat/food/Stage11-Review.zip) · [Archived full campus STEP](Old/primary-habitat/food/ASTRO-USA_ZR6_P06.zip) · [Archived core STEP](Old/primary-habitat/food/ASTRO-USA_ZR1_P05.zip) · [Rack STEP](primary-habitat/food/ASTRO-USA_T11.zip) · [Reproduce the analysis](tools/food/README.md)
 
 Stage 12 separates crop condensate recovery from potable supply.
 
@@ -157,7 +167,7 @@ Stage 12 separates crop condensate recovery from potable supply.
 
 **[Open the T10 tower](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/farm)** · [Plant air balance](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/farm/air) · [Backup](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/farm/backup) · [Costs](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/farm/cost) · [Size for six](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/farm/size) · [Virtual interiors](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/views)
 
-**ZR1 P04 is the Stage 10 comparison model.** The Primary Habitat landing page retains the earlier concept until the Stage 23 CAD update. CQ-03 replaces FX-01 as permanent crew quarters and ECL-01 replaces FX-02 for independent backup services. The last flexible bay in P04 became food inspection in P05. Required spaces take their function name when assigned. The 42 single-deck positions and 130 passage sections have virtual CAD viewpoints. Private rooms have no camera hardware in the schedule.
+**ZR1 P04 is the Stage 10 comparison model.** The Primary Habitat page uses the integrated M23 layout. CQ-03 replaces FX-01 as permanent crew quarters and ECL-01 replaces FX-02 for independent backup services. The last flexible bay in P04 became food inspection in P05. Required spaces take their function name when assigned. The 42 single-deck positions and 130 passage sections have virtual CAD viewpoints. Private rooms have no camera hardware in the schedule.
 
 | Six-person study | Working result | Open question |
 | --- | --- | --- |

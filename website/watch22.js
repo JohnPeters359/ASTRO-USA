@@ -2,7 +2,11 @@
 // This registry is used by each exercise desk, the instrument plan and the camera selector.
 const Watch22=(()=>{
  const W=WATCH22,cam=W.cams,byCam=new Map(cam.map((x,i)=>[x[0],i]));
- const tags=STATIONS12.tags.concat(W.extra).map(t=>t[1]==='CAM'?[...t.slice(0,6),cam[byCam.get(t[0])][2],t[7]]:t),centers={...STATIONS12.centers,...W.centers};
+ const mcPoints=new Map(MATERIAL23.mc.map(([k,n,x,y,z,p])=>[k,[...Control23.world(x,y),z,p]]));
+ const tags=STATIONS12.tags.concat(W.extra).map(t=>t[1]==='CAM'?[...t.slice(0,6),cam[byCam.get(t[0])][2],t[7]]:t).map(t=>{
+   const pose=mcPoints.get(t[0])||(t[1]==='CAM'?MATERIAL23.eyes[t[2]]:null);
+   return pose?[...t.slice(0,3),...pose.slice(0,3),t[6],mcPoints.get(t[0])?.[3]||'M23 viewpoint']:t;
+ }),centers={...STATIONS12.centers,...W.centers};
  const byID=new Map(tags.map((v,i)=>[v[0],i])),stations=[...new Set(tags.map(v=>v[2]))].sort();
  const ids=tags.map(v=>v[0]),path='primary-habitat/operations/';
  const channels=STATIONS12.channel,metric=new Map(channels.map((r,i)=>[r[4]+'|'+r[1],i]));
@@ -26,7 +30,7 @@ const Watch22=(()=>{
  };
  const states={WET:'Dry',LD:'Dry',LS:'Clear',POS:'Closed',DOOR:'Closed',REL:'Test pending',DRAIN:'Clear',CALL:'Idle',ALM:'No drill',FIELD:'Idle',FIREZ:'No drill',FIRE:'No drill',BEACON:'Test pending',WALLIO:'Simulation',GAS:'Assay pending',ECL:'Standby',VOICE:'Test link',LED:'Scheduled',POT:'Unverified',MOB:'Unverified',CHEM:'Assay pending',BMS:'Test mode',LOCK:'Idle',RAD:'Unmeasured',COVER:'Survey pending',BOUND:'Assay pending',SP:'Sample point',OK:'Unverified',QI:'Unverified',XV1:'Unverified',XV2:'Unverified'};
  const kind=q=>q[1]==='WATER'?q[0].split('-')[0]:q[1],label=q=>q[1]==='WATER'?q[6]:W.kinds[q[1]];
- const titles=x=>W.names[x]?x+' · '+W.names[x]:x;
+ const titles=x=>MATERIAL23.names[x]?x+' · '+MATERIAL23.names[x]:W.names[x]?x+' · '+W.names[x]:x;
  const clk=()=>Operator9;
  const seed=id=>Array.from(id).reduce((a,c)=>(a*31+c.charCodeAt(0))%10009,7);
  const plan=new Map(HARVEST12.plan.map(v=>[v[0],v]));
@@ -99,7 +103,7 @@ const Watch22=(()=>{
    <p>The first view follows your selection. Set any of the other three, or leave them on automatic to follow the filters.</p>
    <div class="wfilter">${[0,1,2].map(j=>`<label>View ${j+2}<select id="watchSlot${j}"><option value="">Automatic</option>${options(cam.map(q=>q[0]),id=>id+' · '+cam[byCam.get(id)][2])}</select></label>`).join('')}</div></div>
    <div id="watchPreview"></div><div id="watchRows" class="o9cams"></div><div class="o9row wnav"><button id="watchPrev">Previous</button><span id="watchPage"></span><button id="watchNext">Next</button></div>
-   <div class="o9box"><h2>View limits</h2><p>Exterior images locate the station. They do not establish the lens field. Fixed operational views exclude berths, hygiene, changing, treatment and private calls. Check masks at each doorway before installing equipment. A lost link blanks ground video. Restored views return automatically.</p><div class="o9actions">${download(path+'Operational-cameras.csv','Camera schedule')}<a class="o9link" href="#habitat/operations">Operations review ↗</a></div></div>`;
+   <div class="o9box"><h2>View limits</h2><p>The 75 room views start at the modeled camera brackets. The entrance camera looks away from Mission Control. Other exterior views show station locations. Lens coverage and masks still need testing. Fixed operational views exclude berths, hygiene, changing, treatment and private calls. Check masks at each doorway before installing equipment. A lost link blanks ground video. Restored views return automatically.</p><div class="o9actions">${download(path+'Operational-cameras.csv','Camera schedule')}<a class="o9link" href="#habitat/operations">Operations review ↗</a></div></div>`;
  }
  function panel(mode,by,ui,s,refresh){
     const video=mode==='cameras',pageSize=video?12:10,items=video?cam:tags;
@@ -167,7 +171,7 @@ const Watch22=(()=>{
       target.hidden=false;
       const i=pick(),q=items[i],tag=q[0],station=q[video?1:2],loc=centers[station],at=tags[byID.get(tag)],lost=video?snap.lost[tag]:snap.fail[tag]!==undefined||q[1]==='DIM'&&snap.devices[station]?.lost;
       const stationView=video?null:cam.find(x=>x[1]===station);
-      const actions=`${stationView&&!byCam.has(tag)?`<a class="o9link" href="${link(by,stationView[0])}">View ${stationView[0]} ↗</a>`:''}<div class="o9actions"><a class="o9link" href="${link(by,tag)}">Link to ${tag}</a><a class="o9link" href="#control/instruments/map/${station}">Locate ${station} ↗</a>${video?`<a class="o9link" href="${role(by,'sensors/station',station)}">Station tags ↗</a>`:byCam.has(tag)?`<a class="o9link" href="${link(by,tag)}">Open camera ↗</a>`:''}
+      const actions=`${station==='MC'?'<a class="o9link" href="#control/building/'+tag+'">Locate in Mission Control</a>':''}${stationView&&!byCam.has(tag)?`<a class="o9link" href="${link(by,stationView[0])}">View ${stationView[0]} ↗</a>`:''}<div class="o9actions"><a class="o9link" href="${link(by,tag)}">Link to ${tag}</a><a class="o9link" href="#control/instruments/map/${station}">Locate ${station} ↗</a>${video?`<a class="o9link" href="${role(by,'sensors/station',station)}">Station tags ↗</a>`:byCam.has(tag)?`<a class="o9link" href="${link(by,tag)}">Open camera ↗</a>`:''}
       ${!video&&['Cameras','Equipment'].includes(W.category[i])?'':`<button type="button" data-loss ${held?'disabled':''}>${lost?'Restore signal':'Simulate loss'}</button>`}</div>`;
       if(video){
         const focus=[i],status=j=>clk().viewCam(s,cam[j][0],by);
@@ -184,7 +188,7 @@ const Watch22=(()=>{
           target.innerHTML=`<div class="${wall?'wwall':'wsingle'}">${focus.map(j=>{
             const [ref,zone,title,scope]=cam[j],yes=status(j)==='Preview';
             return `<div class="wframe"><div class="o9feed">${yes?`<canvas id="view-${ref}" aria-label="${title} · synthetic CAD"></canvas>`:`<div class="o9blocked"><b>${status(j)}</b><span>${held?'Ground video blanked':'Awaiting signal'}</span></div>`}<div class="o9feedhead">${ref} · ${zone}</div><div class="o9feedfoot">${yes?'CAD · SIM':'OFFLINE'}</div></div>${wall?`<button type="button" data-quad="${j}">${title} ↗</button>`:''}</div>`;
-          }).join('')}</div><div class="o9box"><div class="o9row"><h2>${q[2]}</h2><b class="o9small">${q[0]} / ${q[6]}</b></div><p>${q[4]} · ${q[3]} · Station reference (${loc.map(a=>a.toFixed(2)).join(', ')}) m</p>${actions}</div>`;
+          }).join('')}</div><div class="o9box"><div class="o9row"><h2>${q[2]}</h2><b class="o9small">${q[0]} / ${q[6]}</b></div><p>${q[4]} · ${q[3]} · ${MATERIAL23.eyes[station]?'M23 view origin':'Station reference'} (${(MATERIAL23.eyes[station]?.slice(0,3)||loc).map(a=>a.toFixed(2)).join(', ')}) m</p>${actions}</div>`;
           for(const j of focus){
             const [ref,zone,name,kind]=cam[j],canvas=document.getElementById('view-'+ref);
             if(canvas)ZR7.preview(canvas,zone,kind);

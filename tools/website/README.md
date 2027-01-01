@@ -2,6 +2,8 @@
 
 The site runs from the repository root. It uses plain HTML, CSS and JavaScript, with local fonts and assets. There is no compilation step. The navigation tabs use URL fragments, so they also work when the project sits below a path prefix.
 
+[Stage 23](../materials/README.md) adds the fitted habitat and site, #control/building, #habitat/materials and #habitat/materials/rooms. Use the M23 data with the issued P11 and P05 base catalogs. The detached building shares its colliders and hub transform with the planned Stage 29 game.
+
 [Stage 22](../operations/README.md) connects the P11 watch register, cameras and route review. Test `#control/ground/sensors/AIR-MC`, `#control/ground/cameras/CAM-112`, `#habitat/operations` and both desks during outages.
 
 [Stage 21](../integration/README.md) adds the six-person simulator and archived case tables. Check `#habitat/sim`, `#habitat/sim/Moon-12-base-90` and `#habitat/sim/Earth-12-both-14`. Keep superseded public files in `Old/` in the private repository.

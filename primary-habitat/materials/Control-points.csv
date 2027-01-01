@@ -1,0 +1,21 @@
+﻿ID,Signal,Local X m,Local Y m,Z m,Location
+AIR-MC,Air quality node,2.71,3.12,1.51,Operator air sample
+ALM-MC,Independent alarm zone,3.1,0.19,2.45,Entry alarm
+BAR-MC,Absolute pressure,4.69,0.29,1.84,Cabinet pressure node
+BMS-MC,Battery supervision boundary,3.83,0.47,0.56,Backup supervision
+CALL-MC,Hardwired call point,2.56,0.22,1.15,Entry call point
+CAM-105,Visible fixed camera,1.64,-0.46,2.73,"Exterior only, looking south"
+EDGE-MC,Local research computer,4.66,0.7,1.45,Cabinet processor
+EL-MC,Emergency lighting feedback,1.65,0.3,2.55,Entry emergency light
+FIRE-MC,Life safety head end,4.96,1.13,1.12,Fire panel interface
+FZ-MC,Local fire panel status,0.6,0.24,1.48,Entry fire zone panel
+LUX-MC,Visible light,3.85,3.94,0.82,Desk work plane
+OXY-MC,Oxygen trend,0.32,3.22,1.54,Breathing zone reference
+PM-MC,Particulate trend,1.87,2.2,1.48,Operator particle sample
+PWR-MC,Branch power metering,4.66,0.55,0.96,Cabinet branch monitor
+SIG-MC,Link heartbeat,4.63,0.9,1.77,Rack link monitor
+SW8-MC,Field access switch,4.66,0.71,1.15,Network switch
+UPS-MC,Network backup allowance,3.83,0.47,0.32,Backup supply
+VOICE-MC,Primary and backup voice,1.18,3.72,0.86,Radio interface
+WALLIO-MC,Camera relay and decoder,2.79,5.64,0.82,Wall decoder
+WET-MC,Tray leak point,7.21,5.11,0.08,Under break sink

@@ -24,8 +24,8 @@ function consolePage(){
  const title=i=>['Hub pressure','Hub oxygen','Commons CO₂','Commons RH','Crew corridor','Dry lab','Crop rack','Crop humidity','Utilities','Service tank','Food pilot','Entry'][i];
  const mainArea=crew?'Crew terminal':'Mission Control';
  main.innerHTML=`<div class="sheet mission o9">
- ${toolbar(mainArea,'',`<div class="o9roles">${go(roles('ground',mode),'Ground desk',!crew)}${go(roles('crew',mode),'Crew terminal',crew)}</div>`,'Stage 22   /   ZR7 P11   ·   Simulation only')}
- <nav class="mnav">${Object.entries(modes).map(([id,label])=>go(roles(by.toLowerCase(),id),label,id===mode)).join('')}${go('#habitat/operations','Crew safety ↗')}${go('#control/instruments','Instruments ↗')}${go('#habitat/assembly/quarters','Crew quarters ↗')}</nav>
+ ${toolbar(mainArea,'',`<div class="o9roles">${go(roles('ground',mode),'Ground desk',!crew)}${go(roles('crew',mode),'Crew terminal',crew)}</div>`,'Stage 23   /   ZR7 M23   ·   Simulation only')}
+ <nav class="mnav">${Object.entries(modes).map(([id,label])=>go(roles(by.toLowerCase(),id),label,id===mode)).join('')}${go('#control/building','Explore building')}${go('#habitat/operations','Crew safety ↗')}${go('#control/instruments','Instruments ↗')}${go('#habitat/assembly/quarters','Crew quarters ↗')}</nav>
  <div class="o9bar"><b>${crew?'U-A6 · Onboard':'MC · Detached building'}</b><strong id="o9link"></strong><span id="o9age"></span><div id="o9clock"></div></div>
  <div id="o9notice" role="status"></div>
  <div id="o9layout"><div id="o9main"></div><aside>
