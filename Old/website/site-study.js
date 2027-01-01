@@ -3,7 +3,7 @@
 // Stage 03. One local, unregistered coordinate frame per supplied image.
 function siteStudy(route){
  const files='primary-habitat/site/drawings/',pdf=files+'ASTRO-USA_Site_Review.pdf';
- const options={pilot:'ADM pilot',expanded:'ADM expanded',discovery:'Discovery Park',zucrow:'Zucrow area',drawings:'Drawing set'};
+ const options={pilot:'ADM pilot',expanded:'ADM expanded',discovery:'Discovery Park',zucrow:'Proposed Zucrow plot',drawings:'Drawing set'};
  const key=Object.hasOwn(options,route)?route:'pilot';
  const head='<div class="sheet sStudy">'+toolbar('Purdue site plans','Compare land requirements for the habitat, support areas and solar fields.',casesBar('earth'),'Stage 03  /  Site feasibility')+
  `<div class="snav"><nav class="seg" aria-label="Site plan">${Object.entries(options).map(([slug,name])=>`<a href="#site/${slug}" ${slug===key?'aria-current="page"':''}>${name}</a>`).join('')}</nav>
@@ -32,7 +32,7 @@ function siteStudy(route){
 
  const limit=outer?30:12;
  const opts=outer?`<label><input id="sOptional" type="checkbox" checked> Include PV2 in this earlier study</label>`:`<label><input type="checkbox" id="sBays" checked> Cylinder bays</label>`;
- main.innerHTML=head+`<div class="sgrid">
+ main.innerHTML=head+(zc?Walk17.notice:'')+`<div class="sgrid">
  <div class="splot">
  <div class="sbar"><b>${sheet} &nbsp; / &nbsp; ${options[key]}</b><a class="textlink" href="${pdf}#page=${page}" target="_blank" rel="noreferrer">View sheet</a></div>
  <div id="sScene"></div>
@@ -49,7 +49,7 @@ function siteStudy(route){
  <p id="sTest" aria-live="polite"></p><small>Distance from the image trace. No legal setback is assumed.</small></div>
  </aside></div>
  <div class="scols"><div class="paper"><h2>Land allocation</h2><div id="sTable">${rows(tally)}</div><p>${cpy}</p>
- <div class="actions">${zc?'<a class="primary" href="#habitat/assembly/zucrow">Open the P04 site and 148 × 132 m pad</a>':''}${download(files+(outer?dp?'Discovery-zones':'Zucrow-zones':'Site-allowances')+'.csv','Area schedule')}${download(files+sheet+'.dxf','CAD drawing')}</div></div>
+ <div class="actions">${zc?'<a class="primary" href="#habitat/assembly/zucrow">Open the P05 site and 148 × 132 m pad</a>':''}${download(files+(outer?dp?'Discovery-zones':'Zucrow-zones':'Site-allowances')+'.csv','Area schedule')}${download(files+sheet+'.dxf','CAD drawing')}</div></div>
  <div class="paper"><h2>${outer?'Primary solar field':'Crop lighting and solar'}</h2>
  ${rows([['Daily lamp load',num(peak.lights)+' kWh'],['December power estimate',num(peak.target)+' kWp'],['Ground test strip','9.58 kWp'],['20 × 20 m field blocks',peak.pads]])}
  <p>The ${peak.field.join(' × ')} m field covers a crop-lighting estimate only. Heating, pumps, batteries and winter reliability still need analysis. No rooftop or optional field output is counted.</p>

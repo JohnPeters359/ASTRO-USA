@@ -13,9 +13,15 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The explorer is public. The source repository is private. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
+## Stage 24 · Capital and labor
+
+**24 of 30 stages released.** [Capital budget](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs) · [Cover comparison](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/cover) · [Item detail](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/ledger) · [Report](primary-habitat/capital/ASTRO-USA_Capital24.pdf) · [Calculation guide](tools/capital/README.md)
+
+The hypothetical Zucrow project has a $217.8 million planning estimate with 12 inches of cover, including a $59.4 million risk reserve. With 6,458.5 donated hours, paid supervision reduces net savings to about $171,000. No donations, prices, site rights or construction approvals are confirmed. Costs change substantially with fabrication labor, storage and the independent deck. The 443-line mapping keeps alternative banks, repeated equipment and mission flows separate. Stage 25 covers operating expenses.
+
 ## Stage 23 · Mission Control CAD and master materials bill
 
-**23 of 30 stages released.** [Explore the building](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/building) · [Walk in from the apron](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/building/entry) · [Bill of materials](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/materials) · [Room index](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/materials/rooms) · [Review](primary-habitat/materials/ASTRO-USA_Materials23.pdf)
+[Explore the building](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/building) · [Walk in from the apron](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#control/building/entry) · [Bill of materials](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/materials) · [Room index](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#habitat/materials/rooms) · [Review](primary-habitat/materials/ASTRO-USA_Materials23.pdf)
 
 The proposed 8 × 6 m ground building has two operator stations, a four-view video wall, equipment and backup power, a restroom and a break area. All 20 proposed monitoring points link to the simulation. The entrance camera looks outward. No real cameras or equipment are connected. The full site game is Stage 29.
 
@@ -341,7 +347,7 @@ The proposed site is the open plot beside the ADM Agricultural Innovation Center
 | [Interface register](primary-habitat/worklists/02_Interface_Register.csv) | Identify who owns each connection on the systems drawing. |
 | [Cost requests](primary-habitat/worklists/03_Cost_Requests.csv) · [Instructions](primary-habitat/worklists/Start_here.txt) | Record comparable quotes. Blank prices mean unknown. |
 
-The planned cost comparison will show paid labor alongside a student-built case with donated student hours separated from cash costs. Required professional services stay visible in both cases. The site survey, detailed design, airflow and structural analyses remain open. The plan covers stowed and deployed module envelopes, winter heat demand, a solar farm and battery sizing separately for each environment. The planning documents do not establish construction or occupancy readiness.
+The [capital comparison](primary-habitat/capital/ASTRO-USA_Capital24.pdf) separates donated student preparation from cash requirements and retains required professional services in both cases. The site survey, detailed design, airflow and structural analyses remain open. The plan covers stowed and deployed module envelopes, winter heat demand, a solar farm and battery sizing separately for each environment. The planning documents do not establish construction or occupancy readiness.
 
 ## ICES 2026
 

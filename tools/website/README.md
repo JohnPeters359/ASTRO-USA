@@ -1,5 +1,7 @@
 # Maintaining the ASTRO-USA explorer
 
+[Stage 25 operating guide](../operating/README.md) covers #costs/operating, annual dispatch, both staffing cases and recurring costs. Stage 27 uses the existing Zucrow design only.
+
 [Stage 24 capital guide](../capital/README.md) covers the M23 takeoff, scenario calculator and review bundle. Use #costs, #costs/cover, #costs/ledger and #costs/basis. Earlier form controls remain at #costs/history and #costs/requests.
 
 The site runs from the repository root. It uses plain HTML, CSS and JavaScript, with local fonts and assets. There is no compilation step. The navigation tabs use URL fragments, so they also work when the project sits below a path prefix.
