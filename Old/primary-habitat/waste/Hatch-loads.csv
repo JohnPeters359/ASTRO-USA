@@ -1,9 +1,0 @@
-﻿Side A atm abs,Side B atm abs,A minus B kPa,Force toward B kN,Case type
-2,0.5,151.9875,383.0085,Opposite face comparison
-0.5,2,-151.9875,-383.0085,Opposite face comparison
-1,0,101.325,255.339,Out of range fault boundary
-0.5,0,50.6625,127.6695,Out of range fault boundary
-2,0,202.65,510.678,Out of range fault boundary
-0,2,-202.65,-510.678,Out of range fault boundary
-0,1,-101.325,-255.339,Out of range fault boundary
-1,1,0.0,0.0,Opposite face comparison

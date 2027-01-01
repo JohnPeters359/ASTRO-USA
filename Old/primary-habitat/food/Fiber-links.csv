@@ -1,9 +1,0 @@
-﻿Branch,Core,Core port,End X m,End Y m,Route m,Type,Status
-A,AGG-C-A6,1,-11.55,16.75,72,OM4 duplex,Survey and certify
-B,AGG-C-A6,2,11.55,4.25,31,OM4 duplex,Survey and certify
-C,AGG-C-A6,3,13.75,-10.5,12,OM4 duplex,Survey and certify
-D,AGG-C-A6,4,-11.55,-16.75,48,OM4 duplex,Survey and certify
-MC,AGG-C-A6,5,157.245,-16.0,183,OM4 duplex,Survey and certify
-RV,AGG-C-A6,6,-60.255,119.0,246,OM4 duplex,Survey and certify
-PV1,AGG-C-A6,7,6.245,-113.0,139,OM4 duplex,Survey and certify
-PV2,AGG-C-A6,8,156.245,-119.0,301,OM4 duplex,Survey and certify

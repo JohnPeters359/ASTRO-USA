@@ -1,3 +1,0 @@
-﻿Zone,Occupied m3,South y m,North y m,Floor z m,P09 uncovered disk m2,P10 ideal bypass m2,Limit
-Inner,24.94171371573203,38.87,41.455,1.5308,2.672765880154887,0.0,Closed mid-plane. Ideal end cuts. Floor plenum excluded. Resolve terminals in CFD.
-Outer,25.778694966852072,41.535,44.12,1.5308,2.672765880154887,0.0,Closed mid-plane. Ideal end cuts. Floor plenum excluded. Resolve terminals in CFD.

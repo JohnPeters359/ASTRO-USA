@@ -1,4 +1,0 @@
-﻿World,g m per s2,Static Pa,Assumed losses Pa,Hydraulic W,Return fall Pa,Unverified
-Earth,9.81,14715.0,4000,1.8715,147.15,"Prime, gas separation, wetting, capillary retention, leakage and restart"
-Moon,1.624,2436.0,4000,0.6436,24.36,"Prime, gas separation, wetting, capillary retention, leakage and restart"
-Mars,3.71,5565.0,4000,0.9565,55.65,"Prime, gas separation, wetting, capillary retention, leakage and restart"
