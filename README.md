@@ -13,13 +13,21 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The explorer is public. The source repository is private. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
+## Stage 26 · Funding and delivery
+
+**26 of 30 stages released.** [Funding plan](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/funding) · [Funding brief](primary-habitat/funding/ASTRO-USA_Funding26.pdf) · [Cost, quote and funding records](primary-habitat/funding/Stage26-Review.zip) · [Reproduction guide](tools/funding/README.md)
+
+The proposed first 90 days need about $103,346 in the paid case. This includes $73,950 of feasibility and design work already in Stage 24 and a separate $29,396 allowance for a two-berth bay and connector fit trial. The proposed Zucrow plot remains unconfirmed and unsecured. No confirmed transferable cash or equipment is credited. Stage 27 keeps this one design for site verification and handover.
+
+The 12-inch plan spans 60 modeled months from authorization to handover. Construction with the trial requires $217.84 million, including risk allowances. The first operating year adds $4.10 million with one 90-day crewed mission. The total is $221.94 million at planning prices. Neither the timeline nor the costs are commitments. Quote status, design approvals and site authorization remain open.
+
 ## Stage 25 · Operating budget
 
-**25 of 30 stages released.** [Operating calculator](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/operating) · [Six-page report](primary-habitat/operating/ASTRO-USA_Operating25.pdf) · [Review files](primary-habitat/operating/Stage25-Review.zip) · [Reproduce the estimate](tools/operating/README.md)
+[Operating calculator](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/operating) · [Six-page report](primary-habitat/operating/ASTRO-USA_Operating25.pdf) · [Review files](primary-habitat/operating/Stage25-Review.zip) · [Reproduce the estimate](tools/operating/README.md)
 
 One 90-day mission for six people with 12 inches of cover adds about $388,000 to a $1.73 million uncrewed operating year. The farm runs throughout the year. With a $1.99 million annual replacement provision, the planning total is $4.10 million with paid staff or $4.08 million with supervised student preparation. None of the operating rates or contributions are confirmed. The calculator compares durations, cover, staff coverage, dim December, service costs and battery life. Q49–Q57 remain open for quotes.
 
-Stage 26 covers funding and delivery. **Stage 27 will use the existing [Zucrow layout](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/zucrow) only** for builder handover, feasibility checks and outstanding permissions. The preferred plot remains hypothetical, unconfirmed and unsecured. Earlier site layouts are historical references.
+**Stage 27 will use the existing [Zucrow layout](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/zucrow) only** for builder handover, feasibility checks and outstanding permissions. The preferred plot remains hypothetical, unconfirmed and unsecured. Earlier site layouts are historical references.
 
 
 ## Stage 24 · Capital and labor

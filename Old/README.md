@@ -13,9 +13,18 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The explorer is public. The source repository is private. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
+## Stage 25 · Operating budget
+
+**25 of 30 stages released.** [Operating calculator](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/operating) · [Six-page report](primary-habitat/operating/ASTRO-USA_Operating25.pdf) · [Review files](primary-habitat/operating/Stage25-Review.zip) · [Reproduce the estimate](tools/operating/README.md)
+
+One 90-day mission for six people with 12 inches of cover adds about $388,000 to a $1.73 million uncrewed operating year. The farm runs throughout the year. With a $1.99 million annual replacement provision, the planning total is $4.10 million with paid staff or $4.08 million with supervised student preparation. None of the operating rates or contributions are confirmed. The calculator compares durations, cover, staff coverage, dim December, service costs and battery life. Q49–Q57 remain open for quotes.
+
+Stage 26 covers funding and delivery. **Stage 27 will use the existing [Zucrow layout](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/zucrow) only** for builder handover, feasibility checks and outstanding permissions. The preferred plot remains hypothetical, unconfirmed and unsecured. Earlier site layouts are historical references.
+
+
 ## Stage 24 · Capital and labor
 
-**24 of 30 stages released.** [Capital budget](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs) · [Cover comparison](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/cover) · [Item detail](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/ledger) · [Report](primary-habitat/capital/ASTRO-USA_Capital24.pdf) · [Calculation guide](tools/capital/README.md)
+[Capital budget](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs) · [Cover comparison](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/cover) · [Item detail](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/ledger) · [Report](primary-habitat/capital/ASTRO-USA_Capital24.pdf) · [Calculation guide](tools/capital/README.md)
 
 The hypothetical Zucrow project has a $217.8 million planning estimate with 12 inches of cover, including a $59.4 million risk reserve. With 6,458.5 donated hours, paid supervision reduces net savings to about $171,000. No donations, prices, site rights or construction approvals are confirmed. Costs change substantially with fabrication labor, storage and the independent deck. The 443-line mapping keeps alternative banks, repeated equipment and mission flows separate. Stage 25 covers operating expenses.
 
@@ -251,7 +260,7 @@ Adding 20 growing bays displaces some link cassettes to clear the new doors. The
 
 The static interference screen found no intersection above 0.1 mm³ across 1,570 distinct tested placements. Adjacent stack posts have a 395 mm gap and their bases have a 160 mm gap in the checked pair. Verify access, assembly sequence, seals, loads and tolerances on the mock-up. These are preliminary coordination models with no construction, flight, pressure or occupancy approval.
 
-**Later reviews.** Stage 27 retains the campus search. Stage 28 covers multiple-choice training. Stage 29 adds the walking game and drivable rover for Purdue, Moon and Mars. Stage 30 guides visitors through the whole site, including designs, shipping and costs.
+**Later reviews.** Stage 27 checks the existing Zucrow plan only. Stage 28 covers multiple-choice training. Stage 29 adds the walking game and drivable rover for Purdue, Moon and Mars. Stage 30 guides visitors through the whole site, including designs, shipping and costs.
 
 ## Stage 05 · Connected habitat layouts, revised P02
 
@@ -289,7 +298,7 @@ P02 is for feasibility and preliminary builder estimates. Print on 36 × 24 in A
 | [Discovery Park](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/discovery) | 23.46 acres | 12.79 acres | C-106 uses the full trace including the former road reported by the team. The earlier 9.82-acre measurement overlaps it. |
 | [Zucrow area](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/zucrow) | 28.27 acres | 16.91 acres | C-108 and C-109 include a 110 × 120 m driving area, 50 × 60 m terrain yard and separate response reserve. Check visitor control, active research, airport requirements and emergency access. |
 
-Each larger site includes a freestanding 8 × 6 m Mission Control building with a restroom and break room outside the habitat pad. P02 places the Zucrow yard 12 m above PV2 in the study view and the building 14 m to its right. The rover reserve grows from 9,600 to 13,200 m² (+37.5%). These are layout choices, subject to field verification. The larger-site totals reserve an optional second 134 × 134 m solar field without claiming any energy from it. The first field tests crop lighting only. Stage 27 will compare Purdue sites on Google Earth using coordinated habitat, access, winter power and storage requirements. Land availability and self-sufficiency remain open.
+Each larger site includes a freestanding 8 × 6 m Mission Control building with a restroom and break room outside the habitat pad. P02 places the Zucrow yard 12 m above PV2 in the study view and the building 14 m to its right. The rover reserve grows from 9,600 to 13,200 m² (+37.5%). These are layout choices, subject to field verification. The larger-site totals reserve an optional second 134 × 134 m solar field without claiming any energy from it. The first field tests crop lighting only. Stage 27 uses the updated Zucrow plan for builder handover. The earlier site comparisons and preliminary solar sizing above are historical. Land availability and self-sufficiency remain open.
 
 [Drawing register](primary-habitat/site/drawings/Drawing-register.csv) · [Field checks](primary-habitat/site/drawings/Field-verification.csv) · [Estimate form](primary-habitat/site/drawings/Estimate-return.csv) · [Source list](primary-habitat/site/drawings/References.csv)
 
