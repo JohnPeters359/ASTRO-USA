@@ -1,7 +1,7 @@
 'use strict';
 const Solar17=(()=>{
  const root='primary-habitat/solar/',eff=Math.sqrt(.9);
- const docs=()=>outside(root+'ASTRO-USA_Solar17.pdf','Review sheets','outline')+download(root+'Stage17-Review.zip','Review package');
+ const docs=()=>outside(root+'ASTRO-USA_Solar17.pdf','Review sheets','outline')+download(root+'Rack-layout.csv','Rack layout');
  const file=(f,label)=>download(root+f+'.csv',label);
  const sheet=a=>`<section class="paper zafter"><h2>Stage 17 · Solar generation and storage</h2>
  <p>Each hourly ZIP includes demand, proposed AC generation, adverse generation and storage change. The proposed Purdue layout uses both fields, plus the upper array when covered. The Moon and Mars files use fixed ground panels. Hours start at zero.</p>
@@ -64,7 +64,7 @@ const Solar17=(()=>{
       <div class="e16cards" id="p17cards" aria-live="polite"></div>
       <div class="zgrid"><section class="paper pv17plot"><div class="zey" id="p17title"></div><div id="p17plot"></div><p id="p17explain"></p><div class="zlinks">${a('#habitat/brush','Automatic solar brush')}${a('#habitat/battery/moon','See the lunar charge cycle and future fission study →')}</div></section>
       <aside class="zpanel"><div class="zey">Hourly dispatch</div><h2 id="p17result"></h2><div id="p17metrics"></div><div id="p17trace" class="zlinks"></div></aside></div>
-      <section class="paper zafter"><h2>Why the Zucrow plan uses both fields and the cover</h2><p>At 12 inches of cover, December demand is 236.79 MWh. Adding panels to the previous layout would yield 206.81 MWh. Each proposed field now measures 142 × 142 m and carries 4,256 panels. Together they supply 219.70 MWh. Another 1,530 panels on the mound supply 40.18 MWh. All three arrays face south at 67°. The P11 cleaning concept adds a full-height brush to each of 412 tables. Budget 7.79 kWh per site cycle separately. The generation model assumes no cleaning benefit.</p>
+      <section class="paper zafter"><h2>Why the Zucrow plan uses both fields and the cover</h2><p>With 12 inches of cover the electrical reference uses 236.79 MWh in December. The <a class="textlink" href="#site/handover/engineering">integrated handover</a> includes additional loads and uses 238.43 MWh. The model generates 259.88 MWh, or 109.0% of that monthly demand. Each proposed field measures 142 × 142 m and carries 4,256 panels. Together they supply 219.70 MWh. Another 1,530 panels on the mound supply 40.18 MWh. All three arrays face south at 67°. The P11 cleaning concept adds a full-height brush to each of 412 tables. Budget 7.79 kWh per site cycle separately. The generation model assumes no cleaning benefit.</p>
       <p>Only 84.32 MWh goes straight to the load. At 90% round-trip efficiency, shifting the excess leaves a 5.53 MWh margin before storage limits. A dim December reverses that margin to a 62.54 MWh deficit. The repeating base year needs at least 12.05 MWh of usable storage in the idealized model. Keep independent backup in the design.</p>
       <div class="zlinks">${a('#habitat/battery/moon','Lunar night and surface fission')}${a('#site/zucrow/cover','See panel placement')}${a('#habitat/assembly/rover','Rover and EVA access')}${a('#habitat/electrical','Review demand')}${file('Purdue-layouts','Compare layouts')}${file('Yield-basis','Yield inputs')}</div></section>
       <section class="paper zafter"><h2>What this test can establish</h2><p>The model matches the Stage 16 full-service load to a synthetic solar series. It serves immediate demand first, then stores surplus subject to the selected usable capacity. Starting charge comes from outside the selected window. Both charging and discharging are 94.87% efficient. Net margin assumes unlimited storage. Unserved energy includes the selected battery limit and starting charge.</p>
@@ -86,7 +86,7 @@ const Solar17=(()=>{
     function change(){
       const w=v('world'),e=w==='Earth';
       get('period').innerHTML=choices([[0,'Full record'],...months.map((name,i)=>[i+1,e?name:'Period '+(i+1)])],e?12:0);
-      get('array').innerHTML=choices(e?[['both','P05 + available cover'],['pads','P05 fields only'],['original','Previous P04'],['add','P04 + available cover'],['dense','Tighter rows + cover']]:[['fixed','Fixed horizontal'],['track','Tracking']],e?'both':'fixed');
+      get('array').innerHTML=choices(e?[['both','P05 + available cover'],['pads','P05 fields only'],['dense','Tighter rows + cover']]:[['fixed','Fixed horizontal'],['track','Tracking']],e?'both':'fixed');
       get('case').innerHTML=choices(e?[['base','Typical month'],['dim','Dim December'],['snow','3 days of snow'],['lost','One field offline']]:[['base','Nominal'],['bad',w==='Moon'?'Horizon and dust':'Dust storm']],'base');
       get('cap').value=w==='Moon'?130:12.5;
       paint();

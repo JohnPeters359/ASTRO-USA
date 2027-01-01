@@ -5,7 +5,7 @@ function siteStudy(route){
  const files='primary-habitat/site/drawings/',pdf=files+'ASTRO-USA_Site_Review.pdf';
  const options={pilot:'ADM pilot',expanded:'ADM expanded',discovery:'Discovery Park',zucrow:'Proposed Zucrow plot',drawings:'Drawing set'};
  const key=Object.hasOwn(options,route)?route:'pilot';
- const head='<div class="sheet sStudy">'+toolbar('Purdue site plans','Compare land requirements for the habitat, support areas and solar fields.',casesBar('earth'),'Stage 03  /  Site feasibility')+
+ const head='<div class="sheet sStudy">'+toolbar('Purdue site plans','Earlier site studies. Stage 27 focuses on the existing Zucrow plan only.',casesBar('earth'),'Stage 03  /  Site feasibility')+
  `<div class="snav"><nav class="seg" aria-label="Site plan">${Object.entries(options).map(([slug,name])=>`<a href="#site/${slug}" ${slug===key?'aria-current="page"':''}>${name}</a>`).join('')}</nav>
  <div class="actions">${outside(pdf,'Open PDF','outline')}${download(files+'ASTRO-USA_Site_Review.zip','Builder review ZIP','primary')}</div></div>`;
  const warn=`<div class="note">${ico('Info')}<p><b>Preliminary drawings for feasibility and budgeting only.</b> The <a href="#mission/layout" class="textlink">connected layout study</a> adds galleries at both ends of each bay and supersedes the simplified habitat fit shown here. The site traces come from team imagery. Field survey, property rights, design reviews and approvals remain open. No construction, procurement or staking release. <a href="#site/drawings" class="textlink">Review drawing status</a></p></div>`;
@@ -52,10 +52,10 @@ function siteStudy(route){
  <div class="actions">${zc?'<a class="primary" href="#habitat/assembly/zucrow">Open the P05 site and 148 × 132 m pad</a>':''}${download(files+(outer?dp?'Discovery-zones':'Zucrow-zones':'Site-allowances')+'.csv','Area schedule')}${download(files+sheet+'.dxf','CAD drawing')}</div></div>
  <div class="paper"><h2>${outer?'Primary solar field':'Crop lighting and solar'}</h2>
  ${rows([['Daily lamp load',num(peak.lights)+' kWh'],['December power estimate',num(peak.target)+' kWp'],['Ground test strip','9.58 kWp'],['20 × 20 m field blocks',peak.pads]])}
- <p>The ${peak.field.join(' × ')} m field covers a crop-lighting estimate only. Heating, pumps, batteries and winter reliability still need analysis. No rooftop or optional field output is counted.</p>
+ <p>The ${peak.field.join(' × ')} m field covers a crop-lighting estimate only. This early estimate excluded heating, pumps, storage and upper panels. See <a class="textlink" href="#habitat/solar">current solar production</a> and <a class="textlink" href="#habitat/battery">winter storage</a>.</p>
  <div class="actions">${outside(pdf+'#page=7','Solar calculation','outline')}<a class="outline" href="#mission/land">Farm scenarios</a></div></div></div>
  ${siteSupport(outer,zc,pdf,files)}
- ${warn}<div class="srefs"><a href="#site/outline">ADM imagery</a><a href="#site/profile">Elevation profile</a><a href="#site/overview">Site overview</a><a href="#plan/queue">Stage 27 campus search</a></div></div>`;
+ ${warn}<div class="srefs"><a href="#site/outline">ADM imagery</a><a href="#site/profile">Elevation profile</a><a href="#site/overview">Site overview</a><a href="#plan/queue">Stage 27 · Zucrow verification</a></div></div>`;
  const colors={building:['#e0eaf2','#365d7d'],entry:['#f9e0cd','#944922'],control:['#efe5f6','#754a91'],access:['#fceabc','#8e5a14'],solar:['#d3eafa','#2e698d'],yard:['#eee9d8','#72633d'],F:['#c4e7d9','#176653'],C:['#bdcee3','#2f4b69'],V:['white','#646d76'],M:['#e2cbe9','#694086']};
  function model(){
     const show=el('sMarks').checked,old=el('sTrace')?.checked,pv2=el('sOptional')?.checked;

@@ -28,7 +28,7 @@ const Electrical16=(()=>{
     </svg>`
  }
  function ground(d,fmt,a){
-   return `<section class="paper zafter"><h2>Solar supply for this demand</h2><p>P05 uses 8,512 panels on the ground${+d?' and 1,530 on the level cover':' with no rooftop panels'}. Compare winter generation and usable storage in the Stage 17 hourly model. The P04 comparisons in the Stage 16 records use the previous site layout.</p><div class="zlinks">${a('#habitat/solar','Open solar and storage') }${a('#site/zucrow/cover','See the panels')}</div></section>`;
+   return `<section class="paper zafter"><h2>Solar supply for this demand</h2><p>P05 uses 8,512 panels on the ground${+d?' and 1,530 on the level cover':' with no rooftop panels'}. Compare winter generation and usable storage in the Stage 17 hourly model. The P04 comparisons in the Stage 16 records use the previous site layout.</p><div class="zlinks">${a('#habitat/solar','Solar generation')}${a('#habitat/battery','Battery and backup options')}${a('#site/zucrow/cover','See the panels')}</div></section>`;
  }
  function page({frame,fmt,metrics,a}){
    const kW=x=>fmt(x)+' kW',MWh=x=>fmt(x/1000,2)+' MWh',energy=x=>fmt(x,0)+' kWh';

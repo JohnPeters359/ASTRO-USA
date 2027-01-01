@@ -18,7 +18,7 @@ for(const m of g.meals){
    assert.equal([...el('g15split').innerHTML.matchAll(/(\d+) g cooked/g)].reduce((sum,v)=>sum+Number(v[1]),0),n);
  }
 }
-assert.equal(t.runs.length,18);
+assert.equal(t.runs.length,9);
 for(const r of t.runs)for(const view of ['all','0','1','2']){
  const d=Math.round(r.d/.0254);
  el('t15design').value=r.id;el('t15world').value=r.w;el('t15cover').value=String(d);el('t15view').value=view;
@@ -27,4 +27,4 @@ for(const r of t.runs)for(const view of ['all','0','1','2']){
  assert(!/NaN|undefined/.test(html));assert(html.includes(r.id+'-'+r.w+'-'+d+'in.zip'));
  assert.equal((html.match(/<circle /g)||[]).length,view==='all'?36:72);
 }
-console.log('Verified '+F.length+' downloads, 28 recipe routes, 84 cooked batch splits and 72 chart selections.');
+console.log('Verified '+F.length+' downloads, 28 recipe routes, 84 cooked batch splits and 36 chart selections.');

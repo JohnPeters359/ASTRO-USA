@@ -6,7 +6,7 @@ P1,Mission loads,"Crew metabolism, six seats and mission lengths. Use the P07 me
 P2,Project air balance,"Chamber proxy, nutrition and historic evidence in rows 1, 5, 6, 7 and 14.",../food/Evidence-11.csv
 P3,P07 harvest,80% yield case. 10% handling loss already applied. Storage loss is additional.,../water/Full-crops.csv
 P4,P07 condensate,Technical release only. No potable credit.,../water/Water-cases.csv
-P5,Backup allocation,15% project margin. 72-hour comparison.,../farm/Backup-allocation.csv
+P5,Backup allocation,Check the current air reserve calculations and verify endurance against mission cases.,../flow/Reserve.csv
 P6,P07 calendar,Analyze every three-day window in each crop cycle including wrap.,../water/Full-lots.csv
 P7,Stage 13 study assumptions,"One kg per liter for urine proxy. Proposed bins, operating hours, loss percentages and 15% collection margin require verification.",Collection.csv
 P8,Stage 11 bookkeeping,Carry 0.04510275 kg CO2 and 0.3338736 kg O2 per day for the separate liquid treatment model. No assumed water reuse.,../food/Carbon-recovery.csv

@@ -1,8 +1,8 @@
 'use strict';
 // Cross-check the actual browser calculator against the independently generated CSV tables.
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
-const scripts=['assembly-data','zucrow-site','zucrow-food','assembly','food-data','food-files','food-campus','settlement11','cargo11','outage11','settlement-ui','food'];
-const [s,c,m,o,f,b]=vm.runInNewContext(scripts.map(x=>fs.readFileSync('website/'+x+'.js','utf8')).join('\n')+'\n[Settlement11,CAMPUS11,HARVEST11,OUTAGE11,FOOD_FILES,CARGO11]');
+const scripts=['library30','cad12','food-data','settlement11','farm12','cargo11','outage11','settlement-ui'];
+const [s,c,m,o,f,b]=vm.runInNewContext(scripts.map(x=>fs.readFileSync('website/'+x+'.js','utf8')).join('\n')+'\n;[Settlement11,{...HARVEST12,scene:SOLIDS12.scene},{...HARVEST12,...HARVEST11},OUTAGE11,FILES30.filter(r=>r[0].includes("/food/")),CARGO11]');
 function near(x,y,t=1e-6){assert.ok(Math.abs(x-y)<t,x+' vs '+y)}
 function compare(r,args){
   const a=s.run(args);
@@ -13,7 +13,7 @@ function compare(r,args){
   near(s.run({...args,ratio:'crop'}).net,r.cropNetO2);
   assert.equal(+a.ok,+r.passAll);
 }
-const csv=fs.readFileSync('primary-habitat/food/Bay-outages.csv','utf8').trim().split(/\r?\n/);
+const csv=fs.readFileSync('primary-habitat/water/Bay-outages.csv','utf8').trim().split(/\r?\n/);
 const header=csv.shift().split(',');
 assert.equal(csv.length,66);
 for(const line of csv){
@@ -24,8 +24,9 @@ for(const line of csv){
   near(1360-s.run({fail:r.off}).n,r.traysDown);
 }
 const cases=[{},null,{hold:true},{ret:95},{ret:99},{ret:100},{solids:false},{extra:false},
- {extra:false,ret:99},{extra:false,ret:100},{cost:1.1},{rate:70},...['Core','E','W','all'].map(fail=>({fail}))];
-cases.forEach((args,i)=>{if(args)compare(o.cases[i],args)});
+ {extra:false,ret:99},{extra:false,ret:100},{cost:1.1},{rate:70},...['W','E','S','all'].map(fail=>({fail}))];
+const [head,...values]=fs.readFileSync('primary-habitat/water/Farm-sensitivity.csv','utf8').trim().split(/\r?\n/);
+cases.forEach((args,i)=>{if(args)compare(Object.fromEntries(head.split(',').map((k,j)=>[k,values[i].split(',')[j]])),args)});
 assert.equal(b.recycle.length,16);
 for(const [ret,solids,q,net,pct,backup,co2,year] of b.recycle){
   const a=s.run({ret:ret*100,solids:solids>0,ratio:q>1.05?'crop':'prior'});

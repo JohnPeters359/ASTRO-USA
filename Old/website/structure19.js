@@ -4,9 +4,9 @@ const Structure19=(()=>{
  const packet=()=>outside(base+'ASTRO-USA_Structure19.pdf','Structure study','outline')+download(base+'Stage19-Review.zip','Review package');
  const menu=(k,title,vs,current)=>`<label>${title}<select id="s19${k}">${vs.map(([id,t])=>`<option value="${id}" ${id==current?'selected':''}>${t}</option>`).join('')}</select></label>`;
  const csv=(k,t)=>download(base+k+'.csv',t);
- const sheet=a=>`<section class="paper zafter"><h2>Stage 19 · Structure and P10 geometry</h2>
- <p>The P10 assembly includes the full airlock divider and the revised side opening. The airlock archive also includes two closed air volumes for Stage 20. Keep air solids out of material takeoffs. Dimensions in STEP are millimeters.</p>
- <div class="zlinks">${a('#habitat/structure','Explore the finite element results')}${packet()}${download(base+'ASTRO-USA_ZR7_P10.zip','ZR7 P10 · STEP')}${download(base+'Airlock-P10.zip','Lock and air volumes · STEP')}${download(base+'Shell-fields.zip','Stress fields and meshes')}${csv('Design-changes','Changes and open loads')}${csv('CFD-ports','CFD branch inputs')}${csv('References','Sources')}</div></section>`;
+ const sheet=a=>`<section class="paper zafter"><h2>Earlier study · P10 geometry</h2>
+ <p>Use P11 for current reviews. The earlier P10 assembly includes the full airlock divider and the revised side opening. The airlock archive also includes two closed air volumes for Stage 20. Keep air solids out of material takeoffs. Dimensions in STEP are millimeters.</p>
+ <div class="zlinks">${a('#habitat/structure/p10','Earlier 20 mm model')}${packet()}${download(base+'ASTRO-USA_ZR7_P10.zip','ZR7 P10 · STEP')}${download(base+'Airlock-P10.zip','Lock and air volumes · STEP')}${download(base+'Shell-fields.zip','Stress fields and meshes')}${csv('Design-changes','Changes and open loads')}${csv('CFD-ports','CFD branch inputs')}${csv('References','Sources')}</div></section>`;
  const order=['Low limit','Lunar reference A','Lunar reference B','One atmosphere','High limit'];
  const colors=[[15,47,76],[26,98,126],[19,149,143],[163,199,137],[247,204,92],[223,112,48],[155,42,33]];
  function paint(canvas,record,scale,mesh){
@@ -30,8 +30,8 @@ const Structure19=(()=>{
  }
  function lookup(k,env,state){return S19.Pressure.find(r=>r[0]===k&&r[1]===env&&r[2]===order[state]);}
  function page({frame,fmt,metrics,a}){
-    frame('Structural review','structure',`<div class="e16 b18 s19">
-      <div class="s19alert"><b>Pressure rating remains open.</b> These are linear simulations of individual components. At Purdue, keep the mock-up at room pressure. No pressure test or occupancy is authorized.</div>
+    frame('Earlier structural review · P10','structure',`<div class="e16 b18 s19">
+      <div class="s19alert"><b>Archived P10 cases. ${a('#habitat/structure','Return to the reinforced P11 shell')} Pressure rating remains open.</b> These are linear simulations of individual components. At Purdue, keep the mock-up at room pressure. No pressure test or occupancy is authorized.</div>
       <div class="e16options">
        ${menu('part','Shell section',[['Band','EVA · thicker edge'],['Cut','EVA · plain opening'],['Plain','Lock · no opening'],['Bay','Room barrel']],'Band')}
        ${menu('pin','Inside · absolute',[[0,'0.5 atm'],[1,'8.2 psia · lunar A'],[2,'10.2 psia · lunar B'],[3,'1 atm'],[4,'2 atm']],4)}

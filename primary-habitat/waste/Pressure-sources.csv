@@ -6,5 +6,5 @@ S4,NASA exploration atmosphere study,Medical and decompression validation remain
 S5,NASA Mars atmosphere comparison,6 to 10 mbar reference only.,https://science.nasa.gov/resource/wind-flow-on-mars/
 S6,ASME PVHO-1,Human occupancy reference for qualified applicability review. No assertion of compliance.,https://www.asme.org/codes-standards/find-codes-standards/safety-standard-for-pressure-vessels-for-human-occupancy
 S7,"FMCSA selected formulas, appendix B",Cylinder equilibrium and external pressure buckling distinction.,https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/2026-01/Consolidated-eFOTM-Appendices%209.9.pdf#page=209
-P1,Project telemetry H-P01,99.2 kPa illustrative Zucrow ambient. Verify site extremes.,../mission/Telemetry.csv
-P2,ZR7 geometry,2.03 m inner radius and nominal 1.20 by 2.10 m opening. CAD envelope thickness is not a material specification.,../water/ASTRO-USA_ZR7_P07.zip
+P1,Project pressure cases,99.2 kPa illustrative Zucrow ambient. Verify site extremes.,Pressure-cases.csv
+P2,Reinforced shell,P11 room bore radius and wall mass.,../reinforce/P11-masses.csv

@@ -19,7 +19,7 @@ The explorer is public. The source repository is private. Repository collaborato
 
 Pick Earth, Moon or Mars to change the ground, yard, rover course and habitat mound. Select no cover, 12 inches or 36 inches separately. Use Locations for all 82 rooms, the two solar fields and the walkable cover. The preferred Zucrow plot has not been confirmed or secured.
 
-Start at the north port. F boards the rover, WASD drives, Space brakes and P parks. Press F again to get out. M opens the map and H shows the controls. The proposed Mission Control building has two working simulated desks. Enter from the south apron or choose a desk from Locations.
+Jump with Space on foot. Use Locations → East slope and walk up or down the bank at either cover depth. F boards the rover, WASD drives, Space brakes and P parks. Explore the open ground inside the fence by default. Enable Course assist on the lane if you want to drive laps. Press F again to get out. M opens the map and H shows the controls. The proposed Mission Control building has two working simulated desks. Enter from the south apron or choose a desk from Locations.
 
 ## Stage 28 · Mission training
 

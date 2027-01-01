@@ -1,6 +1,6 @@
 # Maintaining the ASTRO-USA explorer
 
-[Stage 29 game guide](../game/README.md) covers #game, the 104 destinations, terrain and cover toggles, Mission Control desks, walking and driving. Run `node tools/game/check.cjs` to exercise the collision, route and rendering checks.
+[Stage 29 game guide](../game/README.md) covers #game, 105 destinations, terrain and cover toggles, Mission Control desks, jumping, traversable banks and off-track driving. Run `node tools/game/check.cjs` to exercise the collision, route and rendering checks.
 
 [Stage 28 training guide](../training/README.md) covers #training, the three tracks, retries, the final scenarios, the local progress record and the headless question checks. Use #training/crew, #training/ground or #training/build to open a track.
 

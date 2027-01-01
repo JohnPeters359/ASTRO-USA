@@ -35,7 +35,7 @@ function consolePage(){
  <div class="o9box"><h2>Last events</h2><div id="o9recent"></div><a class="o9link" href="${roles(by.toLowerCase(),'log')}">Full event log →</a></div>
  </aside></div>
  <div class="o9box o9footer"><h2>Review materials</h2><p>Simulation runs in this browser tab. All measurements and camera images are synthetic. Fire detection, gas alarms, emergency lighting, pressure controls and door releases remain independent. No commands reach equipment.</p><div class="subnav">
- ${outside('primary-habitat/operations/ASTRO-USA_Operations22.pdf','Crew and ground review','outline')}${outside(path+'ASTRO-USA_Controls.pdf','Archive · P03 operator guide','outline')}${download('primary-habitat/solar/Stage17-Review.zip','Current DXF & records')}${go('#control/instruments/budget','Parts & cost')}${go('#control/walk/H','P11 walkthrough')}${go('#control/windows','Window study')}${go('#control/links','Original data model')}${go('#control/kit','Early budget')}</div></div></div>`;
+ ${outside('primary-habitat/operations/ASTRO-USA_Operations22.pdf','Crew and ground review','outline')}${go('#control/instruments','Sensor map')}${go('#habitat/materials','Parts and cost')}${go('#game/MC','Explore Mission Control')}${go('#control/building','Building CAD')}</div></div></div>`;
  const put=(k,v)=>{const el0=el('o9'+k);if(el0._last9!==v){el0.innerHTML=v;el0._last9=v}};
  function overview(){
     const i=ui.metric,[demo,,u,,tag,bound]=d.channel[i],zone=unitTags[tag][2];
@@ -65,7 +65,7 @@ function consolePage(){
    const night=snap.t%86400>=79200||snap.t%86400<21600;
    const notice=l.request?`<div class="o9req">Ground requested ${l.request.level}% · ${held?'held snapshot':'expires '+op.clock(l.request.until)} ${crew?control('accept','Accept')+control('decline','Decline'):''}</div>`:'';
    put('zone',op.zones.map(z=>control('zone/'+z,z=== 'U-B4'?'Commons':z,k===z)).join(''));
-   put('lamp',`<div class="o9row"><div><div class="o9label">${k} / ${cabin?'Crew '+ZUCROW_ONE.cabin.crew[k].join(' + '):'Commons'}</div>
+   put('lamp',`<div class="o9row"><div><div class="o9label">${k} / ${cabin?'Crew '+quarters9[k].join(' + '):'Commons'}</div>
    <div class="o9number">${offline?'—':l.feedback+'%'} <small>${held?'held':offline?'unknown':l.mode}</small></div></div>${equipment(k)}</div>
    <div class="o9meter"><span style="width:${offline?0:l.feedback}%"></span></div>
    <div class="o9meta">DIM-${k} · ${offline?'Unconfirmed output. Demand '+l.cmd+'%.':l.until?'Override until '+op.instant(l.until):'Automatic schedule'}${held?' · last received':''}</div>`);
@@ -74,9 +74,9 @@ function consolePage(){
    btn.textContent=crew?'Apply for 15 min':'Request change';
    btn.disabled=!!(held||offline||!crew&&l.request);
    put('scenes',cabin?`<div class="o9box"><div class="o9row"><h2>Recessed window</h2><b class="o9small">TV-${k}</b></div>
-   <div class="o9window${held||l.scene==='Off'?' off':''}">${held?'Offline':l.scene==='Off'?'Display blanked':`<img src="views/interior/window-B${l.scene==='Mars'?'-mars':''}.webp" alt="${l.scene} scene from the earlier two-window test"><b>${l.scene} · SIM</b>`}</div>
+   <div class="o9window${held||l.scene==='Off'?' off':''}">${held?'Offline':l.scene==='Off'?'Display blanked':`<span class="horizon30" data-world="${l.scene}"></span><b>${l.scene} · SIM</b>`}</div>
    <div class="o9actions">${crew?op.scenes.map(n=>control('scene/'+n,n==='Off'?'Blank':n,l.scene===n,night&&n!=='Off')).join(''):'Crew control only'}</div>
-   <p>${night?'Sleep interval active. ':''}One framed screen per cabin. Preview uses the earlier paired-window image to illustrate the scene. Blanking changes only this display. No camera or alarm path.</p><a class="o9link" href="#habitat/assembly/quarters/${k}">Inspect the two berths in CAD →</a></div>`:'');
+   <p>${night?'Sleep interval active. ':''}One framed screen per cabin. The horizon is simulated. Blanking changes only this display. No camera or alarm path.</p><a class="o9link" href="#habitat/assembly/quarters/${k}">Inspect the two berths in CAD →</a></div>`:'');
  }
 
  const sourceTabs=d.channel.map(([id,,,x,tag])=>tag);
@@ -88,11 +88,11 @@ function consolePage(){
  overview:()=>`${Watch22.strip(by)}<section id="o9hero" class="o9dark"></section><div class="o9row"><h2>Selected trends</h2><span class="o9small">12 PINNED CHANNELS · 2 s</span></div><div class="o9tiles">${d.channel.map((r,i)=>`<button id="ch9${i}" data-op="metric/${i}"></button>`).join('')}</div><p>Pick a channel to inspect its trend and station. Relative humidity is shown as RH. Readings use the earlier six-person demonstration model.</p>`,
  cameras:Watch22.cameraHTML, sensors:Watch22.sensorHTML,
  lights:()=>`<div class="o9actions" id="o9zone"></div><section id="o9lamp" class="o9dark"></section><section class="o9box"><div class="o9row"><h2>Room lighting</h2><strong id="o9desired">${ui.level}%</strong></div>
- <input type="range" aria-label="Proposed light level" min="10" max="100" step="5" id="o9level" value="${ui.level}"><div class="o9actions"><button id="o9apply" data-op="apply"></button>${crew?control('auto','Resume auto'):go(nextDesk,'Review as crew →')}</div>
+ <input type="range" aria-label="Proposed light level" min="10" max="100" step="5" id="o9level" value="${ui.level}"><div class="o9actions"><button id="o9apply" data-op="apply"></button>${crew?control('auto','Resume auto'):go(roles('crew','lights')+'/'+ui.room,'Review as crew →')}</div>
  <div id="o9request"></div><p>${crew?'Manual changes replace any pending request. Auto resumes after 15 simulated minutes.':'Only the crew can approve. Unanswered requests expire in two simulated minutes.'} Values are illustrative dimmer settings. Emergency lights remain separate.</p>
  <div class="o9hours">${[['06–07','45%'],['07–19','80%'],['19–22','35%'],['22–06','10% cabins · 25% commons']].map(([t,v])=>`<div>${t}<br><b>${v}</b></div>`).join('')}</div></section><section id="o9scenes"></section>`,
  log:()=>`<div class="o9box"><div class="o9row"><h2>Exercise record</h2>${control('save','Export CSV')}</div><p>Latest 500 entries, newest first. Held ground records end at disconnection. Export before refreshing to retain a copy.</p><div id="o9history"></div></div>
- <div class="o9box"><h2>Try a handover</h2><ol><li>On the ground desk, request a light level for CQ-03.</li><li>Switch to the crew terminal and accept it. Blank the screen separately.</li><li>Drop the link. Compare the held ground trend to the current local reading.</li><li>Fail the commons air sensor. Confirm that CO₂ and humidity become unavailable. Acknowledge, then restore it.</li><li>Restore the link. Review the event record for any replayed commands.</li></ol><a class="o9link" href="primary-habitat/controls/Exercise-checks.csv">Software test results ↗</a></div>`
+ <div class="o9box"><h2>Try a handover</h2><ol><li>On the ground desk, request a light level for CQ-03.</li><li>Switch to the crew terminal and accept it. Blank the screen separately.</li><li>Drop the link. Compare the held ground trend to the current local reading.</li><li>Fail the commons air sensor. Confirm that CO₂ and humidity become unavailable. Acknowledge, then restore it.</li><li>Restore the link. Review the event record for any replayed commands.</li></ol><a class="o9link" href="primary-habitat/operations/Operations-checks.csv">Software test results ↗</a></div>`
  };
  put('main',display[mode]());
  const monitor=['cameras','sensors'].includes(mode)?Watch22.panel(mode,by,ui,s,refresh):null;

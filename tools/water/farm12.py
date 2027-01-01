@@ -53,7 +53,7 @@ def totals(off):
     co2=uptake-ret-t['carbon']-sc
     plant=(uptake*food['prior']-ret)*32/44
     net=plant-sc*32/44-(t['oxygen']-4.92)
-    return dict(kcal=val('kcal'),share=min(share),passAll=int(min(share)>=1),factor=1.,plantCO2=uptake,residueCO2=ret,makeupCO2=max(0,co2),scrubCO2=max(0,-co2),cropNetO2=plant,chamberNetO2=net,chamberPct=max(0,min(100,net/4.92*100)),trimO2=max(0,4.92-net),powerKWh=val('led')+586.08)
+    return dict(kcal=val('kcal'),share=min(share),passAll=int(min(share)>=1),factor=1.,plantCO2=uptake,residueCO2=ret,makeupCO2=max(0,co2),scrubCO2=max(0,-co2),cropNetO2=val("o")-ret*32/44-sc*32/44-(t["oxygen"]-4.92),chamberNetO2=net,chamberPct=max(0,min(100,net/4.92*100)),trimO2=max(0,4.92-net),powerKWh=val('led')+586.08)
 cases=[a for a in old['cases'] if not a['case'].startswith('Isolate')]+[dict(case='Isolate '+z,**totals(z)) for z in ['W','E','S','all']]
 out=[dict(off=b['tag'],crop=b['name'],traysDown=b['n'],**totals(b['tag']))for b in bays if b['z']!='C']
 groups=[]

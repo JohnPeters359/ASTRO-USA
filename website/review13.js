@@ -1,9 +1,9 @@
 'use strict';
 // Stage 13 concept loads and daily mass balances. No connection to controls.
 const Review13=(()=>{
- const D='primary-habitat/waste/',pdf=D+'ASTRO-USA_Review13.pdf';
+ const D='primary-habitat/waste/';
  const file=(n,t)=>download(D+n,t),csv=(n,t)=>file(n+'.csv',t);
- const actions=()=>outside(pdf,'Review sheets','outline')+file('Stage13-Review.zip','Stage 13 package');
+ const actions=()=>outside('primary-habitat/handover/ASTRO-USA_Handover27.pdf','Handover PDF','outline')+file('Review-gates.csv','Review gates');
  const select=(id,label,rows,sel=0)=>`<label class="zselect">${label}<select id="${id}">${rows.map((x,i)=>`<option value="${i}" ${i===sel?'selected':''}>${x}</option>`).join('')}</select></label>`;
  function loadCase(pin,pout){
     const d=pin-pout,{r,opening}=PRESSURE13;
@@ -26,7 +26,7 @@ const Review13=(()=>{
     <div class="pcomparison">${[0,3,4].map(i=>`<div><b>${[.5,0,0,1,2][i]} atm inside</b>${metrics([['Vacuum outside','+'+points[i][1]+' kPa'],['1 atm outside',(i===4?'+':'')+fmt(points[i][1]-101.325,4)+' kPa']])}</div>`).join('')}</div>
     <p>Use interior minus exterior pressure. A positive result pushes out. A negative result loads the shell inward and requires a buckling analysis. At 1 atm outdoors, a 2 atm interior reproduces the pressure difference of 1 atm against vacuum. The two environments have different internal gas conditions.</p>
     <p>Check the hub, all 82 bays, galleries, four tunnels, sleeve locks, airlock and seals. Two isolated rooms at opposite ends of the range impose 151.9875 kPa across a closed boundary. A failed compartment can increase this to 202.65 kPa. Include both directions.</p>
-    <div class="zlinks">${csv('Pressure-cases','75 pressure and cover cases') }${csv('Hatch-loads','Partition loads') }${csv('Load-checks','Numerical checks') }${csv('Structural-basis','Design requirements')}</div></section>
+    <div class="zlinks">${csv('Pressure-cases','75 pressure and cover cases') }${download('primary-habitat/reinforce/P11-closures.csv','Partition loads') }${download('primary-habitat/handover/Shell-screen.csv','P11 shell checks') }${download('primary-habitat/reinforce/P11-masses.csv','P11 masses')}</div></section>
     <section class="paper zafter"><h2>New opening at the rover port</h2><p>The P11 EVA hatch uses the 2.52 m² gross opening above. The selected inner pressure represents the outer chamber while isolated. Check each door against the pressure on its far side. A docked rover can differ from the exterior. Verify the new penetration, divider, interlocks and seals separately. The panel supports, snow and wind loads need a structural review of the covered habitat.</p>
     <div class="zlinks">${a('#habitat/structure','Explore structural FEA')}${a('#habitat/assembly/rover','See both doors')}${a('#habitat/areas/N','Port and ramp plan')}${download('primary-habitat/solar/EVA-door-loads.csv','Door load cases')}</div></section>
     <section class="paper zafter"><h2>Lunar operating conditions</h2>

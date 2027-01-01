@@ -75,7 +75,7 @@ for(const days of [14,30,90])for(let n=1;n<=M.maxRuns(days);n++){
  near(v.idlePaid+v.added*n,v.cashPaid);near(v.idleStudent+v.addedStudent*n,v.cashStudent);
 }
 for(const invalid of [{life:0},{life:2.5},{runs:4},{days:60},{share:101},{operator:NaN},{runs:-1},{electric:-1},{grid:5},{dim:'1'},{always:3}])assert.throws(()=>calc(invalid));
-const ui=read('website/main.js'),queue=read('REVIEW_QUEUE.md'),site=read('website/site-study.js');
+const ui=read('website/main.js'),queue=read('REVIEW_QUEUE.md'),site=read('website/zr7.js');
 const stage=+ui.match(/const reviewed=(\d+);/)[1];assert(stage>=25);
 if(stage===25)assert(queue.includes('| 1 | 26 |'));
 if(stage<27)assert(queue.includes('Use the existing Zucrow design only.'));

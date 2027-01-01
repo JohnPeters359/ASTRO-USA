@@ -1,12 +1,11 @@
 'use strict';
 // All values are daily steady-state estimates. No control connections or sensor measurements.
 const Settlement11=(()=>{
- const {t,rows,plan}=HARVEST11;
  function run({current=false,rate=80,ret=96,ratio='prior',cost=1,extra=true,fail='',loss=0,solids=true,hold=false}={}){
-    const live=current?HARVEST12:null;
+    const {t,rows,plan}=HARVEST12;
     const lost={};
-    for(const [k,name,,n] of (live?live.plan:plan)){
-      if(fail==='all'||k===fail||(live||CAMPUS11).program[k][2]===fail)lost[name]=(lost[name]||0)+n;
+    for(const [k,name,,n] of plan){
+      if(fail==='all'||k===fail||HARVEST12.program[k][2]===fail)lost[name]=(lost[name]||0)+n;
     }
     const share=rows.map(r=>1-(lost[r.name]||0)/r.tray);
     const f=share.map(v=>rate/80*v);
@@ -49,7 +48,7 @@ const Settlement11=(()=>{
 })();
 function settlement11(page,u){
  const {duo,panel,link,stats,csv,file,fmt,pct,grid,row,select,range,put,hero}=u;
- const {t,rows,plan,hours}=page==='campus'?HARVEST11:HARVEST12,{nut}=HARVEST11;
+ const {t,rows,plan,hours}=HARVEST12,{nut}=HARVEST11;
  const tab=p=>'#habitat/food/'+p;
  if(page==='cargo')return supplyPanel(u);
  if(page==='harvest'){
@@ -67,7 +66,7 @@ function settlement11(page,u){
     +panel('Oxygen and carbon dioxide','<div id="hAir"></div>')
     +panel('What a bay failure changes',`<p>The design uses 1,360 of 1,480 tray slots. Each wing grows all seven foods. Losing any one of the 66 bays leaves at least <b>${fmt(HARVEST12.out.worst,0)} kcal/day</b> and all seven daily ingredient quantities on average, provided the CO₂ deficit is filled. Losing an entire wing leaves 13,379 to 14,049 kcal/day. Keep independent stores.</p>
     <p>The smaller 1,218-tray case saves 510 kWh/day but has only 51 kcal/day of margin. Both cases assume 80% of the reference yields, a separate 10% handling loss and established, staggered crops. Harvests arrive in batches. Storage and processing must bridge the intervals between them.</p>
-    <div class="subnav">${csv('Bay-outages','66 bay failures')}${csv('Harvest-buffer','Pantry timing')}${csv('Farm-sensitivity','Full comparison')}${link(tab('air'),'26-bay study')}</div>`));
+    <div class="subnav">${csv('Bay-outages','66 bay failures')}${csv('Harvest-buffer','Pantry timing')}${csv('Farm-sensitivity','Full comparison')}${link('#habitat/sim','Mission check')}</div>`));
    const update=()=>{
      const v=k=>el('h'+k).value;
      const opts={rate:+v('Yield'),ret:+v('Return'),ratio:v('Quot'),cost:+v('Ox'),fail:v('Fail'),extra:el('hSupply').checked,solids:el('hSol').checked,hold:el('hHold').checked};
@@ -119,54 +118,9 @@ function settlement11(page,u){
    +panel('What each crop contributes',grid(['Product','Usable kg/d','kcal/d','O₂ kg/d¹','CO₂ kg/d¹','Lights kWh/d','Days'],rows.map(x=>[x.name,fmt(x.kg,3),fmt(x.kcal,0),fmt(x.o,3),fmt(x.c,3),fmt(x.led,1),x.days]))+'<p>¹ Net crop growth before the separate residue and waste oxygen demand. Dwarf rice productivity and turnip leaf yields require full-cycle trials. NASA chamber results were obtained under Earth conditions.</p>'));
    return;
  }
- if(page==='campus'){
-   const z=CAMPUS11;
-   Object.assign(ASSEMBLY.parts,z.parts);
-   ASSEMBLY.scenes.ZR6=z.scene;
-   const choices=[['ALL','All three buildings'],['W','West farm · 20 bays'],['Core','Core habitat · 26 farm bays'],['E','East farm · 20 bays'],...plan.map(r=>[r[0],r[0]+' · '+r[1]])];
-   put(duo(`<section class="fModel"><div class="fRibbon"><b id="cID"></b><span>ZR6 / P06</span></div><canvas id="cScene" tabindex="0" aria-label="Full food farm CAD. Drag or use the arrow keys to orbit."></canvas><div class="fKeys">${['Left','Right','Up','Down','+','−','Reset'].map((k,i)=>`<button data-move="${i}">${k}</button>`).join('')}</div></section>`,
-   `<h2>Farm assembly</h2>${select('cZone','Inspect building or crop bay',choices)}
-   <label><input type="checkbox" id="cCut"> Show interiors</label><div id="cInfo"></div><div class="subnav">${download('primary-habitat/materials/ASTRO-USA_ZR7_M23.zip','Current M23 habitat STEP')}${csv('Full-racks','Rack register')}</div>`)
-   +panel('Single floor at Zucrow',`<p>Two enclosed 20-bay farms flank the existing 26 crop bays. The core keeps its three crew quarters, food inspection, laboratory, separate culinary mycoponics and ECL-01 backup. The annexes require protected transfers, separately isolated gas and water connections, foundations and exit review. Only about 0.25 m remains at each outer edge of the 150 m study block. Enlarge or reposition the pad before siting the wings.</p>
-    ${grid(['Product','Assigned bays','Tiers','Trays used','Area m²','Crop cycle'],rows.map(r=>[r.name,r.bays,r.tiers,r.tray,fmt(r.area,1),r.days+' d']))}
-    <p>Green shapes show maximum canopy envelopes, including empty tray positions. F-E14 is reserved for replanting. The other 65 bays cover one isolated bay loss on average. Taller crops have two levels. Only compact greens and short rice use three. No fourth tier or corridor food credit. Confirm dwarf cultivar yield and headroom before committing to hardware.</p>
-    <div class="subnav">${csv('ZR6-placements','All placements')}${csv('Full-bays','Crop assignments')}${link('#habitat/assembly','Core study')}</div>`));
-   const canvas=el('cScene'),draw=HabitatCAD.renderer();
-   let yaw,pitch,zoom,drag,mesh,target,span,frame;
-   function paint(){
-     cancelAnimationFrame(frame);
-     frame=requestAnimationFrame(()=>{
-       const w=Math.min(1450,Math.round(canvas.clientWidth*1.35)),h=Math.round(canvas.clientHeight*1.35);
-       if(!w||!h)return;
-       canvas.width=w;canvas.height=h;
-       const pic=draw(mesh,{yaw,pitch,target,scale:Math.min(w/span[0],h/span[1])*zoom},w,h);
-       canvas.getContext('2d').putImageData(new ImageData(pic.image,w,h),0,0);
-     });
-   }
-   function change(reset){
-     const key=el('cZone').value,one=z.program[key],all=key==='ALL',r=plan.find(t=>t[0]===key);
-     if(reset){yaw=one?.81:all?.17:.43;pitch=one?.51:.90;zoom=1;el('cCut').checked=!!one}
-     target=one?[...z.centers[key],2.7]:[all?6.25:key==='W'?-53.75:key==='E'?66.25:6,0,2.65];
-     span=one?[11.5,10]:all?[170,84]:key==='Core'?[108,92]:[72,78];
-     if(!all&&!one)ASSEMBLY.scenes.BUILD11=z.scene.filter(r=>key==='W'?r[2]<-36:key==='E'?r[2]>47:r[2]>=-36&&r[2]<=47);
-     mesh=HabitatCAD.geometry(all||one?'ZR6':'BUILD11',{mode:one?'detail':'orbit',focus:one?key:'',cut:el('cCut').checked});
-     el('cID').textContent=one?key+' / '+r[1]:choices.find(c=>c[0]===key)[1];
-     el('cInfo').innerHTML=one?row([['Rack tiers',r[2]],['Active trays',r[3]],['Growing area',fmt(r[3]*.792,1)+' m²'],['Light period',r[6]+' h'],['Light target',fmt(r[8],0)+' µmol/m²/s']]):row([['Farm bays',all?66:key==='Core'?26:20],['Wall racks',all?660:key==='Core'?260:200],['Tiers per rack','2 or 3'],['Central aisle','1.60 m']]);
-     paint();
-   }
-   el('cZone').onchange=()=>change(true);el('cCut').onchange=()=>change(false);
-   const move=(x,y,s=1)=>{yaw+=x;pitch=Math.max(.01,Math.min(1.55,pitch+y));zoom=Math.max(.45,Math.min(5,zoom*s));paint()};
-   const step=i=>i===6?change(true):move(...[[-.3,0],[.3,0],[0,.18],[0,-.18],[0,0,1.25],[0,0,.8]][i]);
-   for(const b of el('tView').querySelectorAll('[data-move]'))b.onclick=()=>step(+b.dataset.move);
-   canvas.onkeydown=e=>{const i=['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','+','-','Home'].indexOf(e.key);if(i>=0){e.preventDefault();step(i)}};
-   canvas.onpointerdown=e=>{drag=e;canvas.setPointerCapture(e.pointerId)};
-   canvas.onpointermove=e=>{if(drag){move((e.clientX-drag.clientX)*.008,(e.clientY-drag.clientY)*.006);drag=e}};
-   canvas.onlostpointercapture=canvas.onpointercancel=canvas.onpointerup=()=>drag=null;
-   change(true);const ro=new ResizeObserver(paint);ro.observe(canvas);clean=()=>{ro.disconnect();cancelAnimationFrame(frame)};
- }
 }
 function supplyPanel(u){
- const {t}=HARVEST11,{range,price,stocks,dry,ship,backup,initial,recycle}=CARGO11;
+ const {t}=HARVEST12,{range,price,stocks,dry,ship,backup,initial,recycle}=CARGO11;
  const {duo,hero,stats,panel,fmt,pct,grid,select,csv,put,row}=u;
  put(duo(hero('LUNAR SURFACE   /   SIX PEOPLE','Routine dietary cargo',`<div class="tNum">${fmt(range[1],2)} <small>kg/year</small></div><p>Annual salt, vitamin and mineral allowances, choline and premix carrier for three of each reference adult. The full-harvest case assumes all routine calories grow on site. The menu still requires reformulation and review.</p>
   ${stats([['Same menu shipped',fmt(ship,0)+' kg/y'],['Dry food avoided',fmt(dry,0)+' kg/y'],['Diet mass saved',pct(dry/ship)],['Six-person range',fmt(range[0],1)+'–'+fmt(range[2],1)+' kg']])}

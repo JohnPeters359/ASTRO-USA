@@ -4,7 +4,7 @@ W2,NASA ISS water recovery milestone,Historical benchmark only. Both project rec
 W3,NASA Environmental Control and Life Support System,Separate oxygen generation and water processing functions. Feed ratio from electrolysis stoichiometry.,https://www.nasa.gov/reference/environmental-control-and-life-support-systems-eclss/
 W4,NASA Biomass Production Chamber,Heritage chamber results. Actual yield requires trials.,https://ntrs.nasa.gov/citations/20040089951
 P1,SEARCH mission basis,Crew cases and R17 segregation,../mission/Mission_requirements.csv
-P2,Stage 10 independent ECLSS,15% margin. 72 h emergency case. 5.658 kg O2/day and 7.176 kg CO2/day capacity targets.,../farm/Backup-allocation.csv
+P2,Stage 10 independent ECLSS,Check the current air reserve calculations and verify endurance against mission cases.,../flow/Reserve.csv
 P3,Stage 11 food basis,"Yield, water and lamp proxies. Dietary limits remain.",../food/Full-crops.csv
-P4,Purdue Zucrow local trace,Digitized study. No surveyed bearing or land approval.,../site/drawings/Zucrow-tract.csv
+P4,Purdue Zucrow local trace,Digitized study. No surveyed bearing or land approval.,../solar/ZC01-P05-boundary.csv
 P5,Stage 12 assumptions,"98% capture, 98% technical acceptance, 1.5 peak factor, 6 h hold, 550 L working volumes, 90% feed utilization.",Water-cases.csv

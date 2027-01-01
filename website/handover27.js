@@ -181,7 +181,7 @@ const Handover27=(()=>{
    main.innerHTML=`<div class="sheet z27">${toolbar('Zucrow handover','ZR7 M23 habitat · ZC01 M23 site · Six crew',outside(root+'ASTRO-USA_Handover27.pdf','Handover brief','outline')+download(root+'Stage27-Review.zip','Review files','primary'),'ASTRO-USA  /  Stage 27')}
    <div class="z27notice"><b>Proposed location</b><span>Zucrow is the preferred plot we hope to secure and build on. It remains hypothetical, unconfirmed and unsecured. These plans are for review only.</span></div>
    <nav class="z27nav" aria-label="Handover sections">${pages.map(([k,name])=>`<a href="${slug+(k?'/'+k:'')}" ${current===k?'aria-current="page"':''}>${name}</a>`).join('')}</nav>
-   <div id="z27body"></div><div class="z27footer">${casesBar('earth')}<div class="z27refs">${lk('#site/zucrow','Full site map')}${lk('#costs/funding','Funding plan')}${lk('#plan/queue','Work plan')}</div></div></div>`;
+   <div id="z27body"></div><div class="z27footer">${lk('#site/zucrow/cover','Inspect cover and terrain')}<div class="z27refs">${lk('#site/zucrow','Full site map')}${lk('#costs/funding','Funding plan')}${lk('#plan/queue','Work plan')}</div></div></div>`;
    function draw(id){
       el27('body').innerHTML=current==='engineering'?engineering():current==='models'?models():current==='reviews'?reviews():drawings();
       if(current==='reviews'){el27('query').oninput=refresh;el27('group').onchange=refresh;refresh();return}

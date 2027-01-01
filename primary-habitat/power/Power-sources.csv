@@ -5,11 +5,11 @@ Stage 10 source C5,33 W pump benchmark in the project register. Installed duty u
 Stage 13 controls,"Metering, capture, collection, reject, analysis and handling",../waste/Utility-budget.csv
 Stage 14 equipment,"Air trains, core recirculation and engineering comparison rates",../air/Equipment.csv
 Stage 14 reserve,Six-person isolation and gas stress allowances,../air/Emergency-reserve.csv
-ZR7 P08,Two fewer opening allowances. Convert 5.04 m2 of interfaces to gallery wall in the 27 electrical cases.,P08-exits.csv
+ZR7 P08,Two fewer opening allowances. Convert 5.04 m2 of interfaces to gallery wall in the 27 electrical cases.,P08-openings.csv
 Trina Solar NEG9R.28,440 W rating and 1762 x 1134 x 30 mm planning envelope only. No supplier committed.,https://static.trinasolar.com/sites/default/files/Datasheet%20NEG9R.28.pdf
 West Lafayette solar position,Unshaded south at 34 deg. Annual 1406 kWh/kWp. December 2.27 kWh/kWp/day. Alternative December 520 Wp per daily socket kWh.,https://solarposition.org/solar/west-lafayette-us/
 OSHA 1910.36,Exit discharge requires independent review to accessible open space. No compliance determination.,https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.36
-Stage 15,Reconciled baselines before new gains and losses,../thermal/Stage16-handoff.csv
+Stage 15,Current 66-bay thermal input cases before electrical adjustments.,../thermal/Thermal-cases.csv
 Crew cookbook,168-hour appliance and vapor schedule,../galley/Galley-hours.csv
 US DOE,PEM system status reference in kWh per kg H2. Local unit demand remains provisional.,https://www.energy.gov/cmei/fuels/technical-targets-proton-exchange-membrane-electrolysis
 NASA 20240006776,Maximum OGA comparator only. No flight equipment input ratings assumed.,https://ntrs.nasa.gov/citations/20240006776

@@ -1,7 +1,7 @@
 'use strict';
 const Capital24=(()=>{
  const path='primary-habitat/capital/',report=path+'ASTRO-USA_Capital24.pdf';
- const pages={'':'Capital budget',operating:'Operating budget',cover:'Cover options',ledger:'Cost details',basis:'Assumptions',requests:'Quote requests',history:'Purdue projects'};
+ const pages={'':'Capital budget',operating:'Operating budget',funding:'Funding plan',cover:'Cover options',ledger:'Cost details',basis:'Assumptions',requests:'Quote requests',history:'Purdue projects'};
  const captions={metal:'Delivered plate · $/kg',shop:'Fabrication · h/t',cell:'Battery · $/kWh',pcs:'Converters · $/kW',ground:'Ground PV · $/W',upper:'Upper PV · $/W',deck12:'12 in deck · $/m²',deck36:'36 in deck · $/m²',soil:'Placed soil · $/m³',prep:'Preparation · $/h',trade:'Qualified trade · $/h',pro:'Professional · $/h',share:'Eligible hours donated · %',supervise:'Oversight hours per 100 h',gift:'Equipment gift · $',escalation:'Price uplift · %',risk:'Reserve scale · %',kwh:'Energy value · $/kWh'};
  const f=(x,n=1)=>x.toLocaleString('en-US',{maximumFractionDigits:n}),mil=(x,n=2)=>'$'+(x/1e6).toFixed(n)+'M',usd=x=>Math.abs(x)>=1e6?mil(x):money(x);
  const label=d=>d?d+' in':'No cover',diff=x=>(x>0?'+':x<0?'−':'')+usd(Math.abs(x)),link=(p,s)=>`<a class="textlink" href="${p}">${s}</a>`;

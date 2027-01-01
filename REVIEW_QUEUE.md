@@ -1,7 +1,6 @@
 # ASTRO-USA review sequence
 
-29 of 30 stages released. Each “next” requests one reviewable package and one GitHub commit. The original 35 team actions still require named owners and physical evidence.
+30 of 30 stages published. The [guided tour](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#tour) connects the design reviews. No additional package is queued.
 
-| Next | Stage | Deliverable | Work covered |
-| --- | --- | --- | --- |
-| 1 | 30 | Guided tour and final website audit | Audit the entire website before release. Update or remove obsolete information, layouts, models, tables, embedded diagrams, navigation, downloads and references. Keep superseded files only in the private GitHub repository under Old/ followed by each original relative path. Verify that the published files, routes, tour and downloads all match the final design and exclude Old/. Guide visitors through the entire website starting at the overview. Open each tab in context. Explain research goals, CAD, expansion, launch packaging, lunar shipping, costs with and without paid labor, the Zucrow layout and site status, energy, life support, food and waste loops, sensors, Mission Control, FEA, CFD, safety, training, documents and the work plan. Include walking and driving the rover as one stop. Give controls for progress, previous, next, skip, pause, resume and restart. |
+The preferred Zucrow plot remains hypothetical, unconfirmed and unsecured. The 35 team actions and 24 open evidence reviews still require work. Consult [the handover](primary-habitat/handover/Evidence-register.csv) and [team actions](primary-habitat/worklists/01_Team_Actions.csv) for owners and dependencies.
+Superseded files are retained privately at `Old/<original relative path>`. Only active public files belong in the website build.

@@ -1,7 +1,7 @@
 'use strict';
 const Electrical16=(()=>{
  const V=POWER16,P='primary-habitat/power/';
- const docs=()=>outside(P+'ASTRO-USA_Power16.pdf','Electrical report','outline')+download(P+'Stage16-Review.zip','Review package');
+ const docs=()=>download(P+'Circuit-schedule.csv','Circuit schedule')+'<a class="outline" href="#site/handover/engineering">Integrated checks</a>';
  const dl=(name,title)=>download(P+name,title);
  const file=(name,title)=>dl(name+'.csv',title);
  const names=['Farm lights, pumps and controls','Farm fans','Core life support','Core services and processes','Mission Control','Rover and yard','Trim heating','Cooling and drying','Heat transport','Conversion losses'];
@@ -28,7 +28,7 @@ const Electrical16=(()=>{
     </svg>`
  }
  function ground(d,fmt,a){
-   return `<section class="paper zafter"><h2>Solar supply for this demand</h2><p>P05 uses 8,512 panels on the ground${+d?' and 1,530 on the level cover':' with no rooftop panels'}. Compare winter generation and usable storage in the Stage 17 hourly model. The P04 comparisons in the Stage 16 records use the previous site layout.</p><div class="zlinks">${a('#habitat/solar','Solar generation')}${a('#habitat/battery','Battery and backup options')}${a('#site/zucrow/cover','See the panels')}</div></section>`;
+   return `<section class="paper zafter"><h2>Solar supply for this demand</h2><p>P05 uses 8,512 panels on the ground${+d?' and 1,530 on the level cover':' with no rooftop panels'}. Compare winter generation and usable storage in the Stage 17 hourly model. The handover also accounts for loads added during integration.</p><div class="zlinks">${a('#habitat/solar','Solar generation')}${a('#habitat/battery','Battery and backup options')}${a('#site/zucrow/cover','See the panels')}</div></section>`;
  }
  function page({frame,fmt,metrics,a}){
    const kW=x=>fmt(x)+' kW',MWh=x=>fmt(x/1000,2)+' MWh',energy=x=>fmt(x,0)+' kWh';
@@ -60,7 +60,7 @@ const Electrical16=(()=>{
      <label class="e16scrub">Inspect an hour <output id="e16time" for="e16cursor"></output><input type="range" id="e16cursor" min="0" max="${days-1}" step="1" value="${initial}"></label>
      <div class="zlinks">${dl(w+'-'+d+'in-'+mode+'.zip','All '+fmt(r.hours,0)+' hours')}${file('Load-cases','Compare 27 runs')}</div>
      <details><summary>Hourly chart values in kW</summary>${table(['Hour','Normal','A','B','Total'],arr[4].map((x,i)=>[i+arr[0],...arr.slice(1).map(k=>fmt(k[i],2))]))}</details>`;
-     el('e16flows').innerHTML=`<div class="zey">Supply inputs   /   kW</div><h2>Power paths</h2><div class="e16tree" id="e16tree"></div><p>Normal conversion is 97% efficient. Protected inputs use 94% each. The core case shows B offline. Loss of A gives the same modeled total on B.</p><div class="zlinks">${outside(P+'ASTRO-USA_Power16.pdf#page=3','View single lines')}${file('Feeder-map','Meter map')}</div>`;
+     el('e16flows').innerHTML=`<div class="zey">Supply inputs   /   kW</div><h2>Power paths</h2><div class="e16tree" id="e16tree"></div><p>Normal conversion is 97% efficient. Protected inputs use 94% each. The core case shows B offline. Loss of A gives the same modeled total on B.</p><div class="zlinks">${download(P+'E-1603.dxf','Electrical drawing')}${file('Feeder-map','Meter map')}</div>`;
      const move=()=>{
         const i=+el('e16cursor').value,hh=arr[0]+i;
         el('e16time').textContent=fmt(hh,0)+' · '+kW(arr[4][i]);el('e16cursor').setAttribute('aria-valuetext','Hour '+hh+', '+kW(arr[4][i]));

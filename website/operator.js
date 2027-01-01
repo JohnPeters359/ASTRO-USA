@@ -1,7 +1,7 @@
 'use strict';
 // A browser-only exercise model. Every command terminates here. No network or hardware functions.
 const Operator9=(()=>{
- const rooms=Object.keys(ZUCROW_ONE.cabin.crew), scenes=['Off','Moon','Mars'];
+ const rooms=Object.keys(quarters9), scenes=['Off','Moon','Mars'];
  const zones=[...rooms,'U-B4'], base=8*3600;
  const clock=t=>[Math.floor(t/3600)%24,Math.floor(t/60)%60,t%60].map(x=>String(x).padStart(2,'0')).join(':');
  const instant=t=>'D'+(1+Math.floor(t/86400))+' '+clock(t);

@@ -108,7 +108,7 @@ function farmPage(route){
     const selector=cam?choose('fCategory','View group',[[0,'42 primary positions'],[1,'130 passage sections']])+choose('fStation','Module',F.positions.map(b=>[b.tag,b.tag+' · '+b.use])):'';
     const ctl=`${selector}<div class="fBtns">${switches}</div><div id="fDesc"></div>`;
     put('fBody',pair(box,panel(cam?'Inspect a module':'Three-tier tower',ctl))+summary(cam?'Camera policy':'Where the towers fit',cam?
-      `<p>These are virtual viewpoints in an empty design model. The crew console retains six permission-controlled indoor previews. Sleeping quarters and private areas have no installed cameras in the plan. No recording, microphone or live connection. Several modules have only equipment envelopes until their design reviews.</p>${link('#control/crew/cameras','Crew camera permissions')}`:
+      `<p>These are virtual viewpoints in an empty design model. Mission Control has continuous access to all simulated operational views. Sleeping quarters and private areas have no installed cameras in the plan. No recording, microphone or live connection. Several modules have only equipment envelopes until their design reviews.</p>${link('#control/ground/cameras','Mission Control cameras')}`:
       `${stats([['Farm bays','26 × 10'],['Projected canopy','249.6 m²'],['Central aisle','2.24 m'],['Walkway credit','0 m²']])}<p>Five frames line each wall between the two end doors. Split frames pass the 1 m opening end-on in the clearance model. The passage study puts 135 displaced storage units back first. Another 44 towers fit 35 fixed slots on paper. Prove support, headroom, spills, temporary storage and emergency access before adding them.</p><div class="subnav">${csv('Tower-locations','304 locations')}${csv('Gallery-audit','Walkway audit')}${csv('T10-transit','Door sweeps')}${link('#control/views/F-A1','Look inside F-A1')}</div>`));
     let pos=location.hash.split('/')[2],which=F.positions.some(b=>b.tag===pos)?pos:'F-A1',rev=false,layer='Complete',mesh,yaw,pitch,zoom,drag;
     const node=el('fScene'),draw=HabitatCAD.renderer();
@@ -122,7 +122,7 @@ function farmPage(route){
       if(cam){
         const b=F.positions.find(b=>b.tag===which),bank=FOOD11.assign[which];
         const priv=Object.hasOwn(ZUCROW_ONE.cabin.crew,which);
-        const station=INSTRUMENTS.cameras.find(r=>r[1]===which&&r[3]==='Inside');
+        const station=Watch22.cam.find(r=>r[1]===which&&r[3]==='Inside');
         const group=b.len?F.passages:F.stations;
         el('fCategory').value=b.len?'1':'0';
         el('fStation').innerHTML=opts10(group.map(k=>[k.tag,k.tag+' · '+k.use]));

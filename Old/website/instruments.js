@@ -36,7 +36,7 @@ function instrumentPage(){
  const cards=items=>'<div class="insStats">'+items.map(([n,t])=>'<div><b>'+val(n)+'</b><span>'+val(t)+'</span></div>').join('')+'</div>';
  main.innerHTML='<div class="sheet mission ins">'+toolbar('Instrumentation','',outside(path+'ASTRO-USA_Food.pdf','Review drawings','outline')+'<a class="primary" href="#habitat/assembly/quarters">3D quarters →</a>','STAGE 11  /  ZUCROW   •   ZR1 P05')+
    '<nav class="mnav">'+Object.entries(labs).map(([k,v])=>link(k,v)).join('')+'<a href="#control/ground/cameras">Camera desk ↗</a></nav><div id="insMain"></div>'+
-   '<section class="paper insFiles"><h2>Team files</h2><div class="subnav">'+file('Instrumentation-BOM')+file('Device-schedule')+local('Cabin-fitout.csv','Cabin fit-out')+file('Service-log')+local('Stage11-Review.zip','DXF and data package')+local('ASTRO-USA_ZR1_P05.zip','ZR1 P05 STEP')+'</div><p>Earth analog concept for review. Coordinates are reservations in metres. Verify mounting, privacy, cable paths, licensing and life safety independently before installation.</p></section></div>';
+   '<section class="paper insFiles"><h2>Team files</h2><div class="subnav">'+file('Instrumentation-BOM')+file('Device-schedule')+local('Cabin-fitout.csv','Cabin fit-out')+file('Service-log')+local('Stage11-Review.zip','DXF and data package')+download('primary-habitat/materials/ASTRO-USA_ZR7_M23.zip','Current M23 habitat STEP')+'</div><p>Earth analog concept for review. Coordinates are reservations in metres. Verify mounting, privacy, cable paths, licensing and life safety independently before installation.</p></section></div>';
  const out=el('insMain');
  function map(){
     const l=ZUCROW_ONE.layout;

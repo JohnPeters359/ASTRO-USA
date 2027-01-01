@@ -3,27 +3,10 @@ const fs=require('node:fs'),assert=require('node:assert/strict'),vm=require('nod
 const read=f=>fs.readFileSync(f,'utf8');
 const scripts=[...read('index.html').matchAll(/<script defer src="([^"]+)"/g)].map(m=>read(m[1]));
 new vm.Script(scripts.join('\n'));
-const [fea,shell,night,lunar,bank,files,s]=vm.runInNewContext(scripts.slice(0,-1).join('\n')+'\n[Structure19,SHELL19,Night19,LUNAR19,B18,STRUCTURE_FILES,S19]',{outside:href=>href,download:href=>href});
-assert.equal(files.length,fs.readdirSync('primary-habitat/structure').length);
-for(const [file,n]of files)assert.equal(fs.statSync(file).size,n);
-assert.equal(files.some(([path])=>path.includes('Firm-power')),false);
-let fmt=(x,n)=>Number(x).toFixed(n),count=0;
-for(const [part,{Vacuum2:v}]of Object.entries(shell)){
- assert.equal(v.grid.length,v.i.length);
- assert.equal(new Set(v.i).size,v.i.length);
- assert.ok(Math.max(...v.i)<(v.x.length-1)*(v.y.length-1));
- assert.ok(Math.abs(Math.max(...v.grid)/10-v.peak)<=.051);
- for(const ext of ['Vacuum','Standard Earth','Zucrow proxy','Mars low','Mars high'])for(let p=0;p<5;p++){
-  const r=fea.lookup(part,ext,p);
-  assert.ok(Math.abs(r[9]-v.peak*Math.abs(r[5])/202.65)<.0001);
-  count++;
- }
-}
-assert.equal(count,100);
-assert.equal(s.Layouts.length,18);
-assert.equal(s['Cover-FE'].length,228);
-assert.ok(+fea.lookup('Bay','Standard Earth',0)[5]<0);
-assert.equal(+fea.lookup('Bay','Standard Earth',3)[5],0);
+// Current P11 checks live in tools/reinforce. The retained Stage 19 data is lunar dispatch.
+const [night,lunar,bank]=vm.runInNewContext(scripts.slice(0,-1).join('\n')+'\n;[Night19,LUNAR19,B18]',{outside:href=>href,download:href=>href});
+assert.deepEqual(fs.readdirSync('primary-habitat/structure').sort(),['CFD-ports.csv','Farm-loads.csv','Lunar-night.csv','Night-demand.csv']);
+const fmt=(x,n)=>Number(x).toFixed(n);
 let n=0;
 for(const [depth,cases] of Object.entries(lunar)){
  const html=night.describe(depth,fmt);
@@ -42,4 +25,4 @@ for(const [depth,cases] of Object.entries(lunar)){
    }
  }
 }
-console.log('Checked '+count+' pressures and '+n+' lunar diagrams, all '+files.length+' structural downloads.');
+console.log('Checked '+n+' diagrams for the current lunar battery comparison.');

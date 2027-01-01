@@ -2,7 +2,7 @@
 const Review15=(()=>{
  const G=GALLEY15,T=THERMAL15,H='primary-habitat/thermal/',K='primary-habitat/galley/';
  const book=()=>outside(K+'ASTRO-USA_Crew_Cookbook.pdf','Cookbook PDF','outline')+download(K+'Galley-worksheets.zip','Kitchen worksheets');
- const report=()=>outside(H+'ASTRO-USA_Thermal15.pdf','Thermal report','outline')+download(H+'Stage15-Review.zip','Review package');
+ const report=()=>download(H+'Thermal-sources.csv','Thermal inputs')+'<a class="outline" href="#habitat/sim">Integrated simulation</a>';
  const menu=(id,label,pairs,val)=>`<label class="zselect">${label}<select id="${id}">${pairs.map(([k,v])=>`<option value="${k}" ${k==val?'selected':''}>${v}</option>`).join('')}</select></label>`;
  const tbl=(labels,rows)=>`<div class="r15scroll"><table><thead><tr>${labels.map(l=>`<th scope="col">${l}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>`<tr><th scope="row">${row[0]}</th>${row.slice(1).map(v=>`<td>${v}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
  const refList=rows=>`<details><summary>Sources and reading</summary><ul>${rows.map(([n,t,l])=>`<li>${outside(l,n+' · '+t)}</li>`).join('')}</ul></details>`;
@@ -84,7 +84,7 @@ const Review15=(()=>{
  function thermal({frame,metrics,fmt,a}){
     frame('Heating and cooling','thermal',`<div class="r15">
      <div class="r15controls">
-     ${menu('t15design','Habitat',[['ZR7','ZR7 P07 · thermal reference'],['ZR1','ZR1 P05 · 26 farm bays']],'ZR7')}
+     ${menu('t15design','Habitat',[['ZR7','ZR7 P07 · thermal reference']],'ZR7')}
      ${menu('t15world','Environment',[['Earth','Earth · Purdue'],['Moon','Moon'],['Mars','Mars']],'Earth')}
      ${menu('t15cover','Depth over hub',[[0,'Exposed'],[12,'12 in · 0.3048 m'],[36,'3 ft · 0.9144 m']],12)}
      ${menu('t15view','Time window',[['all','Seasonal means'],[0,'Peak heating'],[1,'Peak cooling'],[2,'Peak electricity']],'all')}
@@ -93,7 +93,7 @@ const Review15=(()=>{
      <section class="paper zafter"><h2>How the model works</h2>
      <p>Every hour, a windowless envelope exchanges heat with the sky, ground and surrounding air. The estimate holds rooms at 22 °C. Lighting, fans, crew, equipment and cooking add heat. Evaporation cools the rooms and shifts demand to the moisture coils. Recovered heat is limited to 75% of cooling and the simultaneous heating need. Electric trim supplies the rest. Cooling COP is 3.</p>
      <p>Earth uses synthetic days based on Purdue airport normals. The lunar case models 12 day and night cycles and Mars covers 687 Earth days. Annual comparisons scale mean power to 8,760 hours. Each peak is an hourly maximum. Fans are counted separately in total power. All cases need measured weather, materials, crop loads and equipment performance before design use.</p>
-     <div class="zlinks">${report()}${download('primary-habitat/flow/Exchange-heat.csv','P11 exchange correction')}${a('#habitat/flow','Airflow study')}${download(H+'Stage16-handoff.csv','Original thermal inputs')}${a('#habitat/electrical','Stage 16 electrical demand')}${a('#habitat/air','Air and humidity')}${a('#habitat/cookbook','Crew cookbook')}${a('#site/zucrow/cover','Covered site')}</div>
+     <div class="zlinks">${report()}${download('primary-habitat/flow/Exchange-heat.csv','P11 exchange correction')}${a('#habitat/flow','Airflow study')}${a('#habitat/electrical','Stage 16 electrical demand')}${a('#habitat/air','Air and humidity')}${a('#habitat/cookbook','Crew cookbook')}${a('#site/zucrow/cover','Covered site')}</div>
      <p>The Stage 15 hourly results retain the original 20.09 m³ exchange assumption. Stage 20 gives 24.84 m³ before loose equipment. Only the off-world lock sensible term changes in this comparison. The package includes both reports and the summary CSVs. Use the case links above for hourly data.</p>${refList(T.refs)}</section>
     </div>`,report());
     function paint(){
@@ -115,8 +115,8 @@ const Review15=(()=>{
        <p>Moisture removal is part of cooling. The modeled bus already includes fans, galley, farm and HVAC loads. These maxima occur at different hours.</p></aside>
       </div>
       <div class="zgrid"><section class="zpanel"><div class="zey">Side by side   /   ${w}</div><h2>Does cover help?</h2>
-       ${tbl(['Hub cover','Heat kW','Cool kW','ZR7 MWh','ZR1 MWh'],group.map(t=>[t.level,fmt(t.m.heat),fmt(t.m.cool),...['ZR7','ZR1'].map(design=>fmt(T.runs.find(u=>u.id===design&&u.w===w&&t.d===u.d).m.annual))]))}
-       <p>Thermal peaks are for ${id}. Both electricity columns compare annualized conditioning demand. ZR1 has a smaller farm and the same modeled galley. The cookbook assumes the ZR7 harvest.</p>
+       ${tbl(['Hub cover','Heat kW','Cool kW','ZR7 MWh'],group.map(t=>[t.level,fmt(t.m.heat),fmt(t.m.cool),...['ZR7'].map(design=>fmt(T.runs.find(u=>u.id===design&&u.w===w&&t.d===u.d).m.annual))]))}
+       <p>Annual demand and peaks use the 66-bay ZR7 thermal reference. Recalculate for the P11 reinforcement and exchange corrections before sizing equipment.</p>
        <p>${depth?`The level mound reaches ${fmt(6.09+r.d,3)} m above datum, leaving ${fmt(1.19+r.d,3)} m over a typical bay. Keep the rover approach, egress cuts and Earth risers clear.`:'The exposed case has no soil or regolith over the shell.'} Stage 15 retains the original openings. The electrical cases keep the P08 closure adjustment. The P09 EVA hatch and shading on the cover still need a new thermal calculation. The model uses ${fmt(T.areas[id==='ZR7'?0:1],0)} m² of envelope.</p>
        </section><aside class="zpanel"><div class="zey">Stress test</div><h2>${weather}</h2>
        ${earth?metrics(T.weather.filter(t=>t[0]===id&&+t[1]===r.d).flatMap(t=>[[t[2]+' heat',small(t[3])],[t[2]+' cooling',small(t[5])]])):metrics([['Weather peak heat',small(r.tests[1][1])],['Weather peak cooling',small(r.tests[1][2])],['Clean radiator',fmt(r.rad[0],0)+' m²'],['Dusty radiator',fmt(r.rad[1],0)+' m²']])}

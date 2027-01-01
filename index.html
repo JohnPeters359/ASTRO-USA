@@ -14,51 +14,20 @@
 <script defer src="website/icons.js"></script>
 <script defer src="website/data.js"></script>
 <link rel="stylesheet" href="website/mission.css">
-<script defer src="website/mission-data.js"></script>
 <script defer src="website/simulation.js"></script>
 <script defer src="website/control.js"></script>
 <script defer src="website/mission.js"></script>
-<link rel="stylesheet" href="website/site-study.css">
-<script defer src="website/site-geometry.js"></script>
-<script defer src="website/site-files.js"></script>
-<script defer src="website/site-study.js"></script>
 <link rel="stylesheet" href="website/launch.css">
 <script defer src="website/launch-data.js"></script>
-<script defer src="website/launch-files.js"></script>
 <script defer src="website/launch.js"></script>
 <link rel="stylesheet" href="website/assembly.css">
-<script defer src="website/assembly-data.js"></script>
-<script defer src="website/zucrow-site.js"></script>
-<script defer src="website/zucrow-food.js"></script>
-<script defer src="website/assembly-files.js"></script>
 <script defer src="website/assembly.js"></script>
-<link rel="stylesheet" href="website/layout.css">
-<script defer src="website/layout-data.js"></script>
-<script defer src="website/layout-files.js"></script>
-<script defer src="website/layout.js"></script>
-<link rel="stylesheet" href="website/mockup.css">
-<script defer src="website/mockup-data.js"></script>
-<script defer src="website/mockup-probes.js"></script>
-<script defer src="website/mockup-plan.js"></script>
-<script defer src="website/mockup-files.js"></script>
-<script defer src="website/mockup.js"></script>
-<link rel="stylesheet" href="website/instruments.css">
-<script defer src="website/food-instruments.js"></script>
-<script defer src="website/instrument-files.js"></script>
-<script defer src="website/instruments.js"></script>
 <link rel="stylesheet" href="website/console.css">
-<script defer src="website/controls-files.js"></script>
 <script defer src="website/operator.js"></script>
 <script defer src="website/console.js"></script>
 <link rel="stylesheet" href="website/farm.css">
-<script defer src="website/tower-data.js"></script>
-<script defer src="website/farm-data.js"></script>
-<script defer src="website/farm-files.js"></script>
-<script defer src="website/farm.js"></script>
 <link rel="stylesheet" href="website/food.css">
 <script defer src="website/food-data.js"></script>
-<script defer src="website/food-files.js"></script>
-<script defer src="website/food-campus.js"></script>
 <script defer src="website/settlement11.js"></script>
 <script defer src="website/cargo11.js"></script>
 <script defer src="website/outage11.js"></script>
@@ -110,12 +79,8 @@
 <script defer src="website/files18.js"></script>
 <script defer src="website/battery-data18.js"></script>
 <script defer src="website/battery18.js"></script>
-<script defer src="website/files19.js"></script>
 <script defer src="website/lunar19.js"></script>
 <script defer src="website/night19.js"></script>
-<script defer src="website/shell19.js"></script>
-<script defer src="website/structure-data19.js"></script>
-<script defer src="website/structure19.js"></script>
 <script defer src="website/p11-info.js"></script>
 <script defer src="website/p11-model.js"></script>
 <script defer src="website/p11-files.js"></script>
@@ -170,18 +135,22 @@
 <script defer src="website/game29-motion.js"></script>
 <script defer src="website/game29-scene.js"></script>
 <script defer src="website/game29.js"></script>
+<link rel="stylesheet" href="website/release30.css">
+<script defer src="website/library30.js"></script>
+<script defer src="website/overview30.js"></script>
+<script defer src="website/tour30.js"></script>
 <script defer src="website/main.js"></script>
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
 <header id="mast">
-<a class="brand" href="#habitat" aria-label="ASTRO-USA habitat explorer"><img src="website/astro-usa.webp" alt="" width="54" height="49"><span>ASTRO-USA<small>PURDUE SEARCH</small></span></a>
+<a class="brand" href="#overview" aria-label="ASTRO-USA overview"><img src="website/astro-usa.webp" alt="" width="54" height="49"><span>ASTRO-USA<small>PURDUE SEARCH</small></span></a>
 <nav id="nav" aria-label="Project">
 <a href="#habitat">Habitat</a>
 <a href="#mission">Mission</a>
 <a href="#control">Mission Control</a>
 <a href="#systems">Systems</a>
-<a href="#site">Sites</a>
+<a href="#site">Zucrow</a>
 <a href="#costs">Costs</a>
 <a href="#training">Training</a>
 <a href="#game">Explore</a>
@@ -189,12 +158,14 @@
 <a href="#library">Library</a>
 </nav>
 <div class="headtools">
+<button type="button" id="guideStart" aria-label="Start guided tour"><svg width="15" height="15" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2.1v11.8L14 8z"/></svg><span>Tour</span></button>
 <img class="searchMark" src="website/search.webp" width="61" height="61" alt="SEARCH at Purdue University">
 <a class="git" rel="noreferrer" target="_blank" href="https://github.com/JohnPeters359/ASTRO-USA" aria-label="Open ASTRO-USA on GitHub">
 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .65a11.63 11.63 0 0 0-3.68 22.66c.58.1.79-.25.79-.56v-2.16c-3.24.7-3.93-1.37-3.93-1.37-.52-1.35-1.29-1.71-1.29-1.71-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.39.97.1-.75.41-1.26.74-1.55-2.59-.29-5.31-1.29-5.31-5.74 0-1.27.45-2.31 1.2-3.13-.12-.29-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11.04 11.04 0 0 1 5.82 0c2.22-1.5 3.2-1.19 3.2-1.19.63 1.6.23 2.79.11 3.08.75.82 1.2 1.86 1.2 3.13 0 4.47-2.73 5.45-5.32 5.74.42.36.79 1.07.79 2.16v3.17c0 .31.21.67.8.55A11.63 11.63 0 0 0 12 .65Z"/></svg>
 <span>GitHub</span></a>
 <button id="toggle" aria-expanded="false" aria-label="Toggle navigation" aria-controls="nav"></button>
 </div></header>
-<main id="main" tabindex="-1"><noscript>Enable JavaScript for the habitat explorer. <a href="primary-habitat/ASTRO-USA_Primary_Habitat_Work_Plan.pdf">Open the work plan</a></noscript></main>
+<main id="main" tabindex="-1"><noscript>Enable JavaScript to explore or <a href="primary-habitat/handover/ASTRO-USA_Handover27.pdf">read the handover PDF</a>.</noscript></main>
+<aside id="guided" aria-label="Guided tour" hidden></aside>
 <dialog id="dialog"></dialog>
 </body></html>

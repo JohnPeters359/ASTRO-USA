@@ -68,7 +68,7 @@ const Reinforce=(()=>{
     <h3>How much the reinforcement changes the result</h3>
     <p>In a separate comparison at 2 atm inside and zero outside, the 80 mm hub with smooth walls reached 72.44 MPa and 6.72 mm of movement. With rings and the heavier port courses, those values fell to 36.97 MPa and 2.70 mm. Both runs use the same 160 mm mesh and Earth gravity. Select the mesh checks below for the finer runs.</p>
     <p>Corner peaks at the door openings still depend on the mesh. Joint details, leakage, fatigue, supports, thermal movement, buried contact and pressure hardware need further analysis and independent review. The operating range still requires qualification. Allow about 3,106 tonnes for the modeled aluminum barrels, rings and plates alone. Revisit foundations and transport before adopting this option.</p>
-    <div class="zlinks">${table('Thickness','Wall sweep')}${table('P11-ovality','Nonlinear ring')}${table('Refinement','Mesh checks')}${table('Plate-proxies','End plates')}${table('Tilt-check','Support alternatives')}${a('#habitat/structure/p10','Earlier 20 mm study')}</div></section>
+    <div class="zlinks">${table('Thickness','Wall sweep')}${table('P11-ovality','Nonlinear ring')}${table('Refinement','Mesh checks')}${table('Plate-proxies','End plates')}${table('Tilt-check','Support alternatives')}${a('#habitat/whole','Whole assembly')}</div></section>
     ${sheet(a)}</div>`,doc());
   function render(){
     const k=id('part').value,e=id('world').value,d=+id('cover').value,p=id('path').value,i=+id('gas').value;
