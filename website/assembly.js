@@ -193,7 +193,7 @@ const HabitatCAD=(()=>{
          if(f<1){const c=buf[i];buf[i]=0xff000000|((c&255)*f)|(((c>>8&255)*f)<<8)|(((c>>16&255)*f)<<16)}
       }
     }
-    return {image,hit:(x,y)=>scene.labels[pick[Math.floor(y)*W+Math.floor(x)]],
+    return {image,depth:cam.game?depth:undefined,hit:(x,y)=>scene.labels[pick[Math.floor(y)*W+Math.floor(x)]],
         xy:(x,y,z=0)=>[X+scale*((x-cx)*u+(y-cy)*t),Y-scale*(((y-cy)*u-(x-cx)*t)*b+(z-cz)*a)]};
   };
  }

@@ -1,5 +1,7 @@
 # Maintaining the ASTRO-USA explorer
 
+[Stage 29 game guide](../game/README.md) covers #game, the 104 destinations, terrain and cover toggles, Mission Control desks, walking and driving. Run `node tools/game/check.cjs` to exercise the collision, route and rendering checks.
+
 [Stage 28 training guide](../training/README.md) covers #training, the three tracks, retries, the final scenarios, the local progress record and the headless question checks. Use #training/crew, #training/ground or #training/build to open a track.
 
 [Stage 27 handover guide](../handover/README.md) documents #site/handover and the engineering, reviews and models sections. #site/zucrow retains the terrain map. Zucrow is the only site evaluated in Stage 27.

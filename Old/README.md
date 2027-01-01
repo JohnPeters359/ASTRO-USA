@@ -13,13 +13,19 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The explorer is public. The source repository is private. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
+## Stage 28 · Mission training
+
+**28 of 30 stages released.** [Open training](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#training) · [Habitat crew](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#training/crew) · [Mission Control](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#training/ground) · [SEARCH students](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#training/build) · [Training guide and checks](tools/training/README.md)
+
+Each track has five topics with three questions each and a four-part mission. Master each decision by answering correctly. Retry missed questions and use the linked evidence to check the reasoning. Progress stays in the current browser and can be exported to CSV. Completion records knowledge practice only. Supervised demonstrations and work authorization remain separate.
+
 ## Stage 27 · Zucrow handover
 
-**27 of 30 stages released.** [Review the plot](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/handover) · [Handover brief](primary-habitat/handover/ASTRO-USA_Handover27.pdf) · [Drawing and verification set](primary-habitat/handover/Stage27-Review.zip) · [Rebuild and review](tools/handover/README.md)
+[Review the plot](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/handover) · [Handover brief](primary-habitat/handover/ASTRO-USA_Handover27.pdf) · [Drawing and verification set](primary-habitat/handover/Stage27-Review.zip) · [Rebuild and review](tools/handover/README.md)
 
 This is a coordination review only. The preferred Zucrow plot is hypothetical, unconfirmed and unsecured. ZR7 M23 keeps the single floor, three 22-bay wings and shared north lock. C-2701, A-2702 and C-2703 share hub coordinates in meters. The STEP layers use millimeters. No site or pressure authorization, construction release or occupancy approval is claimed.
 
-Two folded ramp pairs still overlap. The covered footprint comes within 0.50 m of the pad on three sides. The independent deck allowance is absent from the cover surface. Check both the normal and dim winter scenarios. Use the register to collect evidence for the 24 open decisions and 31 open material records. Stage 28 adds role-based training.
+Two folded ramp pairs still overlap. The covered footprint comes within 0.50 m of the pad on three sides. The independent deck allowance is absent from the cover surface. Check both the normal and dim winter scenarios. Use the register to collect evidence for the 24 open decisions and 31 open material records.
 
 ## Stage 26 · Funding and delivery
 

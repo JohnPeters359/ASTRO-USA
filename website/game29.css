@@ -1,0 +1,107 @@
+@media(min-width:881px) and (max-width:1170px){
+ #mast #nav{gap:clamp(7px,1vw,11px)}#mast #nav a{font-size:clamp(12px,1.31vw,14px)}#mast .searchMark{display:none}
+}
+@media(min-width:881px) and (max-width:952px){
+ #mast .brand small,#mast .brand img{display:none}#mast .brand>span{font-size:1rem}
+}
+.gx{--panel:#102432ed;--frost:#ffffff24;--hi:#ffc34e;color:#fff;position:relative;isolation:isolate;height:calc(100dvh - var(--header));min-height:486px;overflow:hidden;background:#172839;font:14px/1.45 Inter,sans-serif}
+.gx [hidden]{display:none!important}
+.gx button,.gx select{font:700 13px/1.3 Inter,sans-serif;letter-spacing:-.012em;border:1px solid var(--frost);padding:9px 13px;border-radius:9px;min-height:39px;display:inline-flex;align-items:center;justify-content:center;gap:8px;color:white;background:var(--panel)}
+.gx button:hover,.gx a:hover{background:#375567}.gx :focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+.gx select{max-width:100%;display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;background:#233b48;color:white}
+.gx button[aria-pressed=true]{background:#e8f2f2;color:#162937}
+.gx .gxPrime{background:var(--hi);color:#152333;border:0;font-size:15px;min-height:45px;padding:10px 18px;box-shadow:0 4px 14px #0918212b}
+.gx .gxPrime:hover{background:#ffda84}
+.gx p{color:#d6e2e7;font-size:13px;line-height:1.55}
+.gx a{display:block;color:var(--hi);font-weight:700;margin-top:14px;font-size:13px}
+#gView,.gx:after{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;outline-offset:-4px}#gView:active{cursor:grabbing}
+.gx:after{content:"";pointer-events:none;background:linear-gradient(#081a2a55,transparent 22%,transparent 66%,#091b2c65 91%,#091a2a9e);z-index:1}
+.gxTop,.gxFoot{position:absolute;left:clamp(14px,2vw,35px);right:clamp(14px,2vw,35px);display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:start;z-index:2;pointer-events:none}
+.gxTop{top:20px}.gxFoot{bottom:43px;align-items:end}
+.gxTop>*,.gxFoot>*{pointer-events:auto}
+.gxPlace{pointer-events:none;filter:drop-shadow(0 1px 3px #142a3aab)}
+.gxPlace small,.gxDeskTop small{font:12px var(--mono);letter-spacing:.12em;color:#fff}
+.gxPlace h1{font:700 clamp(19px,2.1vw,32px)/1.15 Space,Inter,sans-serif;letter-spacing:-.032em;margin-top:4px;text-wrap:balance}
+.gxSets,.gxTools,.gxBar,.gxSets>div,#gAction,.gxKeys,.gxSheetTop,.gxDeskTop,.gxSwitch,.gxTouch{display:flex;align-items:center;justify-content:center;gap:7px}
+.gxSets{flex-wrap:wrap}.gxSets>div{border:1px solid var(--frost);background:var(--panel);border-radius:11px;padding:4px;gap:0}
+.gxSets button{background:none;border:none;min-height:31px;font-size:12px;padding:7px 11px;border-radius:7px}
+.gxSets i{height:11px;width:11px;border-radius:50%;box-shadow:inset -2px -2px 0 #0d18243b;background:#d5d7d9}
+.gxSets [data-world=Earth] i{background:linear-gradient(140deg,#3794ce 45%,#80ae55 46%)}.gxSets [data-world=Mars] i{background:#db8153}
+.gxTools{justify-content:end}
+#gHelp{padding-inline:11px}
+.gxFoot #gMini{background:var(--panel);width:174px;max-width:100%;padding:4px;display:grid;gap:4px;border-radius:13px;position:relative;justify-self:start;box-shadow:0 3px 10px #0b223033}
+#gMini canvas{display:block;width:100%;border-radius:9px}
+#gMini b{position:absolute;top:9px;left:10px;font:12px var(--mono);color:white;background:#142534d4;padding:1px 4px;border-radius:3px}
+#gCoord{font:11px var(--mono);color:#d7e7e8;padding:2px}
+.gxBar{flex-direction:column;gap:10px;align-self:end;pointer-events:none}
+#gAction{pointer-events:auto;flex-wrap:wrap}
+.gx kbd{background:#152b37;color:#fff;border:0;border-radius:4px;line-height:1.2;font:13px var(--mono);min-width:22px;padding:3px 6px}
+.gxKeys,#gSpeed,#gNotice:not(:empty){background:var(--panel);padding:10px 15px;border-radius:9px;color:#f3f7fa;font-size:12px;white-space:pre-wrap;text-align:center;font-weight:700}
+#gSpeed{font:15px var(--mono);color:var(--hi)}
+#gSteps,#gDrive{display:grid;gap:5px;justify-self:end;min-width:155px}
+#gSteps button,#gDrive button{font-size:12px;min-height:34px;padding:7px 13px}
+.gxNote{z-index:2;position:absolute;bottom:0;width:100%;text-align:center;font:12px/1.4 Inter,sans-serif;color:white;padding:7px 10px;background:#0e2130c9}
+#gNotice{position:absolute;top:107px;left:50%;transform:translateX(-50%);z-index:3;pointer-events:none}
+.gxTouch{display:none}
+#gPanel,#gDesk{position:absolute;z-index:5;right:max(16px,2.1vw);top:88px;max-height:calc(100% - 135px);overflow:auto;background:#112633fa;border:1px solid #ffffff3b;box-shadow:0 15px 70px #0011225e;border-radius:18px;padding:22px;width:min(546px,94%)}
+.gxSheetTop,.gxDeskTop{justify-content:space-between;margin-bottom:14px}
+.gxSheetTop button{font-size:22px;min-height:34px;padding:2px 10px}
+.gxInstructions h3{margin:18px 0 6px;color:var(--hi)}
+.gxInstructions p{margin:6px 0}
+.gxMapRow{display:grid;grid-template-columns:45% minmax(0,1fr);gap:14px;align-items:center;margin-bottom:12px}
+.gxMapRow label{font-size:12px;font-weight:700;display:block;margin:14px 0 6px}
+.gxMapRow select,.gxMapRow button{width:100%;min-height:35px;font-size:12px;margin-bottom:7px}
+.gxMapRow .gxPrime{font-size:13px}
+#gMap,#gPreview{width:100%;display:block;border-radius:10px;background:#1d3243}
+.gxQuick{display:grid;grid-template-columns:repeat(2,1fr);column-gap:6px}
+.gxOpen #gDesk,.gxOpen .gxFoot,.gxOpen .gxTouch{display:none}
+#gDesk{width:min(420px,94%);z-index:4}
+.gxDeskTop small{color:var(--hi);font-size:10px}
+.gxSwitch{margin-bottom:12px}.gxSwitch button{flex:1}
+#gData{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+#gData div{background:#203e50;padding:11px;border-radius:8px}
+#gData dt{font:11px var(--mono);color:#c1dae4}
+#gData dd{font:22px var(--mono);color:#84ede0;margin-top:5px}
+#gData small{font-size:12px}
+#gFeed{width:100%;margin-bottom:8px}
+@media(max-width:1070px){
+ .gxSets{display:grid;justify-items:center;gap:3px}.gxSets>div{padding:3px}.gxSets button{min-height:28px}
+ .gxPlace small{font-size:10px}.gxFoot #gMini{width:136px}
+ .gxTop{top:13px}#gPanel,#gDesk{top:95px;max-height:calc(100% - 140px)}
+}
+@media(pointer:coarse),(max-width:760px){
+ .gxTouch{display:flex;position:absolute;left:50%;bottom:42px;transform:translateX(-50%);z-index:2}
+ .gxTouch button{font-size:21px;width:45px;touch-action:none;user-select:none}
+ .gxKeys{display:none}.gxBar{margin-bottom:52px}
+ .gxFoot #gMini{width:113px}#gCoord{display:none}
+ .gxTop,.gxFoot{gap:5px}.gx #gDrive,.gx #gSteps{min-width:0}
+ .gxFoot #gSteps button,.gxFoot #gDrive button{padding:6px 8px;font-size:11px}
+ .gx button.gxPrime{font-size:13px;padding:9px 11px;min-height:38px}
+}
+@media(max-width:640px){
+ .gx{min-height:500px}
+ .gxTop{grid-template-columns:1fr auto;top:10px;left:10px;right:10px;gap:8px}
+ .gxSets{grid-column:1/3;grid-row:2;display:flex;flex-wrap:nowrap;gap:4px}
+ .gxSets i{display:none}.gxSets button{padding:6px clamp(5px,1.65vw,10px);font-size:11px}
+ .gxPlace h1{font-size:17px;margin-top:1px;max-height:40px;overflow:hidden}
+ .gxPlace small{font-size:9px;letter-spacing:.05em}.gxTools button{padding-inline:9px;font-size:11px}
+ .gxFoot{bottom:52px;left:9px;right:9px;grid-template-columns:minmax(0,1fr) 1fr;align-items:end}
+ .gxFoot #gMini{width:90px;align-self:end;margin-bottom:43px}
+ .gxFoot #gDrive,.gxFoot #gSteps{grid-column:2;grid-row:1;align-self:end;margin-bottom:43px;gap:3px}
+ .gxFoot #gSteps button:nth-child(-n+2){display:none}
+ .gxFoot #gSteps button,.gxFoot #gDrive button{padding:6px;min-height:31px;font-size:10px}
+ .gxTouch{bottom:48px}.gxBar{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:calc(100% - 186px);margin-bottom:45px;gap:5px}
+ #gAction{gap:3px}.gxBar button.gxPrime{padding:8px;gap:5px;font-size:12px}
+ .gxNote{font-size:10px;padding:5px 15px}
+ #gSpeed{font-size:11px;padding:5px 7px}
+ #gNotice:not(:empty){font-size:11px;padding:5px;width:max-content;max-width:94%}
+ #gPanel,#gDesk{top:104px;right:3%;max-height:calc(100% - 150px);padding:14px}
+ .gxMapRow{display:block}.gxMapRow>div p:first-child{margin-top:9px}
+ #gMap{width:auto;max-width:100%;max-height:210px;margin:auto}
+ .gxSheetTop h2{font-size:19px}.gxDeskTop small{display:none}
+}
+@media(max-height:570px) and (min-width:641px){
+ .gx{min-height:320px}.gxTop{top:8px}.gxFoot{bottom:33px}
+ .gxFoot #gMini{width:110px}.gxFoot #gSteps button:nth-child(-n+2){display:none}
+ .gxTouch{bottom:33px}#gPanel,#gDesk{top:70px;max-height:calc(100% - 103px)}
+}
