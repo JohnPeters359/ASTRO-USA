@@ -1,0 +1,4 @@
+﻿file,purpose,units,datum,entities,status
+C-2701.dxf,"M23 land allocation, boundary trace and access checks",m,"Hub XY, study north +Y",800,Coordination only
+A-2702.dxf,ZR7 room and threshold envelopes with conceptual folded ramps,m,"Hub XY, study north +Y",613,Coordination only
+C-2703.dxf,"Upper maintenance envelopes, air points and vertical references",m,"Hub XY, study north +Y",267,Coordination only

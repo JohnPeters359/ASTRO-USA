@@ -13,9 +13,17 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The explorer is public. The source repository is private. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
+## Stage 27 · Zucrow handover
+
+**27 of 30 stages released.** [Review the plot](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/handover) · [Handover brief](primary-habitat/handover/ASTRO-USA_Handover27.pdf) · [Drawing and verification set](primary-habitat/handover/Stage27-Review.zip) · [Rebuild and review](tools/handover/README.md)
+
+This is a coordination review only. The preferred Zucrow plot is hypothetical, unconfirmed and unsecured. ZR7 M23 keeps the single floor, three 22-bay wings and shared north lock. C-2701, A-2702 and C-2703 share hub coordinates in meters. The STEP layers use millimeters. No site or pressure authorization, construction release or occupancy approval is claimed.
+
+Two folded ramp pairs still overlap. The covered footprint comes within 0.50 m of the pad on three sides. The independent deck allowance is absent from the cover surface. Check both the normal and dim winter scenarios. Use the register to collect evidence for the 24 open decisions and 31 open material records. Stage 28 adds role-based training.
+
 ## Stage 26 · Funding and delivery
 
-**26 of 30 stages released.** [Funding plan](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/funding) · [Funding brief](primary-habitat/funding/ASTRO-USA_Funding26.pdf) · [Cost, quote and funding records](primary-habitat/funding/Stage26-Review.zip) · [Reproduction guide](tools/funding/README.md)
+[Funding plan](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#costs/funding) · [Funding brief](primary-habitat/funding/ASTRO-USA_Funding26.pdf) · [Cost, quote and funding records](primary-habitat/funding/Stage26-Review.zip) · [Reproduction guide](tools/funding/README.md)
 
 The proposed first 90 days need about $103,346 in the paid case. This includes $73,950 of feasibility and design work already in Stage 24 and a separate $29,396 allowance for a two-berth bay and connector fit trial. The proposed Zucrow plot remains unconfirmed and unsecured. No confirmed transferable cash or equipment is credited. Stage 27 keeps this one design for site verification and handover.
 
@@ -27,7 +35,7 @@ The 12-inch plan spans 60 modeled months from authorization to handover. Constru
 
 One 90-day mission for six people with 12 inches of cover adds about $388,000 to a $1.73 million uncrewed operating year. The farm runs throughout the year. With a $1.99 million annual replacement provision, the planning total is $4.10 million with paid staff or $4.08 million with supervised student preparation. None of the operating rates or contributions are confirmed. The calculator compares durations, cover, staff coverage, dim December, service costs and battery life. Q49–Q57 remain open for quotes.
 
-**Stage 27 will use the existing [Zucrow layout](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/zucrow) only** for builder handover, feasibility checks and outstanding permissions. The preferred plot remains hypothetical, unconfirmed and unsecured. Earlier site layouts are historical references.
+**Stage 27 uses the existing [Zucrow layout](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#site/zucrow) only** for builder handover, feasibility checks and outstanding permissions. The preferred plot remains hypothetical, unconfirmed and unsecured. Earlier site layouts are historical references.
 
 
 ## Stage 24 · Capital and labor

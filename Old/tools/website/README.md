@@ -1,5 +1,7 @@
 # Maintaining the ASTRO-USA explorer
 
+[Stage 26 funding guide](../funding/README.md) covers #costs/funding, funding restrictions, relative schedule, editable scenarios and quote evidence by item. Use the same published C24 and O25 bases.
+
 [Stage 25 operating guide](../operating/README.md) covers #costs/operating, annual dispatch, both staffing cases and recurring costs. Stage 27 uses the existing Zucrow design only.
 
 [Stage 24 capital guide](../capital/README.md) covers the M23 takeoff, scenario calculator and review bundle. Use #costs, #costs/cover, #costs/ledger and #costs/basis. Earlier form controls remain at #costs/history and #costs/requests.

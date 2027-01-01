@@ -1,0 +1,11 @@
+﻿Case,Role,Archive,Member,Solids,Faces,Min X,Min Y,Min Z,Max X,Max Y,Max Z,Offset X,Offset Y,Offset Z,SHA256
+All,Habitat,materials/ASTRO-USA_ZR7_M23.zip,ASTRO-USA_ZR7_M23.step,21840,127508,-65.0,-67.0,-0.0,65.0,54.24,6.09,0,0,0,a0ae0564a0724ce5e1bd04a40054d985f52f9d84f5256d1c1f04f77f94a03213
+All,Site with ground PV and control building,materials/ASTRO-USA_ZC01_M23.zip,ASTRO-USA_ZC01_M23.step,1525,9107,-91.0,-231.0,-0.8,244.9875,279.8475,7.88,0,0,0,214b18ad011b82a183de5a29ed8e9f20fb28c91a9652bfcd7a3d2382ee0e9143
+All,Sweep drives,reinforce/P11-Brush.zip,Ground.step,3648,21888,-68.194,-220.185558,0.632134,218.194,-81.996599,2.411975,0,0,0,b78de4729207fc886a2acd2459c3e44521a1a7f32647254cb09780335ae91083
+12,Sweep drives,reinforce/P11-Brush.zip,Upper12.step,1296,7776,-63.932,-65.297558,7.026934,63.932,31.91336,8.806775,0,0,0,b88eac22ff5bf471c6688fdde90f27882d73573f1dd4403714006c5d40d2e047
+36,Sweep drives,reinforce/P11-Brush.zip,Upper36.step,1296,7776,-63.932,-65.297558,7.636534,63.932,31.91336,9.416375,0,0,0,d68379ddb618b215a29d15c09f6cb55d491bc5b6aa02b96f361eb1f80a29b035
+12,Level cover,power/ZR7-P08-Level-Cover.zip,ASTRO-USA_ZR7_P08_level_12in.step,0,232,-73.5,-72.5,-0.0,73.5,50.1,6.3948,0,0,0,f8cf4cc2c1de0d396eb011f186cb09c7120e646ea77ee78af80f0e571117ff30
+36,Level cover,power/ZR7-P08-Level-Cover.zip,ASTRO-USA_ZR7_P08_level_3ft.step,0,232,-73.5,-72.5,-0.0,73.5,50.1,7.0044,0,0,0,37a903a946fab6a8cf5c4843c868ce61813460aa98ef68232df3de48ce627b9e
+12,Upper array,solar/ZR7-Solar-Overlays.zip,ASTRO-USA_ZR7_P09_PV_12in.step,432,2592,-63.697,-65.1,6.3948,63.697,31.893042,8.708451,0,0,0,75de11e2eaa1d94948a23d695fa59ca0f7cbab3dd70fd1b56993c9289e0895d1
+36,Upper array,solar/ZR7-Solar-Overlays.zip,ASTRO-USA_ZR7_P09_PV_3ft.step,432,2592,-63.697,-65.1,7.0044,63.697,31.893042,9.318051,0,0,0,c2955fdae5867ee067e30ba502ef5c8603c39265def04cb839e3c662f3192893
+Detail,Separate control detail,materials/Mission-Control-M23.zip,Mission-Control-M23.step,130,780,-0.3,-0.3,-0.1,8.3,6.3,3.48,147,-46,0,63bf5767407e99253ee72e01f45306db0ce917f8e2f8fad217e7afdefadf5deb

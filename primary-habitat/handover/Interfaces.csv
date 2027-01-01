@@ -1,0 +1,12 @@
+﻿first,second,separation_m,observation,check
+H,T,0.0,Edges meet,"Verify access, turn, level, width, drainage and obstructions. No route credit."
+T,PV1,0.0,Edges meet,"Verify access, turn, level, width, drainage and obstructions. No route credit."
+T,PV2,12.0,Gap between assigned zones,"Verify access, turn, level, width, drainage and obstructions. No route credit."
+H,N,0.0,Edges meet,"Verify access, turn, level, width, drainage and obstructions. No route credit."
+N,RV,0.0,Edges meet,"Verify access, turn, level, width, drainage and obstructions. No route credit."
+H,L,1.0,Gap between assigned zones,"Verify access, turn, level, width, drainage and obstructions. No route credit."
+L,Y,8.0,Gap between assigned zones,"Verify access, turn, level, width, drainage and obstructions. No route credit."
+L,MC,41.0,Gap between assigned zones,"Verify access, turn, level, width, drainage and obstructions. No route credit."
+MC,MA,0.0,Edges meet,"Verify access, turn, level, width, drainage and obstructions. No route credit."
+Y,MA,11.5,Gap between assigned zones,"Verify access, turn, level, width, drainage and obstructions. No route credit."
+Y,PV2,12.0,Gap between assigned zones,"Verify access, turn, level, width, drainage and obstructions. No route credit."

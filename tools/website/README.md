@@ -1,5 +1,7 @@
 # Maintaining the ASTRO-USA explorer
 
+[Stage 27 handover guide](../handover/README.md) documents #site/handover and the engineering, reviews and models sections. #site/zucrow retains the terrain map. Zucrow is the only site evaluated in Stage 27.
+
 [Stage 26 funding guide](../funding/README.md) covers #costs/funding, funding restrictions, relative schedule, editable scenarios and quote evidence by item. Use the same published C24 and O25 bases.
 
 [Stage 25 operating guide](../operating/README.md) covers #costs/operating, annual dispatch, both staffing cases and recurring costs. Stage 27 uses the existing Zucrow design only.
