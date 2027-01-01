@@ -182,14 +182,14 @@ const Scene29=(()=>{
     return shape([...rows,...shadows],pal);
  }
  function camera(s,ratio){
-    let {x,y,a,tilt}=s.player,z=J.height(s.player,s.depth)+1.57;
+    let {x,y,a,tilt}=s.player,z=(s.player.air??J.height(s.player,s.depth))+1.57;
     if(s.seat){x=s.seat==='systems'?148.71:150.8;y=-42.91;a=0;tilt=.02;z=1.27}
     if(s.drive){
-      const b=s.rover,k=J.clamp((b.y-50)/12,0,1);
+      const b=s.rover,k=J.clamp((Math.hypot(b.x,b.y-50))/12,0,1);
       a=b.a+s.look;
       if(s.cam==='chase'){
         const d=6.05+2.8*k;
-        x=b.x-d*sin(a);y=b.y-d*cos(a);z=7.85-2.69*k;tilt=Math.atan2(z-1.14,d+1.83)+s.tilt;
+        x=b.x-d*sin(a);y=b.y-d*cos(a);z=Math.max(7.85-2.69*k,J.surface(x,y,s.depth)+1.9);tilt=Math.atan2(z-1.14,d+1.83)+s.tilt;
       }else{
         [x,y]=J.xy(b,0,1.48);z=2.18;tilt=.105+s.tilt;
       }
@@ -223,6 +223,14 @@ const Scene29=(()=>{
     };
  }
  function build(){
+    const grades=['Z-L','Z-T','Z-Y','Z-N','Z-H','Z-PV1','Z-PV2','Z-RV'].map(k=>L.parts[k][0]);
+    function axleBase(b){
+       if(Math.abs(J.dial(b.x,b.y)-34)<4||Math.abs(b.x)<5&&b.y>=44.24&&b.y<=54.24)return .096;
+       if(J.lane(b.x,b.y))return .061;
+       if(b.x>=144.5&&b.x<157.5&&b.y>=-53&&b.y<=-46)return .041;
+       for(const [,x,y,z,w,d,h] of grades)if(Math.abs(b.x-x)<=w/2&&Math.abs(b.y-y)<=d/2)return z+h*.5+.012;
+       return -.067;
+    }
     const fields=tables(),car=craft(),mc=control(),doors=J.doors.map(d=>[d,leaf(d)]);
     const parts={...SOLIDS12.parts,...FIT23.parts},colors={...SOLIDS12.colors,...FIT23.colors};
     const deck=FIT23.scene.filter(r=>!['SUPPORT','BASE','SHORT','APRON'].includes(r[1]));
@@ -295,7 +303,7 @@ const Scene29=(()=>{
          }
          const b=s.rover;
          if(Math.hypot(x-b.x,y-b.y)<167){
-           const z=b.y<54.24||Math.abs(J.dial(b.x,b.y)-34)<4?.096:.056;
+           const z=axleBase(b);
            list.push([t.shadow,b.x,b.y,z+.008,b.a]);
            if(!s.drive||s.cam==='chase'){
              list.push([car.cab,b.x,b.y,z,b.a]);

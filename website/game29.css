@@ -105,3 +105,10 @@
  .gxFoot #gMini{width:110px}.gxFoot #gSteps button:nth-child(-n+2){display:none}
  .gxTouch{bottom:33px}#gPanel,#gDesk{top:70px;max-height:calc(100% - 103px)}
 }
+
+.gxActs{display:flex;align-items:center;justify-content:center;gap:8px;pointer-events:auto}
+#gAction:empty{display:none}
+#gLeap{min-height:44px;touch-action:manipulation;font-size:14px}
+#gLeap span{font-size:18px;color:var(--hi);line-height:1}
+#gLeap.inAir{background:#34606e;transform:translateY(-3px)}
+@media(max-width:760px){.gxActs{flex-direction:column;gap:4px}#gLeap{padding:7px 12px;min-height:35px;font-size:12px}}

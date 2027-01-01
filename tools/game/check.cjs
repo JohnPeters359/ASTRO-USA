@@ -68,12 +68,25 @@ for(const world of worlds)for(const depth of depths){
     s.world=next;assert.equal(JSON.stringify(s.player),prev);assert(s.open.has('front')&&s.open.has('dock'));
     for(const [,a,b,c,d] of G.sweeps.filter(r=>!r[0].startsWith('PV')))assert(!J.free(s,(a+c)/2,(b+d)/2,'roof'));
  }
- J.move(s,0,-130);assert(J.free(s,s.player.x,s.player.y));assert(s.bump);
+ // Step off the west array and drop into the open cut by the south service lane.
+ J.move(s,0,-14);simulate(s,2,{});assert.equal(s.player.zone,'ground');assert(J.free(s,s.player.x,s.player.y));
+ for(const d of [.3048,.9144]){
+   assert(J.cover(s,d));go(s,'BANK');assert(J.leap(s));assert(!J.leap(s));
+   simulate(s,.5,{});assert(s.player.air>1);simulate(s,.65,{});assert.equal(s.player.air,undefined);
+   simulate(s,2,{w:true});assert.equal(s.player.zone,'roof');assert(J.height(s.player,d)>0&&J.height(s.player,d)<J.worldZ(d));
+   simulate(s,4,{w:true});close(J.height(s.player,d),J.worldZ(d));
+   assert(J.leap(s));simulate(s,1.3,{});assert.equal(s.player.air,undefined);
+   simulate(s,6,{s:true});assert.equal(s.player.zone,'ground');assert(!s.bump);close(s.player.x,77);
+   to(s,-1+77,0);to(s,68,0);assert(J.leap(s));simulate(s,2,{s:true,fast:true});
+   assert.equal(s.player.zone,'ground');assert.equal(s.player.air,undefined);
+ }
+ go(s,'TOP');
  assert(J.cover(s,0));assert.equal(s.player.zone,'deck');
 }
 console.log(keys.length,'locations × 9 settings, 82 routes, ramp, doors, both desks, arrays and outer fence OK');
 for(const [i,w] of worlds.entries()){
  const s=J.start(w,depths[i]);assert.equal(J.board(s),'');
+ assert(!s.assist);assert(J.assistance(s));assert(!J.leap(s));
  const fps=[10,30,60][i];
  simulate(s,3,{w:true},fps);
  assert(!J.park(s));assert(J.board(s));assert(s.drive);assert(J.jump(s,'MC'));
@@ -86,12 +99,22 @@ for(const [i,w] of worlds.entries()){
  assert(J.board(s),'exit requires park');assert(J.park(s));assert(J.board(s,()=>false));assert(s.drive);
  assert.equal(J.board(s),'');assert(!s.drive);assert(J.free(s,s.player.x,s.player.y));
  go(s,'ROVER');assert(J.canBoard(s));assert(J.reset(s));go(s,'ROVER');assert.equal(J.board(s),'');
- s.assist=false;simulate(s,2,{w:true,d:true});assert(s.rover.a>0&&s.bump);assert(J.onRoad(s.rover));
+ s.assist=false;simulate(s,2,{w:true,d:true});assert(s.rover.a>0&&s.bump);assert(!J.onRoad(s.rover));assert(J.driveClear(s,s.rover));
  const y=s.rover.y;simulate(s,.5,{s:true});assert(s.rover.v<0&&s.rover.y<y);
- assert(J.reset(s));simulate(s,2,{w:true,a:true});assert(s.rover.a<0&&s.bump);
+ assert(J.reset(s));simulate(s,2,{w:true,a:true});assert(s.rover.a<0&&!s.bump);assert(!J.onRoad(s.rover));assert(!J.assistance(s));
+ simulate(s,1,{brake:true});assert(J.park(s));assert.equal(J.board(s),'');assert(J.free(s,s.player.x,s.player.y));
+ assert.equal(J.board(s),'');assert(J.reset(s));simulate(s,9,{w:true});assert(!J.onRoad(s.rover));assert(!s.bump);
+ assert(s.rover.y>105);simulate(s,17,{w:true});assert(s.bump);assert(J.driveClear(s,s.rover));
+ assert(J.inPoly(G.trace,s.rover.x,s.rover.y,3.2));
  assert(J.reset(s)&&s.rover.park);assert.equal(J.board(s),'');
 }
 for(const [x,y] of [[117,-25],[0,-100],[149,-100],[4.05,52.5],[0,45],[148,-44],[0,121],[3,60]])assert(!J.onRoad({x,y,a:0}));
+const driveState=J.start('Earth',.9144);
+for(const [x,y] of [[107.275,-35.725],[148,-44],[4,52],[70,0],[0,45],[0,300],[149,-100]])assert(!J.driveClear(driveState,{x,y,a:.25}));
+for(const [x,y] of [[20,65],[86,4],[-79,10]])assert(J.driveClear(driveState,{x,y,a:.35}));
+assert(J.board(driveState)==='');assert(J.assistance(driveState));simulate(driveState,2,{w:true,a:true});
+assert(!driveState.assist&&!J.onRoad(driveState.rover));assert.equal(driveState.rover.gates,0);
+console.log('Jump, slope ascent and descent, off-track driving, fence and obstacle checks OK');
 console.log('Assisted laps at 10, 30 and 60 Hz, manual steering, reverse, parking and blocked exits OK');
 const scene=S.build(),draw=CAD.renderer(),s=J.start();
 function frame(){

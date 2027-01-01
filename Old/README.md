@@ -13,9 +13,17 @@ ASTRO-USA is a proposed terrestrial testbed for long-duration Moon and Mars miss
 
 The explorer is public. The source repository is private. Repository collaborators can download or clone the complete project and open [index.html](index.html) locally. See the [website guide](tools/website/README.md) for a local server, checks and illustration sources.
 
+## Stage 29 · Walk the site and drive the rover
+
+**29 of 30 stages released.** [Explore Zucrow](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#game) · [Mission Control entrance](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#game/MC) · [Central hub](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#game/HUB) · [Controls and checks](tools/game/README.md)
+
+Pick Earth, Moon or Mars to change the ground, yard, rover course and habitat mound. Select no cover, 12 inches or 36 inches separately. Use Locations for all 82 rooms, the two solar fields and the walkable cover. The preferred Zucrow plot has not been confirmed or secured.
+
+Start at the north port. F boards the rover, WASD drives, Space brakes and P parks. Press F again to get out. M opens the map and H shows the controls. The proposed Mission Control building has two working simulated desks. Enter from the south apron or choose a desk from Locations.
+
 ## Stage 28 · Mission training
 
-**28 of 30 stages released.** [Open training](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#training) · [Habitat crew](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#training/crew) · [Mission Control](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#training/ground) · [SEARCH students](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#training/build) · [Training guide and checks](tools/training/README.md)
+[Open training](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#training) · [Habitat crew](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#training/crew) · [Mission Control](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#training/ground) · [SEARCH students](https://astro-usa-purdue-search.resilientgull10.chatgpt.site/#training/build) · [Training guide and checks](tools/training/README.md)
 
 Each track has five topics with three questions each and a four-part mission. Master each decision by answering correctly. Retry missed questions and use the linked evidence to check the reasoning. Progress stays in the current browser and can be exported to CSV. Completion records knowledge practice only. Supervised demonstrations and work authorization remain separate.
 

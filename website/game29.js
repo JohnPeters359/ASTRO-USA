@@ -9,7 +9,7 @@ const Game29=(()=>{
  const help=svg('<circle cx="12" cy="12" r="9.5"/><path d="M9.5 9a2.5 2.5 0 1 1 4 2c-1.5 1-1.5 1.5-1.5 2.2M12 16.5v.1"/>');
  const reset=svg('<path d="M4 11a8 8 0 1 1 1.5 6M4 5v6h6"/>');
  function groups(){
-   return [['Grounds',['ROVER','COURSE','OVAL','YARD','MC','PV1','PV2','OUT']],
+   return [['Grounds',['ROVER','COURSE','OVAL','YARD','MC','PV1','PV2','OUT','BANK']],
      ['Hub, ramp and airlock',['HUB','AL','PORT','EVA']],
      ['Mission Control',Object.keys(J.spots).filter(k=>k.startsWith('MC-'))],
      ['Walk on cover · minimum 12 in',Object.keys(Walk17.pin)],
@@ -74,7 +74,7 @@ const Game29=(()=>{
    <div class="gxFoot">
      <button id="gMini" aria-label="Show full site map"><canvas width="342" height="274"></canvas><b>N ↑</b><span id="gCoord"></span></button>
      <div class="gxBar">
-       <div id="gSpeed"></div><div id="gAction"></div>
+       <div id="gSpeed"></div><div class="gxActs"><div id="gAction"></div><button id="gLeap" data-do="leap" title="Jump (Space)"><span aria-hidden="true">↑</span>Jump</button></div>
        <div class="gxKeys" id="gKeys"></div>
      </div>
      <div id="gSteps"><button data-go="HUB">Central hub</button><button data-go="MC">Mission Control</button><button data-go="TOP">Walk on cover</button><button data-go="OUT">${exit} Go outside</button></div>
@@ -97,7 +97,7 @@ const Game29=(()=>{
    function advance(now){
      if(!prev||sheet||s.seat){prev=now;return}
      const dt=Math.min(.55,Math.max(0,(now-prev)/1000));prev=now;
-     if(dt>0&&(Object.keys(pressed).length||s.drive&&s.rover.v)){
+     if(dt>0&&(Object.keys(pressed).length||s.drive&&s.rover.v||s.player.air!=null)){
        J.step(s,dt,pressed);dirty=true;
      }
    }
@@ -150,14 +150,14 @@ const Game29=(()=>{
      panel.innerHTML=`<div class="gxSheetTop"><h2>${loc?'Zucrow site':'Controls'}</h2><button id="gClose" aria-label="Close panel">×</button></div>
      ${loc?`<div class="gxMapRow"><canvas id="gMap" width="482" height="590" aria-label="Site boundary, arrays, rover and player"></canvas><div><p>North is up. The white arrow marks your position. The gold dot marks the rover.</p>
      ${s.drive?'<p>Rover parked. Exit to change location.</p><button data-do="board">Exit rover</button>':`<label for="gJump">Change module or location</label><select id="gJump">${groups()}</select><button id="gGo" class="gxPrime">Go to location →</button>
-     <div class="gxQuick"><button data-go="ROVER">Find rover</button><button data-go="AL">Airlock</button><button data-go="YARD">Crew yard</button><button data-go="MC">Control</button><button data-go="PV1">PV1</button><button data-go="PV2">PV2</button></div>`}
+     <div class="gxQuick"><button data-go="ROVER">Find rover</button><button data-go="AL">Airlock</button><button data-go="YARD">Crew yard</button><button data-go="MC">Control</button><button data-go="PV1">PV1</button><button data-go="PV2">PV2</button><button data-go="BANK">East slope</button><button data-go="TOP">Mound top</button></div>`}
      <button data-do="reset">${reset} Reset rover</button></div></div>
      <p>One fence follows the proposed outer boundary. The interior is open. This preferred site has not been confirmed or secured.</p>`:
-     `<div class="gxInstructions"><h3>On foot</h3><p>W / S moves forward or back. A / D turns. Drag to look around. Hold Shift to run. Q / X steps sideways. Use the arrow buttons on a touchscreen.</p>
+     `<div class="gxInstructions"><h3>On foot</h3><p>W / S moves forward or back. A / D turns. Drag to look around. Hold Shift to run. Press Space or tap Jump to hop. Q / X steps sideways. Use the arrow buttons on a touchscreen.</p>
      <p>Farm and cabin doors slide open as you approach. Use E at the airlock and Mission Control. Press T at the operator desks. From the crew yard, walk east to the south apron and enter Mission Control. All readings and camera views are simulated.</p>
-     <p>Choose Locations (M) for all 82 rooms. Take the north lock to the connector or turn east through the EVA door and walk down the ramp. Walk on cover selects 12 inches if the habitat is bare. Removing cover while on it returns you to the hub.</p>
-     <h3>In the rover</h3><p>Press F to board. W accelerates and S reverses. A / D steers. Steering assist follows the course when you release the steering keys. Toggle it for manual steering. Press C for the cab or chase view.</p>
-     <p>Hold Space to brake. At a stop, press P to park, then F to step out. R resets the vehicle at the port. The rover stays on the cleared approach and oval. Opening this panel or switching tabs parks it.</p>
+     <p>Choose Locations (M) for all 82 rooms. Take the north lock to the connector or turn east through the EVA door and walk down the ramp. Walk up or down the sloped banks at either depth. Choose Cover slope · east base to start at ground level. This and Walk on cover select 12 inches if the habitat is bare. Removing cover while on it returns you to the hub.</p>
+     <h3>In the rover</h3><p>Press F to board. W accelerates and S reverses. A / D steers. Free drive is the default. Explore the open ground inside the fence. Turn on Course assist while on the approach or oval to follow it automatically. Steer off the lane to return to free drive. Press C for the cab or chase view.</p>
+     <p>Hold Space to brake. At a stop, press P to park, then F to step out. R resets the vehicle at the port. Buildings, solar banks, piles, ramps, the mound and fence still block the rover. Leaving the track clears your partial lap. Opening this panel or switching tabs parks it.</p>
      <p>H opens controls. Esc closes a panel or leaves a desk. Earth, Moon and Mars change both ground and cover materials while keeping the same layout and motion. This is a virtual model of a proposed site.</p></div>`}`;
      if(loc){
         map($('Map'),s,true);
@@ -175,7 +175,8 @@ const Game29=(()=>{
        case 'park':if(!J.park(s))msg='Brake to a stop to engage park.';break;
        case 'brake':stopRover();clear();break;
        case 'reset':msg=J.reset(s)?'Rover parked at the north port.':'Step clear of the parking space.';if(sheet)close();break;
-       case 'assist':s.assist=!s.assist;break;
+       case 'leap':if(J.leap(s)){prev=performance.now();view.focus({preventScroll:true})}break;
+       case 'assist':if(!J.assistance(s))msg='Return to the lane or reset at the port for course assist.';break;
        case 'cam':s.cam=s.cam==='cab'?'chase':'cab';s.look=s.tilt=0;break;
      }
      notify(msg);refresh();
@@ -185,15 +186,17 @@ const Game29=(()=>{
       $('Title').textContent=J.place(s);$('Coord').textContent=String(heading).padStart(3,'0')+'° · '+Math.abs(Math.round(p.x))+(p.x<-.5?' W / ':' E / ')+Math.abs(Math.round(p.y))+(p.y<-.5?' S':' N');
       map($('Mini').querySelector('canvas'),s,false);
       if(!feedback)$('Notice').textContent=s.bump;
+      visible($('Leap'),!s.drive&&!s.seat);
+      $('Leap').classList.toggle('inAir',s.player.air!=null);
       visible($('Speed'),s.drive);visible($('Steps'),!s.drive&&!s.seat);visible($('Drive'),s.drive);
-      if(s.drive)$('Speed').textContent=`${b.park?'P':b.v<0?'R':'D'}  ·  ${Math.abs(b.v*3.6).toFixed(1)} km/h   /   ${Math.round(b.dist)} m   /   Lap ${b.laps+1}`;
+      if(s.drive)$('Speed').textContent=`${b.park?'P':b.v<0?'R':'D'}  ·  ${Math.abs(b.v*3.6).toFixed(1)} km/h   /   ${Math.round(b.dist)} m   /   ${J.lane(b.x,b.y)?'Lap '+(b.laps+1):'Off track'}`;
       const btn=(key,text,short)=>`<button class="gxPrime" data-do="${key}"><kbd>${short}</kbd>${text}</button>`;
       const body=s.drive?(b.park?btn('board','Exit rover','F'):Math.abs(b.v)>.14?btn('brake','Brake & park','␣'):btn('park','Park rover','P')):
         s.seat?'':(J.canBoard(s)?btn('board','Board rover','F'):'')+(d?btn('door',(s.open.has(d.id)?'Close ':'Open ')+d.name,'E'):'')+(J.atDesk(s)?btn('desk','Use desk','T'):'');
       if(body!==oldKey){$('Action').innerHTML=oldKey=body}
       visible($('Keys'),!s.seat);
-      $('Keys').textContent=s.drive?'W / S  Drive   ·   A / D  Steer   ·   Space  Brake   ·   P  Park':'W A S D  Walk   ·   Shift  Run   ·   Drag to look';
-      $('Cam').textContent=s.cam==='cab'?'Chase view':'Cab view';$('Assist').textContent=s.assist?'Assist on':'Assist off';$('Assist').setAttribute('aria-pressed',s.assist);
+      $('Keys').textContent=s.drive?'W / S  Drive   ·   A / D  Steer   ·   Space  Brake   ·   P  Park':'W A S D  Walk   ·   Space  Jump   ·   Shift  Run   ·   Drag to look';
+      $('Cam').textContent=s.cam==='cab'?'Chase view':'Cab view';$('Assist').textContent=s.assist?'Course assist on':'Course assist off';$('Assist').setAttribute('aria-pressed',s.assist);
       for(const node of root.querySelectorAll('[data-world],[data-depth]'))node.setAttribute('aria-pressed',node.hasAttribute('data-world')?node.dataset.world===s.world:+node.dataset.depth===s.depth);
    }
    root.addEventListener('click',e=>{
@@ -201,7 +204,7 @@ const Game29=(()=>{
       const {world,depth,go,do:action,seat}=node.dataset;
       if(world||depth){
          if(world)s.world=world;
-         else if(!J.cover(s,+depth)){notify('Move clear of the mound footprint first.');return}
+         else if(!J.cover(s,+depth)){notify('Move yourself or the rover clear of the mound first.');return}
          Terrain13.set(s.world,s.depth);
          const material=Terrain13.palettes[s.world].name;
          notify(material+' · ground, yard and course'+(s.depth?' · '+Math.round(s.depth/.0254)+' in cover':' · no cover'));
@@ -222,7 +225,10 @@ const Game29=(()=>{
       if(k==='m'||k==='h'){if(!e.repeat)open(k==='m'?'map':'help');return}
       if(sheet)return;
       if(name){
-        if(e.key===' '&&!s.drive&&e.target.tagName==='BUTTON')return;
+        if(e.key===' '&&!s.drive){
+          if(s.seat)return;
+          e.preventDefault();if(!e.repeat)act('leap');return;
+        }
         e.preventDefault();if(!s.seat)hold(name,true);
         return;
       }
@@ -250,7 +256,7 @@ const Game29=(()=>{
    function tick(time){
      frame=0;
      advance(performance.now());
-     const moving=!sheet&&!s.seat&&(Object.keys(pressed).length>0||s.drive&&!!s.rover.v);
+     const moving=!sheet&&!s.seat&&(Object.keys(pressed).length>0||s.drive&&!!s.rover.v||s.player.air!=null);
      
      if(dirty||moving||active){
        paint(s,!!moving||!!drag);hud();dirty=false;active=moving||!!drag;

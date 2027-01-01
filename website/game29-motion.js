@@ -58,9 +58,118 @@ const Motion29=(()=>{
    }
    return true;
  }
+ // XY buckets contain the actual sloping triangles used to draw the cover.
+ // Faces with no plan area are retaining walls, never a walkable floor.
+ const terrainCache=new Map(),upper=g.sweeps.filter(([k])=>!k.startsWith('PV'));
+ const bucket=(x,y)=>Math.floor(x/4)+256*Math.floor(y/4);
+ function terrain(depth){
+   if(terrainCache.has(depth))return terrainCache.get(depth);
+   const bins=new Map();
+   for(const [,v,idx] of Terrain13.skin(depth).parts){
+     for(let j=0;j<idx.length;j+=3){
+       const i=3*idx[j],u=3*idx[j+1],w=3*idx[j+2];
+       const x=v[i],y=v[i+1],z=v[i+2],a=v[u]-x,b=v[u+1]-y,c=v[w]-x,d=v[w+1]-y;
+       const det=a*d-b*c;
+       if(Math.abs(det)<1e-9)continue;
+       const tri=[x,y,z,d/det,-c/det,-b/det,a/det,v[u+2]-z,v[w+2]-z];
+       for(let k=Math.floor(Math.min(x,v[u],v[w])/4);k<=Math.floor(Math.max(x,v[u],v[w])/4);k++)
+       for(let l=Math.floor(Math.min(y,v[u+1],v[w+1])/4);l<=Math.floor(Math.max(y,v[u+1],v[w+1])/4);l++){
+         const key=k+l*256;
+         if(!bins.has(key))bins.set(key,[]);
+         bins.get(key).push(tri);
+       }
+     }
+   }
+   terrainCache.set(depth,bins);return bins;
+ }
+ function surface(x,y,depth){
+   if(!depth||Math.abs(x)>75||y>51||y< -74)return 0;
+   const bin=terrain(depth).get(bucket(x,y));
+   if(!bin)return 0;
+   let h=0;
+   for(const [a,b,z,l,m,n,r,g,k] of bin){
+     const u=(x-a)*l+(y-b)*m,v=(x-a)*n+(y-b)*r;
+     if(u>=-1e-7&&v>=-1e-7&&u+v<=1.0000001)h=Math.max(h,z+u*g+v*k);
+   }
+   return h;
+ }
+ function roofClear(s,x,y){
+    if(!surface(x,y,s.depth)||footOnRover(s,x,y))return false;
+    if(AIR14.stacks.some(([,a,b])=>Math.max(Math.abs(x-a),Math.abs(y-b))<.9))return false;
+    return !upper.some(([,a,b,u,v])=>x>a-.42&&x<u+.42&&y>b-.42&&y<v+.42);
+ }
+ function leap(s){
+   const p=s.player;
+   if(s.drive||s.seat||p.air!=null)return false;
+   p.air=height(p,s.depth);
+   // Shorter hops under the pressure shell keep the eye below the ceiling.
+   p.vz=p.zone==='deck'&&p.y<51.5||inControl(p)?2.12:4.65;
+   s.bump='';return true;
+ }
+ function inControl(p){return p.x>=147&&p.x<=155&&p.y>=-46&&p.y<=-40}
+ function flight(s,dt){
+   const p=s.player;
+   if(p.air==null)return;
+   p.air+=p.vz*dt-4.905*dt*dt;p.vz-=9.81*dt;
+   if(p.air<=height(p,s.depth)){delete p.air;delete p.vz}
+ }
+ // Only physical obstacles constrain manual driving. Use the two world axes and
+ // both rover axes to test the full rectangular footprint against equipment.
+ const fixed=[];
+ function obstacle(a,b,u,v,pad=0){
+   fixed.push([(a+u)/2,(b+v)/2,Math.abs(u-a)/2+pad,Math.abs(v-b)/2+pad]);
+ }
+ for(const r of aisle)obstacle(...r,.15);
+ for(const [a,b,u,v] of deckPaths){
+   const dx=a===u?1.63:0,dy=b===v?1.63:0;
+   obstacle(Math.min(a,u)-dx,Math.min(b,v)-dy,Math.max(a,u)+dx,Math.max(b,v)+dy,.07);
+ }
+ for(const [,a,b,u,v] of outsideRows)obstacle(a,b,u,v,.13);
+ for(const [,x,y,,w,d] of yard)obstacle(x-w/2,y-d/2,x+w/2,y+d/2,.1);
+ for(const [x,y,w,d] of earthworks)obstacle(x-w,y-d,x+w,y+d);
+ obstacle(147,-46,155,-40,.26);obstacle(-2.65,38.75,2.65,44.24);
+ obstacle(3.05,41.61,5.05,53.5);obstacle(5.05,51.5,32.65,53.5);
+ const blocks=new Map();
+ for(const rect of fixed){
+    const [x,y,w,d]=rect;
+    for(let a=Math.floor((x-w-3.3)/10);a<=Math.floor((x+w+3.3)/10);a++)
+    for(let b=Math.floor((y-d-3.3)/10);b<=Math.floor((y+d+3.3)/10);b++){
+       const k=a+256*b;
+       if(!blocks.has(k))blocks.set(k,[]);
+       blocks.get(k).push(rect);
+    }
+ }
+ function driveClear(s,b){
+   const {x,y,a}=b;
+   if(!inPoly(g.trace,x,y,3.23))return false;
+   if(s.depth&&Math.abs(x)<78&&y> -77&&y<54&&
+     (inPoly(g.toe,x,y)||touchesBank(x,y)))return false;
+   const u=Math.cos(a),v=Math.sin(a),l=Math.abs(u),m=Math.abs(v),w=1.98*l+2.45*m,d=1.98*m+2.45*l;
+   const rows=blocks.get(Math.floor(x/10)+256*Math.floor(y/10));
+   if(!rows)return true;
+   for(const [cx,cy,h,k] of rows){
+     const dx=cx-x,dy=cy-y;
+     if(Math.abs(dx)>=w+h||Math.abs(dy)>=d+k)continue;
+     if(Math.abs(dx*u-dy*v)<1.98+h*l+k*m&&Math.abs(dx*v+dy*u)<2.45+h*m+k*l)return false;
+   }
+   return true;
+ }
+ function touchesBank(x,y){
+    const ring=g.toe;
+    for(let i=0;i<ring.length;i++){
+       const [a,b]=ring[i],[u,v]=ring[(i+1)%ring.length];
+       const t=clamp(((x-a)*(u-a)+(y-b)*(v-b))/((u-a)**2+(v-b)**2||1),0,1);
+       if((x-a-t*(u-a))**2+(y-b-t*(v-b))**2<10.24)return true;
+    }
+    return false;
+ }
+ function assistance(s){
+   if(!s.drive||!s.assist&&!onRoad(s.rover))return false;
+   s.assist=!s.assist;return true;
+ }
  function freshRover(){return {x:0,y:50.55,a:0,v:0,park:true,steer:0,spin:0,dist:0,gates:0,laps:0,course:false}}
  function start(world='Earth',depth=0){
-   const s={world,depth,player:{x:-5.65,y:56.38,a:2.395,tilt:.054,zone:'ground'},rover:freshRover(),open:new Set(),drive:false,assist:true,cam:'chase',look:0,tilt:0,seat:'',lastRoom:'HUB',hint:'',bump:'',clock:0};
+   const s={world,depth,player:{x:-5.65,y:56.38,a:2.395,tilt:.054,zone:'ground'},rover:freshRover(),open:new Set(),drive:false,assist:false,cam:'chase',look:0,tilt:0,seat:'',lastRoom:'HUB',hint:'',bump:'',clock:0};
    return s;
  }
  const blockedDoor=(s,x,y,z)=>doors.some(d=>z===d.zone&&!s.open.has(d.id)&&Math.abs(d.x-x)<d.w/2+.235&&Math.abs(d.y-y)<d.h/2+.235);
@@ -69,7 +178,7 @@ const Motion29=(()=>{
    return Math.abs(dx*c-dy*sn)<1.98+pad&&Math.abs(dx*sn+dy*c)<2.45+pad;
  }
  function free(s,x,y,zone=s.player.zone){
-   if(zone==='roof')return !!s.depth&&Walk17.free(x,y,Terrain13.skin(s.depth),true,'Earth');
+   if(zone==='roof')return roofClear(s,x,y);
    if(blockedDoor(s,x,y,zone))return false;
    if(zone==='deck'){
      return (grid.get(cell(Math.floor(x/4),Math.floor(y/4)))||[]).some(r=>at(x,y,...r,.375))&&y<53.08&&(y<51.5||x<32.94)&&!(y>47.59&&x<1.6);
@@ -77,10 +186,7 @@ const Motion29=(()=>{
    if(!inPoly(g.trace,x,y,.38)||footOnRover(s,x,y))return false;
    if(x>143&&x<159&&y> -54&&y< -38&&!C.clear(x-147,y+46))return false;
    if(x>=-76&&x<=76&&y>=-75&&y<=55){
-     if(s.depth){
-       if(inPoly(g.toe,x,y,.28))return false;
-       // The toe includes open access notches. Their sides still bound the pressure modules.
-     }
+     if(surface(x,y,s.depth)>.001)return false;
      if(aisle.some(r=>at(x,y,...r,.45))||deckPaths.some(r=>at(x,y,...r,1.76)))return false;
      if(at(x,y,-2.65,38.75,2.65,44.24)||at(x,y,3.05,41.61,5.05,53.5)||at(x,y,5.05,51.5,30.65,53.5))return false;
    }
@@ -92,7 +198,7 @@ const Motion29=(()=>{
    return true;
  }
  function height(p,depth){
-   if(p.zone==='roof')return worldZ(depth);
+   if(p.zone==='roof')return Math.max(.048,surface(p.x,p.y,depth));
    if(p.zone==='deck')return p.y>51.5?rampZ(p.x):1.5308;
    if(p.y>61)return lane(p.x,p.y)?.09:.05;
    return p.x>144&&p.y< -39?.04:.048;
@@ -105,7 +211,12 @@ const Motion29=(()=>{
        if(zone==='deck'&&x>=32.39&&p.x>32.2&&Math.abs(y-52.5)<.75)zone='ground';
        if(zone==='ground'&&x<32.39&&x>30.62&&Math.abs(y-52.5)<.58&&p.x>=32.39)zone='deck';
        if(zone==='ground'&&x<32.39&&at(x,y,30.65,51.5,32.38,53.5,.25))return false;
+       if(zone!=='deck')zone=surface(x,y,s.depth)>.001?'roof':'ground';
        if(!free(s,x,y,zone))return false;
+       const oldZ=height(p,s.depth),newZ=height({x,y,zone},s.depth);
+       if(newZ>(p.air??oldZ)+.39)return false;
+       if(oldZ-newZ>.39&&p.air==null){p.air=oldZ;p.vz=0}
+       if(p.air!=null&&newZ>=p.air&&p.vz<=0){delete p.air;delete p.vz}
        Object.assign(p,{x,y,zone});return true;
     }
     s.bump='';
@@ -118,6 +229,7 @@ const Motion29=(()=>{
  }
  const spots={
    ROVER:[-5.65,56.38,2.395,.054,'ground','Rover port'],
+   BANK:[77,0,-Math.PI/2,-.14,'ground','Cover slope · east base'],
    COURSE:[-2.55,81,.12,.1,'ground','Course approach'],
    OVAL:[-29,175,Math.PI,.09,'ground','North bend'],
    YARD:[111,-50,.19,.01,'ground','Crew yard'],
@@ -139,7 +251,8 @@ const Motion29=(()=>{
    if(!row)return 'Choose a location.';
    let [x,y,a,tilt,zone]=row;
    const oldDepth=s.depth;
-   if(zone==='roof'&&!s.depth)s.depth=.3048;
+   if((zone==='roof'||key==='BANK')&&!s.depth&&!driveClear({...s,depth:.3048},s.rover))return 'Move clear of the cover footprint or reset the rover first.';
+   if((zone==='roof'||key==='BANK')&&!s.depth)s.depth=.3048;
    if(key==='ROVER'&&near(s.rover,0,50.55)>.5){
       const q=exitSpot(s);
       if(!q)return 'No clear space beside the rover. Reset it at the port.';
@@ -154,8 +267,10 @@ const Motion29=(()=>{
    if(![0,.3048,.9144].includes(d))return false;
    const p=s.player,old=s.depth;
    s.depth=d;
+   if(!driveClear(s,s.rover)){s.depth=old;return false}
    if(p.zone==='roof'&&!d){jump(s,'HUB');return true}
    if(!s.drive&&!s.seat&&!free(s,p.x,p.y)){s.depth=old;return false}
+   if(old!==d&&p.air!=null){delete p.air;delete p.vz}
    return true;
  }
  function closestDoor(s){
@@ -177,6 +292,7 @@ const Motion29=(()=>{
  }
  function seat(s){
    if(s.seat){s.seat='';return true}
+   if(s.player.air!=null)return false;
    const p=s.player;
    if(!atDesk(s))return false;
    s.seat=p.x<149.75?'systems':'communications';
@@ -184,7 +300,7 @@ const Motion29=(()=>{
  }
  function canBoard(s){
    const p=s.player;
-   if(s.drive||s.seat)return false;
+   if(s.drive||s.seat||s.player.air!=null)return false;
    if(p.zone==='deck')return s.open.has('dock')&&p.y>=44.45&&Math.abs(p.x)<.5&&near(s.rover,0,50.55)<.07&&Math.abs(wrap(s.rover.a))<.05;
    if(p.zone!=='ground'||near(p,s.rover.x,s.rover.y)>8.4)return false;
    // A nearby player on the far side of the ramp, a mound or a wall cannot board through it.
@@ -255,18 +371,23 @@ const Motion29=(()=>{
      b.steer=approach(b.steer,goal,2.9*tick);
      const a=wrap(b.a+m*Math.tan(b.steer)/3);
      const x=b.x+Math.sin(a)*m,y=b.y+Math.cos(a)*m;
-     if(!onRoad({x,y,a})){b.v=0;b.steer=0;s.bump='Course edge · reverse to turn away';break}
+     if(!driveClear(s,{x,y,a})){b.v=0;b.steer=0;s.bump='Obstacle or fence · back away or reset';break}
+     if(!lane(x,y)){s.assist=false;b.gates=0}
      s.bump='';b.x=x;b.y=y;b.a=a;b.spin+=m/.52;b.dist+=Math.abs(m);
      if(y>98)b.course=true;
      if(y<85&&Math.abs(x)<3)b.course=false;
      const pts=[[5,121],[-29,168.5],[-63,121],[-29,73.5],[5,121]];
-     if(near(b,...pts[b.gates])<6){
+     if(lane(x,y)&&near(b,...pts[b.gates])<6){
        b.gates++;
        if(b.gates===5){b.laps++;b.gates=1}
      }
    }
  }
  function step(s,dt,i){
+   if(!s.drive&&!s.seat&&dt>1/45&&(s.player.air!=null||s.player.zone==='roof')){
+     const n=Math.ceil(dt*60);for(let j=0;j<n;j++)step(s,dt/n,i);
+     return;
+   }
    s.clock+=dt;
    if(s.seat)return;
    const p=s.player,v=(i.w?1:0)-(i.s?1:0),turn=(i.d?1:0)-(i.a?1:0);
@@ -274,11 +395,14 @@ const Motion29=(()=>{
    p.a=wrap(p.a+turn*dt*1.85);
    const strafe=(i.east?1:0)-(i.west?1:0);
    const dist=dt*(i.fast?5.9:2.65)/Math.max(1,Math.hypot(v,strafe));
+   flight(s,dt);
    if(v||strafe)move(s,(v*Math.sin(p.a)+strafe*Math.cos(p.a))*dist,(v*Math.cos(p.a)-strafe*Math.sin(p.a))*dist);
  }
  function place(s){
    const p=s.player,b=s.rover;
+   if(s.drive&&!lane(b.x,b.y))return g.site.find(z=>z.id!=='RV'&&b.x>z.x&&b.x<z.x+z.width&&b.y>z.y&&b.y<z.y+z.depth)?.use||'Zucrow grounds';
    if(s.drive)return b.y<61?'Rover port':b.y<88&&Math.abs(b.x)<3?'Approach lane':'Rover course';
+   if(p.zone==='roof'&&height(p,s.depth)<worldZ(s.depth)-.02)return 'Cover slope';
    if(p.zone==='roof')return p.y< -35?'South array':p.x< -32?'West array':p.x>32?'East array':'Habitat cover';
    if(p.zone==='deck'){
      const room=R.bays.find(b=>near(p,...b.mid)<4.26);
@@ -290,6 +414,6 @@ const Motion29=(()=>{
    const z=g.site.find(z=>p.x>z.x&&p.y>z.y&&p.x<z.x+z.width&&p.y<z.y+z.depth);
    return z?.id==='MC'?p.x>152.35?p.y> -43?'Break room':'Restroom':'Mission Control':z?.id==='H'&&p.y>44?'Rover port':z?.use||'Zucrow grounds';
  }
- return {start,free,move,step,place,cover,jump,spots,doors,closestDoor,toggle,atDesk,seat,board,canBoard,exitSpot,park,reset,onRoad,guide,lane,xy,dial,near,clamp,wrap,worldZ,height,rampZ,inPoly};
+ return {start,free,move,step,place,cover,leap,driveClear,assistance,surface,jump,spots,doors,closestDoor,toggle,atDesk,seat,board,canBoard,exitSpot,park,reset,onRoad,guide,lane,xy,dial,near,clamp,wrap,worldZ,height,rampZ,inPoly};
 })();
 
