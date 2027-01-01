@@ -1,5 +1,7 @@
 # Maintaining the ASTRO-USA explorer
 
+[Stage 28 training guide](../training/README.md) covers #training, the three tracks, retries, the final scenarios, the local progress record and the headless question checks. Use #training/crew, #training/ground or #training/build to open a track.
+
 [Stage 27 handover guide](../handover/README.md) documents #site/handover and the engineering, reviews and models sections. #site/zucrow retains the terrain map. Zucrow is the only site evaluated in Stage 27.
 
 [Stage 26 funding guide](../funding/README.md) covers #costs/funding, funding restrictions, relative schedule, editable scenarios and quote evidence by item. Use the same published C24 and O25 bases.
