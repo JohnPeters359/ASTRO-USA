@@ -1,0 +1,1 @@
+const CAPITAL_FILES=[["primary-habitat/capital/ASTRO-USA_Capital24.pdf", 63593], ["primary-habitat/capital/Capital-basis.json", 269992], ["primary-habitat/capital/Capital-cases.json", 62998], ["primary-habitat/capital/Stage24-Review.zip", 192175]];

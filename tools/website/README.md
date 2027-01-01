@@ -1,5 +1,7 @@
 # Maintaining the ASTRO-USA explorer
 
+[Stage 24 capital guide](../capital/README.md) covers the M23 takeoff, scenario calculator and review bundle. Use #costs, #costs/cover, #costs/ledger and #costs/basis. Earlier form controls remain at #costs/history and #costs/requests.
+
 The site runs from the repository root. It uses plain HTML, CSS and JavaScript, with local fonts and assets. There is no compilation step. The navigation tabs use URL fragments, so they also work when the project sits below a path prefix.
 
 [Stage 23](../materials/README.md) adds the fitted habitat and site, #control/building, #habitat/materials and #habitat/materials/rooms. Use the M23 data with the issued P11 and P05 base catalogs. The detached building shares its colliders and hub transform with the planned Stage 29 game.
@@ -71,7 +73,7 @@ node tools/website/check.cjs
 1. Drag the model, test keyboard rotation and reset, and inspect each zone. Compare the area view against the work plan.
 2. In Systems, open Interfaces, filter for V5, and select the path. Confirm the direction warning. Switch to portrait and back.
 3. Check all three site cases. Confirm that the measured land area appears only in the Purdue case.
-4. Exercise the cost slider and reset it. Check quote filters, a work-plan deep link, the review queue, a PDF and an editable download.
+4. Check the three capital cases, zero donated hours, gift limit and a battery-rate change. Reset the scenario. Exercise the historical cost slider and reset it. Check quote filters, a work-plan deep link, the review queue, a PDF and an editable download.
 5. Publish the matching files to the existing public site. Include `index.html`, `website/`, `views/`, the five original project directories and `SHA256SUMS`. Keep developer tools and Git metadata out of the web root. Check audience settings before any change. A GitHub push alone does not update the public deployment.
 
 ## Mission study
